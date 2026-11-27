@@ -250,6 +250,30 @@ To fix it:
 
 Are many people at your school having this problem at once? Tell your ADAM administrator. The server's clock may be wrong. See [Allowing for clock drift](two-factor-authentication-for-administrators.md#allowing-for-clock-drift).
 
+### ADAM says it cannot check codes from my authenticator app. { #authenticator-codes-cannot-be-checked }
+
+This is rare. It happens after a problem on the ADAM server. It is not something you did.
+
+Two-factor authentication is still on for your account. ADAM still asks for your second factor when you sign in. But the codes from your authenticator app will not work until you set it up again.
+
+You may see this in any of these places:
+
+- **When you sign in.** There is no **One Time PIN** box. ADAM says it cannot check codes from your authenticator app at the moment.
+- **On your dashboard.** A box says *Your authenticator app no longer works with ADAM*.
+- **On your two-factor authentication page.** It says *Your authenticator app no longer works*.
+- **When ADAM asks you to confirm your identity.** It says codes from your authenticator app cannot be checked at the moment.
+
+To fix it:
+
+1. Sign in with one of your [recovery codes](#signing-in-with-a-recovery-code). Did ADAM let you in another way, such as a passkey or a computer it remembers? Then you are already signed in. Go to the next step.
+2. [Remove two-factor authentication](#removing-two-factor-authentication) from your account. ADAM asks for your password.
+3. Set it up again from [Step 1](#supported-authenticator-apps). Save your new recovery codes.
+4. Delete the old ADAM entry from your authenticator app. It will not work again.
+
+No recovery codes left? Ask your ADAM administrator for help. They can remove two-factor authentication from your account. Then you can sign in with only your password and set it up again.
+
+Are many people at your school seeing this message at once? Tell your ADAM administrator before anyone removes their two-factor authentication.
+
 ### I sign in with a passkey. Do I still need two-factor authentication?
 
 Yes. A passkey is already a second lock, so ADAM does not ask for your code when you use one. But your password still works, so you still need to set up two-factor authentication. It stops anyone who learns your password. See [Passkey Authentication](passkey-authentication.md#passkey-authentication).
