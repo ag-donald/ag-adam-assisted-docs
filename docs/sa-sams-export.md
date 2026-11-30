@@ -22,7 +22,49 @@ ADAM does export absentee information for Staff and Pupils, although if you do n
 
 In order to get started, you will need to [verify your School Information](school-information.md#school-information) stored in ADAM. There are some significant changes to what is required for LURITS reporting and so your are encouraged to go through this information carefully if this is your first SA-SAMS submission. Once entered, it is not likely that you will need to revisit this information on a regular basis.
 
-Check the school’s information by visiting **Administration → Site Administration → Edit School Information**. Pay special attention to the fact that there are three tabs of information and there is information on all of those tabs that needs to be completed.
+Check the school’s information by visiting **Administration → Site Administration → Edit school information**. Pay special attention to the fact that there are three tabs of information and there is information on all of those tabs that needs to be completed.
+
+Check that the **Principal** field, under the **Principal Details** heading on the **School Info** tab, names the school’s principal. See [The School Principal](#the-school-principal).
+
+If your school is registered with the Department of Basic Education as more than one school, each with its own EMIS number, set up a school profile for each one before you export. ADAM then makes a separate SA-SAMS export for each profile. See [School Profiles](#school-profiles).
+
+## School Profiles
+
+Some schools are registered with the Department of Basic Education as more than one school, for example a primary school and a high school on one campus. Each has its own EMIS number and its own principal, and each must make its own SA-SAMS submission. In ADAM, each of these schools is a **school profile**. A school registered as one school needs no profiles.
+
+A profile has a name, the grades that school teaches, and its own values for any School Information field that differs, such as the EMIS number, the principal or the school name. Every field the profile does not change is taken from the School Information page. A correction made on the School Information page, such as a new street address, therefore reaches every profile that has not changed that field.
+
+The School Information page itself is the **default profile**. It holds every grade that no other profile has. For a primary school and a high school on one campus, for example, add one profile for the high school and its grades. The School Information page then describes the primary school.
+
+Profiles are used only by the SA-SAMS export.
+
+To open the **School Profiles** page, click **Administration → Site Administration → Edit school profiles**. The School Information page and the first page of the SA-SAMS export also link to it.
+
+> [!NOTE]
+> You need the permission “Edit School Info (school\_info)” to see this page. It is the same permission as for the School Information page.
+
+The page lists every profile with its grades. The default profile is listed first, with “(default)” after the school’s name. Its **Edit on the School Info page** link opens the School Information page. Every other profile has **Edit** and **Delete** links.
+
+### Adding a profile
+
+1.  Click **Add a profile**.
+2.  Type a **Name**. This is what ADAM calls the profile. The school name sent to SA-SAMS is the separate **School name** field further down.
+3.  Tick the **Grades** this school teaches. A grade belongs to one profile only, so grades that another profile already has are not offered.
+4.  Below are the tabs and fields of the School Information page. Choose the **Principal** on the **School Info** tab, and type the **EMIS Number** on the **EMIS Survey** tab. A new profile must have both, so that it can never be sent to SA-SAMS as the default school by mistake. If either is empty when you save, ADAM opens the tab that holds it.
+5.  Every other field has a **Same as default** tick-box. While it is ticked, the field shows the School Information value and cannot be edited, and the profile follows the School Information page when that value changes. Untick it to give the field a value for this profile only. Tick it again to go back to the School Information value.
+6.  Click **Save profile** on the bar at the bottom of the screen.
+
+ADAM refuses to save a profile without a name, with a name another profile already has, or with no grades. If every grade now belongs to an extra profile, ADAM warns that the default school has no grades and will not be offered for export.
+
+### Editing a profile
+
+Click **Edit** next to the profile. The page is the same as for adding a profile. **EMIS Number** and **Principal** now have a **Same as default** tick-box as well. Leave both unticked: two profiles with the same EMIS number would be sent to SA-SAMS as the same school, and the export reports an error.
+
+To change the default profile, change the School Information page.
+
+### Deleting a profile
+
+Click **Delete** next to the profile and confirm. Its grades go back to the default profile. The default profile cannot be deleted.
 
 ## Subject Configuration
 
@@ -52,14 +94,22 @@ Note that in spite of doing this, it is often impossible for these schools to en
 
 ## The School Principal
 
-ADAM does not send the principal’s name to SA-SAMS as a separate item. The School Information page has a **Principal Details** heading on its **School Info** tab, with **Principal’s Initials**, **Principal’s Surname** and two telephone numbers. ADAM sends the initials and surname in the LURITS export, but the SA-SAMS export does not include any of them. Changing them has no effect on SA-SAMS.
+The principal is chosen in the **Principal** field, under the **Principal Details** heading on the **School Info** tab of the School Information page. The list holds the school’s current staff. Each [school profile](#school-profiles) chooses its own principal in the same field on the profile’s page.
 
-In the SA-SAMS database, the principal is recorded only in the list of educators. Every educator is sent with two pieces of information from their staff record, both found under **Employment Information**:
+In the SA-SAMS database, the principal is recorded only in the list of educators, and SA-SAMS recognises the principal by their post level. Every educator is sent with two pieces of information from their staff record, both found under **Employment Information**:
 
 -   **Post Level** — one of Educator, HOD, Deputy Principal, Principal, Administrative or Other.
 -   **Personnel Category** — sent as its SA-SAMS equivalent (see below). If the staff member is acting in a different post, **Acting Personnel Category** is sent as well.
 
 Staff with a **Post Level** of Administrative or Other are sent as general staff, not as educators.
+
+Each SA-SAMS export names one principal: the person chosen in the **Principal** field of the school or profile being exported. ADAM always includes that person in the export, even if they teach no class in the profile’s grades. Any other educator in the same export with the **Post Level** Principal is sent to SA-SAMS as a Deputy Principal. Their staff records do not change.
+
+The chosen principal must be employed on the export date and must have the **Post Level** Principal. If either is not so, the verification report shows an error, and ADAM sends every educator with the **Post Level** Principal as a principal.
+
+If no principal has been chosen, or the chosen person is no longer on the staff, ADAM guesses. For the School Information page, it takes a current staff member with the **Post Level** Principal, or failing that a current administrator. For any other profile, it takes the principal of the School Information page. The verification report names the person ADAM has guessed. Choose the principal to stop the guessing.
+
+The LURITS export, the KZN EMIS export and the Clever sync also take the principal’s name from the person chosen on the School Information page.
 
 ### Recording a new principal
 
@@ -73,10 +123,11 @@ For the **new principal**:
 4.  Check that **Nature of Appointment** is not **Not Employed**. ADAM leaves anybody marked **Not Employed** out of the SA-SAMS export.
 5.  Save the record.
 6.  Open their **Employment History** and check that they have a contract that starts on or before the date you will use for the export. See [Employment contracts](staff-information.md#employment-contracts).
+7.  Click on the “**Administration**” tab and, under the “**Site Administration**” heading, click on “**Edit school information**”. Choose the new principal in the **Principal** field and save. If they lead a school profile instead, choose them on that profile’s page.
 
 For the **previous principal**:
 
--   If they have **left the school**, terminate their employment contract with the date they left. See [Staff who leave the school](staff-information.md#staff-who-leave-the-school). A staff member with an open contract is still exported as an educator, whatever else you change on their record.
+-   If they have **left the school**, terminate their employment contract with the date they left. See [Staff who leave the school](staff-information.md#staff-who-leave-the-school). A staff member with an open contract is still exported as an educator, whatever else you change on their record. If their **Post Level** is still Principal, they are sent as a Deputy Principal.
 -   If they are **still at the school** in another post, edit their record and change **Post Level**, **Personnel Category** and, if it applies, **Acting Personnel Category** to match the post they now hold.
 
 ### Checking the SA-SAMS equivalent of a personnel category
@@ -88,16 +139,15 @@ Your school can rename personnel categories, so the name you see on a staff reco
 
 ### SA-SAMS still shows the previous principal
 
-SA-SAMS shows the previous principal when the database ADAM sends still lists them as an educator in the principal’s post, or does not list the new principal in that post. Work through these causes in order:
+SA-SAMS shows the previous principal when the database ADAM sends lists them in the principal’s post, or does not list the new principal in that post. Work through these causes in order:
 
-1.  **The previous principal’s contract is still open.** ADAM exports every educator whose employment contract covers the date you chose for the export. If the previous principal’s contract has no termination date, or ends after the export date, ADAM still sends them, with a **Post Level** of **Principal** unless that has been changed. Terminate the contract as described above.
-2.  **The previous principal is still marked as the principal.** If they remain at the school, their **Post Level** or **Personnel Category** may still say Principal. Change them to their current post.
-3.  **The new principal is not marked as the principal.** Check their **Post Level** and **Personnel Category**, and check the category’s SA-SAMS equivalent.
-4.  **The export date is earlier than the change.** ADAM chooses which staff to include by the effective date of the export, so an export dated before the new principal’s contract starts leaves them out. ADAM uses each person’s **Post Level** and **Personnel Category** as they are *now*, not as they were on the export date.
-5.  **The export is filtered by grade.** When you use **Filter by Grades**, ADAM includes only educators who teach an academic class in the selected grades. A principal who does not teach an academic subject in those grades is left out of that export.
-6.  **You opened an older database.** Every export builds a new SA-SAMS database from the beginning. Changes you make in ADAM reach SA-SAMS only in a database exported after the change. For the same reason, anything you type directly into SA-SAMS is not kept in the next export from ADAM.
+1.  **The Principal field still names the previous principal.** Check the **Principal** field on the School Information page, or on the page of the profile you exported.
+2.  **The new principal does not have the post level Principal.** ADAM then sends every educator with the **Post Level** Principal as a principal, including the previous principal if they are still employed on the export date. The verification report shows an error under **Principal**. Check the new principal’s **Post Level** and **Personnel Category**, and check the category’s SA-SAMS equivalent.
+3.  **The export date is earlier than the change.** ADAM chooses which staff to include by the effective date of the export. If the new principal’s contract starts after that date, the verification report shows an error, and ADAM sends every educator with the **Post Level** Principal as a principal. ADAM uses each person’s **Post Level** and **Personnel Category** as they are *now*, not as they were on the export date.
+4.  **The previous principal is still recorded in a principal’s post.** If they are still employed on the export date, ADAM sends them as a Deputy Principal, but their **Personnel Category** is sent unchanged. Terminate their contract if they have left, or change their **Post Level** and **Personnel Category** to their current post.
+5.  **You opened an older database.** Every export builds a new SA-SAMS database from the beginning. Changes you make in ADAM reach SA-SAMS only in a database exported after the change. For the same reason, anything you type directly into SA-SAMS is not kept in the next export from ADAM.
 
-To see which staff ADAM treats as employed on a given date, click on the “**Staff**” tab and, under the “**Lists and Labels**” heading, click on “**Historical staff scratch list**”. Enter the export date and include the **Post Level** field. Exactly one person in that list should have a **Post Level** of **Principal**. If ADAM sends more than one, ADAM cannot control which of them SA-SAMS displays.
+The verification report lists, under **Notices**, every other educator with the **Post Level** Principal who will be sent as a Deputy Principal. To see which staff ADAM treats as employed on a given date, click on the “**Staff**” tab and, under the “**Lists and Labels**” heading, click on “**Historical staff scratch list**”. Enter the export date and include the **Post Level** field.
 
 ## Verifying Information in ADAM
 
@@ -107,13 +157,23 @@ If ADAM reports an error, you may still continue. There may well be staff and pu
 
 It should also be said that as yet, we have not had any of these databases submitted to the district offices for processing and so we are unable to guarantee that this export process currently works as it should. What we do know is that the information seems to be accepted by the SA-SAMS software as valid and thus our assumption is that if it is good enough for the software, it will be good enough for the district office to extract its information from. We cannot guarantee that your district office will be happy to accept information that has verification errors.
 
-To verify the information visit: **Administration → DBE Administration → Perform SA-SAMS Export**. ADAM will then show its validation report.
+To verify the information visit: **Administration → DBE Administration → Perform SA-SAMS export**. Choose the date and, if your school has [school profiles](#school-profiles), the school to export. ADAM will then show its validation report.
 
 ![](assets/screenshots/sa-sams-export/sa-sams-export-03.png)
 
 The first note is that if a pupil or teacher is marked as a South African citizen, they should have an ID number that validates. Their genders and dates of birth are also checked against their ID numbers for possible errors. If they do not, their reason for not having an ID number will be marked in SA-SAMS as “Other”.
 
 Pupils also need unique administration numbers. ADAM will identify and alert you to any that do not.
+
+ADAM also checks:
+
+-   **School Info**: the details of the school being exported, such as its school name, telephone number and EMIS number. Each error links to the page where the value is corrected: the School Information page for the default profile, or the profile’s own page.
+-   **School Profiles**: that no other profile has the same EMIS number.
+-   **Principal**: that a principal has been chosen and is still on the staff. If not, the report names the person ADAM has guessed. The report also shows an error when the principal is not employed on the export date, has a **Nature of Appointment** of Not Employed, or does not have the **Post Level** Principal. See [The School Principal](#the-school-principal).
+
+Under **Notices**, ADAM lists anyone who is the principal of more than one profile, and every other educator with the **Post Level** Principal who will be sent as a Deputy Principal. Notices are not errors.
+
+When your school has profiles, the pupil and staff checks cover only the pupils and staff in the chosen profile’s export.
 
 ## Performing the Export
 
@@ -124,13 +184,21 @@ Choose an effective date for the Export.
 > [!NOTE]
 > Note that by choosing a date in December, ADAM will automatically include progression information for your pupils.
 
-ADAM will then show a verification report. Kindly note that this is not as thorough as the SASAMS checks that will be done with your deployed database, but does provide a good starting point for issues. Try to correct as many errors as you can.
+If your school has [school profiles](#school-profiles), ADAM next asks which school to export. Each profile is listed with its grades. Click the one you want. A profile with no grades is not listed. A school with no profiles goes straight to the verification report.
+
+ADAM will then show a verification report, with the name of the school being exported in the heading. Kindly note that this is not as thorough as the SASAMS checks that will be done with your deployed database, but does provide a good starting point for issues. Try to correct as many errors as you can.
 
 ![](assets/screenshots/sa-sams-export/sa-sams-export-05.png)
 
-If your school is required to submit more than one application for each of your different phases, please make sure to use the “Filter by Grades” option and choose which grades to include in this export. Note that only teachers who are involved with the pupils in the selected grades will be included in the SA-SAMS export.
+When your school has profiles, the export for a profile includes:
 
-Once you have corrected as much information as you can, click on the button at the bottom of the screen to generate the SA-SAMS export.
+-   the pupils in the profile’s grades;
+-   the educators who teach an academic class in those grades, and the profile’s principal;
+-   every staff member with the **Post Level** Administrative or Other, whatever the profile.
+
+Make a separate export for each profile.
+
+Once you have corrected as much information as you can, click on the **Generate SA-SAMS Export** button at the bottom of the screen.
 
 Please be patient while the database is compiled.
 
