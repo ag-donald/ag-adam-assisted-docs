@@ -118,11 +118,11 @@ When you first add a pupil to the ADAM database, they are assigned to the defaul
 
 ### Changing pupils’ admissions statuses – a single pupil at a time
 
-1.  It is possible to change just a single pupil’s admissions status by finding that pupil’s information profile (Pupils >> Pupil Administration >> Pupil Info) and clicking on the “Admissions Records” section of the profile:
+1.  It is possible to change just a single pupil’s admissions status by finding that pupil’s information profile (Pupils >> Pupil Administration >> Pupil Info) and clicking on the “**Admissions Record**” section of the profile:
 
 ![](assets/screenshots/enrolment-process/enrolment-process-08.png)
 
-2.  Click on the “Change admissions status” option:
+2.  Click on the “**Update the admissions registration status**” option:
 
 ![](assets/screenshots/enrolment-process/enrolment-process-09.png)
 
@@ -209,7 +209,7 @@ Deregistering a pupil moves them from an active to an inactive state on the syst
 
 ### Deregistering an individual pupil
 
-Pupils can be deregistered either from their information page, on the **admissions record** tab.
+Pupils can be deregistered from their information page, in the **Admissions Record** section.
 
 ![](assets/screenshots/enrolment-process/enrolment-process-16.png)
 
@@ -267,7 +267,7 @@ These pupils will now appear in the **admissions lists as new applicants** and s
 > [!WARNING]
 > In the normal running of ADAM, it should not be necessary to edit the registration log. Please be aware that registering or deregistering pupils solely by editing their registration log will bypass a number of operations and may result in unpredictable behaviour!
 
-At the bottom of the Admissions Records within the Pupil Information is a registration log. This can be edited by users with the necessary permissions. This is allowed to correct comments or statuses.
+At the bottom of the **Admissions Record** section of the pupil’s profile is the **Registration Status Log**. This can be edited by users with the necessary permissions. This is allowed to correct comments or statuses.
 
 ![](assets/screenshots/enrolment-process/enrolment-process-22.png)
 
