@@ -287,6 +287,14 @@ Emailing a set from the screenshot site queues real mail batches, so ask the use
    it after the list of outcomes under "The Set's Page". This needs a real send, so it waits until
    the user agrees to one on the screenshot site.
 
+## Messaging Centre — the composer's Remove link (`docs/messaging-centre.md`)
+
+ADAM's `feature/remove-message-attachment` (issue #100) adds a **Remove** link beside each
+attachment in the email composer. `messaging-centre-08.png` predates it. Recapture it once the
+feature is on the branch the screenshot site serves: **Pupils → Messaging and Communications →
+Messaging Centre**, an email to a small audience, with two files attached so that two **Remove**
+links show. Keep the framing of the current picture. Do not send the message.
+
 ## SA-SAMS Export — school profiles (`docs/sa-sams-export.md`)
 
 Issue 95 added the *School Profiles* section without pictures, and left one old picture in place.
