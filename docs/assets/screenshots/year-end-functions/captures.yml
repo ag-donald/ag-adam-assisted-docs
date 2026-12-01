@@ -105,3 +105,30 @@
     padding: 0
   setup: none
   revert: Site reset with reset.sh.
+- image: year-end-functions-02.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupils tab → Pupil Administration → Pupil Info → Kuhle Young (pupil 5530) → Admissions Record
+  frame:
+    mode: span
+    selectors: main > h1, main > div.grid > div.section.col_half
+    padding: 8
+  setup: none
+  revert: none
+  note: >
+    Re-captured because the old image showed the section under its former
+    name, "registration record" (reported by a school, 2026-12-01). The new
+    image carries no annotations, per house rules.
+- image: year-end-functions-03.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupil Info → Kuhle Young (pupil 5530) → Admissions Record → Deregister current pupil, Kuhle Young, now
+  frame:
+    mode: span
+    selectors: main > * (from the h1 to the Deregister button)
+    padding: 8
+  setup: >
+    Typed "Moving to another school" in Notes. The form was not submitted.
+  revert: none

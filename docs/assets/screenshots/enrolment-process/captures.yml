@@ -1,0 +1,75 @@
+- image: enrolment-process-08.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupils tab → Pupil Administration → Pupil Info → Thabo Redman (pupil 11390, an applicant) → Admissions Record
+  frame:
+    mode: span
+    selectors: main > h1, main > div.grid > div.section.col_half
+    padding: 8
+  setup: none
+  revert: none
+  note: >
+    08, 09, 16, 17, 20 and 22 were re-captured together on 2026-12-01: the
+    old images showed the section as "registration record" and older forms,
+    and carried arrows and highlight rings.
+- image: enrolment-process-09.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupil Info → Thabo Redman (pupil 11390) → Admissions Record → Update the admissions registration status
+  frame:
+    mode: span
+    selectors: main > * (from the h1 to the Save button)
+    padding: 8
+  setup: >
+    Chose "Place Offered" in New Status and typed "Interviewed on 20 November"
+    in Notes. The form was not submitted.
+  revert: none
+- image: enrolment-process-16.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupil Info → Kuhle Young (pupil 5530, a current pupil) → Admissions Record
+  frame:
+    mode: span
+    selectors: main > h1, main > div.grid > div.section.col_half
+    padding: 8
+  setup: none
+  revert: none
+- image: enrolment-process-17.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Admissions tab → Enrolment Administration → Deregister a pupil → Kuhle Young (pupil 5530)
+  frame:
+    mode: span
+    selectors: main > * (from the h1 to the Deregister button)
+    padding: 8
+  setup: >
+    Typed "Moving to another school" in Notes. The form was not submitted.
+  revert: none
+- image: enrolment-process-20.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupil Info → Grant Brazier (pupil 4489, Transferred/Leaver) → Admissions Record
+  frame:
+    mode: span
+    selectors: main > h1, main > div.grid > div.section.col_half
+    padding: 8
+  setup: none
+  revert: none
+- image: enrolment-process-22.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot)
+  as: staff
+  path: Pupil Info → Luc Motala (pupil 5762) → Admissions Record
+  frame:
+    mode: element
+    selectors: main div.section.col_full (Registration Status Log)
+    padding: 8
+  setup: >
+    Pupil chosen because three of the four log entries have no notes; the
+    randomiser fills notes with Latin placeholder text.
+  revert: none

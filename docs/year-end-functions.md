@@ -20,8 +20,8 @@ Once your academic year is over, it is time to process the pupils who are leavin
 If you **don’t know** which pupils might be transferring, don’t worry: deregistering pupils can be done later and their date of leaving set retroactively. You can deregister a pupil at any time using this same process.
 
 -   On the **Pupils** tab, click on **Pupil Info** which is found under the **Pupil Administration** heading and search for the pupil to be deregistered.
--   Once their profile is loaded, click on the **Admissions Records** section within their profile.
--   Choose the option to **Deregister current pupil now**.
+-   Once their profile is loaded, click on the **Admissions Record** section within their profile.
+-   Under **Registration Options**, click on the option to deregister the pupil. It names the pupil, for example **Deregister current pupil, Kuhle Young, now**.
 
 ![](assets/screenshots/year-end-functions/year-end-functions-02.png)
 
@@ -164,7 +164,7 @@ New admissions to the school need to be registered as current pupils in order th
 -   On the **Admissions** tab, under the **Pupil Administration** heading, click on the **Process admissions and enrolments** option.
 -   ADAM will show a list of pupils waiting to be admitted into the school for that year.
 
--   Note that if someone’s admissions date is set for the following year, in error perhaps, then they will not show up on this list until their entry date has been changed. This can be done by visiting the **Pupil Info** page and clicking on their **Admissions Records**. There should be an option to change their entry date.
+-   Note that if someone’s admissions date is set for the following year, in error perhaps, then they will not show up on this list until their entry date has been changed. This can be done by visiting the **Pupil Info** page and clicking on their **Admissions Record**, then on **Change entry date**.
 
 -   Any pupils whose entry dates have passed are automatically selected, but other pupils can also be selected to enrol. These pupils will have their entry dates change to the current date. If ADAM is in roll-over mode, this will automatically be 1 January.
 
