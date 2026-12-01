@@ -36,6 +36,43 @@ ADAM will ask you to specify which grade and which reporting period you’d like
 
 ADAM will then recalculate the promotion decisions according to the current promotion requirements for that grade and qualification.
 
+A recalculation does not change a promotion decision that has been [overridden by hand](#overriding-a-promotion-decision-by-hand).
+
+## Viewing a grade’s promotion decisions
+
+Head to **Reporting → Promotion Results → Display Promotion Results**. Choose the **Reporting Period** and the **Grade**, and click on **Next**.
+
+ADAM shows the **Promotion Decisions Report**: one row for each pupil in the grade, with their **Term Aggregate**, **Term Promotion**, **YtD Aggregate** and **YtD Promotion**. A decision that was set by hand has *(manual)* after it.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-08.png)
+
+The **academic record** link next to each pupil opens their aggregate and promotion history page, where ADAM lists the [reasons for its decision](#interpreting-adams-promotion-decisions).
+
+You need the **View promotion results** and **View mark review sheet** permissions to open this report. The same report opens from the **View promotion decisions** link shown after a recalculation.
+
+## Overriding a promotion decision by hand
+
+ADAM’s promotion decision is worked out from the promotion requirements. If the decision for a pupil is wrong, or the school has decided on a different outcome, you can set the decision by hand.
+
+1. Open the [Promotion Decisions Report](#viewing-a-grades-promotion-decisions) for the pupil’s grade and reporting period.
+2. Click on **override** next to the pupil. This link is shown only to staff who have the **Edit promotion results** permission.
+3. ADAM shows the pupil’s current reporting period decision and year-to-date decision, and whether each one was *(Automatically calculated)* or *(Manually overridden)*.
+4. To override the reporting period decision, set **Automatic Calculation for Period Result** to **No** and choose the decision in **Reporting Period Promotion**.
+5. To override the year-to-date decision, set **Automatic Calculation for Year-to-Date Result** to **No** and choose the decision in **Year-to-date Promotion**.
+6. Click on **Save decision**.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-09.png)
+
+The two decisions are separate. You can override one and leave ADAM to calculate the other.
+
+The list of decisions holds the **Result** of every promotion criterion that is not disabled, whatever grades it applies to, and **Fail**. To offer a decision that ADAM should never award by itself, [create a promotion criterion](#creating-your-own-promotion-criteria) with no grades selected: it appears in this list but is never checked automatically.
+
+An overridden decision appears on the pupil’s reports and in the mark review sheets in place of ADAM’s decision. ADAM keeps it when marks change and when the grade is recalculated. On the pupil’s aggregate and promotion history page, the **Reason** shows “manual” instead of ADAM’s list of checks.
+
+To hand the decision back to ADAM, open the override page again, set the automatic calculation back to **Yes**, and click on **Save decision**. ADAM calculates the decision again straight away.
+
+Overriding a promotion decision does not decide whether the pupil moves up a grade at the end of the year. That is chosen separately when you [finalise promotion results](year-end-functions.md#step-2-finalising-promotion-decisions).
+
 ## Managing Promotion Decisions
 
 The promotion requirements can be found on the **Administration → Academic Administration** **→  Edit promotion requirements**.
@@ -88,7 +125,7 @@ For each decision, enter the following information:
 
 -   **Description:** this is an internal description of the promotion decision for your records. It does not get used when publishing or displaying reports.
 -   **Priority:** the priority of the promotion decisions is crucial. ADAM tests these promotion decisions in order and will award the first one that works for a pupil. As such, the *hardest* promotion criteria should be set first and the *easiest* ones later.
--   **Grades:** select one or more grades that should consider this promotion criterion. A promotion criterion with no grades is never checked automatically. It is offered only when staff override a pupil’s promotion decision by hand.
+-   **Grades:** select one or more grades that should consider this promotion criterion. A promotion criterion with no grades is never checked automatically. It is offered only when staff [override a pupil’s promotion decision by hand](#overriding-a-promotion-decision-by-hand).
 -   **Qualifications:** select the qualifications that this promotion criterion applies to. Leave this blank to apply it to pupils on the qualification set for their grade in the [Reporting Period Settings](reporting-period-administration.md#editing-a-reporting-period). A pupil who has been [assigned a different qualification](academic-qualifications.md#changing-an-individual-pupils-qualification) in their pupil details is checked only against promotion criteria that name that qualification. The list of promotion requirements shows **(Period settings)** in the **Qualifications** column for a criterion with no qualifications selected.
 -   **Result:** this is the text that is printed on the report and in mark schedules. It will typically say something like “Promoted” or “Promoted with Bachelor Degree Pass”.
 -   **Subject Codes:** the promotion criteria that are added at the bottom of the screen in the **Criteria** box are all based on subject codes. You can tell ADAM whether you want to use the Department subject codes (based on the DBE subject link in the subject settings) or ADAM’s internal subject code. The contents of the **Criteria** box are discussed below.
