@@ -14,3 +14,39 @@
     Grades 8 to 12 show; the screenshot site's grades run from "Grade 0000" to
     "Grade 22". Focus removed from the Description field.
   revert: none
+- image: promotion-requirements-08.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: Reporting → Promotion Results → Display Promotion Results → College Trinity Term 2026, Grade 10
+  frame:
+    mode: span
+    selectors: >
+      The "Promotion Decisions Report" h1 in main#body to the bottom of the
+      tenth row of the table (Bartlett, Marcell), viewport 900×944.
+    padding: 8
+  setup: >
+    Alcock, Alex (pupil 5322) had the Term Promotion overridden by hand from
+    "Promoted (BD)" to "Promoted (D)", through the override page, so that one
+    row shows "(manual)". The page was reloaded after saving to clear the
+    success message.
+  revert: >
+    Done: Automatic Calculation for Period Result set back to Yes and saved.
+    ADAM recalculated the decision to "Promoted (BD)".
+- image: promotion-requirements-09.png
+  captured: 2026-12-01
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: Promotion Decisions Report (College Trinity Term 2026, Grade 10) → override (Alcock, Alex)
+  frame:
+    mode: span
+    selectors: >
+      The "Override a Promotion Decision" h1 in main#body to the bottom of
+      form.formtable, viewport 900×458.
+    padding: 8
+  setup: >
+    The same override as promotion-requirements-08.png, already saved, so the
+    page shows "(Manually overridden)", No and "Promoted (D)" for the period
+    result. The viewport must reach the bottom of the form: a shorter one makes
+    the Save decision bar float over the table.
+  revert: Done, with promotion-requirements-08.png.
