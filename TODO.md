@@ -311,6 +311,24 @@ Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Techni
 with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
 captures on the site may depend on them.
 
+## Promotion Requirements — overriding a decision (`docs/promotion-requirements.md`)
+
+The sections *Viewing a grade’s promotion decisions* and *Overriding a promotion decision by hand*
+were written without pictures.
+
+1. `promotion-requirements-08.png`: the **Promotion Decisions Report** (**Reporting → Promotion
+   Results → Display Promotion Results**) for one grade, framed from the heading to about ten rows
+   of the table. At least one **Term Promotion** should show *(manual)*. Place it in *Viewing a
+   grade’s promotion decisions*, after the paragraph that starts “ADAM shows the **Promotion
+   Decisions Report**”.
+2. `promotion-requirements-09.png`: the **Override a Promotion Decision** page for one pupil, framed
+   from the heading to **Save decision**, with **Automatic Calculation for Period Result** set to
+   **No** and a decision chosen. Place it in *Overriding a promotion decision by hand*, after the
+   numbered steps.
+
+Overriding a decision for 1 changes the pupil’s data. Set the pupil back to automatic calculation
+after the capture.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
