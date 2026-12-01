@@ -44,6 +44,8 @@ Head to **Reporting → Promotion Results → Display Promotion Results**. Choos
 
 ADAM shows the **Promotion Decisions Report**: one row for each pupil in the grade, with their **Term Aggregate**, **Term Promotion**, **YtD Aggregate** and **YtD Promotion**. A decision that was set by hand has *(manual)* after it.
 
+![](assets/screenshots/promotion-requirements/promotion-requirements-08.png)
+
 The **academic record** link next to each pupil opens their aggregate and promotion history page, where ADAM lists the [reasons for its decision](#interpreting-adams-promotion-decisions).
 
 You need the **View promotion results** and **View mark review sheet** permissions to open this report. The same report opens from the **View promotion decisions** link shown after a recalculation.
@@ -58,6 +60,8 @@ ADAM’s promotion decision is worked out from the promotion requirements. If th
 4. To override the reporting period decision, set **Automatic Calculation for Period Result** to **No** and choose the decision in **Reporting Period Promotion**.
 5. To override the year-to-date decision, set **Automatic Calculation for Year-to-Date Result** to **No** and choose the decision in **Year-to-date Promotion**.
 6. Click on **Save decision**.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-09.png)
 
 The two decisions are separate. You can override one and leave ADAM to calculate the other.
 
