@@ -114,6 +114,8 @@ Returns every current class in the school, with its subject, grade, teacher, tea
 
 Classes that have been deleted are not included.
 
+While ADAM is in [roll-over mode](year-end-functions.md#roll-over-mode), each class is described as it will be on 1 January of the next year, for example with next year’s teacher.
+
 #### Request {#classeslistget-request}
 
 ```
@@ -267,6 +269,8 @@ A class with nobody enrolled in it on that date returns an empty `data` list wit
 ### Classes/class:get
 
 Returns one class. It has the same properties as an item from [Classes/list:get](#classeslistget), and three more: `teachingtime`, `reporttext` and `language_id`. These are the properties [Classes/class:post](#classesclasspost) and [Classes/class:patch](#classesclasspatch) accept, so a program can read a class, change a property and send the class back.
+
+While ADAM is in [roll-over mode](year-end-functions.md#roll-over-mode), the class is returned as it will be on 1 January of the next year.
 
 #### Request {#classesclassget-request}
 
@@ -423,7 +427,7 @@ A JSON object with the properties to change, as described for [Classes/class:pos
 
 On success, `data` holds the class as it now is, in the form [Classes/class:get](#classesclassget) returns. The message is `Class updated.`, or `No change.` when nothing sent differs from the class.
 
-The change takes effect today. ADAM records it as a new version of the class, so it shows on the class's **History** tab. See [Viewing a class’s history](class-management.md#viewing-a-classs-history).
+The change takes effect today, or on 1 January of the next year while ADAM is in [roll-over mode](year-end-functions.md#roll-over-mode). ADAM records it as a new version of the class, so it shows on the class's **History** tab. See [Viewing a class’s history](class-management.md#viewing-a-classs-history).
 
 #### Errors {#classesclasspatch-errors}
 
