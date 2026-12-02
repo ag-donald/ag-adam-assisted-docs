@@ -91,7 +91,7 @@ On the set’s page, click **Email these documents**. The form is the Messaging 
 -   **Audience**, for a set of pupils’ documents: **Families**, **Pupils**, or **Families and pupils**. Only the audiences you may email are offered. A set of staff documents always goes to **Staff**.
 -   **Left out** names the pupils you do not teach, when your rights cover only your own classes.
 -   **Document Repository Category** and **Description** appear on the first email of a set, and both are required. ADAM files each document in this category, linked to its pupil or staff member, when the set is first emailed. The description starts as a copy of the **Message Subject** and follows it until you type your own. On later emails the form shows the category the documents are filed in instead.
--   **Attachments** says that each person’s own document from the set is attached. You may add common attachments as well. They go to everybody.
+-   **Attachments** says that each person’s own document from the set is attached. You may add common attachments as well. They go to everybody. A common attachment can be removed with its **Remove** link, and the maximum total size applies to them, as described under **Attachments** in [Choosing an audience](messaging-centre.md#choosing-an-audience).
 -   The merge codes are the pupil codes for a set of pupils’ documents, and the staff codes for a set of staff documents.
 
 If the set was emailed before, a warning above the form says so, for example “This set was already emailed to families on 12 March 2027.”
