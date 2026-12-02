@@ -311,6 +311,31 @@ Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Techni
 with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
 captures on the site may depend on them.
 
+## Report Verification — pictures of the connected screens (`docs/report-verification.md`)
+
+Every report verification screen except **Check a Report** appears only when the school is connected
+to verify.adam.co.za, and the screenshot site is not connected (its database copy has no
+verification secret, and sandboxes never connect). Capture these once a connected demonstration
+site exists, and place each in `docs/report-verification.md` where described.
+
+### 1. `report-verification-02.png` — a verification page
+
+A report's last page with the verification page, after the Grade 12 report of a published period.
+Frame the whole A4 page. Place it after the bulleted list under **The Verification Page**.
+
+### 2. `report-verification-03.png` — the Verification Page setting
+
+The reporting period's grade tab, **Report Template** heading: **Report Template**, **Periods to
+Display** and **Verification Page** set to **Yes**, with its help text. Place it under
+**Switching the Verification Page On**, after the first paragraph.
+
+### 3. `report-verification-04.png` — the report list with check counts
+
+**Pupils → Pupil Administration → Pupil Info → academic records → Previous Reports**, for a pupil
+whose report has been checked at least once: the row with “Checked N times, last on …” and the
+**Issue a verification code** button. Place it under **Issuing a Verification Code**, before the
+steps.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
