@@ -106,6 +106,8 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   This setting only applies to Academic subjects. When your aggregate calculation is set to use one of the default options, this subject will be weighted accordingly. Note that if you use a “custom aggregate calculation” (again we will let you know if this is necessary) then this setting is ignored anyway.
 
+    A weighting of 0 keeps the subject in the aggregate without adding to the mark. When the aggregate counts a set number of subjects, such as the [top 7 subjects](aggregate-calculations.md#top-7-subjects), the subject still takes one of the places. For example, a school that counts seven subjects, one of which is Life Orientation weighted 0, has Life Orientation fill one of the seven places. To leave a subject out of the aggregate altogether, set **Subject Included in Aggregate Calculation** to “No”.
+
 -   **Considered Compulsory for Aggregate Calculation**
 
 -   This setting only applies to Academic subjects. When your aggregate calculation is set to use one of the default options, this subject will be weighted accordingly. Note that if you use a “custom aggregate calculation” (again we will let you know if this is necessary) then this setting is ignored anyway.
