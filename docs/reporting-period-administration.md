@@ -65,6 +65,7 @@ Each grade is able to have its own reporting template with its own set of requir
 
     ![](assets/screenshots/reporting-period-administration/reporting-period-administration-18.png)
     
+-   The **Verification Page** setting adds a page with a verification code to the end of each report, so that universities and schools can check the report at verify.adam.co.za. The default is **No**. The setting appears only once ADAM has connected your school to report verification. See [Switching the Verification Page On](report-verification.md#switching-the-verification-page-on).
 -   The **Comment** is a comment that typically is added to your report template. It may consist of a message giving notice of the term start dates and so on.
 -   The **Qualification** field tells ADAM which qualification is associated with this grade. This impacts how ADAM calculates promotion decisions as well as which symbol set it uses for its results.
 

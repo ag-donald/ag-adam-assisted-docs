@@ -146,7 +146,7 @@ Choose the appropriate grade or class and continue.
 
 ![](assets/screenshots/report-publishing/report-publishing-07.png)
 
-Depending on the report template that is in use, you may get the option to produce various **Sections** of the report. Tick these as required.
+Depending on the report template that is in use, you may get the option to produce various **Sections** of the report. Tick these as required. If you leave any section out, ADAM prints that copy but does not store it as the pupil’s archived report, so the copy on the portal stays the full report.
 
 The option on the right allows you to force ADAM to make each report fit a certain **page multiple**. This is very useful if you are printing pages that vary between even and odd number of pages depending on the pupil. If you then wish to print back-to-back, setting your “Page multiple” to 2 would ensure that the back page of an odd-numbered page report was left blank and ensure that the next report started on a separate piece of paper.
 
@@ -180,7 +180,7 @@ Next choose a class of pupils to send to. Please don’t choose a class that has
 
 ![](assets/screenshots/report-publishing/report-publishing-10.png)
 
-At the top, you can choose which sections of your report you wish to send. Note that these sections depend entirely on how your reporting template is set up and you may not see all the options shown above under the “**Sections**” heading.
+At the top, you can choose which sections of your report you wish to send. Note that these sections depend entirely on how your reporting template is set up and you may not see all the options shown above under the “**Sections**” heading. If you leave any section out, ADAM sends that copy but does not store it as the pupil’s archived report, so the copy on the portal stays the full report.
 
 The **Page Multiple** value will force ADAM to add blank pages to the end of a report until its length is a multiple of the number chosen here. Typically this is used for printing only, and when printing back-to-back it is sensible to choose a page multiple of 2. Page multiples of 4 or 8 are only useful if you are printing archival copies of the report and wish to print multiple pages on a single side of paper (side-by-side and back-to-back printing, for example, would mean four pages per piece of paper and thus a page multiple of 4 would be useful)
 
@@ -237,6 +237,8 @@ Repeat for any other affected grades.
 ## Reports on the Parent and Pupil Portal
 
 Assuming that permissions are set up correctly, parents and pupils have automatic access to the report as soon as the [publish date and time is reached](reporting-period-administration.md#reporting-period-administration). Nothing further needs to be published or released.
+
+Report PDFs are not password-protected. A parent or pupil who downloads a report gets the file that ADAM stored, which a university or school can check at verify.adam.co.za. See [Report Verification](report-verification.md#report-verification).
 
 Permissions are always attached to the **pupil** and never to an individual parent. Whatever the pupil’s permission group allows is therefore what *every* parent linked to that pupil will see. Each pupil belongs to exactly one permission group.
 
