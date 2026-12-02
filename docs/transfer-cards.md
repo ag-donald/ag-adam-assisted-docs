@@ -14,7 +14,7 @@ There are three ways to print transfer cards:
 -   [For pupils who are about to leave](#for-pupils-who-are-about-to-leave), chosen by their registration status.
 -   [For one pupil](#for-one-pupil), from the pupil’s information page.
 
-Each way opens the cards in a new tab, with one pupil on each printed page. Print them from that tab with your browser’s print option. If no pupil is ticked, the new tab shows “No pupils were selected. Please try again!”
+Each way opens the cards in a new tab, with one pupil on each printed page. Print them from that tab with your browser’s print option. On the first two pages, if no pupil is ticked when you click **Generate Transfer Cards**, ADAM does not open the tab. It stays on the page and asks you to tick at least one pupil.
 
 ### For pupils who have left
 
@@ -22,7 +22,7 @@ Navigate to **Alumni → Lists and Labels → Transfer Cards**.
 
 ![](assets/screenshots/transfer-cards/transfer-cards-01.png)
 
-1.  Choose the **Year Left**. The list offers each year in which pupils left the school, latest first.
+1.  Choose the **Year Left**. The list offers each year in which at least one pupil left the school, latest first.
 2.  ADAM lists the pupils who left in that year, and ticks all of them. Untick any pupil who does not need a card. **Select All** ticks or unticks every pupil in the list.
 3.  Click **Generate Transfer Cards**.
 
@@ -33,7 +33,7 @@ Navigate to **Alumni → Lists and Labels → Future-dated Transfer Cards**. The
 ![](assets/screenshots/transfer-cards/transfer-cards-02.png)
 
 1.  Enter the **Date** on which the pupils will leave. The card prints this date as the **Date of Exit**, and prints the grade the pupil will be in on that date as the **Grade of Exit**. If you leave the date empty, both are blank.
-2.  Choose a **Registration Status**. Only the statuses for current pupils are listed. A school usually chooses the status it gives pupils who have given notice that they are leaving. ADAM lists the pupils who have that status, and ticks all of them. Choose one status at a time: if you select more than one, ADAM lists only the pupils with the first of them.
+2.  Choose a **Registration Status**, or several. Hold down the Ctrl key (or the Command key on a Mac) to choose more than one. Only the statuses for current pupils are listed. A school usually chooses the status it gives pupils who have given notice that they are leaving. ADAM lists the pupils who have any of the chosen statuses, and ticks all of them.
 3.  Untick any pupil who does not need a card. **Select All** ticks or unticks every pupil in the list.
 4.  Click **Generate Transfer Cards**.
 
