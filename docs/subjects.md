@@ -90,6 +90,8 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   This is an important field. Any subjects that are to appear on the final printed report should have this field set to “Yes”. Note that setting this to “Yes” does not force it to appear on a report. A pupil must either achieve a result for the subject or have a comment written for it. For example, if a pupil is registered for a subject in error, but is not awarded a mark nor has any comment written, then the subject won’t appear on the final report.
 
+    The setting also decides which subjects appear on the [report comment screens](report-comments.md#report-comments). A subject set to “No” does not appear there. For a reporting period that has already ended, a subject set to “No” still appears if its reports already hold a comment, a mark or symbol, a learning outcome or assessment standard result, or a behavioural indicator. Changing this setting later therefore never hides work that was done. A note above the class explains why it is shown (see [A subject is missing from the reporting screen](report-comments.md#a-subject-is-missing-from-the-reporting-screen)).
+
 -   **Subject Starts on a New Page**
 
 -   This setting is supported by only some specific reporting templates. If you are using a reporting template that does support this (when we design your templates we will let you know!), this will force the subject to start on a new page in the template.
@@ -105,6 +107,8 @@ The following information is asked for when adding or editing a subject. A descr
 -   **Aggregate Weighting**
 
 -   This setting only applies to Academic subjects. When your aggregate calculation is set to use one of the default options, this subject will be weighted accordingly. Note that if you use a “custom aggregate calculation” (again we will let you know if this is necessary) then this setting is ignored anyway.
+
+    A weighting of 0 keeps the subject in the aggregate without adding to the mark. When the aggregate counts a set number of subjects, such as the [top 7 subjects](aggregate-calculations.md#top-7-subjects), the subject still takes one of the places. For example, a school that counts seven subjects, one of which is Life Orientation weighted 0, has Life Orientation fill one of the seven places. To leave a subject out of the aggregate altogether, set **Subject Included in Aggregate Calculation** to “No”.
 
 -   **Considered Compulsory for Aggregate Calculation**
 

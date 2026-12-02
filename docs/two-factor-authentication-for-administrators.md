@@ -113,6 +113,12 @@ Once you confirm, ADAM returns you to the coverage screen. It does not remove th
 
 If your school requires two-factor authentication, the staff member is asked to set it up again the moment they next sign in.
 
+#### When ADAM cannot check someone's authenticator codes
+
+A staff member may tell you that ADAM *cannot check codes from your authenticator app*. This follows a fault on the ADAM server, not anything they did. Two-factor authentication stays on for them, so they still appear in the **Set up** table, and ADAM still asks them for a second factor when they sign in. A recovery code still signs them in, and they can then remove two-factor authentication themselves and set it up again — see [ADAM says it cannot check codes from my authenticator app](two-factor-authentication.md#authenticator-codes-cannot-be-checked). If they have no recovery codes left, click **remove 2FA** next to their name, as above, and they can set it up again.
+
+If several staff report this message at about the same time, contact ADAM support before you remove anyone's two-factor authentication. A fault that affects the whole school can often be repaired on the server, and then everyone's existing authenticator app works again without anyone setting it up from the start.
+
 ### Signing out their remembered devices
 
 Use this when a staff member's laptop or phone has been lost or stolen and you want every computer ADAM was trusting for them to be forgotten straight away. Click **sign out devices** next to their name.

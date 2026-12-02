@@ -124,7 +124,7 @@ The status explains each subject:
 
 - **Counted**: the mark was used. **Counted as …** means that a different mark was used, and gives it.
 - **Not in the best 3** (or another number), **Not in the first 3** or **No places left**: the calculation takes only some subjects, and this one was not among them.
-- **Not included in the aggregate** or **Weighting is 0**: the subject’s settings keep it out of the aggregate.
+- **Not included in the aggregate**: the subject’s **Subject Included in Aggregate Calculation** setting is “No”. A subject with an aggregate weighting of 0 is still included: it takes a place but adds nothing to the aggregate.
 - **Not used by this calculation** or **Not part of the calculation**: the calculation does not use the subject.
 - **Absent**: the pupil has no mark for the subject.
 
