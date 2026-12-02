@@ -4,7 +4,7 @@ In typical usage each grade is assigned to a specific [qualification](academic-q
 
 Regardless of which of the two methods is used, the qualification that is assigned to a pupil determines how ADAM converts their marks, should they be captured, into appropriate symbols and level descriptors.
 
-While in typical usage, all subjects make use of the same symbols, it is possible to configure ADAM so that individual Subject or individual Learning Outcomes within subjects use customised qualifications. See the [Qualification](academic-qualifications.md#using-customised-symbol-sets-for-a-for-a-specific-subject-or-learning-outcome) section for more information.
+While in typical usage, all subjects make use of the same symbols, it is possible to configure ADAM so that individual Subject or individual Learning Outcomes within subjects use customised qualifications. See the [Qualification](academic-qualifications.md#using-customised-symbol-sets-for-a-specific-subject-or-learning-outcome) section for more information.
 
 ## Editing Level Descriptors
 

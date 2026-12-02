@@ -1,0 +1,61 @@
+- image: academic-qualifications-05.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: >
+    Administration → Academic Administration → Assign specific qualifications
+    to learning outcomes → Add new Learning Outcome Qualification
+  frame:
+    mode: clip
+    selectors: >
+      From the "Manage Learning Outcome Qualifications" h1 to the bottom of
+      the open .chosen-drop, at the full 900×1200 viewport. Taken with
+      page.screenshot's clip (y 225, height 297) rather than a resized
+      viewport, because the page footer is fixed to the bottom of the
+      viewport and floats into a short one.
+    padding: 8
+  setup: >
+    Clicked the Learning Outcome list and typed "scissors", which matches one
+    outcome in each of two groups (Fine Motor Skills: Grade 000 and Grade 00).
+    Nothing saved.
+  revert: none
+  note: >
+    The open list covers the Qualification field and most of the Save button.
+    Shows the searchable list from phinor/adam#642.
+
+- image: academic-qualifications-03.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: Administration → Academic Administration → Assign specific qualifications to subjects
+  frame:
+    mode: clip
+    selectors: >
+      From the "Manage Subject Qualifications" h1 to the bottom of the
+      Subject Qualifications table (six rows), at the full 900×1200 viewport,
+      clip y 225, height 469.
+    padding: 8
+  setup: none
+  revert: none
+  note: Retaken in the light theme alongside academic-qualifications-05.png.
+
+- image: academic-qualifications-04.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: >
+    Administration → Academic Administration → Assign specific qualifications
+    to subjects → Add new Subject Qualification
+  frame:
+    mode: clip
+    selectors: >
+      From the "Manage Subject Qualifications" h1 to the bottom of the form,
+      including the Save this Subject Qualification button, at the full
+      900×1200 viewport, clip y 225, height 328.
+    padding: 8
+  setup: >
+    Subject set to "English (Prep)", Grade to "Grade 3" and Qualification to
+    "General Education and Training (4 level)" in the browser, focus removed.
+    Nothing saved.
+  revert: none
+  note: Retaken in the light theme alongside academic-qualifications-05.png.
