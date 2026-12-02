@@ -1,0 +1,24 @@
+- image: messaging-centre-08.png
+  captured: 2026-12-02
+  as: staff
+  path: >
+    /admin/messaging → Email → Staff → Staff group "Medical" → Go! →
+    tick all three Staff recipients → Next (the composer)
+  frame:
+    mode: span
+    selectors: >
+      main h1 ("Messaging Centre") down to the bottom of form#messaging,
+      which ends below the Send emails and Send a test email buttons
+    padding: 8
+  setup: >
+    Subject "First-aid refresher course" typed; the message body set to a
+    three-paragraph note about the course in place of the randomised default.
+    Two small PDFs attached, "Course programme.pdf" and "First-aid consent
+    form.pdf", using Add another attachment for the second row, so two Remove
+    links show. Nothing was sent.
+  revert: none
+  note: >
+    Replaces the 2023 picture, which predated the Remove link and the
+    composer's current form layout (To row, Confidential Message, Delivery
+    Time). The first file was renamed from a longer name because the browser
+    truncated it in the middle.
