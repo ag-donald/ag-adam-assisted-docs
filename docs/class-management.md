@@ -78,11 +78,11 @@ Note that a class’s **Subject** and **Grade Level** cannot be changed once the
 
 ### Setting the effective date of a change
 
-When you edit a class, ADAM records what changed and when, so that the class keeps a full history (see “[Viewing a class’s history](#viewing-a-classs-history)” below). At the bottom of the editing screen there is an “**Effective from**” date, which sets the date your changes take effect. It defaults to today.
+When you edit a class, ADAM records what changed and when, so that the class keeps a full history (see “[Viewing a class’s history](#viewing-a-classs-history)” below). At the bottom of the editing screen there is an “**Effective from**” date, which sets the date your changes take effect. It defaults to today, or to 1 January of the next year while ADAM is in [roll-over mode](year-end-functions.md#roll-over-mode), so that changes you make while preparing for the new year apply from the start of that year.
 
 ![](assets/screenshots/class-management/class-management-06.png)
 
--   Leave it as today, or choose a future date, when the change reflects something happening now or going forward — for example, a new teacher taking over next term. Reports for earlier periods keep the previous details.
+-   Leave it as today, or choose a future date, when the change reflects something happening now or going forward — for example, a new teacher taking over next term. Reports for earlier periods keep the previous details. A change with a future date takes effect on that date by itself: you don’t need to edit the class again. ADAM checks for such changes once a day.
 
 -   Choose a date in the past when you are correcting the record — for example, noting that a teacher actually changed earlier in the year.
 

@@ -1,0 +1,20 @@
+- image: class-management-06.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot)
+  as: staff
+  path: Classes → Edit a Class → Mathematics (College) → Mathematics: Grade 8 AS2 (class 4780)
+  frame:
+    mode: clip
+    selectors: >
+      From the top of the Language Of Teaching and Learning row to 8px below
+      the Delete class and Save class buttons, x 20 to 880, page scrolled to
+      its end (scrollY 171)
+    padding: 8
+  setup: >
+    None. The Effective from field shows today's date, because ADAM was not
+    in roll-over mode. The field was blurred and the mouse moved away first.
+  revert: none
+  note: >
+    Replaces an earlier image of the Edit class version screen with a red
+    ellipse drawn on it. The section describes the class editing screen,
+    whose Effective from hint changed in phinor/adam#679.

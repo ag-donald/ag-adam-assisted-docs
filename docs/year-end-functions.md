@@ -151,11 +151,15 @@ ADAM does not start the roll-over, and explains why, if:
 -   the classes have changed since the page was loaded, for example because someone else added a class. Start the year-end procedure again;
 -   a backup of the database could not be made.
 
+### Roll-over Mode
+
 Once ADAM has completed the roll-over, you will notice that as you work your way back to the menu and into other functions in ADAM, ADAM will report that it is in “**Roll-over mode**”. This happens only if the roll-over was completed before the end of the calendar year. If the roll-over is performed at the start of the next calendar year (in January), then ADAM will not enter the roll-over mode. “Roll-over mode” stops automatically on 1 January when normal operation can resume.
 
 ![](assets/screenshots/year-end-functions/year-end-functions-11.png)
 
 In roll-over mode, ADAM will assume that the date for a number of operations is 1 January of the following year. This allows you to start working on your classes.
+
+This includes the classes themselves. ADAM shows each class as it will be on 1 January. If a class has a change dated 1 January, such as next year’s teacher, that change appears everywhere the class is named, for example in class lists and drop-down lists. When you edit a class, “**Effective from**” is filled in with 1 January, so your change takes effect on that date unless you choose another. See [Setting the effective date of a change](class-management.md#setting-the-effective-date-of-a-change).
 
 ## Step 4: Processing New Admissions
 
