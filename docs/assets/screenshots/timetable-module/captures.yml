@@ -265,3 +265,48 @@
     The originals showed "Philip Norton's Timetable" — a real name, from a real
     installation, which is exactly what capturing against the demonstration
     school avoids.
+
+- image: timetable-module-25.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: >
+    Administration → Timetables → Manage timetables → Import from Timetabler →
+    (upload) → Check how the timetable matches ADAM
+  frame:
+    mode: clip
+    selectors: >
+      From the top of the Grade 6F ADAM-grade row (its multiple select) to the
+      bottom of the Staff meetings row ("Do not import the staff meetings"),
+      1px in at the top and 3px in at the bottom so neither neighbouring row's
+      border shows. Viewport 900×1200, scrolled so the footer stays clear.
+    padding: 0
+  setup: >
+    Uploaded a made-up Timetabler file (2 days, 6 periods) written for this
+    capture: Grades 8 and 9 taught by staff on the screenshot site (D.Reddy,
+    A.Stevens, Y.Mackay, N.Moller, J.Vilakazi, S.Young), a grade "6F" with
+    lines L6 and U6 taught by two names not on the staff (P.Daniels,
+    R.Okafor), and one MATH meeting. Ticked "Do not import Grade 6F" and saved,
+    then came back to this page, which then shows the tick with "Its lessons
+    are left out of this import." The import (id 2) was not applied.
+  revert: >
+    None done. The screenshot site now remembers grade 6F as not imported and
+    the six teacher matches; these affect only later imports there.
+
+- image: timetable-module-26.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: Import from Timetabler → Check what the import will do (import id 2)
+  frame:
+    mode: clip
+    selectors: >
+      From the "Check what the import will do" h1 to the bottom of the form
+      (the Import the timetable button), at the full 900×1200 viewport, clip
+      y 225, height 791. Focus removed from the Timetable name field first.
+    padding: 8
+  setup: Same file and choices as timetable-module-25.png.
+  revert: none
+  note: >
+    Y.Mackay's Grade 8 Geography matches five ADAM classes, two of them
+    Mpumelelo Seedat's, because of how the randomised data assigns teachers.

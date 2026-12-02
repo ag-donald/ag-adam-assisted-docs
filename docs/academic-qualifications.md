@@ -46,7 +46,7 @@ A pupil who has been assigned a qualification other than the one set for their g
 
 When [editing a pupil’s information](pupil-information.md#editing-a-pupil), one of the options in that page will be “Registered Qualification”. Here, ADAM will allow you to choose either “Default” or one of the enabled qualifications.
 
-## Using Customised Symbol Sets for a for a specific Subject or Learning Outcome
+## Using Customised Symbol Sets for a Specific Subject or Learning Outcome
 
 In some instances, particularly at a Foundation Phase level, it is desirable to assess different subjects or different learning outcomes in different ways. These different assessment methods often mean different Level Descriptors are required.
 
@@ -54,9 +54,14 @@ To begin, set up a [new Academic Qualification](#adding-and-editing-academic-qua
 
 Once done, add the appropriate [level descriptors](level-descriptors.md#level-descriptors) for the qualification.
 
-Finally, navigate to **Administration → Academic Administration → Assign specific qualifications to subjects / learning outcomes**.
+Finally, navigate to **Administration → Academic Administration** and choose the option that matches what the qualification is for:
 
-Choose the option at the top to add a new Subject Qualification or Learning Outcome Qualification, as is appropriate:
+-   **Assign specific qualifications to subjects**
+-   **Assign specific qualifications to learning outcomes**
+
+The same options are on the **Subjects** tab, under **Subject Administration** and **LO and AS Administration**.
+
+On the page that opens, click **Add new Subject Qualification** or **Add new Learning Outcome Qualification** at the top. This is the subject page:
 
 ![](assets/screenshots/academic-qualifications/academic-qualifications-03.png)
 
@@ -64,6 +69,6 @@ When adding a subject, choose the appropriate subject, grade and qualification a
 
 ![](assets/screenshots/academic-qualifications/academic-qualifications-04.png)
 
-When adding a qualification to a Learning Outcome, choose the appropriate Learning Outcome from the list (note that each LO is listed under a subject / grade heading since each LO is specific to a grade). Then click on **Save this Learning Outcome Qualification** to save.
+When adding a qualification to a Learning Outcome, choose the appropriate Learning Outcome from the list. Each learning outcome is listed under a subject / grade heading, since each one is specific to a grade. To find an outcome quickly, click the list and type the start of a word from its name, its subject or its grade. The list then shows only the outcomes that match. Choose the **Qualification**, then click on **Save this Learning Outcome Qualification** to save.
 
 ![](assets/screenshots/academic-qualifications/academic-qualifications-05.png)
