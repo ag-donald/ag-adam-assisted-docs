@@ -1,0 +1,18 @@
+- image: report-verification-01.png
+  captured: 2026-12-02
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
+  as: staff
+  path: Check a Report (no menu entry; reached by its address)
+  frame:
+    mode: clip
+    selectors: >
+      From the "Check a Report" h1 to the bottom of the Check button, at the
+      full 900×1200 viewport, clip y 225, height 286. Focus removed from the
+      Verification code field.
+    padding: 8
+  setup: none
+  revert: none
+  note: >
+    The screenshot site is not connected to verify.adam.co.za, but this page
+    does not depend on the connection. The other report verification screens
+    do, so they could not be captured; see TODO.md.
