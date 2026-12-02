@@ -107,6 +107,86 @@ Above, two of Mr Mann’s Grade 12 Mathematics lessons have been selected, in le
 
 The **detail** link at the end of each row opens that day on its own, listing every lesson with its subject, class, teacher and venue, and a **remove** option for each. This is often the easier place to check a day once it is full.
 
+## Importing a Timetable from Timetabler
+
+If your school builds its timetable in Timetabler, ADAM can import the CSV file that Timetabler exports. The import creates the timetable, its days and its lessons, so you do not need to [create the timetable](#creating-a-timetable) or [add the lessons](#adding-lessons-to-the-timetable) by hand. It does not create schedules or calendar days. [Create the daily schedules](#creating-daily-schedules) with enough periods for the timetable, and [add its days to the calendar](#adding-days-to-a-calendar), as you would for a timetable created by hand.
+
+The import always creates a new timetable. It never changes a timetable that is already in ADAM.
+
+Navigate to **Administration → Timetables → Manage timetables** and click **Import from Timetabler** at the top of the page. The import has three pages. Nothing in ADAM changes until you click **Import the timetable** on the last of them.
+
+### Uploading the File
+
+On the **Import a timetable from Timetabler** page, choose the file in **Timetabler CSV file** and click **Next**. The file must end in “.csv”.
+
+ADAM reads the whole file before going on. If it cannot read part of the file, it lists each problem with the line of the file it is on, and you can upload the file again once it is corrected.
+
+An import that you start but do not finish is discarded after 30 days. Upload the file again to start over.
+
+### Checking the Matches
+
+The **Check how the timetable matches ADAM** page shows how the names and codes in the file match ADAM. ADAM has made its best guess for each one. An item it could not match is marked “(unresolved)” and is listed first in its section. Correct anything that is wrong, and make a choice for every unresolved item.
+
+ADAM remembers your choices on this page, and uses them the next time anyone imports a timetable.
+
+**Grades**
+
+Each grade in the file has a list of ADAM grades. ADAM chooses the ADAM grade with the same number, if there is one. You can choose more than one ADAM grade: hold down the Ctrl key (or the Command key on a Mac) as you click.
+
+The grade also has a **Split this grade by line** tick box, with the lines the file has for that grade. Tick it only when the lines are different ADAM grades, for example a Lower Sixth and an Upper Sixth that Timetabler keeps in one grade. Once you save, each line has its own row, in which you choose its ADAM grade.
+
+To leave a grade out of this import, tick **Do not import** below it. See [Importing Only Some Grades](#importing-only-some-grades).
+
+**Staff meetings**
+
+This section appears only when the file has staff meetings. ADAM imports each meeting as a class for the staff who attend it, under a subject called “Staff Meeting”. Tick **Do not import the staff meetings** to leave them out.
+
+**Teachers**
+
+Each teacher in the file has a list of staff. ADAM matches a teacher by surname and, when more than one member of staff has that surname, by first initial. Choose the member of staff for each teacher it could not match. Choose **— Do not import —** to leave out every lesson that teacher teaches.
+
+**Subjects for new classes**
+
+This section appears only when the import will create new classes (see below). For each subject code in the file, choose the ADAM subject that the new classes belong to.
+
+Click **Save and continue**. If you ticked or unticked **Split this grade by line**, ADAM shows this page again, so that you can choose the ADAM grade for each line.
+
+### Checking What the Import Will Do
+
+The **Check what the import will do** page shows what the import will create. If an item still needs a choice, the page says so and offers **Back to the mappings**.
+
+![](assets/screenshots/timetable-module/timetable-module-26.png)
+
+Warnings at the top of the page say, for example, that the file has more periods a day than your largest schedule. Lessons in those periods are imported, but do not appear on anyone’s timetable until a schedule has that many periods. If you left anything out of the import, a warning lists it.
+
+A summary gives the number of days in the new timetable, the existing classes that the file matches, the classes and meetings the import will create, and the number of lessons. Change the **Timetable name** if you want to. It starts as the name in the file.
+
+ADAM looks for an existing class for each class in the file, in the ADAM grade you chose. It first looks for a class whose description holds the Timetabler subject code and set, such as “U4/MATH-A1”. Then it looks among the classes the teacher teaches or assists with, for one with the same subject code in its description or a subject with the same name. A class in the file that matches no existing class becomes a new class, with a description made from the grade, the subject code and the set.
+
+The page has these sections. Click a section’s heading to open or close it.
+
+-   **Needs your choice** lists the classes in the file that match more than one ADAM class. The lessons go to every ADAM class that is ticked. ADAM ticks the likely classes to start with. Untick every class to create a new class instead.
+-   **New classes** lists the classes the import will create, with their teacher, assistants and number of periods.
+-   **Meetings** lists the staff meetings the import will create.
+-   **Matched classes** lists each class in the file and the ADAM class it matched.
+-   **Notes**, when there are any, describes lessons that the file places in more than one venue.
+
+Click **Import the timetable**. ADAM creates the timetable, its days, the new classes and meetings, and the lessons in one step: if any part fails, nothing is changed. It then opens the new timetable’s lessons, where you can check each grade as described in [Adding Lessons to the Timetable](#adding-lessons-to-the-timetable). The timetable’s notes record the file name, the date and who imported it.
+
+If you unticked every class for an item under **Needs your choice**, ADAM shows the page again with the new class that this will create. Check it, and click **Import the timetable** again.
+
+### Importing Only Some Grades
+
+You can leave part of the file out of an import. On the **Check how the timetable matches ADAM** page, tick **Do not import** below a grade to leave its lessons out. You do not need to choose an ADAM grade for it, or match teachers who teach only in that grade, so a grade that does not match ADAM cannot stop the rest of the timetable from importing. Tick **Do not import the staff meetings** to leave out the meetings. The **Check what the import will do** page lists what is left out.
+
+![](assets/screenshots/timetable-module/timetable-module-25.png)
+
+This lets a school import its timetable in two parts, for example the junior and senior grades now and the Sixth Form later. Each import creates its own timetable. Leave the staff meetings out of the second import, or every meeting is created twice.
+
+ADAM remembers what you ticked for the next import. Untick it before you import a complete timetable again.
+
+When a school has a timetable for each group of grades, add the days of each timetable to the calendar separately, choosing only that group’s grades. See [Adding multiple days to the timetable](#adding-multiple-days-to-the-timetable).
+
 ## Adding Days to a Calendar
 
 https://www.youtube.com/watch?v=A79nSgj-gEA
