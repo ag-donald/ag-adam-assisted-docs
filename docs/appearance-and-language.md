@@ -28,7 +28,7 @@ To choose a fixed appearance instead:
 
 The page reloads with the new appearance, and you stay on the page you were on. A tick in the menu marks the current setting. To close the menu without choosing, press **Esc** or click anywhere outside it.
 
-<!-- screenshot: appearance-and-language-01.png -->
+![](assets/screenshots/appearance-and-language/appearance-and-language-01.png)
 
 ### Why Is ADAM Dark?
 
@@ -40,7 +40,7 @@ If your device is set to dark mode and you have never chosen an appearance in AD
 
 Clicking the **×** in the corner of the bubble is the same as **OK, thanks**. After you have answered, the bubble does not come back. It never appears once you have chosen an appearance from the menu.
 
-<!-- screenshot: appearance-and-language-02.png -->
+![](assets/screenshots/appearance-and-language/appearance-and-language-02.png)
 
 You do not have to answer the bubble. On the next four pages you open, it shrinks to one line, “Dark mode follows your device”, with a **More** link that opens the full bubble again. After that it stops appearing, and ADAM goes on matching your device. ADAM counts these pages separately in each browser.
 
@@ -56,6 +56,6 @@ ADAM’s screens are available in English and Afrikaans. To change the language:
 
 The page reloads in that language, and you stay on the page you were on. A tick in the menu marks the current language.
 
-<!-- screenshot: appearance-and-language-03.png -->
+![](assets/screenshots/appearance-and-language/appearance-and-language-03.png)
 
 The translation is not complete, so some parts of ADAM stay in English. **About translations**, at the bottom of the menu, opens a page about ADAM’s translations. It says how to report a translation error, and how to offer help with translating ADAM into other languages.
