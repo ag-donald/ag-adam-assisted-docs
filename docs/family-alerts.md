@@ -44,7 +44,7 @@ Next to each permission group, place a tick in the appropriate columns of the al
 
 The first four columns are there to tell you what will happen; they are not editable on this screen:
 
--   **Privilege Group:** the pupil login permission group.
+-   **Permission Group:** the pupil login permission group.
 -   **Current Pupils:** how many currently enrolled pupils are in that group. A group with no pupils in it will never generate an alert, however many boxes you tick.
 -   **Sent to Family:** whether parents in this group hold the **Receive Family Alerts** permission.
 -   **Sent to Pupil:** whether pupils in this group hold it.
