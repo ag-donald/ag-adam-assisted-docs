@@ -116,7 +116,7 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   **Add Classes to Third Party Platforms**
 
--   This setting only applies if you make use of Moodle and / or Google Apps synchronisation from ADAM. If you do, and this is set to “Yes”, then Moodle or Google Apps will have the classes, their teachers and their pupils all synchronised across to the respective platforms.
+-   This setting only applies if you make use of Moodle and / or Google Apps synchronisation from ADAM. If you do, and this is set to “Yes”, then Moodle or Google Apps will have the classes, their teachers and their pupils all synchronised across to the respective platforms. [Google Classroom](google-classroom.md#choosing-the-classes-to-sync) does not use this setting. It has its own list of subjects on the **Google Classroom settings** page.
 
 -   **Show Classes to Parents**
 

@@ -117,3 +117,5 @@ As when editing a class, moving a change into a reporting period whose reports h
 ## Deleting a class
 
 Please follow the same instructions for “Editing an existing class”. On the editing screen, at the bottom, there will be a button to “DELETE CLASS”. Clicking on this will confirm that you are sure you want to continue. Clicking on “Yes, delete this class” will result in the class being deleted and all pupils will be un-enrolled from it.
+
+If the class syncs to Google Classroom, ADAM archives its Google class at the next sync. See [Deleted classes](google-classroom.md#deleted-classes).

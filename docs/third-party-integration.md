@@ -105,7 +105,7 @@ ADAM stores all changes to pupil and staff information in the change log. By con
 
 ## Google Integration with ADAM
 
-@todo
+ADAM can keep Google Classroom classes in step with its own classes. Please see the separate section on [Google Classroom](google-classroom.md#google-classroom).
 
 ## Moodle Integration with ADAM
 

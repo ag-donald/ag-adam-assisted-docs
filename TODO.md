@@ -336,6 +336,32 @@ whose report has been checked at least once: the row with “Checked N times, la
 **Issue a verification code** button. Place it under **Issuing a Verification Code**, before the
 steps.
 
+## Google Classroom — pictures of the connected screens (`docs/google-classroom.md`)
+
+These screens show what ADAM read from, or changed in, Google Classroom, so they appear only when
+the school is connected to a Google Workspace domain and syncing has started. The screenshot site is
+not connected. Capture these once a demonstration site is connected to a test Google Workspace
+domain, and replace each `<!-- screenshot: … -->` comment in `docs/google-classroom.md` with the
+image.
+
+### 1. `google-classroom-05.png` — the Google Workspace page after a sync
+
+**Administration → Import & Export → Google Workspace**, as staff with **Manage Google Workspace
+sync**, after syncing has started and at least one sync has run. Frame from the **Preview the sync**
+and **Sync now** buttons down to the end of the **Problems** list: the **Last sync** heading with
+its “Started …, completed.” line and a few rows of its Class / Change / Result table, and at least
+one group under **Problems** (for example **Pupils without a Google address**). Place it at the
+comment under **The Google Workspace page**.
+
+### 2. `google-classroom-06.png` — the link preview
+
+**Classes → Class Administration → My Google classes** as a teacher whose class is **Waiting for
+you**, then **Use one of my Google classes**, choose a Google class the teacher owns, and **Next**.
+The page is headed **Link “…” to …**. Frame the form: **Add** with a pupil or two, **Remove** with at
+least one ticked student, **Keep**, **Teachers** with “The class teacher stays the owner.”, and the
+**Link** button. Do not click **Link**. Place it at the comment under **Using one of your own Google
+classes**, after the steps.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
