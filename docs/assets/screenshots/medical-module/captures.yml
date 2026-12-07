@@ -19,9 +19,10 @@
     en-GB), so the date fields read 16/09/2026, 08:00 rather than the en-US 09/16/2026, 08:00 AM
     of the first attempt. Framing and data unchanged.
     The brief asked for a Type to be chosen so the absent default would visibly carry across.
-    It cannot: the form's script listens for input[name='offsport_type_id'] but DataEditor
-    names the radios edit[offsport_type_id], so the handler binds to nothing. Every type on
-    this school also defaults to No. The manual was corrected to say so.
+    At capture time it could not: the form's script listened for input[name='offsport_type_id']
+    but DataEditor names the radios edit[offsport_type_id], so the handler bound to nothing.
+    phinor/adam#702 fixed the selectors, and choosing a Type now copies its default. The image
+    stays accurate without a retake: Injury, like every type on this school, defaults to No.
 - image: medical-module-16.png
   captured: 2026-09-16
   as: staff (staff_id 1, Antonio Watson, development login bypass)
