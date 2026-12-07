@@ -73,3 +73,23 @@
     adam_agent_screenshot_pm, a copy of adam_agent_screenshot taken
     2026-11-21 with the branch's migrations applied. Open Sans was served from
     the same font files the Apache site uses.
+
+- image: document-repository-03.png
+  captured: 2026-12-07
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  path: Administration → Document Repository → Edit family and pupil permissions → change (Timetable, category 111)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Edit Category Permissions for Families" to the bottom of
+      the Save permissions button. The page is shorter than the viewport, so
+      the viewport was captured and cropped with Pillow to the box (0, 225,
+      900, 761).
+    padding: 8
+  setup: >
+    Timetable chosen because it is the only family category with groups
+    already assigned (Full Access and RC Default, Family and Pupil). Nothing
+    was saved.
+  revert: none needed
+  note: Recaptured for issue 115 ("Save privileges" is now "Save permissions").
