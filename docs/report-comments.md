@@ -69,6 +69,8 @@ Below the LOs and ASs, you might find a set of **Behavioural Indicators** (not s
 
 We then see blocks for **Term** marks, **Year-to-Date** marks (also referred to as YTD) and **Levels**. If your pupils have made use of the **Goals** module, you will also see a block listing their academic goal in this subject. Similar to the Learning Outcomes, if you have used the mark book in ADAM, you will already see a result shown here. You also might not have the option to edit this result, depending on the settings put in place by your ADAM Administrator.
 
+If the pupil has written a [reflection](pupil-reflections.md#reading-subject-reflections) on this subject, and you are one of its readers, it is shown above the comment block under the heading **Pupil reflection**.
+
 Below that, we see the comment block where you can type in your comment. A character counter is provided. Your ADAM Administrator might have put a limit on the length of the comment. If this is the case, the character counter will show you characters left and will count down as you type.
 
 There are three icons below the comment block. The “speech bubble” will display the last three comments that were entered for this pupil in this subject:

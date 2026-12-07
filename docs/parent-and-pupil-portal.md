@@ -138,6 +138,7 @@ The manual has a set of guides written for parents and pupils, listed under **Gu
 -   [Medical Examinations: A Guide for Parents and Pupils](medical-examinations-a-guide-for-parents-and-pupils.md#medical-examinations-a-guide-for-parents-and-pupils)
 -   [Online Agreements: A Guide for Parents and Pupils](online-agreements-a-guide-for-parents-and-pupils.md#online-agreements-a-guide-for-parents-and-pupils)
 -   [Online Applications: A Guide for Parents](online-applications-a-guide-for-parents.md#online-applications-a-guide-for-parents)
+-   [Reflections: A Guide for Pupils and Parents](reflections-a-guide-for-pupils-and-parents.md#reflections-a-guide-for-pupils-and-parents)
 -   [Sign-ups: A Guide for Parents and Pupils](sign-ups-a-guide-for-parents-and-pupils.md#sign-ups-a-guide-for-parents-and-pupils)
 -   [Uploading Documents: A Guide for Parents and Pupils](uploading-documents-a-guide-for-parents-and-pupils.md#uploading-documents-a-guide-for-parents-and-pupils)
 

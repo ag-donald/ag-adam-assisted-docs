@@ -336,6 +336,43 @@ whose report has been checked at least once: the row with “Checked N times, la
 **Issue a verification code** button. Place it under **Issuing a Verification Code**, before the
 steps.
 
+## Pupil Reflections — pictures (`docs/pupil-reflections.md`,
+`docs/reflections-a-guide-for-pupils-and-parents.md`)
+
+Both pages were written from ADAM PR #618 (`feature/pupil-reflections`) before it reached the branch
+the screenshot site serves, so they have no pictures. Capture these once the feature is on that
+branch. First create a “Leadership reflection” type (key `leadership`, word limit 200, reader subject
+the Sports House subject), tick it and two academic subjects for one grade in the current period,
+open **Pupil Reflections (for pupils)**, and write a few reflections as pupils of that grade.
+
+1. `pupil-reflections-01.png`: **Administration → Pupil Reflections → Pupil reflection types →
+   edit** for the Leadership reflection. Frame the whole form, **Name** to **Save**. Place it after
+   the list of fields under “Managing Reflection Types”.
+2. `pupil-reflections-02.png`: **Reporting → Reporting Administration → Edit reporting period**, the
+   grade’s tab, from the **Pupil Reflections** heading to **Subject reflections**, with one type and
+   two subjects ticked. Place it after the list under “Choosing What Each Grade Writes”.
+3. `pupil-reflections-03.png`: **Reporting → Pupil Reflections → Read pupil reflections**, the list
+   for the Leadership reflection as a house teacher: the count line and one class table with a
+   written reflection and a “Not written yet.” row. Place it after the second paragraph under
+   “Reading Overall Reflections”.
+4. `pupil-reflections-04.png`: the report entry screen for one pupil in a ticked subject, framed
+   on the **Pupil reflection** block and the comment box below it. Place it under “Reading Subject
+   Reflections”.
+5. `pupil-reflections-05.png`: the pupil profile, **Pupil Reflections** tab, for a reflection that a
+   reader has corrected, so that the **Earlier text** table shows. This needs the **Reflection
+   Editing** time frame open. Place it after the second paragraph under “The Pupil Profile”.
+6. `reflections-a-guide-for-pupils-and-parents-01.png`: the pupil portal **Reflections** page with
+   the “Reflections for … must be written before …” message and the **edit** link. Place it after
+   the paragraphs under “Finding Your Reflections”.
+7. `reflections-a-guide-for-pupils-and-parents-02.png`: the edit form with the Leadership
+   reflection and one subject, showing the instructions, the word count and “Maximum 200 words.”.
+   Place it after the steps under “Writing Your Reflections”.
+
+The feature also changes two existing pictures in `docs/reporting-period-administration.md`:
+`reporting-period-administration-08.png` (**Other Settings** now has the **Pupil Reflections**
+heading) and `reporting-period-administration-09.png` (the time frames list gains **Pupil
+Reflections (for pupils)**). Recapture both at the same time.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the

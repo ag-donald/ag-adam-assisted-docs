@@ -115,7 +115,7 @@ The next set of options is titled **Calculation Information** and allows you to 
 
 ### Other Settings and Advanced Options
 
-At the bottom, a section on **Other Settings** exists. Here you can toggle the Pupil Goals for the reporting cycle, as well as an option to show the advanced settings (which are shown below):
+At the bottom, a section on **Other Settings** exists. Here you can toggle the Pupil Goals for the reporting cycle, choose the [pupil reflections](#pupil-reflections) that the grade writes, and show the advanced settings (which are shown below):
 
 ![](assets/screenshots/reporting-period-administration/reporting-period-administration-08.png)
 
@@ -129,6 +129,15 @@ At the bottom, a section on **Other Settings** exists. Here you can toggle the P
 -   ADAM can set an overriding option to **Show this markbook on the portal**. In cases where schools might want to adopt the portal at a future date, but hide existing markbooks, this option should be turned on. Note that it is grade-specific.
 -   Some schools choose to show the unpublished term mark on the portal. Many schools opt not to do this so that teachers can adjust weightings later on in the term without raising questions as to why marks have changed. Your school’s academic policy will determine whether this should be turned on or not.
 -   In some cases, schools may not wish to publish a mark for a pupil unless they have written an examination. In this instance, ADAM requires that every assessment category has a mark and the final term mark is calculated as absent unless marks from all categories are present.
+
+#### Pupil Reflections
+
+Below **Enable Pupil Goals**, the **Pupil Reflections** heading decides which [pupil reflections](pupil-reflections.md#pupil-reflections) the pupils in this grade write in this reporting period:
+
+-   **Overall reflections** has a tick box for each reflection type. Each ticked type is asked for once per report.
+-   **Subject reflections** has a tick box for each subject in the grade. The pupil writes one reflection for each ticked subject that they take. **Tick every academic subject** ticks all the academic subjects at once.
+
+Leave both empty if the grade writes no reflections in this reporting period. The full setup, including the time frames, is described in [Setting Up a Reporting Period for Reflections](pupil-reflections.md#setting-up-a-reporting-period-for-reflections).
 
 ## Reporting Period Time Frames
 
@@ -259,6 +268,14 @@ Similarly, this window allows staff who hold the **Edit behavioural indicators**
 #### Capture Goals (for pupils)
 
 If set, this setting determines when pupils are able to set and make changes to their goals. See elsewhere in the manual for more information on [Goal Setting](goal-setting.md#goal-setting).
+
+#### Pupil Reflections (for pupils)
+
+This window determines when pupils can write and change their reflections. It applies to every reflection type in the reporting period. See [Pupil Reflections](pupil-reflections.md#opening-the-time-frames).
+
+#### Reflection Editing
+
+This window allows the staff who read a reflection to correct or clear it. It needs no editing permission: the staff who may use it are the [readers of each reflection](pupil-reflections.md#who-reads-a-reflection). It applies to every reflection type in the reporting period.
 
 ### Entering Reports Outside the Time Frames
 
