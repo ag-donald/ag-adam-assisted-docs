@@ -80,7 +80,7 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   **DBE Subject Link**
 
--   If an Academic subject is being entered, it may happen that your school wishes to have a slightly different name than is recognised officially by the Department of Basic Education. To avoid confusion, find the official subject in this list. If the subject is non-academic or leads to a non-South African qualification, such as an IGCSE subject, then this can be omitted.
+-   If an Academic subject is being entered, it may happen that your school wishes to have a slightly different name than is recognised officially by the Department of Basic Education. To avoid confusion, find the official subject in this list. If the subject is non-academic or leads to a non-South African qualification, such as an IGCSE subject, then this can be omitted. [Promotion requirements](promotion-requirements.md#internal-and-dbe-subject-codes) that use DBE subject codes find the subject through this link.
 
 -   **Examinable**
 
