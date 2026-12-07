@@ -161,6 +161,13 @@ In roll-over mode, ADAM will assume that the date for a number of operations is 
 
 This includes the classes themselves. ADAM shows each class as it will be on 1 January. If a class has a change dated 1 January, such as next year’s teacher, that change appears everywhere the class is named, for example in class lists and drop-down lists. When you edit a class, “**Effective from**” is filled in with 1 January, so your change takes effect on that date unless you choose another. See [Setting the effective date of a change](class-management.md#setting-the-effective-date-of-a-change).
 
+It also includes staff employment contracts. As soon as the roll-over finishes, ADAM checks every contract as at 1 January:
+
+-   A contract that starts on 1 January becomes current. A new teacher can log in straight away, and appears among the current staff, for example in the **Teacher** list when you add or edit a class.
+-   A contract that ends on 31 December ends. The staff member can no longer log in, and moves to **Previous Staff Members** in the staff drop-down lists.
+
+Staff whose contracts start later in the new year appear under **Starting Later** in the staff drop-down lists, and can be given classes already. See [Staff who start later](staff-information.md#staff-who-start-later).
+
 ## Step 4: Processing New Admissions
 
 New admissions to the school need to be registered as current pupils in order that they can be registered into classes.
