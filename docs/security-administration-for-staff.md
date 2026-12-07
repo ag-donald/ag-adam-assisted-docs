@@ -36,9 +36,11 @@ To remove a permission from a user, they must be removed from the group (or grou
 
 ### Default Permissions
 
-Security groups can be set as “default” groups. Any new users that are added automatically become members of groups that are set as “default”. One default group will exist on any new installation of ADAM called “General Teacher”. This assigns normal permissions to staff.
+Security groups can be set as “default” groups, with the **Initial permissions** option. Any new users that are added automatically become members of groups that are set as “default”. One default group will exist on any new installation of ADAM called “General Teacher”. This assigns normal permissions to staff.
 
 You may wish to revise the permissions that this group is assigned.
+
+On a new installation of ADAM, the groups that ADAM creates come with [notes](#adding-a-new-staff-group) that describe what each group is for. They are a starting point: once you change a group’s permissions, update its notes to match.
 
 ## Managing Security Groups
 
@@ -46,13 +48,13 @@ Security Groups can be managed from the “**Administration”** tab by clicking
 
 ### Adding a new Staff Group
 
-At the top of the page is a link to “Add new Staff Group”.
+At the top of the page is a link to “**Add new Staff Group**”.
 
 The following screen should appear:
 
 ![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-02.png)
 
-The group name can be anything you like. Enter something that will tell you about what permissions the group assigns. This will help you later when you determine which groups you need to add a staff member to.
+The **Group name** can be anything you like, up to 50 characters. Enter something that will tell you about what permissions the group assigns. This will help you later when you determine which groups you need to add a staff member to.
 
 > [!WARNING]
 > We recommend using a description of the “role” that permission groups will provide users. For example, instead of creating a permission group that describes a “person” (e.g. not “Jane’s Permissions”, nor “secretary permissions”) rather create a group that link to specific function such as “SMS Sender” or “Report Editing”.
@@ -60,17 +62,21 @@ The group name can be anything you like. Enter something that will tell you abou
 > [!NOTE]
 > Remember that people can belong to as many groups as you like.
 
-The option for **“default”** is to say whether you want all new users to automatically become a member of this group. Note that setting a group to “Default” will *only* affect new users and any existing users will *not* be a member of this group until they are manually added.
+Use **Notes** to describe what the group is for and who should belong to it. The group name is kept short, so the notes are the place for the detail: which tasks the group allows, and which staff it is meant for. Notes can be up to 1000 characters long. Anyone who later manages the groups can read them when they edit the group. The notes are not shown in the list of groups.
 
-The option for **“Restricted”** has to do with who can assign people to this group. As a good rule, if the group is going to be used for permission assignment (as opposed to creating a group to use for easy messaging and list printing of specific staff), then it should be set as a restricted group.
+The option for **Initial permissions** says whether you want all new users to automatically become a member of this group. Note that setting it to “Yes” will *only* affect new users and any existing users will *not* be a member of this group until they are manually added.
 
-Permission groups can be assigned as **“Secondary Privileges”** groups. This allows these groups to be used for comments entered for pupils on the pupil profile. You can probably leave this set to “No” for most instances.
+The option **Show this staff group to general users** allows teachers to use this group to control access to pupil comments and other such areas in ADAM. You can probably leave this set to “No” for most groups.
 
-Once you’ve named your group and chosen the settings, click on the button at the bottom.
+The option **This group has permissions assigned** makes the group a restricted group. Only staff with the **Manage Staff Group Membership to restricted groups** permission see this option, and only they can edit a restricted group or change its members. As a good rule, if the group is going to be used for permission assignment (as opposed to creating a group to use for easy messaging and list printing of specific staff), then set this option to “Yes”.
+
+Once you’ve named your group and chosen the settings, click on **Save this Staff Group**.
 
 ### Editing a group
 
-Editing a group allows you to change the name and settings of the group (see above in how to add a group).
+Click on the **edit** link next to a group to change its name, notes and settings (see above in how to add a group). The edit screen is also where you read a group’s notes.
+
+Every change to a group, including a change to its notes, is recorded in the [Group Change Audit](change-history-reports.md#group-change-audit).
 
 ### Disable a group
 
@@ -122,13 +128,13 @@ Remember that site administrators do not get their permissions via the Staff Gro
 
 ### Individual Permission Audits
 
-To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **Privileges** section:
+To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **Permissions** section:
 
 ![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-08.png)
 
 With the user above, we can see that they are a “normal account” (i.e. not a site administrator) who belongs to two groups, including the “General Teacher” group.
 
-An option is provided to **[Edit the group memberships](#changing-membership-of-a-group)** for this teacher.
+Below the list of groups is a link, “**Edit *name*’s group memberships...**”. It opens a screen that lists the groups as tick boxes: tick the groups the staff member should belong to and click **Save changes**. The link is there even when the staff member belongs to no groups, so you can use it to give a new staff member their first group.
 
 At the bottom is a list of permissions that are available to the teacher because of this. Next to each permission, in *italics* is the name of the group, or groups, that have assigned the permission concerned to the staff member. To remove a permission from a staff member, then either they need to be removed from the group that is assigning that permission, or the [permission needs to be removed from the group](#changing-the-permissions-of-a-group).
 
