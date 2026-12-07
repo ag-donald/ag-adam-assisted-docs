@@ -27,7 +27,7 @@ The key distinguishing elements are:
 
 Three default groups are provided: “Good”, “Neutral” and “Bad”. These groups are used only to sort the Records and Points categories and have no other meaning. Some combined primary and secondary schools choose to have groups such as “Junior Primary”, “Senior Primary” and “High School” to help separate out the categories. This also allows different consequences (see later!) for demerits in the prep school vs in the high school.
 
-On the **Administration** tab, look for the **Pastoral Administration** heading and click on the option to **Edit the Records and Points Category Groups**.
+On the **Administration** tab, look for the **Pastoral Administration** heading and click on the option to **Edit the Records and Points category groups**.
 
 On this screen, you can edit existing groups, add new ones and change the order of the groups.
 
@@ -78,15 +78,59 @@ Click the button at the bottom to **Save the Records and Points Category**.
 
 ## Adding and Editing Records and Points
 
-There are several ways to add records and points to a student’s profile.
+You can add records for one pupil at a time, or for several pupils in a class at once.
 
-From the **Pupils** tab, under the **Records and Points Admin** heading, click on the option **Add records or points**. Type in the student’s name and click on the **Next** button.
+To add records you need one of these permissions:
 
-Choose the category that you wish to record against and, once more, click on the **Next** button.
+-   **Add Records and Points**, which lets you add records for any pupil.
+-   **Add Records and Points (only to pupils in their classes)**, which lets you add records only for pupils you teach.
 
-You can now record the information necessary. Be sure to include a note explaining the reason for the record. Your name is automatically recorded against this entry. When you click on the **Record Records and Points** button, you will see the new record appear in the table below.
+Each record is saved in your name. If you also have the **Add Records and Points on behalf of other teachers** permission, the form has a **Staff Member** box with your own name already chosen. Choose a colleague in it to save the record in their name.
 
-If you have permission, or if you added a record to a pupil, you will see an option to “edit” or “delete” the record in the **Actions** column.
+### Adding Records for One Pupil
+
+1.  From the **Pupils** tab, under the **Records and Points Admin** heading, click on **Add Records and Points (by pupil)**.
+2.  Type in the pupil’s name and click on **Next**.
+3.  Choose the **Records and Points Category** and click on **Next**.
+4.  Fill in the form. **Quantity** appears only for categories that record points. **Effective Date** is the day the incident happened, and starts on today’s date. Be sure to include a note explaining the reason for the record.
+5.  Click on **Save Records and Points**.
+
+<!-- screenshot: records-and-points-administration-11.png -->
+
+The new record appears in the table below the form, which shows the pupil’s 20 most recent records in that category.
+
+You can also add a record from a pupil’s profile. Click on **Records and Points**, click on the category’s tab, and fill in the same form below the pupil’s records.
+
+### Adding Records for a Class
+
+1.  From the **Pupils** tab, under the **Records and Points Admin** heading, click on **Add Records and Points (by class)**.
+2.  Choose the class:
+    -   With the **Add Records and Points** permission, choose the **Subject** and click on **Next**, then choose the **Class** and click on **Next**. If your school has a default subject, such as a registration class, a **Skip ahead to choose a … class** link takes you straight to that subject’s classes.
+    -   With only the **Add Records and Points (only to pupils in their classes)** permission, choose one of your own classes from the **Class** list and click on **Next**.
+3.  Choose the **Records and Points Category** and click on **Next**.
+4.  ADAM lists every pupil in the class, each one ticked. At the top of the page, fill in the details that most pupils share — the **Effective Date**, the **Notes** and, where they appear, the **Quantity** and **Staff Member** — and click on **Copy to all pupils below**.
+5.  Change the entry of any pupil whose details differ, and untick any pupil who should not get a record.
+6.  Click on **Save Records and Points**.
+
+<!-- screenshot: records-and-points-administration-12.png -->
+
+ADAM saves a record for each ticked pupil who has a note, an option chosen from the list, or a quantity above 0, and tells you how many records were saved. For categories that record points, the **Current** column shows each pupil’s running total in the category.
+
+If the category is in a **Sensitive** group, ADAM skips any pupil whose sensitive information you do not have permission to see.
+
+### Editing and Deleting Records
+
+The **Actions** column of the records table shows an **edit** link when you have one of these permissions:
+
+-   **Edit any Records and Points**, for every record.
+-   **Edit own Records and Points**, for records saved in your name.
+
+It shows a **delete** link when you have one of these permissions:
+
+-   **Delete any Records and Points**, for every record.
+-   **Delete own Records and Points**, for records saved in your name.
+
+A record that a colleague saved in your name, using the **Staff Member** box, counts as yours. Records in a read-only category show no **edit** or **delete** link.
 
 When a record is deleted, ADAM will check whether any automatically generated consequences are affected and flag them for review if necessary (see [Flagged Consequences](#flagged-consequences) below). Editing a record does the same, but only when the change lowers the pupil’s running total in the record’s original category — for example, by reducing the amount, moving the record to another category, or moving its **Effective Date** outside the category’s expiry period.
 
@@ -189,7 +233,7 @@ Click to select a time to send the alert. It is possible to send alerts multiple
 
 ### Creating Alerts
 
-To create a new alert, navigate to **Administration → Pastoral Administration → Manage Records and Points Alerts**. You will be shown a list of existing alerts, if there are any on your server.
+To create a new alert, navigate to **Administration → Pastoral Administration → Edit the Records and Points alerts**. You will be shown a list of existing alerts, if there are any on your server.
 
 ![](assets/screenshots/records-and-points-administration/records-and-points-administration-07.png)
 
@@ -201,7 +245,7 @@ To add a new alert, click on **Click here to add a new alert** at the top of the
 
 The **Records and Points reason** is the specific category that should generate an alert. If you wanted to be notified when a demerit was awarded to a pupil, you would select “Demerit” from this list.
 
-The **Starting Threshold** and **Ending Threshold** are the totals that a pupil must reach before the alert is triggered. If you want to alert a teacher to every incident, set your Starting Threshold to 1 and your Ending Threshold to the highest value possible (ADAM only lists numbers to 1000 - if you think pupils might get more than that, please contact the developers). If you only want staff members to be notified on the 5th occurrence, then choose “5” for both your Starting and Ending Thresholds.
+The **Starting threshold** and **Ending threshold** are the totals that a pupil must reach before the alert is triggered. If you want to alert a teacher to every incident, set your Starting threshold to 1 and your Ending threshold to the highest value possible (ADAM only lists numbers to 1000 - if you think pupils might get more than that, please contact the developers). If you only want staff members to be notified on the 5th occurrence, then choose “5” for both your Starting and Ending thresholds.
 
 If you want to be alerted to every 5th occurrence, you will have to add in additional alerts for the 10th, 15th and 20th occurrences - and more if you think a pupil will reach those levels.
 
@@ -209,11 +253,11 @@ The starting and ending thresholds are counted according to the **Alert period**
 
 The last two options determine who ADAM will send the alerts to.
 
-Choosing a staff member in the **Email Staff** block will cause that staff member to always be emailed. In the case of a detention, for example, this might be the head of discipline.
+Choosing a staff member in the **Email staff** block will cause that staff member to always be emailed. In the case of a detention, for example, this might be the head of discipline.
 
 The second option, **Email teachers of these subjects**, will alert any staff member that teaches the offending pupil for one of the selected subjects. While this may include academic staff, the list of teachers would also be those of subjects like “Registration Class” or boarder house parents. In these cases, you would select “Registration Class” or “Boarding House” and the teacher who has that pupil in his or her class would be notified of the pupil’s alert.
 
-Click on **Save Changes** to save the alert.
+Click on **Save changes** to save the alert.
 
 ## Certificates from Records and Points
 
