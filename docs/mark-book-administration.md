@@ -122,7 +122,7 @@ There are two ways to link an assessment.
 
 **Copy it to other classes as you add it.** Staff who may add assessments for other teachers, usually heads of subject, see a **Copy this assessment to other classes** list on the **New assessment** tab. It lists the other classes in the same subject and grade. Tick the classes that wrote the test. ADAM adds the assessment to each of them, and links all the copies.
 
-<!-- screenshot: mark-book-administration-40.png -->
+![](assets/screenshots/mark-book-administration/mark-book-administration-40.png)
 
 This list needs one of two permissions:
 
@@ -164,7 +164,7 @@ Unlink an assessment when one class needs different settings from the others, fo
     -   **Unlink ALL assessments** separates every class’s assessment, so that none of them is linked.
 4.  Click on **Save assessment**.
 
-<!-- screenshot: mark-book-administration-41.png -->
+![](assets/screenshots/mark-book-administration/mark-book-administration-41.png)
 
 Any other changes that you make on the screen at the same time are saved to this class’s assessment only. The marks already captured stay as they are.
 
