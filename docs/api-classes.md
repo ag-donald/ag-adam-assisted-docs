@@ -351,7 +351,7 @@ The body must be a JSON object. The property names are the ones [Classes/class:g
 | Property | Type | Required | Notes |
 |---|---|---|---|
 | `subject_id` | number | Yes | A current subject. It cannot be changed later. |
-| `teacher_id` | number | Yes | A current staff member. |
+| `teacher_id` | number | Yes | A current staff member, or one whose contract starts later, such as a teacher hired for next year. A staff member who has left is refused. |
 | `grade_id` | number | Yes | The grade level, which decides whether the class carries marks. It is not the grade. Use a `grade_id` that [Classes/list:get](#classeslistget) returns. In most schools, 1 is the academic grade level and 2 is the non-academic grade level. |
 | `description` | text, up to 30 characters | Yes | The class description, for example `B`. ADAM shows it after the subject and grade, so it does not need to repeat them. |
 | `grade` | number or `null` | No | The grade the class belongs to. Leave it out, or send `null`, for a class that is not tied to a grade. It cannot be changed later. |
@@ -359,7 +359,7 @@ The body must be a JSON object. The property names are the ones [Classes/class:g
 | `teachingtime` | whole number, not negative | No | Minutes a week. |
 | `reporttext` | text, up to 250 characters | No | The **Reporting Teacher**. Leave it out unless it should differ from the teacher's name. When it is set, it replaces the teacher's name in `fulldescription`. |
 | `language_id` | number | No | The language of teaching and learning, or 0 for none. |
-| `teaching_assistants` | list | No | The staff identifiers of the teaching assistants, each a current staff member. The `{"id": …, "name": …}` objects that a read returns are also accepted. |
+| `teaching_assistants` | list | No | The staff identifiers of the teaching assistants, each a current staff member or one whose contract starts later. The `{"id": …, "name": …}` objects that a read returns are also accepted. |
 
 Identifiers can be sent as JSON numbers or as strings of digits.
 
@@ -387,7 +387,7 @@ On success, `data` holds the new class in the form [Classes/class:get](#classesc
 
 -   `400 (Bad request)`: the body is not a JSON object (`Body of request not understood: send a JSON object.`); the body has a property this endpoint does not know; or the URL has a class identifier (`POST classes/class takes no id; use PATCH to change a class.`).
 -   `409 (Conflict)`: a class that has not been deleted already has the same subject, grade, teacher and description. `data` holds the `id` of that class. Because of this check, a request that is sent twice does not create two classes.
--   `422 (Unprocessable entity)`: a required property is missing, or a value is not valid. The error names the property, for example ``` `subject_id` is required.``` or ``` `teacher_id` 9 is not a current staff member.```
+-   `422 (Unprocessable entity)`: a required property is missing, or a value is not valid. The error names the property, for example ``` `subject_id` is required.``` or ``` `teacher_id` 9 is not a current staff member.``` ADAM gives the second message for a staff member who has left the school.
 
 > [!TIP]
 > If a create fails with a `500 (Internal server error)`, the class may have been created before the fault. Send the same request again. If it is refused with `409`, `data` holds the identifier of the class that was created.

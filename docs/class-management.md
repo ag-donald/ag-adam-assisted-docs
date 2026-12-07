@@ -6,7 +6,7 @@ A class can be considered a container. Its primary purpose is to link a teacher 
 
 ## Creating a new class
 
-To create a new class, click on the “**Add a new class**” option on the “**Classes**” tab, found under the “**Class Administration**” heading.
+To create a new class, click on the “**Add new class**” option on the “**Classes**” tab, found under the “**Class Administration**” heading.
 
 To create many classes at once and put pupils into them from one file, use the [Classes import](importing-and-exporting-data.md#importing-classes-and-class-registrations).
 
@@ -29,6 +29,10 @@ The different headings are explained below:
 -   **Teacher**
 
 -   This is the primary teacher that is responsible for the class. One teacher must be chosen, although other teachers can be added later on in the “Teaching Assistants” section below.
+
+-   The list starts with the current staff. Staff whose contracts have not started yet, such as teachers hired for next year, follow under **Starting Later**, so next year’s classes can be given their teachers in advance. Staff who have left come last, under **Previous Staff Members**. See [Staff who start later](staff-information.md#staff-who-start-later).
+
+-   A new class cannot be given a teacher who has left the school. If you choose one, ADAM does not add the class, and the message names the teacher and says that they are not employed at the school.
 
 -   **Grade**
 
@@ -53,6 +57,8 @@ The different headings are explained below:
 -   **Teaching Assistants**
 
 -   Teaching Assistants, in spite of the actual meaning of the phrase, allow other teachers to be linked to the class. These teachers are able to, for academics, add marks in the mark book, enter and edit report comments and produce class lists for these classes easily.
+
+-   This list shows only current staff.
 
 -   **Language of Teaching and Learning**
 
