@@ -1,19 +1,3 @@
-- image: promotion-requirements-05.png
-  captured: 2026-11-25
-  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
-  as: staff
-  path: Administration → Academic Administration → Edit promotion requirements → Add new promotion decision
-  frame:
-    mode: span
-    selectors: >
-      The "Add Promotion Requirement" h1 to the bottom of the
-      form[action$="/admin/academic/promotions/add"], viewport 900×1169.
-    padding: 8
-  setup: >
-    Nothing entered. The Grades list was scrolled to start at Grade 3 so that
-    Grades 8 to 12 show; the screenshot site's grades run from "Grade 0000" to
-    "Grade 22". Focus removed from the Description field.
-  revert: none
 - image: promotion-requirements-08.png
   captured: 2026-12-01
   host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
@@ -50,3 +34,112 @@
     result. The viewport must reach the bottom of the form: a shorter one makes
     the Save decision bar float over the table.
   revert: Done, with promotion-requirements-08.png.
+- image: promotion-requirements-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Pupil Info (Bailey, Kabir, pupil 8045) → academic records → aggregate and promotion history, College Michaelmas Term 2026
+  frame:
+    mode: element
+    selectors: div.section.col_full containing the "Aggregate and Promotion Results" h3
+    padding: 0
+  setup: >
+    Reporting → Promotion Results → Recalculate Aggregate and Promotions for
+    College Michaelmas Term 2026, Grade 8, all pupils, so that the stored
+    reasons use the rule wording. No Grade 8 pupil meets "Promoted (Grade 8)"
+    in this data, so the decision shown is Fail with its reasons.
+  revert: none (recalculated decisions are derived data)
+- image: promotion-requirements-03.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Administration → Academic Administration → Edit promotion requirements
+  frame:
+    mode: span
+    selectors: >
+      The "Promotions" h1 to the bottom of the second data row of the first
+      table (Promoted (Grades 10 - 12) D), viewport 900×818.
+    padding: 8
+  setup: none. The notes under the descriptions come from the migrated rules.
+  revert: none
+- image: promotion-requirements-05.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grades 10 - 12) BD, promotion 8)
+  frame:
+    mode: span
+    selectors: >
+      The "Edit Promotion Requirement" h1 to the bottom of the second
+      .promotion-rules-card (One official language at HL Level), viewport
+      900×1575.
+    padding: 8
+  setup: >
+    Nothing changed. The floating "Save this promotion result" bar
+    (form .control.is-floating, position: sticky) was set to position: static
+    with an inline style so that it did not cover the rule card; focus was
+    removed from the Description field.
+  revert: none (page reloaded afterwards; nothing saved)
+- image: promotion-requirements-06.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grades 10 - 12) BD, promotion 8)
+  frame:
+    mode: element
+    selectors: .promotion-rules-card:last-child (a new rule card)
+    padding: 0
+  setup: >
+    Unsaved: + Rule, description "Four subjects at 50% and two more at 30%",
+    first tier 4 at 50, + Add a tier 2 at 30, From All subjects, Except Life
+    Orientation (DBE 42). The sticky save bar was set to position: static.
+    Focus removed.
+  revert: none (never saved; page reloaded)
+- image: promotion-requirements-10.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (promotion 8) → new rule card → + Choose subjects
+  frame:
+    mode: span
+    selectors: >
+      The top of .promotion-rules-card:last-child to the bottom of
+      .promotion-rules-picker, viewport 900×594, then cropped with Pillow to
+      x 229–871 (the card's width plus 8px) to drop the empty label column.
+    padding: 8
+  setup: >
+    Same unsaved rule card as promotion-requirements-06.png, before From was
+    chosen; "home" typed in the search box, which keeps focus. The picker is
+    drawn in the page flow (position: static), not as a popover. The sticky
+    save bar was set to position: static.
+  revert: none (never saved)
+  note: The picker's footer reads "matchs" in this ADAM build (ADAM fault, filed separately).
+- image: promotion-requirements-11.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (promotion 8) → Subjects counted as one
+  frame:
+    mode: element
+    selectors: .promotion-rules-combined
+    padding: 0
+  setup: >
+    Unsaved: + Combine subjects, name "Physical Sciences (combined)", + Add
+    subject Physical Sciences (7) and FS Physics (57), weights left at 1.
+    The data has no modular subjects, so two related subjects stand in for
+    modules. Focus removed.
+  revert: none (never saved)
+- image: promotion-requirements-12.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grade 8), promotion 3) → Test against a pupil
+  frame:
+    mode: element
+    selectors: "#promotion-rules-test"
+    padding: 0
+  setup: >
+    Pupil Bailey, Kabir (8045), Reporting period College Michaelmas Term 2026,
+    Test clicked. The rules are the saved ones; the test writes nothing.
+    Focus removed; the sticky save bar was set to position: static.
+  revert: none

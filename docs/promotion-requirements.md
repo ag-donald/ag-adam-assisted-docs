@@ -16,9 +16,9 @@ The reasons appear in a list below the result:
 
 Each reason names the promotion decision ADAM checked, the rule the pupil did not meet, and what ADAM found. Take this reason:
 
-> Promoted (Grades 10 - 12) BD: Four 20cr Subjects Above 50%: 2 of 4 at 50% (English Home Language 72, History 59).
+> Promoted (Grades 10 - 12) BD: Four 20cr Subjects Above 50%: 2 of 4 at 50% (Eng 72, Hist 59).
 
-ADAM could not award “Promoted (Grades 10 - 12) BD” because the rule “Four 20cr Subjects Above 50%” needs four subjects at 50% or more, and the pupil has two. The subjects in brackets are the ones ADAM counted, with their marks.
+ADAM could not award “Promoted (Grades 10 - 12) BD” because the rule “Four 20cr Subjects Above 50%” needs four subjects at 50% or more, and the pupil has two. The subjects in brackets are the ones ADAM counted, by their [short names](subjects.md#editing-a-subject), with their marks.
 
 - A reason such as “0 of 1 taken” comes from a rule with a minimum of 0%. That rule only checks that the pupil has a mark in one of its subjects, and the pupil has none.
 - A rule with [more than one tier](#how-tiers-count-subjects) gives one part for each tier, separated by semicolons.
@@ -186,9 +186,9 @@ Clicking on **+ Choose subjects** or **+ Leave out subjects** opens a list of su
 - **Combined** holds the decision’s [subjects counted as one](#subjects-counted-as-one).
 - **Subjects** lists each subject with its code beside its name.
 
-<!-- screenshot: promotion-requirements-10.png (the subject list, open, with a search typed) -->
+![](assets/screenshots/promotion-requirements/promotion-requirements-10.png)
 
-Type in the search box to find subjects by name or code. Tick a subject to add it to the rule, and untick it to take it out. While you search, the **Add all … matches** button adds every subject that matches. Click on **Done** to close the list. To remove a subject from a rule later, click on the **×** beside its name.
+Type in the search box to find subjects by name or code. Tick a subject to add it to the rule, and untick it to take it out. While you search, the **Add all** button adds every subject that matches. Click on **Done** to close the list. To remove a subject from a rule later, click on the **×** beside its name.
 
 Which subjects are listed depends on **Subject Codes**:
 
@@ -222,7 +222,7 @@ Use **Subjects counted as one** when a subject is taught as modules that are rep
 
 The panel sits at the top of the rule editor.
 
-<!-- screenshot: promotion-requirements-11.png (the Subjects counted as one panel with one combined subject) -->
+![](assets/screenshots/promotion-requirements/promotion-requirements-11.png)
 
 1. Click on **+ Combine subjects**.
 2. Type a name for the combined subject, for example “Natural Sciences”. ADAM uses this name in rules, reasons and test results.
@@ -250,13 +250,13 @@ When the box is ticked, the rule editor hides the decision’s rules. If the dec
 
 The **Test against a pupil** panel checks one pupil’s marks against the rules as they stand on the page, saved or not. It saves nothing.
 
-<!-- screenshot: promotion-requirements-12.png (the Test against a pupil panel after a test) -->
+![](assets/screenshots/promotion-requirements/promotion-requirements-12.png)
 
 1. Choose the **Pupil**. The list holds the pupils in the decision’s saved grades, grouped by grade.
 2. Choose the **Reporting period** to take the marks from.
 3. Click on **Test**.
 
-ADAM shows the decision’s description with **Met** or **Not met**, and the number of rules the pupil fails. Below it, each rule shows a tick or a cross, and the subjects ADAM counted for each tier with their marks, for example “At 50%+: English Home Language 72, History 59. 2 of 4.” A combined subject shows the marks of its subjects in brackets.
+ADAM shows the decision’s description with **Met** or **Not met**, and the number of rules the pupil fails. Below it, each rule shows a tick or a cross, and the subjects ADAM counted for each tier, by their short names, with their marks, for example “At 40%+: Afr 56. 1 of 1.” A combined subject shows the marks of its subjects in brackets.
 
 The test uses the rules, **Subject Codes**, **Description** and **Result** on the page. It checks only this decision’s rules. It does not check the decision’s qualifications, or the decisions above it in priority. To see the decision ADAM awards, look at the pupil’s [aggregate and promotion history](#interpreting-adams-promotion-decisions).
 
