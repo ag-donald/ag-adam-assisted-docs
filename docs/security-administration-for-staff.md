@@ -64,7 +64,7 @@ The option for **“default”** is to say whether you want all new users to aut
 
 The option for **“Restricted”** has to do with who can assign people to this group. As a good rule, if the group is going to be used for permission assignment (as opposed to creating a group to use for easy messaging and list printing of specific staff), then it should be set as a restricted group.
 
-Permission groups can be assigned as **“Secondary Privileges”** groups. This allows these groups to be used for comments entered for pupils on the pupil profile. You can probably leave this set to “No” for most instances.
+Permission groups can be assigned as **“Secondary Permissions”** groups by setting **Show this staff group to general users** to “Yes”. This allows these groups to be used for comments entered for pupils on the pupil profile. You can probably leave this set to “No” for most instances.
 
 Once you’ve named your group and chosen the settings, click on the button at the bottom.
 
@@ -122,7 +122,7 @@ Remember that site administrators do not get their permissions via the Staff Gro
 
 ### Individual Permission Audits
 
-To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **Privileges** section:
+To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **Permissions** section:
 
 ![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-08.png)
 

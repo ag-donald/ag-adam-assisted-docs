@@ -399,6 +399,35 @@ old screens. Recapture each on the screenshot site under the same file name.
   - `sign-up-module-05.png` (the old type-choice screen) and `sign-up-module-14.png` (the old
     confirmation screen) are no longer used by the page. Delete the files.
 
+## Pictures that still say “privilege”
+
+ADAM says “permission” wherever it used to say “privilege” (issue 115). The text of the manual
+follows it. These images still show the old wording, but the wording is not the point of the image.
+Recapture each on the screenshot site under the same file name when its page is next worked on.
+
+- `report-publishing-19.png` (*Checking and Changing a Pupil’s Permission Group*): the history
+  table’s **Privilege Group** column is now **Permission Group**.
+- `security-administration-for-families-and-pupils-02.png` (*Adding or Editing a Login Group*): the
+  form is now **Edit Pupil Permission Group**, with a **Permission Group Name** field, help text that
+  says “login permission group” and a **Save this Pupil Permission Group** button.
+- `security-administration-for-families-and-pupils-04.png` (*Managing Permissions*): “Please select
+  the permissions for this group”, and every description now says “This permission …”.
+- `security-administration-for-staff-02.png` (*Adding a group*): the old **Add Staff Group** form.
+  It now has **Notes**, **Initial permissions** and **Show this staff group to general users**.
+- `document-repository-02.png` (*Family and pupil permissions*): the heading is now **Document
+  Category Permissions for Families**, and the column is **Permission Groups**.
+- `document-repository-04.png` (the warning on the **Reports** category): the heading is now **Edit
+  Category Permissions for Families**.
+- `family-alerts-02.png`: the first column is now **Permission Group**.
+- `messaging-centre-11.png`: the heading is now **Edit Messaging Permissions**.
+- `learning-support-and-accommodations-module-07.png`: the button is now **Save permissions**.
+- `scratch-lists-11.png`: the text now says “staff permission groups”.
+- Staff profile images whose section bar shows **privileges**, such as
+  `staff-information-05.png`: the section is now **Permissions**. Not every staff profile image was
+  checked.
+
+`goal-setting-01.png` and `medical-module-03.png` are listed above.
+
 ---
 
 # Missing Written Content
@@ -457,6 +486,14 @@ these:
   way to reach **Book a family**. So staff cannot make the first booking for a family appointment,
   and the page now says a parent must make it in the portal. Decide with development whether the
   link should always show for family events. If it changes, update both sections.
+- `docs/security-administration-for-families-and-pupils.md`, *Managing Login Groups*: the group list
+  now has a **Pupils** column and a **pupils** action, which lists the pupils in the group and moves
+  them to another group. **disable** shows only for a group with no pupils. The page mentions
+  neither.
+- `docs/security-administration-for-staff.md`, *Adding a group*: the form’s options are now
+  **Notes**, **Initial permissions** and **Show this staff group to general users**, and **This
+  group has permissions assigned** for staff who may assign restricted groups. The page still calls
+  them “default” and “Restricted”.
 
 ---
 

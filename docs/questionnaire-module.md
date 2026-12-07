@@ -27,9 +27,9 @@ Example: We recommend assigning the first three permissions to a teacher in char
 
 Individual permissions are assigned to security groups. Staff may belong to one or more security groups. The permissions are additive and cannot be taken away. Thus if a staff member is given the permission in one security group, they cannot have it removed by another group that they belong to.
 
-1.  To edit the security groups, click on the “**Administration**” tab, and under the “**Security Administration**” heading, click on “**Edit a security group**”.
-2.  The Questionnaire permissions are in the “**Pupil Administration**” section.
-3.  Once the necessary permissions have been assigned to the group, click on the “**Save Privilege Group**” button.
+1.  To edit the security groups, click on the “**Administration**” tab, and under the “**Staff Groups**” heading, click on “**Manage staff groups**”. Next to the group, click on the “**permissions**” action.
+2.  The Questionnaire permissions are in the “**Pupil Admin**” section.
+3.  Once the necessary permissions have been assigned to the group, click on the “**Save Permissions**” button.
 
 ## Creating a Questionnaire
 

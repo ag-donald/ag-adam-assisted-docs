@@ -12,7 +12,7 @@ Navigate to the **Pupils** tab, and under the **Security** heading is an option 
 
 ![](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-01.png)
 
-Next to each group is an option to **edit**, **disable** or manage the **privileges** of the specific groups. At the top of the table is an option to add a new login group.
+Next to each group is an option to **edit**, **disable** or manage the **permissions** of the specific groups. At the top of the table is an option to add a new login group.
 
 If a pupil is a member of a disabled group, even though their login will be successful, they will not see anything when they login to ADAM.
 
@@ -35,7 +35,7 @@ If the group is meant to block access, then this message can provide context. It
 > [!NOTE]
 > Please note that if a family has multiple pupils and each has no access but from groups that have different messages, each message will be concatenated together (although no duplicate messages will be shown). Additionally, these messages will only be shown if NO pupil or family information is permitted to be shown in the profile. Where a family has multiple children and one has access but others don’t, these messages will *not* be displayed.
 
-Once done, click on **Save this Pupil Group**.
+Once done, click on **Save this Pupil Permission Group**.
 
 ### Managing Permissions
 
@@ -53,7 +53,7 @@ When a pupil is first added to the database, their account is preemptively assig
 
 ### Changing the default group
 
-Navigate to **Administration → Site Administration → Edit the site settings**. On the **Security** tab of the settings, scroll down to the heading **Pupil & Family Login** and change the setting **Default pupil & family login privileges** to reflect the appropriate group. Any [additional groups](#adding-or-editing-a-login-group) that have been added to ADAM will also show.
+Navigate to **Administration → Site Administration → Edit site settings**. On the **Security** tab of the settings, scroll down to the heading **Pupil & Family Access** and change the setting **Default pupil & family login permissions** to reflect the appropriate group. Any [additional groups](#adding-or-editing-a-login-group) that have been added to ADAM will also show.
 
 ![](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-05.png)
 
@@ -63,7 +63,7 @@ If you wish to change permission groups for pupils who may already be on the sys
 
 ### Assigning pupils to groups individually
 
-Navigate to the pupil’s information page and click on the “Login Privileges” section. You will see the current permission group that has been assigned to the pupil, an option to assign a new group and, below that, a history of the pupil’s permission changes:
+Navigate to the pupil’s information page and click on the “Login Permissions” section. You will see the current permission group that has been assigned to the pupil, an option to assign a new group and, below that, a history of the pupil’s permission changes:
 
 ![](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-06.png)
 
