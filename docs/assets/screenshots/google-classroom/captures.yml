@@ -1,0 +1,85 @@
+- image: google-classroom-01.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1, Wade Beckley)
+  path: Administration → Import & Export → Google Workspace → Connection
+  frame:
+    mode: crop
+    selectors: >
+      From the "Google Workspace connection" h1 down to the form's Save button
+      (h1 and #google-workspace-connection). The page is no taller than the
+      900×1200 viewport, so it could not be scrolled to the span: the viewport
+      was captured and cropped with Pillow to box (0, 225, 900, 848).
+    padding: 8
+  setup: >
+    None. The site has no Google Workspace connection, so the page shows "ADAM
+    is not connected to Google Workspace." Staff 1 already had Manage Google
+    Workspace sync. ADAM focuses the Key file input on load; document
+    .activeElement.blur () was run before capturing so that no focus ring shows.
+  revert: none
+
+- image: google-classroom-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1, Wade Beckley)
+  path: Administration → Import & Export → Google Workspace → Google Classroom settings
+  frame:
+    mode: crop
+    selectors: >
+      From the "Google Classroom settings" h1 down to the Save button below
+      #google-classroom-settings. Viewport captured and cropped with Pillow to
+      box (0, 225, 900, 982).
+    padding: 8
+  setup: >
+    On this page, Sync classes to Google Classroom was ticked and the subjects
+    English Home Language (2), Life Sciences (5) and Mathematics (6) were
+    chosen, then saved. Address source and deadline were left at their
+    defaults (email address; start of the next term). The subjects list
+    scrolls itself to the first chosen subject, so only English Home Language
+    shows as selected. The ticked checkbox had focus on load and was blurred
+    before capturing. No connection was made and nothing was previewed or
+    started.
+  revert: >
+    After -03 and -04: switch unticked, all subjects cleared, saved. The
+    Google classes list then read "No classes to show."
+
+- image: google-classroom-03.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff R906 (Miss Rosanne Pillay, staff_id 906)
+  path: Classes → Class Administration → My Google classes
+  frame:
+    mode: crop
+    selectors: >
+      From the "My Google classes" h1 down to the bottom of the table (six
+      Life Sciences classes). Viewport captured and cropped with Pillow to box
+      (0, 225, 900, 659).
+    padding: 8
+  setup: >
+    The settings of -02 (switch on; English Home Language, Life Sciences,
+    Mathematics). Rosanne Pillay teaches six Life Sciences classes, the most
+    of any teacher in those subjects. Every class shows "Waiting for you"
+    because syncing has never started. ADAM focuses the first "Create a new
+    Google class" button on load; it was blurred before capturing. No button
+    was clicked.
+  revert: see google-classroom-02.png
+
+- image: google-classroom-04.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1, Wade Beckley)
+  path: Administration → Import & Export → Google Workspace → Google classes
+  frame:
+    mode: crop
+    selectors: >
+      From the "Google classes" h1 down through the sixth class row of the
+      table (Back link, the All | Waiting | Managed | Paused filter, Create all
+      waiting classes, table header). Viewport captured and cropped with Pillow
+      to box (0, 225, 900, 886).
+    padding: 8
+  setup: >
+    The settings of -02. All 110 classes in the chosen subjects show "Waiting
+    for the teacher"; Created or linked, Paused because and Deadline are empty
+    because no live sync has run. ADAM focuses "Create all waiting classes" on
+    load; it was blurred before capturing. No button was clicked.
+  revert: see google-classroom-02.png
