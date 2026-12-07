@@ -105,20 +105,20 @@ The **Aggregate Audit** explains the pupil’s term and year-to-date aggregates.
 
 ![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-04.png)
 
-The section opens with the **Report ID** and the **Calculation**: the [aggregate calculation](aggregate-calculations.md#calculation-methods) set for the pupil’s grade in this reporting period. If none is set, it reads **None set for this grade and period**. A custom calculation also shows its **Calculation string**.
+The section opens with the **Report ID** and the **Calculation**: the [aggregate calculation](aggregate-calculations.md#calculation-methods) set for the pupil’s grade in this reporting period. If none is set, it reads **None set for this grade and period**. A [custom calculation](aggregate-calculations.md#custom-aggregate-calculations) reads **Other**.
 
 The table lists each of the pupil’s subjects on the report:
 
 | Column | Meaning |
 | ------ | ------- |
-| **Subject** and **Subject ID** | The subject. The ID is the number a custom calculation string uses for the subject. |
+| **Subject** and **Subject ID** | The subject, and the number ADAM uses for it. |
 | **Included** | Whether the subject is set to count towards the aggregate in its [subject settings](subjects.md#editing-a-subject). |
 | **Compulsory** | Whether the subject is set as compulsory in the aggregate. |
 | **Weighting** | The subject’s aggregate weighting. |
 | **Term Result** and **Year-to-Date Result** | The subject’s marks on the report, to seven decimal places. |
 | **Term Status** and **Year-to-Date Status** | What the calculation did with the subject’s mark. |
 
-**Included**, **Compulsory** and **Weighting** are left out when the calculation is a custom calculation string, because a custom calculation ignores those subject settings.
+**Included**, **Compulsory** and **Weighting** are left out when the calculation is **Other**, because a custom calculation does not use those subject settings.
 
 The status explains each subject:
 

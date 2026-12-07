@@ -1,0 +1,105 @@
+- image: aggregate-calculations-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Reporting → Reporting Administration → Edit reporting period → College Trinity Term 2026 (period 48) → Grade 10 tab, Calculation Information
+  frame:
+    mode: span
+    selectors: >
+      From the top of the Aggregate Calculation row (the tr holding
+      select[name="settings[10][setting_aggregate_calculation]"]) to the
+      bottom of the Try it "Marks from" row. Captured in a 1000px-wide
+      viewport, then cropped with Pillow to x 35–1000 (965px wide).
+    padding: 8
+  setup: >
+    Grade 10's calculation is the one ADAM converted from the grade's stored
+    formula; it showed no conversion note. Unsaved edits through the editor:
+    in the Best 3 group, removed Visual Arts, German, Dramatic Arts, Music,
+    Life Sciences and the nested Best 1 group (with the ✕ buttons), leaving
+    French, Geography, History, Information Technology and Physical
+    Sciences, and typed "Electives" as the group's Name. Opened Try it and
+    chose pupil 5250 (Kutlwano Naidoo), Marks from Term. The floating save
+    bar (div.control) was set to position: static, and focus was blurred.
+  revert: none (nothing saved; the page was left without clicking Save reporting period)
+  note: >
+    At a 900px viewport the grade settings table is 952px wide and the page
+    scrolls sideways: the editor's subject lists size to the grade's longest
+    subject name. Hence the 1000px viewport.
+
+- image: aggregate-calculations-03.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Reporting → Reporting Administration → Edit reporting period → College Trinity Term 2026 (period 48) → Grade 7 tab, Calculation Information
+  frame:
+    mode: span
+    selectors: >
+      From the top of the Aggregate Calculation row to the bottom of
+      .aggregate-rules-area in #othercalc_7; cropped with Pillow to height
+      815 so the top edge of the error list below is left out.
+    padding: 8
+  setup: >
+    Unsaved. Chose Other in Grade 7's Aggregate Calculation (it uses
+    Weighted Average, so the editor showed "Add a block to start"). Added
+    + Weighted average, + Subject (English (Prep)), + Subject (Mathematics
+    (Prep)), + Best of (count 2, Name "Electives", Weight 2), clicked the
+    Best group's title to select it, then + Subject (Geography), + Subject
+    (History) and + Subject with no subject chosen. Focus blurred.
+  revert: none (nothing saved)
+
+- image: aggregate-calculations-04.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Reporting → Reporting Administration → Edit reporting period → College Trinity Term 2026 (period 48) → Grade 7 tab, Try it
+  frame:
+    mode: span
+    selectors: >
+      From the top of .aggregate-rules-area in #othercalc_7 to the bottom of
+      the typed-marks fieldset (.aggregate-rules-marks); top 2px cropped to
+      remove the descenders of the line above.
+    padding: 8
+  setup: >
+    Unsaved, continuing from aggregate-calculations-03.png: the empty
+    subject became Natural Sciences (Prep), Art (Prep) was added to
+    Electives, and the group was deselected. Opened Try it with no pupil
+    and typed English 72, Mathematics 65, Geography 58, History 81, Natural
+    Sciences 70 (Art left empty, so it shows "not taken"; Geography is struck
+    through as not counted).
+  revert: none (nothing saved)
+
+- image: aggregate-calculations-05.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Reporting → Reporting Administration → Edit reporting period → College Trinity Term 2026 (period 48) → Grade 6 tab, Calculation Information
+  frame:
+    mode: span
+    selectors: >
+      From the top of .aggregate-rules-area in #othercalc_6 to the bottom of
+      .aggregate-rules-problems; cropped to y 2–935 to drop stray edge rows.
+    padding: 8
+  setup: >
+    Unsaved. Chose Other in Grade 6 and added + Weighted average, Subject
+    English (Prep), Subject Mathematics (Prep), Subject English (Prep)
+    again, a Subject with none chosen, and a Best of group with its count set
+    to 0 and no blocks.
+  revert: none (nothing saved)
+
+- image: aggregate-calculations-06.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Reporting → Reporting Administration → Edit reporting period → College Trinity Term 2026 (period 48) → Grade 5 tab, Calculation Information
+  frame:
+    mode: span
+    selectors: >
+      From the top of the Aggregate Calculation row to the bottom of
+      .aggregate-rules-area in #othercalc_5.
+    padding: 8
+  setup: >
+    Unsaved. Chose Other in Grade 5 (an empty calculation) and chose
+    "Grade 10" in the Copy from another grade… list without clicking Copy.
+    Grades 6 and 7 are in the list because of the unsaved blocks added for
+    the earlier shots. Focus blurred.
+  revert: none (nothing saved; the page was left without clicking Save reporting period)

@@ -64,21 +64,6 @@
     sections weighted zero" tick box, and the "does not reproduce" note no
     longer appears under it.
 
-- image: result-and-aggregate-audit-04.png
-  captured: 2026-11-17
-  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised)
-  as: staff
-  path: Pupil profile of pupil 5250 → academic records → result and aggregate audit, College Trinity Term 2026
-  frame:
-    mode: element
-    selectors: .section:has(table#aggregate_audit_subjects)
-    padding: 0
-  setup: none
-  revert: none
-  note: >
-    This grade uses a custom calculation string, so the Included,
-    Compulsory and Weighting columns are not shown.
-
 - image: result-and-aggregate-audit-05.png
   captured: 2026-11-18
   host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised)
@@ -98,3 +83,21 @@
     The aggregate chart uses the same drawing code as the result audit's
     chart, so the "Group 1" caption is now on two lines ("Group 1" above
     "84.27 · 300 of 650"). The first capture was on 2026-11-17.
+
+- image: result-and-aggregate-audit-04.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Pupil profile of pupil 5250 → academic records → result and aggregate audit, College Trinity Term 2026 (period 48)
+  frame:
+    mode: element
+    selectors: .section:has(table#aggregate_audit_subjects)
+    padding: 0
+  setup: none
+  revert: none
+  note: >
+    Recaptured 2026-12-07 because ADAM no longer shows the "Calculation
+    string" line for a custom calculation; the Calculation reads "Other".
+    The first capture, on 2026-11-17, was on screenshot.theta.adam.co.za
+    (adam_agent_screenshot). This grade's calculation is custom, so the
+    Included, Compulsory and Weighting columns are not shown.
