@@ -26,7 +26,7 @@ In this introductory section, we assume that the installation of ADAM is already
 
 Staff have a “Search for anything...” box at the top right of every page, near the **log out** link. It finds pupils, staff, families and pages in ADAM. Parents and pupils do not have the box.
 
-<!-- screenshot: quick-start-guide-01.png -->
+![](assets/screenshots/quick-start-guide/quick-start-guide-01.png)
 
 Type at least two letters of a name or a page title. After a short pause, ADAM lists up to 20 matches. The right-hand side of each match shows what it is:
 
