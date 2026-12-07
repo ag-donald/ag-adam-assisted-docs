@@ -52,6 +52,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Family Alerts | Pupil Alert | The scheduled family alert digest sent to pupils. |
 | General | All Email | The master HTML wrapper applied to **every** email ADAM sends. See [Editing the Default Template](#editing-the-default-template) below. |
 | General | All Messaging Centre Email | The default message body used for emails composed in the [Messaging Centre](messaging-centre.md#messaging-centre) when no other template is chosen. |
+| Google Workspace | Google Classroom Reminder (to Staff) | Tells a teacher which of their classes are waiting for them to choose a Google class, and again in the week before the school’s deadline. See [Google Classroom](google-classroom.md#starting-the-sync). |
 | Leaves | Approval Notification to Parents | Tells a parent that a pupil's [leave](leave-module.md#leave-module) request has been approved. |
 | Leaves | Denial Notification to Parents | Tells a parent that a pupil's leave request has been denied. |
 | Leaves | Cancellation Notification to Parents | Tells a parent that a pupil's leave has been cancelled. |
