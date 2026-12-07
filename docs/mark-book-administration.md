@@ -7,11 +7,11 @@ ADAM comes complete with a powerful mark book that allows for complete control o
 
 ## Managing Assessments
 
-To manage assessments for a class, navigate to **Assessments → Assessment Administration**
+To manage assessments for a class, navigate to **Assessment → Assessment Administration**
 
 ## Adding a New Assessment
 
-A new assessment is added by visiting **Assessments → Assessment Administration → Add a new assessment task**.
+A new assessment is added by visiting **Assessment → Assessment Administration → Add a new assessment task**.
 
 The next screen gives teachers an opportunity to choose which class the assessment is to be added to. Choose the class and click on the **Next** button.
 
@@ -36,10 +36,10 @@ On this screen, the **New Assessment** tab should already be selected, as shown 
 -   Assessment Total: This is the number of marks that the assessment was marked out of. Typically, this will reflect the total that appears at the top of your test.
 -   Adjusted (Weighted) Total: This total refers to how ADAM will weight this assessment against the others. Please see [Weighting Assessments and Assessment Categories](#weighting-assessments-and-assessment-categories) for more information.
 -   Number of Questions: While the word “questions” is used here, this is actually asking for the number of subtotals that you wish to enter. This allows you to record marks against different learning outcomes, sections or topics for either reporting or later analysis.
--   Copy This Assessment To Other Classes: You also have the option of copying this assessment to any other classes in the same subject and same grade. Only users who have permission to create assessments in other teachers’ markbooks will see this option.
+-   Copy this assessment to other classes: You also have the option of copying this assessment to any other classes in the same subject and same grade. Only staff with permission to add assessments for other teachers will see this option: see [Linking assessments when you add them](#linking-assessments-when-you-add-them).
 
 > [!WARNING]
-> Note that these assessments will be linked and if a teacher in another class changes the settings of this assessment, it will affect all the classes that use it.
+> The copies are [linked assessments](#linked-assessments). If a teacher in another class changes the settings of this assessment, the change is made in every class that has it.
 
 Once you are satisfied with the settings, click on the “Next” button.
 
@@ -69,7 +69,7 @@ It is possible, in the first step, to choose an existing assessment in another t
 
 The drop-down list, “Assessment to copy,” shows all of the assessments that have been added for that grade in that subject. Simply choose one to copy into your mark book.
 
-You are given the option to **link** this assessment to the original. If you choose to link it, any changes that are made to the assessment will affect all the classes that have it linked. If the assessment is not linked, then the settings will start out the same, but changes that are made to another class’s assessment will not be made to yours and vice-versa.
+You are given the option to **link** this assessment to the original. If you choose to link it, any changes that are made to the assessment will affect all the classes that have it linked. If the assessment is not linked, then the settings will start out the same, but changes that are made to another class’s assessment will not be made to yours and vice-versa. See [Linked Assessments](#linked-assessments) for what a link means day to day, and how to undo it.
 
 When you click on “Copy assessment”, a confirmation screen is shown giving the settings of the assessment:
 
@@ -100,6 +100,76 @@ All other settings can be changed here. Note carefully that if you change the **
 When editing an assessment, a list of previous changes is shown below the assessment:
 
 ![](assets/screenshots/mark-book-administration/mark-book-administration-12.png)
+
+## Linked Assessments
+
+A linked assessment is one test shared by several classes in the same subject and grade. Each class has the assessment in its own mark book, but the classes share its settings. When a teacher changes the settings in one class, ADAM makes the same change in every linked class.
+
+These settings are shared:
+
+-   the reporting period, description, category, date and results release time;
+-   the **Assessment Total** and the **Adjusted (Weighted) Total**;
+-   the advanced settings, **Hide from Parents and Pupils** and **Show absent results in pupil’s assessment list**;
+-   the questions: their names, totals and learning outcomes.
+
+The **hide**, **show**, **delete** and **undelete** actions on the **Manage assessments and weightings** screen also apply to every linked class. Deleting a linked assessment in your class deletes it in the other classes as well.
+
+The marks are not shared. Each teacher captures the results for their own class.
+
+### Linking assessments when you add them
+
+There are two ways to link an assessment.
+
+**Copy it to other classes as you add it.** Staff who may add assessments for other teachers, usually heads of subject, see a **Copy this assessment to other classes** list on the **New assessment** tab. It lists the other classes in the same subject and grade. Tick the classes that wrote the test. ADAM adds the assessment to each of them, and links all the copies.
+
+![](assets/screenshots/mark-book-administration/mark-book-administration-40.png)
+
+This list needs one of two permissions:
+
+-   *Add an assessment task for other teachers*, for any class; or
+-   *Add assessments for classes in headed subjects*, for classes in a subject that you are [head of](subjects.md#heads-of-subject).
+
+Staff with either permission are asked to choose a teacher first when they click on **Add a new assessment task**. Choose the teacher whose class you are adding the assessment to, then the reporting period and the class.
+
+**Copy it from another class.** Any teacher who can add assessments can link to an assessment that is already in another teacher’s mark book. On the **Copy assessment** tab, choose the assessment from the **Assessment to copy** list, leave **Link the assessments** set to **Link**, and click on **Copy assessment**. The list shows the assessments in every class of the same subject and grade in that reporting period. See [Copying an Assessment](#copying-an-assessment).
+
+An assessment copied from your own class is never linked, even if **Link** is selected.
+
+### Recognising a linked assessment
+
+On the **Manage assessments and weightings** screen, a link symbol follows the name of each linked assessment, as next to “Class test” in the screenshot under [Editing an Assessment](#editing-an-assessment). The key below the list of assessments explains the symbol. The same symbol appears on the **edit weightings** screen.
+
+### Editing a linked assessment
+
+Edit a linked assessment as you would any other: click on **edit** next to it on the **Manage assessments and weightings** screen. A warning at the top of the **Edit Assessment** screen lists the other classes that share the assessment:
+
+> This assessment is linked to assessments created in other teachers’ markbooks. Any changes made here will *also* be made in their markbooks.
+
+The second screenshot under [Editing an Assessment](#editing-an-assessment) shows this warning.
+
+When you click on **Save assessment**, ADAM makes your changes in every class in the list and recalculates each class’s term marks.
+
+Changing an adjusted total on the **edit weightings** screen also changes it in the linked classes. A warning on that screen reminds you of this when the category holds a linked assessment.
+
+Staff with the *Edit assessment results from other teachers* permission, or heads of subject with *Edit assessment results for headed subjects*, can move between the classes when they capture results. After saving, the results screen shows “This assessment is linked to others. Edit results for:”, followed by a link to each of the other classes.
+
+### Unlinking an assessment
+
+Unlink an assessment when one class needs different settings from the others, for example a different total or a different date.
+
+1.  Navigate to **Assessment → Assessment Administration → Manage assessments and weightings**, choose the reporting period and the class, and click on **edit** next to the assessment.
+2.  Click on **Show advanced settings...**.
+3.  Next to **Unlink Assessment**, choose one of these:
+    -   **Unlink THIS assessment** separates this class’s assessment from the others. The other classes stay linked to each other. If only two classes share the assessment, both become separate.
+    -   **Unlink ALL assessments** separates every class’s assessment, so that none of them is linked.
+4.  Click on **Save assessment**.
+
+![](assets/screenshots/mark-book-administration/mark-book-administration-41.png)
+
+Any other changes that you make on the screen at the same time are saved to this class’s assessment only. The marks already captured stay as they are.
+
+> [!WARNING]
+> Unlinking cannot be undone. Once an assessment is unlinked, ADAM cannot link it again.
 
 ## Capturing Assessment Results
 
