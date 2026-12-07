@@ -412,8 +412,6 @@ Recapture each on the screenshot site under the same file name when its page is 
   says “login permission group” and a **Save this Pupil Permission Group** button.
 - `security-administration-for-families-and-pupils-04.png` (*Managing Permissions*): “Please select
   the permissions for this group”, and every description now says “This permission …”.
-- `security-administration-for-staff-02.png` (*Adding a group*): the old **Add Staff Group** form.
-  It now has **Notes**, **Initial permissions** and **Show this staff group to general users**.
 - `document-repository-02.png` (*Family and pupil permissions*): the heading is now **Document
   Category Permissions for Families**, and the column is **Permission Groups**.
 - `document-repository-04.png` (the warning on the **Reports** category): the heading is now **Edit
@@ -490,10 +488,6 @@ these:
   now has a **Pupils** column and a **pupils** action, which lists the pupils in the group and moves
   them to another group. **disable** shows only for a group with no pupils. The page mentions
   neither.
-- `docs/security-administration-for-staff.md`, *Adding a group*: the form’s options are now
-  **Notes**, **Initial permissions** and **Show this staff group to general users**, and **This
-  group has permissions assigned** for staff who may assign restricted groups. The page still calls
-  them “default” and “Restricted”.
 
 ---
 
