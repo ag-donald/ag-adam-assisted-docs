@@ -153,7 +153,9 @@ Former staff members are still in ADAM, but they are kept out of the way.
 -   On “**Staff Info**”, type part of their name, their initials or their username into the box. A former staff member is marked **Left** in the list of matches.
 -   In the other drop-down lists used to choose a staff member, such as the **Teacher** list on a class, they appear at the bottom of the list, under a heading that reads **Previous Staff Members**. See [Staff who start later](#staff-who-start-later) for a picture of these headings.
 
-<!-- screenshot: staff-information-26.png -->
+![The Staff Info lookup with "Mann" typed, listing one current staff member and three marked Left](assets/screenshots/staff-information/staff-information-26.png)
+
+Former staff members are marked **Left** in the lookup on Staff Info.
 
 #### Step 2: Add the new contract
 
