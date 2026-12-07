@@ -325,10 +325,10 @@ Record:
 
 ![](assets/screenshots/medical-module/medical-module-18.png)
 
-**Counts as Absent for Roll Call** starts at **No** for every new entry. Set it to **Yes** for a pupil who will be away from roll calls, not merely sitting out a practice.
+**Counts as Absent for Roll Call** starts at **No** for every new entry. When you choose a **Type**, the form sets it to that type’s own absent setting (see [Managing Off Sport Types and Locations](#managing-off-sport-types-and-locations)). You can still change it before saving: set it to **Yes** for a pupil who will be away from roll calls, not merely sitting out a practice.
 
 > [!NOTE]
-> Each off sport type carries its own absent setting, and the form is meant to copy that setting across when you choose a **Type**. At present it does not, so check **Counts as Absent for Roll Call** by hand every time.
+> Changing the **Type** of an existing entry also resets **Counts as Absent for Roll Call** to the new type’s setting, so check the field before you save.
 
 > [!NOTE]
 > **Concussion** and **Antibiotics** have their own columns on the off sport list, and **Concussion** has its own filter. A school with a concussion protocol can therefore produce the list of pupils currently under it without needing a separate record anywhere.
@@ -341,7 +341,7 @@ See [Roll Calls](roll-calls.md#roll-calls) for how planned absences behave.
 
 ### Managing Off Sport Types and Locations
 
-Navigate to **Administration → Medical Administration → Manage Off Sport Types** to maintain the reasons, each of which records whether it normally counts as absent for roll call, and **Manage Off Sport Locations** to maintain the places a pupil can be sent.
+Navigate to **Administration → Medical Administration → Manage Off Sport Types** to maintain the reasons. Each type’s **Default 'Absent' for new records** is the value the off sport form puts into **Counts as Absent for Roll Call** when that type is chosen. **Manage Off Sport Locations**, in the same menu, maintains the places a pupil can be sent.
 
 ### Off Sport Alerts
 

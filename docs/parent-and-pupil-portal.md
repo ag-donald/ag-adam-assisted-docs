@@ -98,19 +98,19 @@ This is normal and is part of our commitment to keeping the information that is 
 
 Once the permissions are set up, you must enable the portal for parents and/or pupils. This is done in Site Settings:
 
-Navigate to **Administration → Site Administration → Edit site settings**. Once the settings are loaded, click on the **Security** tab and scroll down to **Pupil and Family Login**.
+Navigate to **Administration → Site Administration → Edit site settings**. Once the settings are loaded, click on the **Security** tab and scroll down to **Pupil & Family Access**.
 
 ![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-08.png)
 
 **Family Detail - “No ID Number Found” Reports:** If a parent attempts a login to ADAM but their ID number cannot be found on the system, ADAM will offer to send a report to the school alerting them of the parent and their attempt to log in. ADAM will request some identifying information from the parent so that the school can manually follow up with the parent concerned and investigate the matter.
 
-**Default Pupil Login Method:** Your preferred authentication method for pupils is set here. Note that changing this setting alone does not affect any pupils - this is the setting that is applied to any new pupils. Note that this is applied when they are *first* captured into the database.
+**Default Pupil Login Method:** This setting is on the **Pupils & Families** tab, under the **Pupil Defaults** heading. Your preferred authentication method for pupils is set here. Note that changing this setting alone does not affect any pupils - this is the setting that is applied to any new pupils. Note that this is applied when they are *first* captured into the database.
 
 Once set, this can be changed individually for pupils in the database. This could allow, for example, senior pupils to use Active Directory passwords and junior pupils to use internal ADAM-managed passwords. It is also possible to change a pupil’s authentication mechanism to prevent them from logging in at all.
 
 If your pupils use an Active Directory server, choose this here. ADAM can also manage the passwords internally if you require. Set the method to “internal passwords.” Other authentication mechanisms are also provided.
 
-**Default pupil & family login privileges:** It is an excellent idea to set this [permission group](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) so that it gives new pupils and their families an appropriate level of access to the portal. Normally, this should be set to the same permission group that would normally be applied to the bulk of your student intake.
+**Default pupil & family login permissions:** It is an excellent idea to set this [permission group](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) so that it gives new pupils and their families an appropriate level of access to the portal. Normally, this should be set to the same permission group that would normally be applied to the bulk of your student intake.
 
 Again, be aware that this permission group is set when the child is *first* captured onto the system.
 

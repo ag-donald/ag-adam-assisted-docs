@@ -52,7 +52,7 @@ Click on the “change” option to adjust the permissions for that group:
 
 ![](assets/screenshots/document-repository/document-repository-03.png)
 
-When done, click on the **Save privileges** button.
+When done, click on the **Save permissions** button.
 
 Note that if you change the permissions for a restricted group, ADAM will show the following warning:
 
@@ -160,7 +160,7 @@ Next to each category is a “change” option. Click on this option to change t
 
 Next to each option, click on “Read”, “Add” or “Delete” to assign that group the associated permissions.
 
-Click on the “Save privileges” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
+Click on the “Save permissions” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
 
 ### File Types Staff May Upload
 

@@ -63,3 +63,59 @@
     Re-capture for the renamed "Publish to parents and pupils" and "Show
     teacher name to parents and pupils" settings. The previous image had no
     captures.yml entry and showed the old labels in the older theme.
+
+- image: records-and-points-administration-11.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: >
+    staff J1007 (Ms Jocelyn Barnes, staff 1007), a member of the General
+    Teacher group, which has Add Records and Points and Add Records and Points
+    on behalf of other teachers
+  path: >
+    Pupils tab → Records and Points Admin → Add Records and Points (by pupil)
+    → Shaun Hawkesworth (Grade 7) → Next → Behaviour Card → Next
+  frame:
+    mode: span
+    selectors: >
+      main h1 (Records and Points Record) down to the bottom of the records
+      table (the last table in main)
+    padding: 8
+  setup: >
+    Staff 1 was not used: staff 1 is not in the current staff list, so the
+    Staff Member box falls back to the first name in the list instead of the
+    logged-in person. Notes typed in: "Talking during assembly after being
+    asked to stop". Quantity and Effective Date left at their defaults. Save
+    Records and Points was not clicked. Focus blurred before the shot. The
+    pupil chooser was opened as /mod/discipline/record?x=1, because php -S
+    leaves QUERY_STRING unset when there is no query string and the page then
+    fails (Apache always sets it). Viewport 900×1014, scrolled to 225.
+  revert: none (nothing saved)
+  note: >
+    The screen's code is the same on ADAM main and development (no diff in
+    classes/ADAM/Modules/RecordsAndPoints/, InputForm.php, Html.php or
+    public/assets/js/discipline.js). Record notes are randomised text.
+
+- image: records-and-points-administration-12.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff J1007 (Ms Jocelyn Barnes, staff 1007), as for image 11
+  path: >
+    Pupils tab → Records and Points Admin → Add Records and Points (by class)
+    → Skip ahead to choose a Form Class class → Form Class: Grade 10 AH8 →
+    Next → House Points → Next
+  frame:
+    mode: span
+    selectors: >
+      main h1 (Records and Points Record by Class) down to the fourth pupil
+      row of the pupil table
+    padding: 8
+  setup: >
+    Quantity 2 and Notes "Helped to set up for the open day" typed in the
+    shared form, then Copy to all pupils below clicked. Save Records and
+    Points was not clicked. Focus blurred before the shot.
+  revert: none (nothing saved)
+  note: >
+    The pupil table is about 1,090px wide and overflows a 900px viewport, so
+    this shot was taken at a 1120×1043 viewport (scrolled to 225) and cropped
+    with Pillow to x 20–1100, giving a 1080×1043 image. The screen's code is
+    the same on ADAM main and development.

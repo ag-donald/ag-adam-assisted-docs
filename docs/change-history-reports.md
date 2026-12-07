@@ -6,7 +6,7 @@ These reports only show what has happened – they are read-only. They do not le
 
 ## Group Change Audit
 
-Whenever a staff security group is created, renamed, disabled, locked, or has its members or permissions changed, ADAM records the change. The Group Change Audit report lets you review this history.
+Whenever a staff security group is created, renamed, disabled, locked, or has its notes, members or permissions changed, ADAM records the change. The Group Change Audit report lets you review this history.
 
 To open the report, navigate to **Administration → Change Log → Group changes (audit)**.
 
@@ -28,7 +28,7 @@ The table has three columns:
 | Column | Meaning |
 | ------ | ------- |
 | **When** | The date and time of the change. |
-| **Change** | A plain-language description – for example, a member being added or removed, a permission being granted or revoked, the group being renamed, disabled, or locked. |
+| **Change** | A plain-language description – for example, a member being added or removed, a permission being granted or revoked, the group being renamed, disabled, or locked. A change to the group’s notes reads “Notes changed to:” followed by the new notes, or “Notes cleared”. |
 | **By** | The staff member who made the change. When ADAM made the change itself, with nobody signed in, the process that made it is named instead: **ADAM upgrade**, **ADAM scheduled task**, **ADAM command line** or **ADAM background job**. Such changes made before ADAM started naming the process are shown as **System**. |
 
 > [!TIP]

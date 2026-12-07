@@ -132,3 +132,26 @@
     Beaulieu College 2024 chosen in Grade 8's Report Template list in the
     browser only. The form was not saved, so the period is unchanged.
   revert: none needed
+
+- image: report-publishing-15.png
+  captured: 2026-12-07
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  path: Reporting tab → Report Publishing → Email a class's reports → College Trinity Term 2026 (period 48) → English Home Language (College) → Grade 8 DR2 (class 4717)
+  frame:
+    mode: span
+    selectors: >
+      From the top of the "Pupils:" form row to the bottom of the third
+      pupil li. The bottom 10px were then cropped with Pillow (box 0, 0, 900,
+      184) because the fourth pupil's check box showed below the measured li.
+    padding: 8
+  setup: >
+    Every pupil in the class is in a permission group that does not tick
+    Families for View most recent report, so all are struck out. The floating
+    save bar (form.formtable div.control) was set to position: static in the
+    browser. Nothing was sent.
+  revert: none needed
+  note: >
+    Recaptured for issue 115 ("required privileges" is now "required
+    permissions"). The old image had its surnames blacked out by hand and no
+    recorded host.

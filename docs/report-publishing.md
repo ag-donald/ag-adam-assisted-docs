@@ -254,18 +254,18 @@ Each permission has its own tick box for **Pupils** and for **Families**, so it 
 ![](assets/screenshots/report-publishing/report-publishing-18.png)
 
 > [!WARNING]
-> Neither of these permissions has any effect unless the **Pupil appears in portal** privilege — the very first one in the list — is also ticked. Without it, the pupil does not appear on the portal at all, no matter what else is ticked.
+> Neither of these permissions has any effect unless the **Pupil appears in portal** permission — the very first one in the list — is also ticked. Without it, the pupil does not appear on the portal at all, no matter what else is ticked.
 
 The **Families** tick box of **View most recent report** does double duty: it is also the permission ADAM checks before it will email a report to a family. If it is not ticked, the pupil cannot be selected when [emailing reports](#emailing-reports), even if your school does not use the portal at all. See [The report isn’t being emailed!](#the-report-isnt-being-emailed) below.
 
 ### Checking and Changing a Pupil’s Permission Group
 
-**To see what a group allows**, navigate to the **Pupils tab**, and under the **Security** heading click on **Manage permissions groups**. Next to the group you are interested in, click on the **privileges** action, and look for the two report permissions under the **Academic** heading.
+**To see what a group allows**, navigate to the **Pupils tab**, and under the **Security** heading click on **Manage permissions groups**. Next to the group you are interested in, click on the **permissions** action, and look for the two report permissions under the **Academic** heading.
 
 **To move a pupil into a different group**, there are three ways of doing it:
 
-1.  **From the pupil’s own profile.** Navigate to the pupil’s information page and click on the **Login Privileges** section.
-2.  **From the parents’ profile.** Navigate to the family’s information page and click on the **Login Privileges** section. This is often the quicker option when a parent phones to say they cannot see a report, because the profile shows a **Login Permissions for …** block for each of the children in the family, one below the other:
+1.  **From the pupil’s own profile.** Navigate to the pupil’s information page and click on the **Login Permissions** section.
+2.  **From the parents’ profile.** Navigate to the family’s information page and click on the **Login Permissions** section. This is often the quicker option when a parent phones to say they cannot see a report, because the profile shows a **Login Permissions for …** block for each of the children in the family, one below the other:
 
     ![](assets/screenshots/report-publishing/report-publishing-19.png)
 
@@ -331,9 +331,9 @@ To delete the report:
 
 ADAM will confirm that the report has been deleted. If the pupil has no report in that reporting period, ADAM will tell you that there was no report to delete and nothing will be changed.
 
-You will only see this option if you have the **Delete a pupil’s report** privilege.
+You will only see this option if you have the **Delete a pupil’s report** permission.
 
-If you need to remove the reports for every pupil in a class, use **Reporting → Report Publishing → Delete a class’s reports** instead. You will choose the subject, the class and the reporting period, and ADAM will list the reports that will be deleted before you confirm. This option requires the **Delete a class’s reports** privilege.
+If you need to remove the reports for every pupil in a class, use **Reporting → Report Publishing → Delete a class’s reports** instead. You will choose the subject, the class and the reporting period, and ADAM will list the reports that will be deleted before you confirm. This option requires the **Delete a class’s reports** permission.
 
 ## Troubleshooting Report Publishing
 
@@ -377,7 +377,7 @@ There are a few things to check.
 
 #### Permission Groups
 
-If in the list of names the pupil is crossed out and the message “this family does not have the required privileges to view the report; the report will not be emailed” is displayed next to the pupil, then the pupil belongs to a permission group that does not tick **Families** for the **View most recent report** permission. The words “required privileges” in that message are a link that takes you straight to the pupil’s **Login Privileges** section, where the group can be changed. See [Checking and Changing a Pupil’s Permission Group](#checking-and-changing-a-pupils-permission-group) above.
+If in the list of names the pupil is crossed out and the message “this family does not have the required permissions to view the report; the report will not be emailed” is displayed next to the pupil, then the pupil belongs to a permission group that does not tick **Families** for the **View most recent report** permission. The words “required permissions” in that message are a link that takes you straight to the pupil’s **Login Permissions** section, where the group can be changed. See [Checking and Changing a Pupil’s Permission Group](#checking-and-changing-a-pupils-permission-group) above.
 
 ![](assets/screenshots/report-publishing/report-publishing-15.png)
 

@@ -66,3 +66,43 @@
     adam_agent_screenshot_pm, a copy of adam_agent_screenshot taken
     2026-11-21 with the branch's migrations applied. Open Sans was served from
     the same font files the Apache site uses.
+
+- image: mark-book-administration-40.png
+  captured: 2026-12-07
+  as: staff (staff_id 1, dev blank-password login)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  path: Assessment → Assessment Administration → Add a new assessment task → Geography Grade 11 SH4 (class 4071), College Michaelmas Term 2026 (period 52); the New assessment tab
+  frame:
+    mode: span
+    selectors: >
+      From the "Number of Questions" row down to the "Copy this assessment to
+      other classes" row, including its help text.
+    padding: 8
+  setup: >
+    Ticked the first class, Grade 11 EL5, in the copy list. Blurred the
+    Description field, which ADAM focuses on load. Set the floating form
+    control bar (div.control) and the footer to position: static, because
+    the bar covered the copy list. Nothing was saved.
+  revert: none, nothing was saved
+  note: >
+    The code for this screen is the same on ADAM main and development.
+
+- image: mark-book-administration-41.png
+  captured: 2026-12-07
+  as: staff (staff_id 1, dev blank-password login)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  path: Assessment → Assessment Administration → Manage assessments and weightings → Geography Grade 11 SH4 (class 4071), College Michaelmas Term 2026 (period 52) → edit (assessment 14810, already linked to Grade 11 EL5 and MS6) → Show advanced settings...
+  frame:
+    mode: span
+    selectors: >
+      From the "Advanced Settings" row down to the "Unlink Assessment" row,
+      with its three options and the "cannot be undone" warning.
+    padding: 8
+  setup: >
+    The randomised data already held linked assessments, so none was
+    created. "No change" left selected. Blurred the clicked link, and set the
+    floating form control bar and the footer to position: static. Nothing
+    was saved.
+  revert: none, nothing was saved
+  note: >
+    The code for this screen is the same on ADAM main and development.
