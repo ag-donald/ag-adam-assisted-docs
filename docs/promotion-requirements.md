@@ -14,11 +14,16 @@ The reasons appear in a list below the result:
 
 ![](assets/screenshots/promotion-requirements/promotion-requirements-02.png)
 
-In the example above, although the pupil has been listed as “Promoted (BD\*)”, you can see that there are various reasons listed below. In this case, ADAM lists the promotion decision that was checked (the first is “Promoted (Grades 10 - 12) BD”) and decides that it can’t award that result because the “First Additional Language” criterion was not met. In this case, ADAM was hoping to see 1 subject “over 0” - in other words, it is simply checking that the subject is offered. Because of this, the normal “BD” promotion decision cannot be awarded.
+Each reason names the promotion decision ADAM checked, the rule the pupil did not meet, and what ADAM found. Take this reason:
 
-ADAM continues to check, in turn, whether the pupil meets all the criteria for each promotion decision and will list the reasons that they do not meet each one.
+> Promoted (Grades 10 - 12) BD: Four 20cr Subjects Above 50%: 2 of 4 at 50% (English Home Language 72, History 59).
 
-ADAM awards then pupil the first promotion result for which they meet all the criteria. This promotion result is not included in the list of reasons.
+ADAM could not award “Promoted (Grades 10 - 12) BD” because the rule “Four 20cr Subjects Above 50%” needs four subjects at 50% or more, and the pupil has two. The subjects in brackets are the ones ADAM counted, with their marks.
+
+- A reason such as “0 of 1 taken” comes from a rule with a minimum of 0%. That rule only checks that the pupil has a mark in one of its subjects, and the pupil has none.
+- A rule with [more than one tier](#how-tiers-count-subjects) gives one part for each tier, separated by semicolons.
+
+ADAM checks the promotion decisions in turn and lists every rule the pupil does not meet for each one. It awards the pupil the first promotion decision whose rules they meet. That decision is not in the list of reasons.
 
 Where a pupil has been listed as failed, note carefully the checks that ADAM lists. This may give you a clue as to why the pupil did not pass. Specifically, make sure that the pupil belongs to the qualification you imagine they should (or “default”) in the [pupil details](pupil-information.md#editing-a-pupil) and that there are appropriate promotion requirements for that grade and qualification.
 
@@ -65,7 +70,7 @@ ADAM’s promotion decision is worked out from the promotion requirements. If th
 
 The two decisions are separate. You can override one and leave ADAM to calculate the other.
 
-The list of decisions holds the **Result** of every promotion criterion that is not disabled, whatever grades it applies to, and **Fail**. To offer a decision that ADAM should never award by itself, [create a promotion criterion](#creating-your-own-promotion-criteria) with no grades selected: it appears in this list but is never checked automatically.
+The list of decisions holds the **Result** of every promotion criterion that is not disabled, whatever grades it applies to, and **Fail**. To offer a decision that ADAM should never award by itself, [create a promotion decision](#adding-or-editing-a-promotion-decision) with no grades selected: it appears in this list but is never checked automatically.
 
 An overridden decision appears on the pupil’s reports and in the mark review sheets in place of ADAM’s decision. ADAM keeps it when marks change and when the grade is recalculated. On the pupil’s aggregate and promotion history page, the **Reason** shows “manual” instead of ADAM’s list of checks.
 
@@ -75,29 +80,35 @@ Overriding a promotion decision does not decide whether the pupil moves up a gra
 
 ## Managing Promotion Decisions
 
-The promotion requirements can be found on the **Administration → Academic Administration** **→  Edit promotion requirements**.
+The promotion requirements can be found on **Administration → Academic Administration → Edit promotion requirements**.
 
 ![](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
 
-You can add a new promotion decision using the button at the top.
+You can add a new promotion decision with the **Add new promotion decision** button at the top.
 
-Editing or disabling the conditions can be done with the buttons next to each decision.
+Editing or disabling a decision can be done with the buttons next to each decision.
 
-To change the order of the promotion decisions, use the “up” and “down” options next to each decision. ADAM checks these decisions in order and will award the pupil with the first matching decision. It is therefore important that these are listed from “most difficult to achieve” at the top of the list, to “easiest to achieve” at the bottom.
+To change the order of the promotion decisions, use the **up** and **down** options next to each decision. ADAM checks these decisions in order and will award the pupil with the first matching decision. It is therefore important that these are listed from “most difficult to achieve” at the top of the list, to “easiest to achieve” at the bottom.
+
+Some decisions show notes under their description. A note explains something ADAM found in the decision’s rules, such as a line it has never checked, or a reason the decision’s results may change. Read each note and check the decision’s rules.
+
+Saving the decision removes its notes. A decision that still holds an [unreadable line](#unreadable-lines) then shows “This decision has a line ADAM cannot read.” until you replace or remove the line.
 
 ## National Senior Certificate Promotion Criteria
 
-ADAM comes with default National Senior Certificate promotion criteria already added to the system but which are initially disabled. If you want to make use of these settings, you can, but you must enable the criteria first and ensure that they are displayed in the correct order. Make sure also, that they are set to look at the correct grades and qualifications, based on your school’s needs.
+ADAM comes with default National Senior Certificate promotion decisions already added to the system but which are initially disabled. If you want to make use of these decisions, you can, but you must enable them first and ensure that they are displayed in the correct order. Make sure also, that they are set to look at the correct grades and qualifications, based on your school’s needs.
 
-While you are able to change the settings of these particular criteria, please be advised that we may well override the settings in future updates. If you want to modify them, we strongly suggest that you copy these and make your own set to ensure that they are not unwittingly overwritten without your knowledge.
+The default decisions use DBE subject codes. Open one of them to see how its rules are built: they are complete examples of [promotion rules](#writing-promotion-rules).
+
+While you are able to change these particular decisions, please be advised that we may well override them in future updates. If you want to modify them, we strongly suggest that you add your own decisions with the same rules, so that your changes are not unwittingly overwritten without your knowledge.
 
 ## Promotions for Pupils with Immigrant Status
 
-ADAM allows for multiple different promotion criteria to be used, even within a single grade. This includes pupils who have immigrant status and are permitted to offer an additional subject in the pace of an First Additional Language.
+ADAM allows for multiple different promotion criteria to be used, even within a single grade. This includes pupils who have immigrant status and are permitted to offer an additional subject in the place of a First Additional Language.
 
 ### Creating a Qualification
 
-The first step is to create a specific qualification that will be used to “house” the promotion criteria that will need to be applied to pupils with immigrant status. The details of adding and otherwise [managing qualifications is dealt with elsewhere in this documentation](#creating-a-qualification). Make sure to replicate the same symbol sets so that ADAM knows the marks that are referred to by each symbol.
+The first step is to create a specific qualification that will be used to “house” the promotion criteria that will need to be applied to pupils with immigrant status. The details of adding and otherwise [managing qualifications is dealt with elsewhere in this documentation](academic-qualifications.md#adding-and-editing-academic-qualifications). Make sure to replicate the same symbol sets so that ADAM knows the marks that are referred to by each symbol.
 
 ### Overriding the Qualification for Individual Pupils
 
@@ -107,249 +118,202 @@ However, it is possible to tell ADAM that for specific pupils, a different quali
 
 ### Creating the Promotion Criteria
 
-The last step is the most complicated and this will involve copying the existing promotion criteria and modifying them to take the additional subjects into account.
+The last step is the most complicated. For each result these pupils can achieve, [add a promotion decision](#adding-or-editing-a-promotion-decision) that names the new qualification in **Qualifications**. Build its rules to match the decision you already have for that result, and change the language rules to take the additional subject into account.
 
-## Creating your Own Promotion Criteria
+## Adding or editing a promotion decision
 
-Navigate to **Administration → Academic Administration → Edit the promotion requirements**.
+Navigate to **Administration → Academic Administration → Edit promotion requirements**.
 
-At the top of the screen, click on **Add new promotion requirement**:
-
-![](assets/screenshots/promotion-requirements/promotion-requirements-04.png)
-
-The following screen will appear:
+To add a decision, click on **Add new promotion decision** at the top of the screen. To change a decision, click on **edit** next to it.
 
 ![](assets/screenshots/promotion-requirements/promotion-requirements-05.png)
 
 For each decision, enter the following information:
 
--   **Description:** this is an internal description of the promotion decision for your records. It does not get used when publishing or displaying reports.
--   **Priority:** the priority of the promotion decisions is crucial. ADAM tests these promotion decisions in order and will award the first one that works for a pupil. As such, the *hardest* promotion criteria should be set first and the *easiest* ones later.
--   **Grades:** select one or more grades that should consider this promotion criterion. A promotion criterion with no grades is never checked automatically. It is offered only when staff [override a pupil’s promotion decision by hand](#overriding-a-promotion-decision-by-hand).
--   **Qualifications:** select the qualifications that this promotion criterion applies to. Leave this blank to apply it to pupils on the qualification set for their grade in the [Reporting Period Settings](reporting-period-administration.md#editing-a-reporting-period). A pupil who has been [assigned a different qualification](academic-qualifications.md#changing-an-individual-pupils-qualification) in their pupil details is checked only against promotion criteria that name that qualification. The list of promotion requirements shows **(Period settings)** in the **Qualifications** column for a criterion with no qualifications selected.
+-   **Description:** this is a description of the promotion decision for your records. ADAM uses it in the reasons it gives on a pupil’s aggregate and promotion history page. It does not get used when publishing or displaying reports.
 -   **Result:** this is the text that is printed on the report and in mark schedules. It will typically say something like “Promoted” or “Promoted with Bachelor Degree Pass”.
--   **Subject Codes:** the promotion criteria that are added at the bottom of the screen in the **Criteria** box are all based on subject codes. You can tell ADAM whether you want to use the Department subject codes (based on the DBE subject link in the subject settings) or ADAM’s internal subject code. The contents of the **Criteria** box are discussed below.
+-   **Priority:** the priority of the promotion decisions is crucial. ADAM tests these promotion decisions in order and will award the first one that works for a pupil. As such, the *hardest* promotion criteria should be set first and the *easiest* ones later. Choose **Evaluate first**, or **Evaluate after** the decision this one should follow.
+-   **Grades:** select one or more grades that should consider this promotion decision. The grades also decide which subjects you can choose in the rules, and which pupils you can [test the rules against](#testing-rules-against-a-pupil). A promotion decision with no grades is never checked automatically. It is offered only when staff [override a pupil’s promotion decision by hand](#overriding-a-promotion-decision-by-hand).
+-   **Qualifications:** select the qualifications that this promotion decision applies to. Leave this blank to apply it to pupils on the qualification set for their grade in the [Reporting Period Settings](reporting-period-administration.md#editing-a-reporting-period). A pupil who has been [assigned a different qualification](academic-qualifications.md#changing-an-individual-pupils-qualification) in their pupil details is checked only against promotion decisions that name that qualification. The list of promotion requirements shows **(Period settings)** in the **Qualifications** column for a decision with no qualifications selected.
+-   **Subject Codes:** choose whether the rules name **Department of Basic Education** subjects or ADAM’s **Internal Subjects**. See [Internal and DBE subject codes](#internal-and-dbe-subject-codes).
+-   **Rules:** the requirements a pupil must meet, built in the rule editor below this row. See [Writing promotion rules](#writing-promotion-rules). Tick **Ignore all rules and apply to every pupil** instead for a decision that every pupil should get: see [Applying a decision to every pupil](#applying-a-decision-to-every-pupil).
+-   **Test against a pupil:** checks one pupil’s marks against the rules on the page. See [Testing rules against a pupil](#testing-rules-against-a-pupil).
+
+Click on **Save this promotion result**.
+
+If you change **Subject Codes** after the rules name subjects, ADAM asks: “Subject codes mean different subjects in the other list. Clear the subjects chosen in every rule?” Click on **Yes, clear them** to remove the chosen subjects from every rule, then choose them again from the other list. **All subjects** and combined subjects stay. **No, keep them** keeps the codes, which now name different subjects.
+
+Saving a promotion decision does not change the decisions pupils already have. To apply the new rules, [recalculate the promotion decisions](#recalculating-promotion-decisions) for the grades the decision applies to.
+
+## Writing promotion rules
+
+The rule editor sits below the **Rules** row. It shows the decision’s requirements as cards:
+
+- **Headings** group the rules, for the reader’s benefit only. ADAM does not check them. Click on **+ Heading** to add one.
+- **Rules** are the requirements a pupil must meet. Click on **+ Rule** to add one.
+
+Drag a card by the handle (⋮⋮) at its top left to move it. Click on the **×** at its top right to remove it.
+
+A pupil meets a promotion decision only when they meet every rule in it. A decision with no rules is never awarded automatically, unless **Ignore all rules and apply to every pupil** is ticked.
 
 ![](assets/screenshots/promotion-requirements/promotion-requirements-06.png)
 
-## Explanation of Syntax of the Criteria
+To build a rule:
 
-In each of the criteria are a number of lines that are essentially colon `:` delimited lines. If a line cannot be delimited accurately into 4 sections (i.e. contains three `:` characters) it is *ignored* and has *no effect* on the criteria. Such lines are useful for providing context or comments for human maintainers.
+1. Describe the rule in the box at the top of the card, for example “Home Language at 40%”. ADAM uses this description in its reasons on the pupil’s aggregate and promotion history page, and in the test results.
+2. Set the first tier: “At least *1* subject at *40* % or more”. Enter the number of subjects and the minimum mark, both as whole numbers. A minimum of 0 reads “taken, any mark”: the pupil only has to have a mark in the subject.
+3. To ask for further subjects at a lower mark, click on **+ Add a tier**. See [How tiers count subjects](#how-tiers-count-subjects). Click on the **×** beside a tier to remove it.
+4. Next to **From**, click on **+ Choose subjects** and choose the subjects the rule counts. See [Choosing subjects](#choosing-subjects).
+5. If you chose **All subjects**, an **Except** row appears. Click on **+ Leave out subjects** to choose the subjects the rule must not count.
 
-#### Example:
-```
-Five Subjects at 30:5:30:134,133,145,82,153,138,139,142,125,136,137,85,135,107
-```
+Below the subjects, the card says in plain English what the rule checks, for example “Looks at 6 different subjects. Passes when at least 4 reach 50% and at least 6 reach 30%.” A rule with more than one tier also shows the number of tiers and subjects beside its description.
 
-The text is split into 4 parts, each part separated by a `:` character. The four parts, as they appear above, are:
+ADAM counts only the subjects in which the pupil has a mark for the reporting period. It rounds each mark to a whole percentage before it compares it with the minimum, so 49.5% counts as 50%.
 
-- `Five Subjects at 30` This is a *description for humans* and is meaningless to ADAM. Its only purpose is to describe the condition for human readability. This is used later by ADAM to give context to the reasons for its decision
-- `5` The *number of subjects* that ADAM must find
-- `30` The *minimum mark* that must be attained in that subject for ADAM to count is as one of the “found” subjects
-- `134,133,145,82,153,138,139,142,125,136,137,85,135,107`  These numbers are a comma separated *list of subject ID codes* that ADAM will search through
+### How tiers count subjects
 
-In this example, ADAM must find 5 subjects with a minimum mark of 30 from the list provided in order to satisfy this criterion.
+A rule can have more than one tier. Each tier counts further subjects, so “at least 4 subjects at 50% or more, and a further 2 subjects at 30% or more” passes only when six different subjects reach 30% and four of them reach 50%.
 
-### Where are the subject codes?
+ADAM checks the tier with the highest minimum first, whatever order you enter the tiers in.
 
-The list of subject codes will appear below the **Criteria** entry box. They will only appear once you have selected the Grades for which the promotion criteria are to apply since then ADAM can determine which of the many subjects you may have are actually used by those grades - this is in an attempt to simplify the process of finding the correct codes.
+Separate rules are checked independently. A subject that counts toward one rule can also count toward another rule in the same decision.
 
-### What is the difference between an Internal Subject Code and a DBE Subject Code?
+### Choosing subjects
+
+Clicking on **+ Choose subjects** or **+ Leave out subjects** opens a list of subjects to choose from:
+
+- **Shortcuts** holds **All subjects**: every subject in which the pupil has a mark. It is offered only in **From**.
+- **Combined** holds the decision’s [subjects counted as one](#subjects-counted-as-one).
+- **Subjects** lists each subject with its code beside its name.
+
+<!-- screenshot: promotion-requirements-10.png (the subject list, open, with a search typed) -->
+
+Type in the search box to find subjects by name or code. Tick a subject to add it to the rule, and untick it to take it out. While you search, the **Add all … matches** button adds every subject that matches. Click on **Done** to close the list. To remove a subject from a rule later, click on the **×** beside its name.
+
+Which subjects are listed depends on **Subject Codes**:
+
+- **Internal Subjects** lists the academic subjects that pupils in the decision’s grades are taking. Choose the grades first: until then the list is empty. The list follows the grades on the page, whether they are saved or not.
+- **Department of Basic Education** lists the DBE subjects.
+
+If a subject you choose belongs to one of the decision’s subjects counted as one, the card says so, for example “Physics is counted inside Physical Sciences in this decision.” ADAM counts the combined subject in its place.
+
+### Unreadable lines
+
+An **Unreadable line** card, shown in red, holds text that ADAM cannot read as a rule. ADAM has never checked it, so it has no effect on the decision. The list of promotion decisions shows “This decision has a line ADAM cannot read.” under the decision’s description.
+
+Click on **Turn into a rule** to replace the line with a rule. ADAM takes the description from the text before the line’s first colon, and shows the old text on the card until you save, so that you can copy from it. Complete the rule’s tiers and subjects. If the line was only a comment, remove it, or replace it with a heading.
+
+### When ADAM refuses to save
+
+ADAM does not save a decision while one of its rules is incomplete. It marks each problem on the card at fault, for example:
+
+- a rule with no description;
+- a rule with no tiers;
+- a tier that asks for fewer than 1 subject;
+- a minimum below 0 or above 100;
+- a rule with nothing in **From**;
+- a rule that names a combined subject that no longer exists.
+
+Fix each problem and click on **Save this promotion result** again.
+
+## Subjects counted as one
+
+Use **Subjects counted as one** when a subject is taught as modules that are reported separately. ADAM averages the modules the pupil has marks for and counts the result as one subject wherever the decision’s rules name any of them.
+
+The panel sits at the top of the rule editor.
+
+<!-- screenshot: promotion-requirements-11.png (the Subjects counted as one panel with one combined subject) -->
+
+1. Click on **+ Combine subjects**.
+2. Type a name for the combined subject, for example “Natural Sciences”. ADAM uses this name in rules, reasons and test results.
+3. Click on **+ Add subject** and tick the subjects to combine. The list holds ADAM’s internal subjects for the decision’s grades, whichever **Subject Codes** the decision uses.
+4. Each subject has a weight beside it, which starts at 1. Change a weight to make one subject count more than another in the average.
+5. In a rule, choose the combined subject from the **Combined** group of the subject list. A rule that names any of its subjects counts the combined subject as well.
+
+Each combined subject is the weighted average of its subjects, rounded to a whole percentage. A subject with no mark is left out of the average. A pupil with no mark in any of its subjects has no mark for the combined subject.
+
+A subject in a combined subject never counts on its own in that decision, even through **All subjects**.
+
+Combined subjects belong to the decision they are made in, so different decisions can combine subjects differently. A combined subject needs at least two subjects, and every weight must be more than 0. A subject can belong to only one combined subject in a decision. ADAM does not save the decision until these are met.
+
+In a decision that uses DBE codes, two subjects linked to the same DBE subject count only once. To count a modular subject whose modules share one DBE code, combine its modules here.
+
+## Applying a decision to every pupil
+
+Tick **Ignore all rules and apply to every pupil** in the **Rules** row for a decision that every pupil in its grades and qualifications should get, whatever their marks. Use it for a grade in which every pupil progresses, or for a last decision for pupils who met no other.
+
+ADAM checks decisions in priority order and awards the first that applies, so place a decision with **Ignore all rules and apply to every pupil** ticked after the decisions that have rules.
+
+When the box is ticked, the rule editor hides the decision’s rules. If the decision has rules, ADAM warns that they will be lost when you save it. **Subjects counted as one** stays on the page.
+
+## Testing rules against a pupil
+
+The **Test against a pupil** panel checks one pupil’s marks against the rules as they stand on the page, saved or not. It saves nothing.
+
+<!-- screenshot: promotion-requirements-12.png (the Test against a pupil panel after a test) -->
+
+1. Choose the **Pupil**. The list holds the pupils in the decision’s saved grades, grouped by grade.
+2. Choose the **Reporting period** to take the marks from.
+3. Click on **Test**.
+
+ADAM shows the decision’s description with **Met** or **Not met**, and the number of rules the pupil fails. Below it, each rule shows a tick or a cross, and the subjects ADAM counted for each tier with their marks, for example “At 50%+: English Home Language 72, History 59. 2 of 4.” A combined subject shows the marks of its subjects in brackets.
+
+The test uses the rules, **Subject Codes**, **Description** and **Result** on the page. It checks only this decision’s rules. It does not check the decision’s qualifications, or the decisions above it in priority. To see the decision ADAM awards, look at the pupil’s [aggregate and promotion history](#interpreting-adams-promotion-decisions).
+
+The panel shows a message in place of the choices when:
+
+- you are adding a decision: save it with its grades first, then edit it to test it;
+- the decision has no grades, or there are no pupils in its grades;
+- you do not have the **View promotion results** permission, which the test needs because it shows a pupil’s marks.
+
+The pupil list follows the saved grades. If you change **Grades**, save the decision before you test pupils from the new grades.
+
+A test can also fail with a message:
+
+- “Choose a pupil in this decision’s grades.” The pupil was not in one of the decision’s grades in the chosen reporting period.
+- “This pupil has no report for that reporting period, so there are no marks to test.”
+- “These rules cannot be tested yet”, followed by the problems that would also [stop the decision being saved](#when-adam-refuses-to-save).
+
+## Internal and DBE subject codes
 
 Internal Subject Codes are those used internally by ADAM to refer to each subject. Some schools prefer to have different versions of English, for example, for the different phases within the school. Each of these subjects would have a different Internal Subject code.
 
-Because the Department of Basic Education need to know that the multiple versions of the different “English” subjects all refer to the same core subject (perhaps “English Home Language”?), each subject can optionally be assigned to a DBE subject in its [subject settings](subjects.md#editing-a-subject). This means that in the promotion criteria when you refer to a DBE subject code, ADAM will automatically consider any subject that has been linked to that particular official subject.
+Because the Department of Basic Education need to know that the multiple versions of the different “English” subjects all refer to the same core subject (perhaps “English Home Language”?), each subject can optionally be assigned to a DBE subject in its [subject settings](subjects.md#editing-a-subject). This means that in a promotion decision that uses DBE codes, a rule that names a DBE subject counts any subject that has been linked to it. **All subjects** counts only the subjects linked to a DBE subject.
 
-Schools that offer customised and foreign curriculums are not always able to assign these links to DBE codes because there are no equivalent subjects in the DBE. For example, IB offers English Literature as a subject but this is not specifically equivalent to “English Home Language”.
+Schools that offer customised and foreign curriculums are not always able to assign these links to DBE codes because there are no equivalent subjects in the DBE. For example, IB offers English Literature as a subject but this is not specifically equivalent to “English Home Language”. These schools should use **Internal Subjects**.
 
-### How strict is the syntax?
+## Examples of promotion rules
 
-If ADAM can’t match the syntax, it ignores the line. Thus any comments can be entered simply on the line. Do not enter a comment at the end of the line because the whole line will then be ignored.
-
-In the examples below, comments are CAPITALISED for ease of reading only.
-
-Also, indented lines in the examples below, indicate a long, continued line that should be entered on the previous line as one line.
-
-## Templates for Typical Promotion Requirements
-
-The following requirements are based on [official guidelines](https://www.education.gov.za/Portals/0/Documents/Policies/PolicyProgPromReqNCS.pdf?ver=2015-02-03-154857-397). All these promotion criteria are linked to **DBE Codes** and so all criteria need to be set to use DBE codes.
-
-### Promoted (Grades 10 – 12) BD
-
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Two official languages :2:0:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Three Elective Subjects :3:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-BACHELOR'S DEGREE REQUIREMENTS
-English or Afrikaans at 30%:1:30:1:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Four 20cr Subjects Above 50% :4:50:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32,35,77,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted (Grades 10 – 12) D
-
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Two official languages :2:0:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Three Elective Subjects :3:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-DIPLOMA REQUIREMENTS
-English or Afrikaans at 30%:1:30:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Three Subjects Above 40% :3:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted (Grades 10 – 12) HC
-
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Two official languages :2:0:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Three Elective Subjects :3:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-HIGHER CERTIFICATE REQUIREMENTS
-English or Afrikaans at 30%:1:30:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Two Subjects Above 40% :2:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted (Grades 10 – 12)
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Two official languages :2:0:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Three Elective Subjects :3:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-NSC REQUIREMENTS
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Two Subjects Above 40% :2:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted - Language Exemption (Grades 10 – 12) BD\*
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Four Elective Subjects :4:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-BACHELOR'S DEGREE REQUIREMENTS
-English or Afrikaans at 30%:1:30:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Four 20cr Subjects Above 50% :4:50:1,2,4,5,7,8,10,11,13,14,16,17,19,20,22,23,25,26,28,29,31,32,35,77,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted - Language Exemption (Grades 10 – 12) D\*
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Four Elective Subjects :4:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-DIPLOMA REQUIREMENTS
-English or Afrikaans at 30%:1:30:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Three Subjects Above 40% :3:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted - Language Exemption (Grades 10 – 12) HC\*
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Four Elective Subjects :4:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-HIGHER CERTIFICATE REQUIREMENTS
-English or Afrikaans at 30%:1:30:1,2,4,5
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Two Subjects Above 40% :2:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
-
-### Promoted - Language Exemption (Grades 10 – 12)\*
-```
-NSC SUBJECT OFFERING
-One official language at HL Level:1:0:1,4,7,10,13,16,19,22,25,28,31
-Mathematics or Maths Lit:1:0:35,77
-Life Orientation:1:0:42
-Four Elective Subjects :4:0:44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-
-NSC REQUIREMENTS
-Home Language at 40%:1:40:1,4,7,10,13,16,19,22,25,28,31
-Five Subjects above 30% :5:30:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-Two Subjects Above 40% :2:40:2,5,8,11,14,17,20,23,26,29,32,35,77,42,44,45,46,52,53,54,80,99,43,48,55,3,6,9,12,15,18,21,24,27,30,33,47,59,61,62,63,64,65,66,67,68,69,73,74,83,84,85,161,162,163,87,89,90,91,92,93,94,96,97,98,49,56,78,57,60,70,86,50,72,75,82,51,71,95,58,100,101,102,76,79,81,88
-```
+The following examples are based on [official guidelines](https://www.education.gov.za/Portals/0/Documents/Policies/PolicyProgPromReqNCS.pdf?ver=2015-02-03-154857-397). For Grades 10 to 12, use ADAM’s default [National Senior Certificate decisions](#national-senior-certificate-promotion-criteria).
 
 ### Promoted (General Education and Training Phase)
-```
-Home Language at 50%:1:50:1,4
-First Additional Language at 40%:1:40:2,5,14
-Mathematics at 40%:1:40:35
-Three subjects at 40%:3:40:40,41,38,37,39,42
-Two subjects at 30% (+3 @ 40):5:30:40,41,38,37,39,42
-```
+
+| Rule | Tiers | From |
+|---|---|---|
+| Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| First Additional Language at 40% | At least 1 subject at 40% or more | The First Additional Language subjects |
+| Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
+| Other subjects | At least 3 subjects at 40% or more, and a further 2 subjects at 30% or more | The remaining subjects |
 
 ### Promoted (Intermediate Phase)
-```
-Home Language at 50%:1:50:1,4
-First Additional Language at 40%:1:40:2,5,14
-Mathematics at 40%:1:40:35
-Two subjects at 40%:2:40:38,37,42
-```
 
-### To list all pupils as promoted without performing any checks
+| Rule | Tiers | From |
+|---|---|---|
+| Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| First Additional Language at 40% | At least 1 subject at 40% or more | The First Additional Language subjects |
+| Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
+| Two subjects at 40% | At least 2 subjects at 40% or more | The remaining subjects |
 
-#### Details to Enter:
+### Promoting every pupil without any checks
 
-**Description:**        Promoted GENERIC
-
-**Priority:**        Evaluate after … (whatever is last!)
-
-**Grades:**        Select all grades except those that already have promotion requirements
-
-**Result:**        Promoted
-
-#### Criteria to copy-and-paste:
-
-```
-Any subject:0:0:1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18, 19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,140,141,142,143,144,145,146,147,148,149,150,151,152,153,154,155,156,157,158,159,160,161,162,163,164,165,166,167,168,169,170,171,172,173,174,175,176,177,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196,197,198,199,200
-```
-
-## How are the conditions used?
-
-In each promotion criterion, there are a number of lines, each with a different criterion. ADAM must be able to apply ALL of the criteria for the promotion decision to be valid.
-
-If ADAM is not able to match a criterion within the list against a pupil’s marks, a note of the *failed* condition is made and this is shown later as part of the detailed explanation of the promotion decision on the pupil’s **aggregate and promotion history** page within their profile on ADAM. A screen shot of this is shown below.
-
-![](assets/screenshots/promotion-requirements/promotion-requirements-07.png)
-
-In this example, the pupil did not qualify for a “BD” pass because they only have two designated subjects over 50 and they only have 2 (English, History). They also missed six subjects at a minimum of 30% (English is not counted here and Maths is at 29%).
-
-The candidate missed a “D” pass because they required 3 subjects over 40% and they only achieved 2 (excluding English and LO).
-
-Thus the candidate achieved a HC pass.
+- **Description:** Promoted GENERIC
+- **Result:** Promoted
+- **Priority:** after the last decision in the list
+- **Grades:** every grade that has no other promotion requirements
+- **Rules:** tick **Ignore all rules and apply to every pupil**
 
 ## How the promotion conditions work together
 
-For a promotion decision to be applied, a pupil must meet all of the criteria that are supplied in that condition. If the pupil does not, the promotion decision is not awarded to them, and thus ADAM begins looking at the next promotion decision to see if that can be applied. ADAM notes the reason that it was not matched in the promotion decision explanation.
+For a promotion decision to be applied, a pupil must meet every rule in it. If the pupil does not, the promotion decision is not awarded to them, and ADAM begins looking at the next promotion decision to see if that can be applied. ADAM notes each rule the pupil did not meet in the [reasons for its decision](#interpreting-adams-promotion-decisions), on the pupil’s **aggregate and promotion history** page.
 
-ADAM stops looking for a promotion condition as soon as it finds the first one that matches. For this reason, it is important that the most stringent and difficult criteria are placed first.
+ADAM stops looking for a promotion decision as soon as it finds the first one that matches. For this reason, it is important that the most stringent and difficult decisions are placed first.
