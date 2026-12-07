@@ -62,7 +62,7 @@ No email or SMS sent from a sandbox reaches anyone.
 
 ### Nothing reaches other systems
 
-A sandbox does not connect to other systems. For example, it does not send information to SA-SAMS, transfer files by FTP or send notifications to the ADAM App. Integrations with other systems do not run.
+A sandbox does not connect to other systems. For example, it does not send information to SA-SAMS, keep [Google Classroom](google-classroom.md#google-classroom) classes in step, transfer files by FTP or send notifications to the ADAM App. Integrations with other systems do not run.
 
 The only outside connection a sandbox makes is to your school’s Active Directory or LDAP server, when a staff member signs in with their directory account.
 
