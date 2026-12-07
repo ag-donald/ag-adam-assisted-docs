@@ -111,11 +111,11 @@ There are three options, and each behaves differently in the alert:
 
 Three more things shape what the parent sees:
 
--   Categories in a group marked **Sensitive** are never included in an alert, whatever their publishing setting. Groups are managed under **Administration → Pastoral Administration → Edit the Records and Points Category Groups**. See [Managing Records and Points Category Groups](records-and-points-administration.md#managing-records-and-points-category-groups).
+-   Categories in a group marked **Sensitive** are never included in an alert, whatever their publishing setting. Groups are managed under **Administration → Pastoral Administration → Edit the Records and Points category groups**. See [Managing Records and Points Category Groups](records-and-points-administration.md#managing-records-and-points-category-groups).
 -   For a points category, the entry is prefixed with the number of points awarded, so a parent sees “3 x Merit” rather than just “Merit”.
 -   **Show teacher name to parents and pupils**, on the same screen, decides whether the alert names the teacher who added the record. Set to **No**, the alert leaves the teacher out, as the portal does.
 
-More can be found in the information regarding [adding and editing Records and Points](records-and-points-administration.md#adding-a-new-records-and-points-category) later in this manual.
+More can be found in the information regarding [Records and Points categories](records-and-points-administration.md#adding-a-new-records-and-points-category) later in this manual.
 
 ### Assessment Results
 
