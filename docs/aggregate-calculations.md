@@ -60,7 +60,7 @@ When [editing a reporting period’s settings](reporting-period-administration.m
 
 A calculation is one block at the top, usually a **Weighted average of** the subjects and groups that make up the aggregate. Groups can hold other groups. For example, “the average of Mathematics, English and the best two of the sciences” is a **Weighted average of** two **Subject** blocks and a **Best 2 of** group that holds the sciences.
 
-<!-- screenshot: aggregate-calculations-02.png -->
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-02.png)
 
 Each grade on the page has its own calculation. The editor is part of the reporting period’s settings, so only staff with the **Manage Reporting Periods** permission see it. Parents and pupils see only the aggregates it gives.
 
@@ -89,11 +89,11 @@ A custom calculation does not use the subjects’ **Aggregate Weighting** or **C
 
 ### Building a Calculation
 
-The row of buttons above the calculation adds blocks: **+ Weighted average**, **+ Best of**, **+ First of**, **+ Subject** and **+ Preferred subject**. A calculation with no blocks shows “Add a block to start”, and the first block you add becomes the top block.
+The buttons above the calculation add blocks: **+ Weighted average**, **+ Best of**, **+ First of**, **+ Subject** and **+ Preferred subject**. A calculation with no blocks shows “Add a block to start”, and the first block you add becomes the top block.
 
-<!-- screenshot: aggregate-calculations-03.png -->
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-03.png)
 
-New blocks go into the top group. To add blocks to another group, click the group’s title bar to select it. The line beside the buttons says where new blocks go, for example “New blocks go into Best 2 of "Sciences".” Click the title bar again to go back to the top group. If the top block is a subject and you add another block, ADAM puts both inside a new **Weighted average of** group.
+New blocks go into the top group. To add blocks to another group, click the group’s title bar to select it. The line below the buttons says where new blocks go, for example “New blocks go into Best 2 of "Electives".” Click the title bar again to go back to the top group. If the top block is a subject and you add another block, ADAM puts both inside a new **Weighted average of** group.
 
 Each block has these buttons on the right:
 
@@ -116,7 +116,7 @@ If the list of subjects is empty, the editor shows “No subjects found for this
 
 Click **Try it**, below the calculation, to see what the calculation gives before you save it. Nothing is saved.
 
-<!-- screenshot: aggregate-calculations-04.png -->
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-04.png)
 
 -   To use a pupil’s marks, type the pupil’s name in **Pupil** and choose the pupil. In **Marks from**, choose **Term** for the pupil’s marks for this reporting period, or **Year to date** for the year-to-date marks. You can choose only a pupil in the grade who has a report for this reporting period and whose academic records you may see.
 -   To use marks of your own, leave **Pupil** empty and type marks from 0 to 100 beside the subjects under “Or type marks, when no pupil is chosen”.
@@ -127,7 +127,7 @@ ADAM shows the aggregate below the calculation, for example “Aggregate: 67.25�
 
 ADAM checks the calculation as you build it. A problem is shown on the block that has it, and listed below the calculation with the block’s name.
 
-<!-- screenshot: aggregate-calculations-05.png -->
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-05.png)
 
 Errors are listed under “This calculation cannot be saved until these are put right:”. They are:
 
@@ -147,9 +147,9 @@ You cannot save the page while a grade that uses **Other** has an error in its c
 
 ### Copying a Calculation from Another Grade
 
-To start from another grade’s calculation, choose the grade in the list that reads **Copy from another grade…**, at the end of the row of buttons, then click **Copy**. ADAM replaces this grade’s calculation with a copy of the other grade’s calculation as it stands on the page, saved or not. Choosing a grade in the list does nothing until you click **Copy**. Use **Undo** to bring back the calculation you replaced.
+To start from another grade’s calculation, choose the grade in the list that reads **Copy from another grade…**, beside **Undo** and **Redo**, then click **Copy**. ADAM replaces this grade’s calculation with a copy of the other grade’s calculation as it stands on the page, saved or not. Choosing a grade in the list does nothing until you click **Copy**. Use **Undo** to bring back the calculation you replaced.
 
-<!-- screenshot: aggregate-calculations-06.png -->
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-06.png)
 
 The list holds every other grade on the page whose calculation has blocks, whatever that grade’s **Aggregate Calculation** choice. A copied subject that is not in this grade’s aggregate subjects is shown with a warning.
 
