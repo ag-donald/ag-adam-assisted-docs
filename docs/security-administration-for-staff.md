@@ -128,7 +128,7 @@ Remember that site administrators do not get their permissions via the Staff Gro
 
 ### Individual Permission Audits
 
-To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **Permissions** section:
+To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **permissions** section:
 
 ![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-08.png)
 
