@@ -116,7 +116,8 @@ git diff --name-only origin/main...HEAD -- '*.png'
 ```
 
 Each one needs a `captures.yml` entry that says it was captured on the screenshot site
-(`screenshot.theta.adam.co.za`, `screenshot.localhost:8124` or `adam_agent_screenshot`). An entry
+(`screenshot.theta.adam.co.za`, `screenshot.localhost:8124`, `docs.localhost:8125`,
+`adam_agent_screenshot` or `adam_agent_docs`). An entry
 that names `dev.theta`, a "dev host", or no host at all may show a real school's pupils. The
 repository is public, so a push publishes them. Stop, push nothing, and tell the user which images
 need recapturing.

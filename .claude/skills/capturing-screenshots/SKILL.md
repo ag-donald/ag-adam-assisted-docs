@@ -15,6 +15,19 @@ Apache serves the screenshot site from `~/dev/adam`, and the host name makes ADA
 `https://dev.theta.adam.co.za/`.** That host serves `adam_dev` itself, which holds a real school's
 data. A whole capture run was thrown away on 2026-11-17 because this skill still pointed there.
 
+### The development screenshot site
+
+The Apache site serves whatever branch `~/dev/adam` has checked out. When a feature is only on
+ADAM's `development`, use the `php -S` site at `http://docs.localhost:8125/` instead. It serves the
+worktree `~/dev/adam/.claude/worktrees/docs-screens` (detached at `origin/development`) against
+`adam_agent_docs`, a copy of the randomised `adam_agent_screenshot`. Its `config.docs.ini` sets
+`hide_all_banners = Yes`. Start it with `/home/philip/webdata/adam-docs-screens/serve.sh`. Its
+router serves Open Sans locally and rewrites ADAM's Google Fonts import, as the Apache config does.
+Every check below applies to it unchanged; substitute its host for the Apache one.
+
+The Playwright MCP server has one browser, shared by every agent in the session. When several
+agents need screenshots, let one agent at a time use the browser.
+
 ## Before you start
 
 Confirm the site is up:
@@ -152,8 +165,10 @@ the crop will be wrong — resize taller, or frame from an element instead.
 ## House rules
 
 - **Light mode always.** Verify before capturing:
-  `() => getComputedStyle(document.body).backgroundColor` must be `rgb(239, 246, 255)`. The footer
-  toggle persists across pages.
+  `() => getComputedStyle(document.body).backgroundColor` must be `rgb(239, 246, 255)`. The choice is
+  kept in the `lighting-mode` cookie. Where the footer has an **Appearance** menu, a browser with no
+  saved choice follows the device's colour scheme; choose **Light** from that menu to force light.
+  Where the footer has a Dark/Light link instead, that link sets it.
 - **Never include the development banner** — the blue "Development Environment: Not for General Use"
   strip at the top of every page.
 - **No browser chrome, no page header or navigation**, unless the brief explicitly asks for it.
