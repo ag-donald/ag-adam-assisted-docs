@@ -95,7 +95,7 @@ Each record is saved in your name. If you also have the **Add Records and Points
 4.  Fill in the form. **Quantity** appears only for categories that record points. **Effective Date** is the day the incident happened, and starts on today’s date. Be sure to include a note explaining the reason for the record.
 5.  Click on **Save Records and Points**.
 
-<!-- screenshot: records-and-points-administration-11.png -->
+![](assets/screenshots/records-and-points-administration/records-and-points-administration-11.png)
 
 The new record appears in the table below the form, which shows the pupil’s 20 most recent records in that category.
 
@@ -112,7 +112,7 @@ You can also add a record from a pupil’s profile. Click on **Records and Point
 5.  Change the entry of any pupil whose details differ, and untick any pupil who should not get a record.
 6.  Click on **Save Records and Points**.
 
-<!-- screenshot: records-and-points-administration-12.png -->
+![](assets/screenshots/records-and-points-administration/records-and-points-administration-12.png)
 
 ADAM saves a record for each ticked pupil who has a note, an option chosen from the list, or a quantity above 0, and tells you how many records were saved. For categories that record points, the **Current** column shows each pupil’s running total in the category.
 
