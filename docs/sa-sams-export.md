@@ -252,13 +252,17 @@ Once installed, look for the “**EdusolSAMS**” icon in your Start menu. When 
 
 Click on “**Continue**” to open the database.
 
-The details to log into this database are as follows:
+### Logging in to the database
+
+Log in to the database with these details:
 
 |Username|Password|
 |-|-|
-| administrator| admin        |
+|adamadmin|AdamPass!|
+
+This user has the SA-SAMS profile “Principal/Management”.
 
 > [!NOTE]
-> Please note that once you’ve opened the database, SA-SAMS will require you change this password to something more complicated. Please don’t lose the password: we cannot help recover it and a new export will need to be performed.
+> SA-SAMS asks you to choose a new password the first time you log in. Please don’t lose the password: we cannot help recover it, and a new export will need to be performed. Every export builds a new database, so log in to each newly exported database with **AdamPass!** again.
 
 From this point, you will need to follow the specific instructions from your district office.
