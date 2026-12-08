@@ -260,7 +260,7 @@ Log in to the database with these details:
 |-|-|
 |adamadmin|AdamPass!|
 
-This user has the SA-SAMS profile “Principal/Management”. It can log in until 31 December of the year after the export. For example, a database exported during 2026 accepts this login until 31 December 2027.
+This user has the SA-SAMS profile “Principal/Management”.
 
 > [!NOTE]
 > SA-SAMS asks you to choose a new password the first time you log in. Please don’t lose the password: we cannot help recover it, and a new export will need to be performed. Every export builds a new database, so log in to each newly exported database with **AdamPass!** again.
