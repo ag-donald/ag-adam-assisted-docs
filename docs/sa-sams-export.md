@@ -170,6 +170,9 @@ ADAM also checks:
 -   **School Info**: the details of the school being exported, such as its school name, telephone number and EMIS number. Each error links to the page where the value is corrected: the School Information page for the default profile, or the profile’s own page.
 -   **School Profiles**: that no other profile has the same EMIS number.
 -   **Principal**: that a principal has been chosen and is still on the staff. If not, the report names the person ADAM has guessed. The report also shows an error when the principal is not employed on the export date, has a **Nature of Appointment** of Not Employed, or does not have the **Post Level** Principal. See [The School Principal](#the-school-principal).
+-   **Pupil LURITS Numbers**: pupils whose LURITS number contains anything other than digits, such as a date typed into the field by mistake. The report shows the value that is stored. SA-SAMS stores the LURITS number as a number, so ADAM sends such a pupil to SA-SAMS without one, as 999999999, the number SA-SAMS uses for a learner with no LURITS number. The pupil and their absences and subjects are still exported. Correct the **LURITS Number** on the pupil’s record (**Pupils → Pupil Administration → Edit a pupil’s information**), or clear it if the pupil has none. A pupil with no LURITS number is not listed.
+
+![](assets/screenshots/sa-sams-export/sa-sams-export-10.png)
 
 Under **Notices**, ADAM lists anyone who is the principal of more than one profile, and every other educator with the **Post Level** Principal who will be sent as a Deputy Principal. Notices are not errors.
 
@@ -230,6 +233,14 @@ If the database is removed by one of the mechanisms described above, you will kn
 If your export results in an error, you will be frustrated by the lack of insight that the error message provides. If you do get an error message, please do try the export again, but if it results in an error message, please send an email to [help@adam.co.za](mailto:help@adam.co.za) stating your school and, most importantly, the time that you tried to generate the database.
 
 While we wish everyone an error free experience, this is the first iteration of this feature and we kindly ask your patience as we iron out any unexpected bugs and issues that may arise!
+
+### Information SA-SAMS Refused
+
+SA-SAMS sometimes refuses some of the information while the database is being built. The download link still appears, but the page also shows a section headed **Information SA-SAMS Refused**, with the message “SA-SAMS refused some of the information while the database was built, so it is missing from the download. Correct the information in ADAM and export again.”
+
+Below the message is a list. Each entry explains in plain words what was left out and why. When SA-SAMS cannot add a learner, for example, the entry also says how many of that learner’s absences and subjects were left out with them. An entry about one learner or staff member starts with their name and Pupil ID or Staff ID, which links to the pupil’s profile or the staff member’s record.
+
+The database still downloads, and SA-SAMS opens it without complaint, but the information listed is missing from it. This section is the only place that tells you. Correct the information in ADAM, then perform the export again and download the new database. Every export builds a new database, so the corrections reach SA-SAMS only in the new one.
 
 ## What To Do Next...
 
