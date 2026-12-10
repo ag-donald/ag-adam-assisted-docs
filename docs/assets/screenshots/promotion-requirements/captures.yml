@@ -51,7 +51,7 @@
   revert: none (recalculated decisions are derived data)
 - image: promotion-requirements-03.png
   captured: 2026-12-10
-  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development b4896cb4e3, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
   as: staff
   path: Administration → Academic Administration → Edit promotion requirements
   frame:
@@ -67,6 +67,9 @@
     changes link beside Add new promotion decision, and a history action on
     each row. Taken after the setup for promotion-requirements-14.png had been
     put back, so the order is as found.
+    Recaptured again 2026-12-10, same frame, after phinor/adam#725 let the
+    Actions column wrap: the buttons now stack and the Description column
+    is no longer squeezed.
 - image: promotion-requirements-05.png
   captured: 2026-12-10
   host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)

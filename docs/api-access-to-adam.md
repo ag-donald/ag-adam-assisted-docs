@@ -132,16 +132,50 @@ Changes made through a token before ADAM started recording the token are shown a
 
 ### Document Category Permissions
 
-A token that reads, adds or deletes documents needs a second set of permissions, one for each document category it
-works with. This applies to the [Documents](api-documents.md) endpoints, and to the endpoints that attach documents to
-an [online application](api-applications.md#applicationsdocumentspost).
+A token that works with documents needs a second set of permissions. For each document category, you choose which
+document endpoints the token may call on it. This applies to the [Documents](api-documents.md) endpoints, and to the
+endpoints that attach documents to an [online application](api-applications.md#applicationsdocumentspost).
+[`Documents/categories:get`](api-documents.md#documentscategoriesget) is the exception: it needs no permission of its
+own, and lists the categories on which the token may call at least one endpoint.
 
-In ADAM: Navigate to **Administration → Security Administration → Document Repository API Permissions**.
+In ADAM: Navigate to **Administration → Security Administration → Document Repository API Permissions**, or to
+**Administration → Document Repository → Edit API token permissions**. Both open the same page, and both need the
+**Assign API tokens** permission, the same one that **Manage API Tokens** needs.
 
-ADAM lists every token whose resources include one of these endpoints. Click **Edit Permissions** in the **Actions**
-column of a token’s row. ADAM shows each document category with a **Read**, **Add** and **Delete** tick box. A column
-appears only when the token’s resources include an endpoint that needs it. Tick the permissions the token needs, then
-click **Save Permissions**.
+ADAM lists every token whose resources include at least one document endpoint. The **Document Endpoints** column shows
+which ones it holds. A token appears here only after you have given it a document endpoint under
+[Managing API Tokens in ADAM](#managing-api-tokens-in-adam).
+
+Click **Edit Permissions** in the **Actions** column of a token’s row. ADAM shows a grid with one row for each document
+category, grouped under **Families**, **Pupils**, **Site** and **Staff**. There is one column for each document endpoint
+the token holds, such as `documents/list:get` or `documents/upload:post`. Tick a box to let the token call that endpoint
+on that category, then click **Save Permissions**.
+
+![](assets/screenshots/api-access-to-adam/api-access-to-adam-07.png)
+
+In this example, the token may list, read and download documents in four categories. In **Admissions** it may also
+upload documents, and rename or move them.
+
+- **A tick allows one endpoint on one category, and nothing else.** A token that may upload documents into a category
+  cannot rename, move or delete them unless `documents/document:patch` or `documents/document:delete` is also ticked on
+  that category.
+- **A tick covers only the category it is on**, not the categories under it. Tick each subcategory the token needs. The
+  grid does not indent subcategories under their parent, so check the category list in the
+  [Document Repository](document-repository.md#categories) if you are unsure which is which.
+- **Moving a document** to another category with `documents/document:patch` needs that tick on the document’s current
+  category and on the category it moves to.
+- **Removing a document endpoint** from a token on **Manage API Tokens** also removes that endpoint’s ticks. If you give
+  the endpoint back to the token later, no categories are ticked for it, and you must tick them again.
+
+> [!NOTE]
+> This page used to have a **Read**, **Add** and **Delete** tick box for each category. When ADAM changed to one column
+> per endpoint, it converted every token’s permissions, so each token can do exactly what it could before. A **Read**
+> tick became ticks for `documents/list:get`, `documents/document:get` and `documents/download:get`. An **Add** tick
+> became ticks for `documents/upload:post`, `documents/document:patch`, `applications/documents:post` and
+> `applications/documents:put`. A **Delete** tick became ticks for `documents/document:delete` and
+> `applications/documents:delete`. Only the endpoints the token held were ticked. Because **Add** used to allow
+> renaming, moving and replacing documents as well as adding them, review the converted ticks and clear the ones the
+> token does not need.
 
 ## Best Practice Security Principals
 

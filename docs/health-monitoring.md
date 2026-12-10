@@ -10,6 +10,8 @@ Navigate to **Pupils → Medical Records → Health Monitoring**.
 
 Under **Medical Exam**, choose the [Medical Examination](medical-module.md#medical-examinations) that will be conducted. Any examination type can be used, and each one asks for its own readings. Every server has a **Covid-19** examination type and a **Temperature** reading, both added during the pandemic. You can rename that type, or [add your own](medical-module.md#managing-the-medical-examinations) with the readings your check needs.
 
+If the examination type has a [medical examination alert](staff-alerts.md#medical-examination-alerts), ADAM sends that alert for every pupil you check: one message per pupil.
+
 ![](assets/screenshots/health-monitoring/health-monitoring-01.png)
 
 Under **Show recent results from**, you can choose one or more other examination types. For each pupil, ADAM then shows when that pupil last had each of those examinations. This lets the person doing the check see whether an earlier examination has been done, and when. Click **Perform Health Monitoring** to begin.

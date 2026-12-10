@@ -311,6 +311,19 @@ Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Techni
 with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
 captures on the site may depend on them.
 
+## SA-SAMS Export — Information SA-SAMS Refused (`docs/sa-sams-export.md`)
+
+`sa-sams-export-11.png`: the page shown after **Generate SA-SAMS Export** when SA-SAMS refused
+something, framed from the **Download the SA-SAMS database** link down to the end of the list under
+**Information SA-SAMS Refused**. Place it in *Information SA-SAMS Refused*, after the paragraph that
+starts “Below the message is a list”. At least one entry should start with a learner's name and
+Pupil ID.
+
+This page appears only after a real conversion on ADAM EduTech's SA-SAMS conversion server, and
+only once that server sends the explanations (issue 136, ADAM PR 710). The screenshot site must not
+contact the conversion server, so this waits for a demonstration site that may, with a learner whose
+information SA-SAMS will refuse.
+
 ## Report Verification — pictures of the connected screens (`docs/report-verification.md`)
 
 Every report verification screen except **Check a Report** appears only when the school is connected
@@ -367,11 +380,6 @@ classes**, after the steps.
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
 old screens. Recapture each on the screenshot site under the same file name.
 
-- `medical-module-03.png` (*Adding and Editing Medical Examination Types*): the example is a
-  “Covid-19: Self-declaration Form”, which the rewritten section no longer uses. The help text under
-  **Allow Completion via Parent and Pupil Portal** now says “permissions … pupil permissions groups”,
-  not “privileges … pupil privilege groups”. Capture the **Add** form for an ordinary examination
-  type, such as a height and weight check.
 - `online-agreements-01.png` (*Creating Online Agreements*): has no **Agreement is Rescindable** row.
   Choose an audience with “by” in its name, such as **Families (by Pupil Grade)**, so that its
   selection field shows as well.
@@ -424,7 +432,7 @@ Recapture each on the screenshot site under the same file name when its page is 
   `staff-information-05.png`: the section is now **Permissions**. Not every staff profile image was
   checked.
 
-`goal-setting-01.png` and `medical-module-03.png` are listed above.
+`goal-setting-01.png` is listed above.
 
 ---
 
@@ -621,22 +629,6 @@ the fix without changing a type first.)
 
 ---
 
-## Off Sport Alerts — an alert with no staff shows "Unknown"
-
-Found while creating demonstration data on 2026-09-16; not on `fix/medical-module-permissions`.
-
-On **Manage Off Sport Alerts**, an alert that emails subject teachers but no named staff lists its
-recipients as "Unknown, Grade Tutor, Register Class", with **Unknown** linked to an empty
-`mailto:`. `Alerts::displayAlerts` runs `Validation::safeInt (explode (":", $alert ['alert_email']))`:
-an empty string becomes `[0]`, and the following `if ($staff != '')` is true for `0` under PHP 8's
-comparison rules, so it prints `StaffMember::getName (0)`. The same pattern guards the subjects loop.
-
-Worth checking whether `AlertData` has the same fault when it builds the emails, since an alert with
-no named staff is an ordinary way to set one up. The manual does not mention it; the screenshot was
-taken after giving the alert a named staff member.
-
----
-
 ## Operations and Vaccinations — the "or new:" category is discarded
 
 Found while creating demonstration data on 2026-09-16; not on `fix/medical-module-permissions`.
@@ -659,6 +651,20 @@ sentence saying a category can be typed into **or new:** to start a new one.
 `scripts/audit_api_endpoints.py`, run on 2026-11-18, reports 48 undocumented endpoints: every
 `portal/*` endpoint and `profile/me:get`. No page declares the `portal` or `profile` prefix. Decide
 where they belong (see the `auditing-api-docs` skill) and write the entries.
+
+---
+
+## Document Repository API Permissions — subcategories are not indented (for development)
+
+This is an ADAM code issue, found on 2026-12-10 while capturing `api-access-to-adam-07.png`.
+`DocRepApiPermissionController::edit` writes each category name from the category outline, which
+indents a subcategory with leading spaces (`"      IEB Documentation"`). HTML collapses those
+spaces, so on the grid a subcategory looks like a sibling of its parent. A tick covers only the
+category it is on, so a reader cannot tell from the grid which rows they must also tick.
+
+`docs/api-access-to-adam.md` (Document Category Permissions) tells readers to check the category
+list in the Document Repository. Once the grid indents subcategories, remove that sentence and
+recapture `api-access-to-adam-07.png`.
 
 ---
 

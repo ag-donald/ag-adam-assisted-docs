@@ -58,7 +58,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Leaves | Cancellation Notification to Parents | Tells a parent that a pupil's leave has been cancelled. |
 | Leaves | Pending Leave Approval Notification - Families | Reminds the relevant approver that family leave requests are awaiting approval. |
 | Login | Login Notification | Notifies a user that their account has been logged into. See [Login Messages](login-messages.md#login-messages). |
-| Medical | Medical Exams - Notify Staff | Notifies staff of an upcoming or recorded medical examination. See the [Medical Module](medical-module.md#medical-module). |
+| Medical | Medical Exams - Notify Staff | The [medical examination alert](staff-alerts.md#medical-examination-alerts) sent to staff when an examination is saved. |
 | Online Agreements | Online Agreement - Copy of Response | Sends a respondent a copy of the [online agreement](online-agreements.md#online-agreements) they have completed. |
 | Pupils | Notification of New Pupil Comment | Notifies staff that a new [pupil comment](pupil-comments.md#pupil-comments) has been recorded. |
 | Pupils | Notification of New Pupil Comment - to Parents | Notifies parents that a new pupil comment has been recorded. |
@@ -89,8 +89,10 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Staff Alerts | Absentee Alert | The daily [absentee](absentee-administration.md#absentee-administration) digest sent to staff. |
 | Staff Alerts | Absentee Reminder | Reminds a teacher to record absentees for a class. |
 | Staff Alerts | Absentee Recording Report | Reports back on absentees recorded by email reply. |
-| Staff Alerts | Birthday Alerts | The scheduled digest of upcoming pupil and staff birthdays. |
-| Staff Alerts | Off-sport Alert | The scheduled digest of pupils currently excused from sport. |
+| Staff Alerts | Birthday Alerts | The [birthday alert](staff-alerts.md#birthday-alerts): the upcoming birthdays of pupils, staff and parents. |
+| Staff Alerts | Off-sport Alert | The [off-sport alert](staff-alerts.md#off-sport-alerts): the pupils currently excused from sport for one reason. |
+| Staff Alerts | Staff Alert Not Delivered (to Administrator) | Tells the site administrator that a [staff alert](staff-alerts.md#notices-to-the-administrator) could not reach anyone, or failed. |
+| Staff Alerts | Staff Alert Privilege Review (to Administrator) | Tells the site administrator which staff no longer receive a staff alert because they lack a permission. |
 
 > [!TIP]
 > The wording of most of these emails can be tailored to your school in exactly the way described above — click **edit** next to the template, change the **Email Subject** and message sections, then click **Save Message**. The **Valid Merge Codes** shown on each template tell you which `{codes}` that particular email understands. To undo your changes, see [Restoring the Default Wording](#restoring-the-default-wording).

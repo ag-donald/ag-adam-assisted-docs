@@ -18,3 +18,24 @@
     Grades to Include options, which ADAM no longer has. The Principal error
     is the screenshot site's own data (the chosen principal's post level is
     not Principal).
+
+- image: sa-sams-export-10.png
+  captured: 2026-12-10
+  host: docs.localhost:8125 (adam_agent_docs)
+  as: staff
+  path: >
+    Administration → DBE Administration → Perform SA-SAMS export → date
+    2026-12-10 → Random College (Grade 8 to Grade 12, the default profile)
+  frame:
+    mode: span
+    selectors: >
+      the "Pupil LURITS Numbers" h3 under Verification Errors and the ul that
+      follows it, full page width
+    padding: 8
+  setup: >
+    Pupil 5441 (Luca Truda) had an empty LURITS Number. It was set to
+    '2019-03-12' on the pupil edit page (Pupils → Pupil Administration →
+    Edit a pupil's information) so that the check had something to report.
+  revert: >
+    LURITS Number of pupil 5441 cleared again on the same page after the
+    capture; confirmed empty.
