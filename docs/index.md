@@ -8,6 +8,8 @@ This online manual is designed to lead system administrators and users through t
 
 The whole manual is also available as a single PDF, for offline reading or printing: [download the ADAM Instruction Manual](/adam-manual.pdf).
 
+If a term in the manual is unfamiliar, whether it is one of ADAM's own or a South African education term such as LURITS or SA-SAMS, the [Glossary](glossary.md#glossary) explains it.
+
 ## Additional Support
 
 Any issues that are not covered in this help documentation can be addressed to [help@adam.co.za](mailto:help@adam.co.za) for further information.
