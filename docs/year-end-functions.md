@@ -38,7 +38,7 @@ To print a transfer card for each of these pupils, see [Transfer Cards](transfer
 
 This step tells ADAM which pupils should be moved up into the next grade and which pupils should not be. Although ADAM can calculate promotion decisions based on results, these calculated decisions may not always reflect accurate promotions and transfers to subsequent grades. For this reason, ADAM asks you to check which pupils must be moved to the next grade, and which should be kept in the same grade.
 
-ADAM starts with every pupil ticked, which means that every pupil will be promoted unless you untick them. The promotion decision calculated by ADAM’s promotion results is only a guide and is not used here: a pupil who reflects “Fail” in their promotion decision is still ticked until you untick them.
+ADAM starts with every pupil ticked, which means that every pupil will be promoted unless you untick them. The promotion decision calculated by ADAM’s promotion results is only a guide and is not used here: a pupil whose promotion decision is “Fail” (or the result your school gave the [final promotion decision](promotion-requirements.md#the-final-promotion-decision)) is still ticked until you untick them.
 
 Additionally, if a decision regarding a pupil’s promotion is made only after the roll-over is complete, don’t worry: it is possible to change the promotions later. Changing it after the roll-over requires a [slightly more manual approach](pupil-information.md#how-adam-works-out-a-pupils-grade) which is otherwise automated in the roll-over process.
 
