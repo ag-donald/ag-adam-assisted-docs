@@ -82,7 +82,7 @@ The image below shows all options that are available on the Messaging Centre and
 -   **Disable rich-text editor:** This will almost never be required, but some schools make use of specific design tools to format their emails in specific ways can use this to paste in a generated HTML email body that ADAM won’t attempt to fiddle with.
 -   **Confidential Message:** When notifications are sent out to administrators that a message has been sent from the messaging centre, ADAM normally includes the message body. However, when sending sensitive information via email or SMS, it can be useful to have the contents of the message not included. Such messages will also be restricted for viewing in the messaging centre logs.
 -   **Delivery Time:** ADAM will accept your message and add it to the queue, but will not start processing that batch until the specified time has passed. Note that this will not be an exact time, and not all messages will be processed at once - and depending on the size and volume of messages, may take some time to process after that. But when sending embargoed information to your school community, this can be a useful tool.
--   **Attachments:** You can attach a number of files to your email for adam to send. Along side each is a drop-down list of options. If you are attaching an image file (e.g. JPG, PNG, GIF), ADAM will allow that to be embedded directly into the message body either at the top, bottom, or where it finds the code {embed} written in your email. Where you have multiple embedded images, they are placed in the order that you add them here. Note that for embedded images, ADAM does not attempt any resizing and so your original images that you use should take this into account. If you are unsure, use a 600px width as the maximum.
+-   **Attachments:** You can attach a number of files to your email for ADAM to send. The drop-down list beside each file says whether ADAM sends it as an attachment or shows it in the body of the message. See [Including Images and Flyers](#including-images-and-flyers) below.
 
     To take a file off the message, click **Remove** beside it. ADAM removes the file and its drop-down list together. If it is the only attachment, ADAM empties the row instead, so that you can still attach a file. The files together may not be larger than the **Maximum total size** shown above the list. While they are, the **Send emails** and **Send a test email** buttons read **Documents too large...** and cannot be clicked. They come back as soon as the files fit, when you remove a file or replace one with a smaller file.
 
@@ -159,6 +159,48 @@ Note that if you mix more than one type of recipient (parents, pupils, or staff)
 Our advice: Send to one audience at a time, especially if you are using merge codes.
 
 Note that this limitation does not apply to the “^n” greeting which will be substituted regardless.
+
+### Including Images and Flyers
+
+ADAM can show a picture, such as a flyer or a poster, in the body of an email, so that the reader sees it as soon as they open the message. This works for email only: an SMS cannot carry a picture.
+
+Only a picture file can be shown in the message: a JPG, PNG or GIF file. If your flyer is a PDF or a Word document, save it or export it as a PNG or JPG first. Most design tools, such as Canva, can download a design as a PNG or JPG. Copying a flyer out of a Word document does not bring its picture across.
+
+There are two ways to put a picture in your message.
+
+#### Pasting the picture into the message
+
+Copy the picture and paste it into the **Message** box where you want it to appear, or drag the picture file from your computer into the box. You can type text above and below it.
+
+To make the picture smaller, click on it and drag one of its corner handles. ADAM sends the picture at the size you leave it.
+
+#### Embedding an attached picture
+
+Under **Attachments**, choose the picture file. In the drop-down list beside it, choose where ADAM should put it:
+
+-   **Attach:** ADAM sends the file as an ordinary attachment. It does not appear in the message.
+-   **Embed image at the top:** ADAM places the picture above your message, centred.
+-   **Embed image at the bottom:** ADAM places the picture below your message, centred.
+-   **Embed image at {embed} code:** ADAM places the picture where you have typed {embed} in your message.
+
+The three embed options can only be chosen once you have selected a JPG, PNG or GIF file. For any other file, only **Attach** is available.
+
+To add more than one picture, click on **Add another attachment**. ADAM fills the {embed} codes in your message in order, from the top: the first picture set to **Embed image at {embed} code** goes where the first {embed} is, the second picture where the second {embed} is, and so on. If there are more such pictures than {embed} codes, ADAM puts the extra pictures at the bottom of the message.
+
+Type {embed} on a line of its own, and type it in one go. If only part of it is bold or underlined, ADAM does not recognise it.
+
+Embedded pictures count towards the **Maximum total size** of the attachments.
+
+#### Getting the size right
+
+The text area of ADAM’s email is about 550 pixels wide, so save your flyer no wider than 550 pixels. Some mail programs, such as Outlook on Windows, show a wider picture at its full width, past the edge of the email. If you paste the picture into the message instead, you can resize it there, as described above.
+
+#### Keep the details in the text as well
+
+Some readers’ mail programs do not show pictures until the reader allows it, and a screen reader cannot read the words in a picture. Put the important details in the text of your message too: what the event is, when and where it takes place, and any reply you need.
+
+> [!TIP]
+> Click on **Send a test email** before you send. ADAM sends one copy of the message to you, pictures included, so you can see how the flyer looks before your recipients do.
 
 ### Duplicated Messages within Batches
 
