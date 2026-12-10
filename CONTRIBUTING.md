@@ -130,6 +130,9 @@ Screenshots help enormously, but they need a little care:
 - Save the image in the folder that matches the page, under
   `docs/assets/screenshots/`. For example, images for the **Roll Calls** page
   live in `docs/assets/screenshots/roll-calls/`.
+- Describe the picture in the square brackets, for example
+  `![The Snapshots heading on the Backups & Maintenance tab of Site Settings](...)`. People using screen
+  readers, and tools that read the manual as text, rely on that description.
 - If adding a screenshot through the website feels fiddly, it is often easier to
   simply **email the image** to [help@adam.co.za](mailto:help@adam.co.za) and
   tell us where it should go. We will place it for you.

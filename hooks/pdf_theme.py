@@ -60,8 +60,9 @@ site_dir = None
 # which the aggregator places on its first page. Document metadata is not an
 # option: mkdocs-exporter 6.2.0 accepts `aggregator.metadata` in the config
 # and then calls `Aggregator.save()` with no arguments, so the dict is parsed
-# and discarded.
-CHROME = ['header', 'nav', '#navtoggle', '.toc-sidebar', '.searchbar', '.site-footer']
+# and discarded. Each page's "Last updated" line goes for the same reason: the
+# cover already carries the date of the last change to the manual.
+CHROME = ['header', 'nav', '#navtoggle', '.toc-sidebar', '.searchbar', '.site-footer', '.page-updated']
 
 # `@media screen` and everything it contains, matched to its closing brace by
 # `strip_screen_rules` rather than by a regex, which cannot count braces.
