@@ -59,7 +59,7 @@ ADAM shows the message “The medical examination information has been saved.”
 
 ![](assets/screenshots/medical-module/medical-module-13.png)
 
-The examination is saved on the pupil’s medical records with today’s date, where the school’s staff can see it. If your school has set this up, ADAM also emails the results to particular staff members as soon as you submit.
+The examination is saved on the pupil’s medical records with today’s date, where the school’s staff can see it. If your school has set this up, ADAM also sends the results to particular staff members.
 
 Click **Back to the main page** to return to the portal’s main page.
 

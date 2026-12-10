@@ -5,7 +5,9 @@ api_prefixes:
 
 # Documents
 
-Use these endpoints to list, view, download, upload, update and delete documents stored in ADAM. A token can only reach the document categories it has permission for.
+Use these endpoints to list, view, download, upload, update and delete documents stored in ADAM. A token may call each endpoint only on the document categories where that endpoint is ticked for it. See [Document Category Permissions](api-access-to-adam.md#document-category-permissions).
+
+If the endpoint is not ticked on the category, ADAM answers with code 403 and an error that names both, for example `This token may not call documents/list:get on category 108`.
 
 All endpoints on this page are under `/api/documents/`.
 
@@ -13,7 +15,7 @@ See [Authentication](api-access-to-adam.md#authentication) for how to send your 
 
 ### Documents/categories:get
 
-Returns a list of document categories that the current API token has any permissions for, along with the permission flags for each.
+Returns the document categories on which the current API token may call at least one endpoint, with the endpoints it may call on each. This endpoint needs no tick of its own.
 
 #### Request {#documentscategoriesget-request}
 
@@ -47,7 +49,12 @@ GET /api/documents/categories
                 "read": true,
                 "add": true,
                 "delete": false
-            }
+            },
+            "endpoints": [
+                "documents/list:get",
+                "documents/download:get",
+                "documents/upload:post"
+            ]
         }
     ],
     "message": "",
@@ -62,7 +69,8 @@ GET /api/documents/categories
 -   `category_name` is the display name of the category.
 -   `description` is the category's description text.
 -   `parent_id` is the identifier of the parent category (top-level categories have a parent of 0).
--   `permissions` indicates which operations the token is allowed to perform on this category.
+-   `permissions` is worked out from the ticks, for programs written before permissions were set per endpoint. `read` is true when any of `documents/list:get`, `documents/document:get` or `documents/download:get` is ticked. `add` is true when any of `documents/upload:post`, `documents/document:patch`, `applications/documents:post` or `applications/documents:put` is ticked. `delete` is true when `documents/document:delete` or `applications/documents:delete` is ticked. A true flag does not mean every endpoint in its group is allowed: check `endpoints`.
+-   `endpoints` lists the endpoints the token may call on this category, in the order of the columns on the permissions page.
 
 ### Documents/list:get
 
@@ -81,7 +89,7 @@ GET /api/documents/list/<categoryId>/<entityId>
 
 #### Response {#documentslistget-response}
 
-The data attribute will be an array of zero or more JSON objects representing documents. Requires **read** permission on the category.
+The data attribute will be an array of zero or more JSON objects representing documents. Requires the `documents/list:get` tick on the category.
 
 Example:
 
@@ -134,7 +142,7 @@ GET /api/documents/document/<documentId>
 
 #### Response {#documentsdocumentget-response}
 
-The data attribute will be a JSON object with document metadata and linked entities. Requires **read** permission on the document's category.
+The data attribute will be a JSON object with document metadata and linked entities. Requires the `documents/document:get` tick on the document's category.
 
 Example:
 
@@ -190,7 +198,7 @@ GET /api/documents/download/<documentId>
 
 #### Response {#documentsdownloadget-response}
 
-Returns the raw binary file content with the appropriate Content-type header. Requires **read** permission on the document's category.
+Returns the raw binary file content with the appropriate Content-type header. Requires the `documents/download:get` tick on the document's category.
 
 If the document is not found, a standard JSON error response is returned with code 404.
 
@@ -218,7 +226,7 @@ The request body must be JSON with the following fields:
 
 #### Response {#documentsuploadpost-response}
 
-Returns the new document's identifier. Requires **add** permission on the target category.
+Returns the new document's identifier. Requires the `documents/upload:post` tick on the target category.
 
 Example request body:
 
@@ -266,11 +274,11 @@ The request body must be JSON with one or more of the following fields:
 - `documentId` (URL): The ADAM identifier of the document.
 - `name` (optional): New descriptive name for the document.
 - `notes` (optional): New notes text for the document.
-- `category` (optional): ADAM identifier of a category to move the document to. The token must also have **add** permission on the destination category.
+- `category` (optional): ADAM identifier of a category to move the document to. The token must also have the `documents/document:patch` tick on the destination category.
 
 #### Response {#documentsdocumentpatch-response}
 
-Returns a success message. Requires **add** permission on the document's current category (and on the destination category if moving).
+Returns a success message. Requires the `documents/document:patch` tick on the document's current category, and on the destination category if moving.
 
 Example request body:
 
@@ -312,7 +320,7 @@ DELETE /api/documents/document/<documentId>
 
 #### Response {#documentsdocumentdelete-response}
 
-Returns a success message. Requires **delete** permission on the document's category.
+Returns a success message. Requires the `documents/document:delete` tick on the document's category.
 
 Example:
 

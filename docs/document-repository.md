@@ -170,6 +170,13 @@ If you upload one or more documents whose type is not on this list, ADAM skips t
 
 This staff allow-list is separate from the per-slot accepted types you set for parent and applicant uploads (see [Creating Upload Spaces](#creating-upload-spaces)). The **Document Repository Banned Filetypes** setting alongside it always applies as a final backstop, regardless of what is allowed.
 
+## API Token Permissions
+
+Another program can read, add, change and delete documents through ADAM’s API, using an API token. Which categories a token may use,
+and what it may do in each, is set separately from the staff permissions above. Staff with the **Assign API tokens** permission can set it:
+navigate to **Administration → Document
+Repository → Edit API token permissions**. See [Document Category Permissions](api-access-to-adam.md#document-category-permissions).
+
 ## Uploading Documents in Bulk
 
 Pupil and staff documents can be uploaded in bulk to the document repository.

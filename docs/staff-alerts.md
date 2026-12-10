@@ -1,0 +1,275 @@
+# Staff Alerts
+
+A staff alert is an email, or a note on the staff dashboard, that ADAM sends to staff members by itself: a list of the birthdays coming up, the pupils who are off sport today, or the readings of a medical examination that has just been saved. All three are set up on one page, **Staff Alerts**. Each staff member can see the alerts they receive, and why, on their own **My Alerts** page.
+
+Three alerts are set up on this page:
+
+| Alert | What it sends | Where it was set up before |
+| --- | --- | --- |
+| [Birthday alerts](#birthday-alerts) | The birthdays of pupils, staff and parents, from today to a number of days ahead. | Settings in the site settings. |
+| [Off-sport alerts](#off-sport-alerts) | The current pupils who are off sport for one reason on the day the alert is sent. | **Manage Off Sport Alerts**, in the Medical module, and two site settings. |
+| [Medical examination alerts](#medical-examination-alerts) | The readings of each medical examination of the chosen types, when it is saved. | **Automatically notify staff**, on each medical examination type. |
+
+When your school was upgraded, ADAM moved the old settings onto this page for you. See [What Changed When the Alerts Moved](#what-changed-when-the-alerts-moved).
+
+Other alerts to staff are still set up where they always were: [absentee alerts](absentee-administration.md#absentee-administration), [roll call absence alerts](roll-calls.md#roll-call-absence-alerts) and the [Records and Points alerts](records-and-points-administration.md#records-and-points-administration).
+
+For any staff alert to be sent, the [cron service](cron-service.md#cron-service) must be running.
+
+## Alerts and Copies
+
+Each alert can have one or more **copies**. A copy is one setting of the alert: what it looks for, who receives it, when it is sent and how. A school might have one off-sport copy for concussions, sent to the director of sport, and another for injuries, sent to each coach.
+
+Copies never replace each other. A staff member who is a recipient of two copies receives both alerts, as two separate emails. When you open a copy that could send the same items as another switched-on copy, the page warns you.
+
+Birthday alerts have only one copy. Off-sport alerts and medical examination alerts can have as many as you need.
+
+## The Staff Alerts Page
+
+Navigate to **Administration → Messaging Administration → Staff Alerts**.
+
+The page lists the alerts you may manage, grouped under headings such as **General** and **Wellbeing**. Under each alert is a short description, an **Add a copy** link where the alert can have another copy, and a table of its copies.
+
+![The Staff Alerts page: a switched-on Birthday alerts copy under General, and under Wellbeing a Height and weight checks copy of the medical examination alerts and an Off-sport: Injury copy of the off-sport alerts, each with its schedule, recipients, options and last run.](assets/screenshots/staff-alerts/staff-alerts-01.png)
+
+Each row of the table shows:
+
+-   **Copy:** the name of the copy. Click it to open the copy.
+-   **Switched on:** click **Switched on** or **Switched off** to change it at once.
+-   **When it is sent:** the schedule, and whether it goes by email, to the dashboard inbox or both.
+-   **Recipients:** who receives it. See [Who Receives It](#who-receives-it).
+-   **Options:** what the copy looks for, such as the off-sport reason it watches.
+-   **Warnings:** anything that stops the copy from working, such as a deleted off-sport reason, a copy with nobody to send to, or a schedule with no send times.
+-   **Lack the privilege:** how many of its recipients will not receive it, because they do not hold the permission the alert needs. See [The Permission a Recipient Needs](#the-permission-a-recipient-needs).
+-   **Opted out:** how many staff members have stopped receiving it on their [My Alerts](#my-alerts) page. This is blank for an alert that staff cannot stop.
+-   **Last run:** when ADAM last checked the copy, or **Never**.
+-   **Delete**, for an alert that can have more than one copy.
+
+Below the alerts, a heading **Type no longer available** lists any copy whose alert ADAM no longer has. These copies are never sent. Delete them when you no longer need them.
+
+## Adding or Changing a Copy
+
+Click **Add a copy** under an alert, or click the name of an existing copy. Both open the same form. Its fields are described below. Click **Save** when you are done.
+
+If something on the form is wrong, ADAM shows the form again with your changes and the reasons, and saves nothing until you correct it. ADAM refuses to save a copy that could never match anything, for example one whose off-sport reason has been deleted.
+
+![The top of the form for the Off-sport: Injury copy: its name, Switched on ticked, sent at 13:30 Monday to Friday, Only within term dates ticked, sent by email and to the dashboard inbox, and the Off-sport reason Injury.](assets/screenshots/staff-alerts/staff-alerts-02.png)
+
+### Name and Switched On
+
+**Name** is the name of the copy, shown on the Staff Alerts page and on each recipient’s My Alerts page. Choose a name that tells the copies of one alert apart, such as “Off-sport: Concussion”. If you leave it empty, ADAM uses the name of the alert.
+
+Tick **Switched on** to start sending the copy. A new copy starts switched off.
+
+A copy that is switched on starts from that moment. It sends first at its next send time, and never sends anything from before it was switched on. This is also true of a copy you switch off and on again: what happened while it was off is not sent.
+
+### When It Is Sent
+
+Under **When it is sent**, choose how the copy is sent in **Send**. Each alert offers only the choices that suit it:
+
+| Choice | What happens | Offered by |
+| --- | --- | --- |
+| **At set times on each day of the week** | The copy is sent at the times you give for each day. Give the times as HH:MM, separated by commas, for example `07:30, 13:00`. Leave a day empty to send nothing that day. **Copy Monday to all weekdays** copies Monday’s times to Tuesday to Friday. | Birthday alerts, off-sport alerts |
+| **As soon as each item is raised** | The alert is sent as soon as ADAM has something to send. | Medical examination alerts |
+| **A set number of minutes after the first item** | ADAM waits for the number of **Minutes to wait** after the first item, then sends it. Items that arrive while it waits are sent with it. | Medical examination alerts |
+| **Every set number of minutes** | The copy is sent every **Minutes between sends**. | None of the three alerts on this page |
+
+![The When it is sent section of a medical examination alert copy: Send set to A set number of minutes after the first item, Minutes to wait 30, and Only within term dates not ticked.](assets/screenshots/staff-alerts/staff-alerts-05.png)
+
+Tick **Only within term dates** to send the copy only in term, as set under **Administration → Site Administration → Manage school term dates**. What happens in the holidays depends on how the copy is sent:
+
+-   A copy sent at set times, or every set number of minutes, skips its sending times in the holidays. Nothing is saved up for the start of term.
+-   A copy sent as soon as an item is raised, or a set number of minutes after it, keeps what happens in the holidays and sends it on the first day of term.
+
+### How It Is Sent
+
+Under **How it is sent**, tick **Email**, **Dashboard inbox** or both. The dashboard inbox is the **Staff Notifications** list on a staff member’s ADAM front page. Recipients given as an email address, and the site administrator, always receive email only, because they have no dashboard.
+
+A staff member who has no email address receives the alert only if **Dashboard inbox** is ticked.
+
+**Reply-to address** is where replies to the email go. Leave it empty to use the school’s address.
+
+### What It Looks For
+
+The fields under **What it looks for** depend on the alert. They are described with each alert below: [birthday alerts](#birthday-alerts), [off-sport alerts](#off-sport-alerts) and [medical examination alerts](#medical-examination-alerts).
+
+### Who Receives It
+
+Under **Who receives it**, choose the recipients. You can combine any of these, and a staff member reached in more than one way receives the alert once.
+
+![The Who receives it section of the Off-sport: Injury copy: Subject teachers ticked and limited to six sport subjects, and the Medical staff group chosen, above the Save and Preview recipients buttons.](assets/screenshots/staff-alerts/staff-alerts-03.png)
+
+-   **Roles.** A role finds the right staff member for each item. Only the roles that suit the alert are offered:
+    -   **Subject teachers** and **Subject teaching assistants** of the pupil. Choose subjects in the field below each role to limit it to those subjects. Leave the subjects empty for every subject.
+    -   **Register teacher** and **Register class teaching assistants**: the teacher, or teaching assistants, of the pupil’s class in the school’s register subject. If a pupil has been registered in more than one class in that subject this year, for example after changing class, every teacher of those classes receives the alert.
+    -   **The staff member concerned**, for an alert about a staff member, such as a staff birthday.
+
+    A staff member reached by a role receives only the items for their own pupils. A coach chosen through **Subject teachers** is told only about the pupils they coach.
+-   **Staff members:** named staff. They receive every item.
+-   **Staff groups:** everyone in the [staff permission group](security-administration-for-staff.md#security-administration-for-staff) when the alert is sent. They receive every item.
+-   **Staff with a privilege:** everyone who holds any of the chosen permissions when the alert is sent. They receive every item.
+-   **Email addresses:** one address per line, for a shared mailbox or somebody who is not on the staff. These addresses receive every item by email, and ADAM does not check them against permissions.
+-   **Site administrator:** the address in the **System Admin’s Email** site setting.
+
+A recipient who no longer reaches anybody, such as a staff member who has left or a deleted staff group, is shown as a warning. ADAM removes it from the copy the next time you save.
+
+### The Permission a Recipient Needs
+
+Some alerts hold information that only some staff may see. A staff member chosen as a recipient of such an alert receives it only if they hold one of the permissions it needs:
+
+| Alert | A recipient needs one of |
+| --- | --- |
+| Birthday alerts | Nothing: every recipient receives it. |
+| Off-sport alerts | **Receive off-sport alerts**, **View Off Sport** or **View medical information** |
+| Medical examination alerts | **Receive medical examination alerts** or **View medical information** |
+
+**Receive off-sport alerts** and **Receive medical examination alerts** let a staff member receive the alert without seeing anything else in the Medical module. Give one of them to a coach who should be told who is off sport, but who should not read pupils’ medical records. Both are under **Wellbeing → Medical Administration** when you [change the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
+
+Email addresses and the site administrator are not checked against these permissions.
+
+### Checking Who Receives It
+
+Click **Preview recipients** to see who would receive the copy as the form now stands. Nothing is saved. Under the form of a saved copy, ADAM always shows who receives it now.
+
+![Who receives it now for the Off-sport: Injury copy: three staff members receive it, and a warning that 6 of 9 recipients lack Receive off-sport alerts, View Off Sport or View medical information and will not receive this, followed by their names. Under Recent sends: Nothing has been sent yet.](assets/screenshots/staff-alerts/staff-alerts-04.png)
+
+**Who receives it now** lists:
+
+-   the staff members who would receive the copy, and any email addresses;
+-   a warning naming the recipients who lack the permission the alert needs, as described above;
+-   the staff members who have stopped receiving it on their My Alerts page.
+
+For a role, the list shows everyone who could hold the role, such as every teacher of the chosen subjects. Each of them is sent only the items for their own pupils.
+
+**Recent sends** lists the last 20 messages sent for this copy: when, to whom, by email or to the dashboard inbox, and whether each was **Sent**, **Failed** or not sent. A message is not sent when the recipient has no address, or chose not to receive it.
+
+### Switching a Copy Off and Deleting It
+
+To stop a copy for a while, click **Switched on** next to it on the Staff Alerts page, or untick **Switched on** on its form. Its settings are kept.
+
+To delete a copy of an alert that can have more than one, click **Delete** next to it and confirm. Its recipients and opt-outs are deleted with it. The birthday alert always has one copy, so it cannot be deleted: switch it off instead.
+
+## Birthday Alerts
+
+The birthday alert lists the birthdays coming up, grouped by day. It is sent at set times on the days you choose. Under **What it looks for**:
+
+-   **How far to look ahead:** **Today only**, or from 1 day to 31 days ahead.
+-   **Include:** tick **Pupils**, **Staff** and **Parents who accept messages**.
+
+Recipients chosen by a role receive only the birthdays that the role covers. For example, with **Register teacher**, each register teacher receives the birthdays of the pupils in their own class. Parents’ birthdays are sent only to named staff, staff groups, staff with a permission, email addresses and the site administrator.
+
+In a year without 29 February, a pupil born on 29 February is listed on 28 February, once.
+
+The birthday alert is managed with the **Manage all staff alerts** permission. Unlike the other two alerts, a staff member can stop receiving it on their [My Alerts](#stopping-an-alert) page. Each birthday email to a staff member ends with a link to that page.
+
+> [!NOTE]
+> The **Receive birthday alert messages** permission, under **Site Admin → Birthdays**, does nothing on its own any more. When the birthday settings moved, ADAM chose **Staff with a privilege: Receive birthday alert messages** as the recipients of the birthday alert, so the staff who held it still receive the alert. You can change the recipients like those of any other copy.
+
+## Off-sport Alerts
+
+An off-sport alert lists the current pupils who are off sport for one reason on the day it is sent, with their **Name**, **Class**, **From** and **To** dates and any **Notes**. See [Off Sport](medical-module.md#off-sport) for the off-sport list itself.
+
+Under **What it looks for**, choose the **Off-sport reason**. One copy watches one reason, so add a copy for each reason staff need to be told about. The reasons are the off-sport types set up under [Manage Off Sport Types](medical-module.md#managing-off-sport-types-and-locations).
+
+Off-sport alerts are sent at set times on the days you choose. Each sending lists every pupil who is off sport for that reason that day, so a pupil is listed again at each sending until their off-sport record ends. A staff member who has nobody to be told about receives nothing, and if nobody is off sport, nothing is sent.
+
+To give each coach a list of only the pupils they coach, tick **Subject teachers** and choose the sport subjects in **Subject teachers: subjects**. Choose named staff, such as the director of sport, only for those who need the whole list.
+
+Each copy sends its own email. A coach who is a recipient of two off-sport copies receives two emails, one for each reason.
+
+Off-sport alerts are managed with the **Edit Off Sport Alerts** permission, or **Manage all staff alerts**. **Administration → Medical Administration → Manage Off Sport Alerts** now opens the Staff Alerts page.
+
+## Medical Examination Alerts
+
+A medical examination alert sends the readings of a medical examination when it is saved. Each examination is sent in its own message, which names the examination type, the pupil, and the date and time.
+
+Under **What it looks for**, choose one or more **Examination types**. The examination types are set up under [Managing the Medical Examinations](medical-module.md#managing-the-medical-examinations).
+
+An alert is raised whenever an examination of a chosen type is saved:
+
+-   when a staff member records or edits an examination;
+-   when a parent or pupil [completes an examination on the portal](medical-module.md#parents-and-pupils-completing-medical-examinations);
+-   when a pupil is checked through [Health Monitoring](health-monitoring.md#health-monitoring). An examination type used for screening a whole class therefore sends one message per pupil checked, if it has a medical examination alert.
+
+Medical examination alerts are sent **As soon as each item is raised** or **A set number of minutes after the first item**. They cannot be sent at set times. With a delay, an examination that is edited before the alert is sent is reported once, with its readings as they are when the alert is sent. An examination that is deleted, or whose readings are all removed, before the alert is sent is not reported.
+
+Medical examination alerts are managed with the **Manage Medical Examination Details** permission, or **Manage all staff alerts**.
+
+## Notices to the Administrator
+
+ADAM emails the site administrator, at the address in the **System Admin’s Email** site setting, when a staff alert cannot do its work:
+
+-   **A copy reaches nobody.** When a switched-on copy is due to send but cannot reach anybody, ADAM sends a notice that says why: the copy has no recipients, its options no longer match anything, or none of its recipients can be sent the alert, for example because they lack the permission it needs. ADAM sends this notice at most once a day for each copy.
+-   **A copy fails with an error.** ADAM tells the administrator, at most once a day, and tries the copy again an hour later. Once the fault is fixed, ADAM sends what was missed.
+-   **Staff stopped receiving a copy for want of a permission.** When the alerts moved, the off-sport and medical examination copies started to check the permission described under [The Permission a Recipient Needs](#the-permission-a-recipient-needs). If this stopped the alert for anybody, ADAM sent the administrator one email listing each copy and the staff members it no longer reaches. To restore the alert for one of them, give them one of the permissions the email names.
+
+A copy that reaches nobody because every recipient has stopped it on their My Alerts page does not produce a notice.
+
+## The Wording of the Alerts
+
+The text above and below the list in each alert, and the subject of the email, come from the school’s email templates. Navigate to **Administration → Site Administration → Manage email messages**:
+
+| Heading | Template | Used for |
+| --- | --- | --- |
+| **Staff Alerts** | **Birthday Alerts** | Birthday alerts |
+| **Staff Alerts** | **Off-sport Alert** | Off-sport alerts |
+| **Medical** | **Medical Exams - Notify Staff** | Medical examination alerts |
+| **Staff Alerts** | **Staff Alert Not Delivered (to Administrator)** | The notice that a copy reached nobody or failed |
+| **Staff Alerts** | **Staff Alert Privilege Review (to Administrator)** | The notice listing staff who stopped receiving a copy |
+
+Every copy of an alert uses the same template. Two merge codes tell the copies apart: `{copyname}`, the name of the copy, and `{count}`, the number of items in the alert. See [Email Message Templates](email-message-templates.md#email-message-templates) for how to change a template.
+
+## My Alerts
+
+Every staff member can see the staff alerts they receive. Navigate to **Staff → General → My Alerts**. No permission is needed.
+
+The page lists each switched-on copy that the staff member receives, with the description of the alert and the reasons they receive it, such as “The pupil’s Form Class teacher” or the name of a staff group. If they receive no staff alerts, the page says so.
+
+![The My Alerts page of a register teacher: the Birthday alerts copy, received because of “The pupil’s Form Class teacher”, with Receive this alert set to Yes and a Save button.](assets/screenshots/staff-alerts/staff-alerts-06.png)
+
+A staff member who is not listed as a recipient of an alert cannot add themselves to it on this page. Ask whoever manages staff alerts.
+
+### Stopping an Alert
+
+Some alerts can be stopped by the staff member who receives them. Of the three alerts on this page, only the [birthday alert](#birthday-alerts) can be stopped.
+
+1.  Navigate to **Staff → General → My Alerts**.
+2.  Under the alert, set **Receive this alert** to **No**.
+3.  Click **Save**.
+
+To receive the alert again, set **Receive this alert** back to **Yes** and click **Save**. A stopped alert stays on the page for this reason.
+
+Off-sport and medical examination alerts are sent to everyone they reach, and cannot be stopped. Under them, the page says “This alert is sent to everyone it reaches, so it cannot be switched off.” To stop receiving one, ask whoever manages staff alerts to change its recipients.
+
+Stopping an alert affects only you. The administrator sees on the Staff Alerts page how many staff members have stopped each copy, in the **Opted out** column.
+
+## Permissions
+
+| Permission | Where to find it | What it allows |
+| --- | --- | --- |
+| **Manage all staff alerts** (`staff-alerts:manage-all`) | **Site Admin → Staff Alerts** | Manage every alert on the Staff Alerts page, including the birthday alert. |
+| **Edit Off Sport Alerts** (`offsportalert_edit`) | **Wellbeing → Medical Administration** | Manage the off-sport alerts only. |
+| **Manage Medical Examination Details** (`medical_exam_manage`) | **Wellbeing → Medical Administration** | Manage the medical examination alerts only, as well as the examination types. |
+| **Receive off-sport alerts** (`medical:receive-offsport-alerts`) | **Wellbeing → Medical Administration** | Receive the off-sport alerts the staff member is a recipient of, without other access to medical records. |
+| **Receive medical examination alerts** (`medical:receive-exam-alerts`) | **Wellbeing → Medical Administration** | Receive the medical examination alerts the staff member is a recipient of, without other access to medical records. |
+
+A staff member with only **Edit Off Sport Alerts** or **Manage Medical Examination Details** sees only that alert on the Staff Alerts page. **Staff Alerts** appears on the **Administration** menu for anyone who holds one of the first three permissions.
+
+The **My Alerts** page needs no permission.
+
+## What Changed When the Alerts Moved
+
+When your school was upgraded, ADAM moved the old settings onto the Staff Alerts page:
+
+-   **Birthday alerts.** The birthday settings in the site settings became the one **Birthday alerts** copy, with the same days, times, look-ahead and kinds of birthday. It is sent to the staff who hold **Receive birthday alert messages**. It was switched on only if it had send times and at least one kind of birthday.
+-   **Off-sport alerts.** Each alert on the old **Manage Off Sport Alerts** screen became one copy, named after its reason, such as “Off-sport: Injury”. Each copy kept the alert’s named staff. Its subjects became the **Subject teachers** and **Subject teaching assistants** roles, limited to those subjects. Every copy took the school’s old off-sport days and times, and the **Absentee Alert Reply Address** as its reply-to address. The **Off Sport Alerts** and **Off Sport Alert Days** site settings were removed.
+-   **Medical examination notifications.** Each examination type with staff in **Automatically notify staff** became one **Medical examination alerts** copy for that type, sent by email as soon as an examination is saved, to the same staff. The field was removed from the examination type.
+
+A converted copy was switched on only if the old setting was in use and the copy could reach somebody. None of them sent anything at the upgrade: each sends first at its next send time.
+
+Some things now work differently:
+
+-   **Off-sport and medical examination alerts check a permission.** The old alerts were sent to whoever was chosen. Now a recipient needs one of the permissions under [The Permission a Recipient Needs](#the-permission-a-recipient-needs). ADAM emailed the administrator the names of any staff who stopped receiving a copy for this reason.
+-   **One email per off-sport copy.** A staff member in two off-sport alerts used to receive one combined email. Now they receive one email for each copy.
+-   **Medical examination alerts from Health Monitoring.** These are now sent for examinations recorded through Health Monitoring too, one message per pupil checked.
+-   **A birthday alert with nobody to send to** now produces a [notice to the administrator](#notices-to-the-administrator), where before nothing happened.

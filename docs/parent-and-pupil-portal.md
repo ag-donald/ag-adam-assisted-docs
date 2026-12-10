@@ -200,6 +200,8 @@ Staff members have their own birthday list on the ADAM front page, under the hea
 
 It is governed instead by three staff permissions, on the **Site Admin** tab under the **Birthdays** heading: **See birthdays of pupils**, which is limited to the pupils that the staff member teaches, **See birthdays of all pupils**, and **See birthdays of all staff**. Staff birthdays appear only on this list — they are never shown to parents or pupils.
 
+The birthday email that staff can receive is a separate thing again. It is set up on the Staff Alerts page: see [Birthday Alerts](staff-alerts.md#birthday-alerts).
+
 ## Recording How a Name is Said
 
 Parents and pupils can record a short clip of how a pupil’s name is pronounced, straight from the portal, without installing anything. The recording is not audible to anybody at the school until a staff member has listened to it and approved it.

@@ -1,0 +1,24 @@
+- image: api-access-to-adam-07.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  build: ADAM origin/development at 4b58a3c818 (includes phinor/adam#713)
+  as: staff (staff_id 1, dev login)
+  path: >
+    Administration → Security Administration → Document Repository API Permissions → Edit Permissions
+    (token "Document scanning service")
+  frame:
+    mode: span
+    selectors: >
+      form table thead, then every tbody row from "Families (Top Level)" down to
+      "Admissions" under "Pupils (Top Level)"
+    padding: 8
+  setup: >
+    No token on the site held a document endpoint, so a throwaway token was created on
+    Manage API Tokens with the notes "Document scanning service" and the resources
+    documents/categories:get, documents/list:get, documents/document:get,
+    documents/download:get, documents/upload:post and documents/document:patch.
+    Ticked list:get, document:get and download:get on First Parent Identification,
+    Second Parent Identification and Academic Support, and all five columns on Admissions,
+    then clicked Save Permissions. The token row (masked token value) is outside the frame.
+  revert: Token deleted on Manage API Tokens after the capture; its ticks went with it.

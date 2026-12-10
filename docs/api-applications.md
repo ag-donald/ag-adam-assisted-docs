@@ -509,8 +509,8 @@ The data attribute is a list of slots. Each slot has:
 
 Adds a document to an empty slot on an application.
 
-The token needs **add** permission on the slot’s document category, as well as this resource. See [Document Category
-Permissions](api-access-to-adam.md#document-category-permissions).
+The token needs the `applications/documents:post` tick on the slot’s document category, as well as this resource. See
+[Document Category Permissions](api-access-to-adam.md#document-category-permissions).
 
 Documents can be added while the application is being completed or is waiting for approval. This includes an
 application sent to `Applications/apply:post` with the ID number of an existing family, which waits for that parent to
@@ -579,8 +579,8 @@ These errors apply to all three documents endpoints. Where an error applies to o
 - `400 (Bad request)`: the body is not valid JSON; `application`, `slot_id`, `filename` or `file_data` is missing;
   `child` is missing or out of range for a `pupil` slot; `child` was sent for a `family` slot; the slot does not accept
   the file’s extension; or `file_data` is not valid base64, or is empty.
-- `403 (Forbidden)`: no API token was sent, or the token lacks **add** permission (POST and PUT) or **delete**
-  permission (DELETE) on the slot’s category.
+- `403 (Forbidden)`: no API token was sent, or the endpoint called (`applications/documents:post`, `:put` or
+  `:delete`) is not ticked for the token on the slot’s category.
 - `404 (Not found)`: the application code is unknown; the slot is unknown or is not an applicant slot; or, for PUT and DELETE, the
   slot holds no document.
 - `409 (Conflict)`: for POST, the slot already holds a document, so use PUT to replace it. For all three, the
@@ -592,7 +592,7 @@ These errors apply to all three documents endpoints. Where an error applies to o
 
 Replaces the document a slot holds. If ADAM refuses the new file, the existing document stays.
 
-The token needs **add** permission on the slot’s document category, as well as this resource.
+The token needs the `applications/documents:put` tick on the slot’s document category, as well as this resource.
 
 #### Request {#applicationsdocumentsput-request}
 
@@ -616,7 +616,7 @@ The same as for `Applications/documents:post`, except that the message is `Docum
 
 Removes the document a slot holds.
 
-The token needs **delete** permission on the slot’s document category, as well as this resource.
+The token needs the `applications/documents:delete` tick on the slot’s document category, as well as this resource.
 
 #### Request {#applicationsdocumentsdelete-request}
 
