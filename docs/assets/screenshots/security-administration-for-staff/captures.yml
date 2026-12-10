@@ -1,0 +1,35 @@
+- image: security-administration-for-staff-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: Administration → Staff Groups → Manage staff groups → Add new Staff Group
+  frame:
+    mode: span
+    selectors: >
+      The "Add Staff Group" h2 to the bottom of form#newdatum (the Save this
+      Staff Group button). The page is shorter than the viewport, so the
+      900×1200 viewport was captured and cropped with Pillow to the box
+      (0, 269, 900, 772).
+    padding: 8
+  setup: >
+    Typed "Report Editing" into Group name and a one-sentence example into
+    Notes, so the Notes field shows what it is for. The form was not saved.
+    Focus was blurred before the shot, because ADAM focuses Group name on load.
+  revert: none (nothing saved)
+- image: security-administration-for-staff-08.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: Staff → Staff Administration → Staff Info → Josie Atkinson (staff 669) → permissions
+  frame:
+    mode: span
+    selectors: >
+      div.name-card (top) down to the first lines of the Assessments category
+      under Assigned Permissions. Viewport 900×743 scrolled to y 269, then
+      cropped with Pillow to 900×730 to drop a line cut in half at the bottom.
+    padding: 8
+  setup: >
+    None. Josie Atkinson was chosen from the group membership matrix: a current
+    staff member with a normal account in two groups, General Teacher and HOD,
+    as the page text describes.
+  revert: none

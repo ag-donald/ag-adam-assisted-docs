@@ -52,70 +52,132 @@ If Mathematics is above 50%, its result is used in the calculation. If it is bel
 
 ### Custom Aggregate Calculation
 
-ADAM can use a custom aggregate calculation where schools have more complex requirements. These are discussed in [detail below](#custom-aggregate-calculations).
+ADAM can use a custom aggregate calculation where schools have more complex requirements. You build it from blocks, as [described below](#custom-aggregate-calculations).
 
 ## Custom Aggregate Calculations
 
-When [editing a reporting period’s settings](reporting-period-administration.md#editing-a-reporting-period), it is possible to choose from one of four pre-defined aggregate calculations designed for the South African context. However, some schools prefer to create their own calculations which take their specific circumstances into account.
+When [editing a reporting period’s settings](reporting-period-administration.md#editing-a-reporting-period), you can choose one of the pre-defined aggregate calculations designed for the South African context. Some schools need a calculation that takes their own circumstances into account. For these, choose **Other** in the grade’s **Aggregate Calculation** field, under **Calculation Information**. An editor appears below the field, and you build the grade’s calculation in it from blocks.
 
-Custom calculations are entered using a text box which requires knowledge of the following syntax to express the calculation.
+A calculation is one block at the top, usually a **Weighted average of** the subjects and groups that make up the aggregate. Groups can hold other groups. For example, “the average of Mathematics, English and the best two of the sciences” is a **Weighted average of** two **Subject** blocks and a **Best 2 of** group that holds the sciences.
 
-There are five elements that you can use in the formulae:
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-02.png)
 
--   `M(<subject>, <weighting>)`: A Mark. fetch the mark from a single subject, provided it with a weighting
--   `W(<weighting>, <Mark>, <Mark>, …)`: calculate a weighted average of many `<Mark>`s, provide it with a weighting.
--   `T(<number>, <weighting>, <Mark>, <Mark>, …)`: find the top `<number>` of  `<Mark>`s from the list provided and give it a weighting. Note that if fewer marks are available, the weighting is reduced by the same ratio. For example, if “top 3 marks with a weighting of 3” is selected, but only 2 marks are available, the weighting will be adjusted to two thirds of the original weighting: 2.
--   `F(<number>, <weighting>, <Mark>, <Mark>, …)`: find the first `<number>` of `<Mark>`s from the list provided and weight them. Note that if fewer marks are available, the weighting is reduced by the same ratio. For example, if “first 3 marks with a weighting of 3” is selected, but only 2 marks are available, the weighting will be adjusted to two thirds of the original weighting: 2.
-- `P(<subject>, <minimum>, <alternative subject>, <weighting>)`: This fetches a subject’s mark provided it meets the `<minimum>` mark provided, otherwise it will fetch the mark from the given alternative, if it exists. The alternative could be higher or lower than the preferred mark. If the alternative is not present but the preferred subject is (and is below the minimum result) the preferred subject result is used.
+Each grade on the page has its own calculation. The editor is part of the reporting period’s settings, so only staff with the **Manage Reporting Periods** permission see it. Parents and pupils see only the aggregates it gives.
+
+### The Blocks
+
+There are three kinds of group and two kinds of subject block.
+
+-   **Weighted average of** averages the blocks inside it. Each block counts in proportion to its **Weight**.
+-   **Best _n_ of** takes the _n_ blocks inside it with the highest marks, and averages them by weight.
+-   **First _n_ of** takes the first _n_ blocks inside it that give the pupil a mark, in the order shown.
+-   **Subject** gives one subject’s mark.
+-   **Preferred subject** gives a subject’s mark if the mark is at least the minimum mark you set (**if its mark is at least**). Otherwise it gives the mark of the subject in **otherwise**, if the pupil takes that subject. If the pupil does not, it gives the preferred subject’s mark, however low. ADAM rounds both marks to whole percentages before it compares them.
 
 > [!TIP]
-> This is used specifically in the scenario where schools offer the Mathematics/Mathematical Literacy combination and want to count Mathematics in the aggregate if it is over 50%, otherwise count Mathematical Literacy. Note also, that the subject results and the minimum requirement are both rounded to their nearest percentages before the comparison is done.
+> A **Preferred subject** block suits the Mathematics and Mathematical Literacy combination: count Mathematics if it is 50% or more, otherwise count Mathematical Literacy.
 
-Each of the “`<parts>`” indicated above is now explained:
+Every block except the top one has a **Weight**. The weight sets how much the block counts against the other blocks in the same group. A weight of 0 adds nothing to the aggregate, but the block still takes one of the places in a **Best _n_ of** or **First _n_ of** group when it has a mark.
 
--   `<subject>` refers to the subject code. This is a whole number such as 15 or 44.
--   `<weighting>` refers to the relative weighting of this result to other results in the calculation.
--   `<number>` refers to the number of marks that should be selected from the list of marks provided.
--   `<Mark>` can be replaced by any one or more of the five elements above.
+Every group also has an optional **Name**. The name labels the group in the pupil’s [aggregate audit](result-and-aggregate-audit.md#aggregate-audit). A group without a name is shown there as “Group” and a number.
 
-An example of an aggregate calculation might look like this:
+A block gives no mark when the pupil takes none of its subjects. A group gives no mark when none of its blocks has a mark, or when every block it counts has a weight of 0. A group with no mark is left out of the group around it, in the same way as a subject the pupil does not take.
 
-```
-W(1,
-        M(1, 1),
-        M(2, 1),
-        P(3, 50, 4, 1),
-        W(0.5,
-                M(5, 0.25),
-                M(6, 0.75)
-        )
-        T(3, 3,
-                M(7, 1),
-                M(8, 1),
-                M(9, 1),
-                M(10, 1)
-        )
-)
-```
+If the pupil has fewer marks than a **Best _n_ of** or **First _n_ of** group asks for, the group averages the marks there are, and still counts at its full weight.
 
-This can be interpreted as follows:
+A custom calculation does not use the subjects’ **Aggregate Weighting** or **Considered Compulsory for Aggregate Calculation** settings. The blocks and their weights decide which marks count and how much. A subject’s **Subject Included in Aggregate Calculation** setting decides only whether the editor offers the subject in its list.
 
-> Calculate the weighted average of the following marks (note that this has a weighting of 1, but that is ultimately irrelevant because this result of this bracket is not weighted against anything else):
-> 
-> - Subject 1, adjusted to a mark out of 1
-> - Subject 2, adjusted to a mark out of 1
-> - Subject 3 (e.g. “Mathematics”), if it is over 50%, otherwise subject 4 (e.g. “Mathematical Literacy”), adjusted to a mark out of 1
-> - A result to count as half a subject (e.g. “Life Orientation”), consisting of a weighted average of:
-> - Subject 5, adjusted to a mark out of 0.25 (e.g. “Physical Education”)
-> - Subject 6, adjusted to a mark out of 0.75 (e.g. “LO Theory”)
-> - The best three results from the list of subject results, weighted to count as three subjects
+### Building a Calculation
 
-Note that the use of “Life Orientation” and “Physical Education” above are just to provide a context where such a calculation might be used and does not imply a recommended approach!
+The buttons above the calculation add blocks: **+ Weighted average**, **+ Best of**, **+ First of**, **+ Subject** and **+ Preferred subject**. A calculation with no blocks shows “Add a block to start”, and the first block you add becomes the top block.
 
-All spacing and commas in the calculation are entirely optional. New lines are not required and do not convey any meaning. The brackets that are used for grouping are very important. The colour used here is merely for illustrative purposes to indicate what each part represents. The colour does not appear in ADAM.
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-03.png)
 
-The expression below is identical in function to the one above, but, I think you’ll agree, a bit more difficult to understand!
+New blocks go into the top group. To add blocks to another group, click the group’s title bar to select it. The line below the buttons says where new blocks go, for example “New blocks go into Best 2 of "Electives".” Click the title bar again to go back to the top group. If the top block is a subject and you add another block, ADAM puts both inside a new **Weighted average of** group.
 
-```
-W(1 M(1 1) M(2 1) P(3 50 4 1) W(0.5 M(5 0.25) M(6 0.75)) T(3 3 M(7 1) M(8 1) M(9 1) M(10 1)))
-```
+Each block has these buttons on the right:
+
+-   **Move up** (↑) and **Move down** (↓) move the block within its group.
+-   **Remove** (✕) removes the block. Removing a group removes the blocks inside it too.
+
+With a mouse, you can also drag a block by its grip (⠿), on its left, into another place or another group. Every change can be made from the keyboard with the buttons.
+
+**Undo** and **Redo** undo and redo your changes since you opened the page.
+
+Fill in each block’s fields:
+
+-   In a **Subject** or **Preferred subject** block, choose the subject. The list holds the grade’s aggregate subjects for this reporting period: academic subjects with **Subject Included in Aggregate Calculation** set to “Yes” that pupils in the grade take on the period’s end date. A subject outside this list stays chosen if the calculation already uses it, and is shown with “(not in this grade’s aggregate subjects)” after its name.
+-   In a **Best _n_ of** or **First _n_ of** group, type the number of blocks it takes.
+-   Type the **Weight**, and a group’s **Name** if you want one.
+
+If the list of subjects is empty, the editor shows “No subjects found for this grade. Is this reporting period for the current academic year?” above the blocks. This happens for a reporting period set up for next year before the classes have rolled over, because no pupils are in the grade’s classes on the period’s end date yet.
+
+### Trying a Calculation
+
+Click **Try it**, below the calculation, to see what the calculation gives before you save it. Nothing is saved.
+
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-04.png)
+
+-   To use a pupil’s marks, type the pupil’s name in **Pupil** and choose the pupil. In **Marks from**, choose **Term** for the pupil’s marks for this reporting period, or **Year to date** for the year-to-date marks. You can choose only a pupil in the grade who has a report for this reporting period and whose academic records you may see.
+-   To use marks of your own, leave **Pupil** empty and type marks from 0 to 100 beside the subjects under “Or type marks, when no pupil is chosen”.
+
+ADAM shows the aggregate below the calculation, for example “Aggregate: 67.25”, and shows each block’s mark on the right of the block. A subject the pupil does not take shows “not taken”, and a group that gives no mark shows “no mark”. A mark that its group did not count, such as the lowest mark in a **Best _n_ of** group, is struck through. Hover over it to see “Not counted”. The marks update as you change the calculation.
+
+### Errors and Warnings
+
+ADAM checks the calculation as you build it. A problem is shown on the block that has it, and listed below the calculation with the block’s name.
+
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-05.png)
+
+Errors are listed under “This calculation cannot be saved until these are put right:”. They are:
+
+-   “This group is empty. Add a block to it or remove it.”
+-   “Choose how many blocks this group counts: 1 or more.”, for a **Best 0 of** or **First 0 of** group.
+-   “Choose a subject.” and “Choose the subject to use otherwise.”, for a subject block without a subject.
+-   “Groups can be nested at most 8 deep.”
+
+Warnings are listed under “Check that these are what you meant:”. They do not stop you saving:
+
+-   A subject is not in the grade’s list of aggregate subjects for this period.
+-   A subject is in more than one block, so it can count more than once.
+-   A group counts as many blocks as it holds, or more, so it uses all of them.
+-   A block has a weight of 0.
+
+You cannot save the page while a grade that uses **Other** has an error in its calculation. When you click **Save reporting period**, ADAM does not save. It opens that grade’s settings and moves to the block with the error. If you click before ADAM has finished checking a change, ADAM refuses the save instead: nothing on the page is saved, and ADAM shows “Nothing was saved: the aggregate calculation for Grade 10 needs correcting.” with the grade’s name. A grade that does not use **Other** can be saved with an error in its custom calculation.
+
+### Copying a Calculation from Another Grade
+
+To start from another grade’s calculation, choose the grade in the list that reads **Copy from another grade…**, beside **Undo** and **Redo**, then click **Copy**. ADAM replaces this grade’s calculation with a copy of the other grade’s calculation as it stands on the page, saved or not. Choosing a grade in the list does nothing until you click **Copy**. Use **Undo** to bring back the calculation you replaced.
+
+![](assets/screenshots/aggregate-calculations/aggregate-calculations-06.png)
+
+The list holds every other grade on the page whose calculation has blocks, whatever that grade’s **Aggregate Calculation** choice. A copied subject that is not in this grade’s aggregate subjects is shown with a warning.
+
+### Saving a Calculation
+
+Click **Save reporting period** to save the calculation with the rest of the reporting period’s settings. When you change the calculation of a grade that uses **Other**, or change a grade’s **Aggregate Calculation** choice, ADAM recalculates that grade’s aggregates for the reporting period. It then shows “The aggregates have been recalculated for” the grade and the reporting period.
+
+### A Note at the Top of the Editor
+
+Some calculations show a note at the top of the editor that begins “ADAM changed this calculation when it moved to blocks:”. The note lists what ADAM changed in the calculation, such as a part that was never used and has been removed, or a subject block that shows “Choose a subject”. It ends with “The aggregates it gives are unchanged.” or with “It used to stop with an error, so it gave no aggregate.” If the note says that parts of the calculation must be corrected, the parts are marked as errors, and you must put them right before you can save the page with **Other** chosen.
+
+The note goes away when you next save the reporting period’s settings.
+
+### Example
+
+The calculation below averages two subjects, a Mathematics and Mathematical Literacy choice, a Life Orientation mark that counts as half a subject, and the best three electives, which count as three subjects:
+
+-   **Weighted average of**
+    -   **Subject** English, **Weight** 1
+    -   **Subject** Afrikaans, **Weight** 1
+    -   **Preferred subject** Mathematics, **if its mark is at least** 50, **otherwise** Mathematical Literacy, **Weight** 1
+    -   **Weighted average of**, **Name** “Life Orientation”, **Weight** 0.5
+        -   **Subject** Physical Education, **Weight** 0.25
+        -   **Subject** LO Theory, **Weight** 0.75
+    -   **Best 3 of**, **Name** “Electives”, **Weight** 3
+        -   **Subject** History, **Weight** 1
+        -   **Subject** Geography, **Weight** 1
+        -   **Subject** Life Sciences, **Weight** 1
+        -   **Subject** Physical Sciences, **Weight** 1
+
+The subjects are an illustration, not a recommended approach.

@@ -63,7 +63,7 @@ This is the most important part, as far as ADAM is concerned, of adding a new st
 
 All the headings from **Department** to **Teaching Level (Additional)** are for Departmental uses and so should be captured carefully.
 
-ADAM will automatically fill in today’s date as the **Commencement Date** for a teacher. If you know the start date of a teacher, please capture it accurately. Set **Indefinite Employment** to “No” and fill in a **Termination Date** only for a fixed-term contract. This is so that ADAM can work out the length of time teachers have worked at the school automatically.
+ADAM will automatically fill in today’s date as the **Commencement Date** for a teacher. If you know the start date of a teacher, please capture it accurately. For a teacher who starts next year, enter their first day: they can be given classes before then. See [Staff who start later](#staff-who-start-later). Set **Indefinite Employment** to “No” and fill in a **Termination Date** only for a fixed-term contract. This is so that ADAM can work out the length of time teachers have worked at the school automatically.
 
 The **Prior Teaching Experience** is a field that determines how much teaching experience a teacher has had *before* the started teaching at your school. With this number and the calculation that ADAM works out from the teacher’s start date, ADAM can also determine the total amount of teaching experience that a teacher has.
 
@@ -94,7 +94,8 @@ ADAM does not keep a simple “employed” or “not employed” marker against 
 This matters because being current is what gives someone access:
 
 -   Only current staff members can log in. Somebody with no current contract is turned away at the login screen, even though their login name and password are still stored.
--   Only current staff members count as staff elsewhere in ADAM. They are the ones offered when a class is given a teacher, and the ones who appear in staff lists and in security group listings.
+-   Only current staff members count as staff elsewhere in ADAM. They are the ones who appear in staff lists and in security group listings.
+-   A class can be given a teacher who is current, or whose contract starts later. Only a staff member who has left cannot be given a new class. See [Staff who start later](#staff-who-start-later).
 
 Because it is a list and not a switch, a staff member can leave and return, work a series of fixed-term contracts, or be signed up now for a post that only starts next term.
 
@@ -131,7 +132,7 @@ If there are multiple employment records, as appear in the screenshot above, one
 
 Ensure that the termination date is accurate, and click on the button **Terminate employment** at the bottom of the screen. The date must be a real date on or after the contract’s commencement date; anything else is refused and you are returned to this screen.
 
-If the termination date you enter is today or in the future, the contract stays current until that date has passed. ADAM re-checks employment records every hour, so access ends on the correct day without anybody having to remember to come back and do it. See [Cron Service](cron-service.md#cron-service) for more about these background checks.
+If the termination date you enter is today or in the future, the contract stays current until that date has passed. ADAM re-checks employment records every hour, so access ends on the correct day without anybody having to remember to come back and do it. See [Cron Service](cron-service.md#cron-service) for more about these background checks. A contract that ends on 31 December ends as soon as the year-end roll-over finishes. See [Roll-over Mode](year-end-functions.md#roll-over-mode).
 
 At the moment a contract stops being current, three things happen:
 
@@ -147,11 +148,14 @@ When a former staff member comes back, **do not add them again as a new staff me
 
 #### Step 1: Find the staff member
 
-Former staff members are still in ADAM, but they are kept out of the way. In the drop-down lists used to choose a staff member — including the one on “**Staff Info**” — they appear at the bottom of the list, under a heading that reads **Previous Staff Members**:
+Former staff members are still in ADAM, but they are kept out of the way.
 
-![A staff drop-down list scrolled to the boundary between current staff and the section headed Previous Staff Members](assets/screenshots/staff-information/staff-information-19.png)
+-   On “**Staff Info**”, type part of their name, their initials or their username into the box. A former staff member is marked **Left** in the list of matches.
+-   In the other drop-down lists used to choose a staff member, such as the **Teacher** list on a class, they appear at the bottom of the list, under a heading that reads **Previous Staff Members**. See [Staff who start later](#staff-who-start-later) for a picture of these headings.
 
-Past staff members appear under their own heading at the end of the list.
+![The Staff Info lookup with "Mann" typed, listing one current staff member and three marked Left](assets/screenshots/staff-information/staff-information-26.png)
+
+Former staff members are marked **Left** in the lookup on Staff Info.
 
 #### Step 2: Add the new contract
 
@@ -183,6 +187,21 @@ Two things are worth checking on a return:
 
 -   **Their personal details.** Contact numbers, addresses and qualifications may have changed while they were away. See [Online Staff Update Forms](#online-staff-update-forms) below for a tidy way to have them confirm their own details.
 -   **Whether their information has been erased.** ADAM can be set to remove the personal information of past staff members after a period, using the setting **Delete personal information from past staff members**, found in “Site Settings” under “Data Management” in the “Data Retention” section. If a staff member returns after that period has passed, their personal details will have to be captured again. Their work in ADAM — marks, comments and assessments — is not affected.
+
+### Staff who start later
+
+A staff member whose contract has not started yet is not current. This is usually a new teacher hired for next year, or a former staff member who will return. They cannot log in until their contract starts. They have not left the school either, and ADAM treats them differently from staff who have left:
+
+-   In the drop-down lists used to choose a staff member, such as the **Teacher** list on a class, they appear under a heading that reads **Starting Later**. This section comes after the current staff and before **Previous Staff Members**.
+-   They can be given classes before their first day, so next year’s classes can be set up with next year’s teachers. See [Creating a new class](class-management.md#creating-a-new-class).
+
+![A staff drop-down list showing the end of the current staff, a staff member under the Starting Later heading, and the start of the Previous Staff Members section](assets/screenshots/staff-information/staff-information-19.png)
+
+Staff whose contracts have not started appear under **Starting Later**.
+
+The staff member becomes current on the **Commencement Date** of their contract. ADAM re-checks employment records every hour, so nobody has to switch them on. A contract that starts on 1 January becomes current as soon as the year-end roll-over finishes, so a new teacher can log in and appears among the current staff straight away. See [Roll-over Mode](year-end-functions.md#roll-over-mode).
+
+To list every staff member whose contract has not started yet, use “**Staff scratch list by contract**” with **Future contracts (not yet started)** ticked. See [Finding current, past and future staff](#finding-current-past-and-future-staff).
 
 ### Overlapping contracts
 

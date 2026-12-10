@@ -1,19 +1,3 @@
-- image: promotion-requirements-05.png
-  captured: 2026-11-25
-  host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
-  as: staff
-  path: Administration → Academic Administration → Edit promotion requirements → Add new promotion decision
-  frame:
-    mode: span
-    selectors: >
-      The "Add Promotion Requirement" h1 to the bottom of the
-      form[action$="/admin/academic/promotions/add"], viewport 900×1169.
-    padding: 8
-  setup: >
-    Nothing entered. The Grades list was scrolled to start at Grade 3 so that
-    Grades 8 to 12 show; the screenshot site's grades run from "Grade 0000" to
-    "Grade 22". Focus removed from the Description field.
-  revert: none
 - image: promotion-requirements-08.png
   captured: 2026-12-01
   host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
@@ -50,3 +34,201 @@
     result. The viewport must reach the bottom of the form: a shorter one makes
     the Save decision bar float over the table.
   revert: Done, with promotion-requirements-08.png.
+- image: promotion-requirements-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Pupil Info (Bailey, Kabir, pupil 8045) → academic records → aggregate and promotion history, College Michaelmas Term 2026
+  frame:
+    mode: element
+    selectors: div.section.col_full containing the "Aggregate and Promotion Results" h3
+    padding: 0
+  setup: >
+    Reporting → Promotion Results → Recalculate Aggregate and Promotions for
+    College Michaelmas Term 2026, Grade 8, all pupils, so that the stored
+    reasons use the rule wording. No Grade 8 pupil meets "Promoted (Grade 8)"
+    in this data, so the decision shown is Fail with its reasons.
+  revert: none (recalculated decisions are derived data)
+- image: promotion-requirements-03.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development b4896cb4e3, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Administration → Academic Administration → Edit promotion requirements
+  frame:
+    mode: span
+    selectors: >
+      The "Promotions" h1 to the bottom of the second data row of the first
+      table (Promoted (Grades 10 - 12) D), full width.
+    padding: 8
+  setup: none. The notes under the descriptions come from the migrated rules.
+  revert: none
+  note: >
+    Recaptured 2026-12-10 for issue #142: the page now has a History of
+    changes link beside Add new promotion decision, and a history action on
+    each row. Taken after the setup for promotion-requirements-14.png had been
+    put back, so the order is as found.
+    Recaptured again 2026-12-10, same frame, after phinor/adam#725 let the
+    Actions column wrap: the buttons now stack and the Description column
+    is no longer squeezed.
+- image: promotion-requirements-05.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grades 10 - 12) BD, promotion 8)
+  frame:
+    mode: span
+    selectors: >
+      The "Edit Promotion Requirement" h1 to the bottom of the second
+      .promotion-rules-card (One official language at HL Level), full width.
+    padding: 8
+  setup: >
+    Nothing changed. The floating "Save this promotion result" bar
+    (form .control.is-floating, position: sticky) was set to position: static
+    with an inline style so that it did not cover the rule card; focus was
+    removed from the Description field and the underline left to settle.
+  revert: none (nothing saved)
+  note: >
+    Recaptured 2026-12-10 for issue #142: the page now has a History of this
+    decision link above the form.
+- image: promotion-requirements-06.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grades 10 - 12) BD, promotion 8)
+  frame:
+    mode: element
+    selectors: .promotion-rules-card:last-child (a new rule card)
+    padding: 0
+  setup: >
+    Unsaved: + Rule, description "Four subjects at 50% and two more at 30%",
+    first tier 4 at 50, + Add a tier 2 at 30, From All subjects, Except Life
+    Orientation (DBE 42). The sticky save bar was set to position: static.
+    Focus removed.
+  revert: none (never saved; page reloaded)
+- image: promotion-requirements-10.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (promotion 8) → new rule card → + Choose subjects
+  frame:
+    mode: span
+    selectors: >
+      The top of .promotion-rules-card:last-child to the bottom of
+      .promotion-rules-picker, viewport 900×594, then cropped with Pillow to
+      x 229–871 (the card's width plus 8px) to drop the empty label column.
+    padding: 8
+  setup: >
+    Same unsaved rule card as promotion-requirements-06.png, before From was
+    chosen; "home" typed in the search box, which keeps focus. The picker is
+    drawn in the page flow (position: static), not as a popover. The sticky
+    save bar was set to position: static.
+  revert: none (never saved)
+  note: The picker's footer reads "matchs" in this ADAM build (ADAM fault, filed separately).
+- image: promotion-requirements-11.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (promotion 8) → Subjects counted as one
+  frame:
+    mode: element
+    selectors: .promotion-rules-combined
+    padding: 0
+  setup: >
+    Unsaved: + Combine subjects, name "Physical Sciences (combined)", + Add
+    subject Physical Sciences (7) and FS Physics (57), weights left at 1.
+    The data has no modular subjects, so two related subjects stand in for
+    modules. Focus removed.
+  revert: none (never saved)
+- image: promotion-requirements-12.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grade 8), promotion 3) → Test against a pupil
+  frame:
+    mode: element
+    selectors: "#promotion-rules-test"
+    padding: 0
+  setup: >
+    Pupil Bailey, Kabir (8045), Reporting period College Michaelmas Term 2026,
+    Test clicked. The rules are the saved ones; the test writes nothing.
+    Focus removed; the sticky save bar was set to position: static.
+  revert: none
+- image: promotion-requirements-14.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → history (Promoted (Grade 9), promotion 4)
+  frame:
+    mode: span
+    selectors: >
+      The "History of Promoted (Grade 9)" h1 to the bottom of the fifth
+      .promotion-history-entry (the starting point), full width. The
+      "Order changed" details of the second entry were opened (details.open =
+      true in the page) to show the side-by-side order.
+    padding: 8
+  setup: >
+    Through the pages, as staff_id 1: promotion 4's Result changed from
+    "Promoted" to "Promoted to Grade 10" and its "Mathematics at 40%" minimum
+    from 40 to 50, saved; then moved up and down again on the list page;
+    then put back with Restore this version on its starting point. Journal:
+    shots/journal.log, issue-142, 2026-12-10 13:27.
+  revert: >
+    Done: the restore returned the result and rules to the starting point,
+    and the two moves cancel out. Checked against the baseline history row:
+    priority, result, rules and criteria match. The four history rows the
+    setup wrote stay; they are what the picture shows.
+- image: promotion-requirements-15.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → history (Condoned (Grade 9), promotion 6) → Restore this version (starting point)
+  frame:
+    mode: span
+    selectors: >
+      The "Restore this version" h1, .promotion-history-columns and the last
+      p in main#body (the Restore this version and Cancel buttons).
+    padding: 8
+  setup: >
+    Promotion 6 (disabled, no rules) had its Result changed from "Condoned"
+    to "Condoned to Grade 10" through the edit page, then the confirmation
+    page for its starting point was captured and Restore this version
+    clicked. A decision with no rules was chosen on purpose: the rule
+    summaries on this page name the wrong subjects for DBE decisions (see
+    TODO.md), and every decision with rules on this site uses DBE codes.
+  revert: >
+    Done by the restore: result back to "Condoned", still disabled, checked
+    against the baseline history row. Its two history rows stay.
+- image: promotion-requirements-20.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development b4896cb4e3, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Administration → Academic Administration → Edit promotion requirements
+  frame:
+    mode: span
+    selectors: >
+      The last three rows of the first table.rowhighlight in main#body
+      (Current Promotion Criteria): 9. Promoted (Grade 8), 10. Promoted
+      (Grade 9) and 11. Failure, the final promotion decision.
+    padding: 8
+  setup: none. The final decision shows its defaults, Failure and Fail.
+  revert: none
+  note: >
+    Numbered 20 so that it cannot collide with new images for issue #142,
+    which was written at the same time on the same page.
+    Recaptured 2026-12-10, same frame, after phinor/adam#725 let the
+    Actions column wrap: the buttons now stack.
+- image: promotion-requirements-21.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (11. Failure) → Edit the Final Promotion Decision
+  frame:
+    mode: span
+    selectors: >
+      The "Edit the Final Promotion Decision" h1 in main#body to the bottom
+      of form#finalpromotiondecision, full page width.
+    padding: 8
+  setup: >
+    Nothing changed and nothing saved. Focus removed from the Description
+    field, which takes it when the page opens.
+  revert: none

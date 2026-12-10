@@ -111,7 +111,7 @@ The next set of options is titled **Calculation Information** and allows you to 
 -   Top _n_ Subjects calculates a weighted average using only the top seven subjects.
 -   Top _n_ Subjects (with compulsory) calculates a weighted average using any subjects that are marked as **compulsory for aggregate calculation** with the highest from the remaining subjects until _n_ subjects have been included. *This is the option typically chosen for* *NSC* *grades.*
 -   Top _n_ Subjects (with compulsory, Maths/Lit combo) calculates the average using the above calculation with the added step of checking whether a candidate offers both Mathematics and Mathematical Literacy. Using the Umalusi guidelines, if the result for Mathematics is 50% or higher, the Mathematical Literacy result is discarded. If it is not, the Mathematics mark is discarded.
--   Other uses a manually entered calculation to calculate the aggregate. This is [explained in some detail elsewhere in the documentation](aggregate-calculations.md).
+-   Other uses a calculation built from blocks. Choosing it shows an editor below the field. See [Custom Aggregate Calculations](aggregate-calculations.md#custom-aggregate-calculations).
 
 ### Other Settings and Advanced Options
 

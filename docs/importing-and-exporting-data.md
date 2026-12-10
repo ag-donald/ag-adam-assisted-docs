@@ -313,7 +313,7 @@ Without a pupil column, the import stops and the **Job result** reads: “The jo
 -   To put pupils into **classes that already exist**, the simplest column is `class_id`. A **Classes** export from [CSV Export](#csv-export) lists every class with its `class_id`, next to the subject, teacher and grade level of the class.
 -   To **create new classes**, each row needs all four of these columns:
     -   `class_subject_id`: a current subject. A **Subjects** export lists the `subject_id` of each subject.
-    -   `class_staff_id`: a current staff member, who becomes the class’s **Teacher**. A **Staff** export lists the `staff_id` of each staff member.
+    -   `class_staff_id`: a current staff member, or one whose contract starts later, who becomes the class’s **Teacher**. A **Staff** export lists the `staff_id` of each staff member.
     -   `class_grade_id`: the class’s **Grade Level**, which says whether the class has marks. It is not the grade the class is in. `1` is an academic class with marks, and `2` is a non-academic class. It must not be 0. A **Classes** export shows the `class_grade_id` of each existing class, with its name in the `#grade_description` column.
     -   `class_description`: the **Class Description**, which tells the class apart from other classes of the same subject and grade, for example `A`. There is no need to repeat the grade or subject in it.
 
@@ -321,7 +321,7 @@ Without a pupil column, the import stops and the **Job result** reads: “The jo
 
     These columns are also optional when ADAM creates a class: `class_language_id` (the **Language Of Teaching and Learning**, using the [language codes](appendix-a-import-and-export-codes.md#language-codes)), `class_venue` (**Teaching Venue(s)**), `class_teachingtime` (**Teaching Time**, in minutes per week) and `class_teacherreporttext` (**Reporting Teacher**). The fields are described in [Creating a new class](class-management.md#creating-a-new-class).
 
-    A row that matches no class, and that lacks one of the four required columns or names a subject or staff member that is not current, is skipped. The result does not mention these rows.
+    A row that matches no class, and that lacks one of the four required columns, names a subject that is not current, or names a staff member who has left the school, is skipped. The result does not mention these rows.
 
 Rows that describe the same class are grouped: ADAM creates the class once and adds every pupil on those rows to it.
 

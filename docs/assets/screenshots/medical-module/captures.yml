@@ -19,9 +19,10 @@
     en-GB), so the date fields read 16/09/2026, 08:00 rather than the en-US 09/16/2026, 08:00 AM
     of the first attempt. Framing and data unchanged.
     The brief asked for a Type to be chosen so the absent default would visibly carry across.
-    It cannot: the form's script listens for input[name='offsport_type_id'] but DataEditor
-    names the radios edit[offsport_type_id], so the handler binds to nothing. Every type on
-    this school also defaults to No. The manual was corrected to say so.
+    At capture time it could not: the form's script listened for input[name='offsport_type_id']
+    but DataEditor names the radios edit[offsport_type_id], so the handler bound to nothing.
+    phinor/adam#702 fixed the selectors, and choosing a Type now copies its default. The image
+    stays accurate without a retake: Injury, like every type on this school, defaults to No.
 - image: medical-module-16.png
   captured: 2026-09-16
   as: staff (staff_id 1, Antonio Watson, development login bypass)
@@ -110,22 +111,6 @@
     Antibiotics columns the page describes are off screen. The capture also showed that the
     dropdown filters are Class, Grade, Location, Type, Absent and Concussion — the page had listed
     them one column out, because the DataTables column indices count the leading row number.
-- image: medical-module-19.png
-  captured: 2026-09-16
-  as: staff (staff_id 1, Antonio Watson, development login bypass)
-  path: Administration tab → Medical Administration → Manage Off Sport Alerts
-  frame:
-    mode: span
-    selectors: >
-      The "Current Alerts" h2 down to the end of the "No alerts found." text under "Disabled
-      Alerts" (a bare text node, measured with a Range). 247px.
-    padding: 8
-  setup: >
-    Two alerts created through Add a new Off Sport alert: Injury, emailing Mrs Una Bailey and the
-    teachers of Rugby (A), Hockey (A) and Soccer; Illness, emailing the teachers of Register Class
-    and Grade Tutor. The Illness alert was then edited to add Mrs Nicky Barnes, because with no
-    staff chosen its row read "Unknown, Grade Tutor, Register Class" — see TODO.md.
-  revert: none
 - image: medical-module-09.png
   captured: 2026-11-17
   as: family (van der Merwe family, Dr Alec van der Merwe and Ms Caitlyn Daniel, family 2304, through Families → Security → Login as a family)
@@ -144,3 +129,41 @@
     the privileges page checked to confirm.
   note: >
     Captured on the screenshot site, https://screenshot.theta.adam.co.za/ (adam_agent_screenshot, randomised data), with a scripted Playwright Chromium on the same binary, viewport, en_ZA locale and single-origin request filter as .mcp.json, because the Playwright MCP server had not been restarted onto the new host. Replaces a capture taken earlier on 2026-11-17 against dev.theta.adam.co.za, whose database holds a real school's data.
+- image: medical-module-02.png
+  captured: 2026-12-10
+  host: docs.localhost:8125 (development screenshot site, ADAM origin/development 4b58a3c818)
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Medical Administration → Manage Medical Examination Types
+  frame:
+    mode: span
+    selectors: >
+      The "Manage Medical Examination Types" h1 down to the foot of the last table ("Disabled
+      Medical Examination Types", no records). Includes the new line linking to the staff alerts
+      page.
+    padding: 8
+  setup: none — the six examination types are the randomised school's own
+  revert: none
+  note: >
+    Re-captured for adam-docs#140: the page now says "To tell staff when an examination is saved,
+    add a medical examination alert on the staff alerts page."
+- image: medical-module-03.png
+  captured: 2026-12-10
+  host: docs.localhost:8125 (development screenshot site, ADAM origin/development 4b58a3c818)
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Medical Administration → Manage Medical Examination Types → Add new Medical Examination Type (?action=add)
+  frame:
+    mode: span
+    selectors: >
+      The "Manage Medical Examination Types" h1 down to the "Save this Medical Examination Type"
+      button. Viewport 900x2000, so that the sticky button bar sits below the form.
+    padding: 8
+  setup: >
+    Exam Type Description typed in the browser only: "Height and Weight Check". Both portal
+    settings left at No. Never saved.
+  revert: none — nothing was saved
+  note: >
+    Re-captured for adam-docs#140 (the Automatically notify staff field is gone), which also
+    settles the TODO.md brief: an ordinary examination type and the "permissions … pupil
+    permissions groups" help text.

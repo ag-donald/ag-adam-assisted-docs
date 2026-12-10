@@ -64,3 +64,25 @@
 # nothing to sit below. See TODO.md for the setup needed.
 # Side effect worth knowing: logging in as family 3090 required accepting the
 # demonstration online agreement, which is now recorded as accepted for them.
+
+- image: parent-and-pupil-portal-08.png
+  captured: 2026-12-07
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development c205d36491, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  path: Administration → Site Administration → Edit site settings → Security tab
+  frame:
+    mode: span
+    selectors: >
+      The Pupil & Family Access heading row down to the bottom of the
+      "Family Detail - No ID Number Found Reports" row (rows found from
+      [name="setting[pupillogindefaultpriv]"]).
+    padding: 8
+  setup: >
+    The floating save bar (form.formtable div.control) was set to
+    position: static in the browser. Nothing was changed or saved. The
+    "No ID Number Found" field is empty on this database.
+  revert: none needed
+  note: >
+    Recaptured for issue 115. The heading is now Pupil & Family Access, the
+    setting says "permissions", and Default Pupil Login Method has moved to
+    the Pupils & Families tab.

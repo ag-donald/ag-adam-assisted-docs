@@ -217,7 +217,7 @@ Set **Show on Summary Parent and Pupil Portal** to “Yes” to show the results
 > [!WARNING]
 > The login groups for parents and pupils must also be given the **View medical reports** permission before the results appear on the portal.
 
-The staff chosen under **Automatically notify staff** are emailed the readings each time an examination of this type is saved, whether by a member of staff or on the portal.
+To tell staff when an examination of this type is saved, add a copy of **Medical examination alerts** on the **Staff Alerts** page. The link at the top of **Manage Medical Examination Types** goes there. See [Medical Examination Alerts](staff-alerts.md#medical-examination-alerts).
 
 The **Instructions shown to parents or pupils** appear at the top of the form on the portal, exactly as you capture them, so write them for that audience.
 
@@ -284,7 +284,7 @@ Once you’ve added a new metric, you may wish to have it [included in a specifi
 
 ### Parents and Pupils Completing Medical Examinations
 
-Parents and pupils can complete any examination type set to **Allow Completion via Parent and Pupil Portal**. They click **Complete Medical Examination** under the **Medical Records** heading on the pupil’s card on the portal, choose the examination if more than one is available, answer every question, and click **Save Examination**. The examination is saved against the pupil with that day’s date, and ADAM emails it to any staff named in **Automatically notify staff**.
+Parents and pupils can complete any examination type set to **Allow Completion via Parent and Pupil Portal**. They click **Complete Medical Examination** under the **Medical Records** heading on the pupil’s card on the portal, choose the examination if more than one is available, answer every question, and click **Save Examination**. The examination is saved against the pupil with that day’s date, and ADAM alerts the staff chosen in any [medical examination alert](staff-alerts.md#medical-examination-alerts) for that type.
 
 The option appears only to login groups holding **Complete medical exams** (see [Permissions for Parents and Pupils](#permissions-for-parents-and-pupils)). The form shows the **Instructions shown to parents or pupils** exactly as you capture them, so write them for that audience. Parents and pupils cannot edit or delete an examination once submitted; staff with edit rights must correct it.
 
@@ -298,7 +298,7 @@ What parents and pupils see is described in [Medical Examinations: A Guide for P
 
 ## Off Sport
 
-The off sport list records pupils who have been excused from sport, for how long, and why. It feeds the sports staff their daily list by email, and it can mark the pupil as absent in roll call.
+The off sport list records pupils who have been excused from sport, for how long, and why. It feeds the sports staff their daily list through the [off sport alerts](#off-sport-alerts), and it can mark the pupil as absent in roll call.
 
 ### Viewing the Off Sport List
 
@@ -325,10 +325,10 @@ Record:
 
 ![](assets/screenshots/medical-module/medical-module-18.png)
 
-**Counts as Absent for Roll Call** starts at **No** for every new entry. Set it to **Yes** for a pupil who will be away from roll calls, not merely sitting out a practice.
+**Counts as Absent for Roll Call** starts at **No** for every new entry. When you choose a **Type**, the form sets it to that type’s own absent setting (see [Managing Off Sport Types and Locations](#managing-off-sport-types-and-locations)). You can still change it before saving: set it to **Yes** for a pupil who will be away from roll calls, not merely sitting out a practice.
 
 > [!NOTE]
-> Each off sport type carries its own absent setting, and the form is meant to copy that setting across when you choose a **Type**. At present it does not, so check **Counts as Absent for Roll Call** by hand every time.
+> Changing the **Type** of an existing entry also resets **Counts as Absent for Roll Call** to the new type’s setting, so check the field before you save.
 
 > [!NOTE]
 > **Concussion** and **Antibiotics** have their own columns on the off sport list, and **Concussion** has its own filter. A school with a concussion protocol can therefore produce the list of pupils currently under it without needing a separate record anywhere.
@@ -341,36 +341,17 @@ See [Roll Calls](roll-calls.md#roll-calls) for how planned absences behave.
 
 ### Managing Off Sport Types and Locations
 
-Navigate to **Administration → Medical Administration → Manage Off Sport Types** to maintain the reasons, each of which records whether it normally counts as absent for roll call, and **Manage Off Sport Locations** to maintain the places a pupil can be sent.
+Navigate to **Administration → Medical Administration → Manage Off Sport Types** to maintain the reasons. Each type’s **Default 'Absent' for new records** is the value the off sport form puts into **Counts as Absent for Roll Call** when that type is chosen. **Manage Off Sport Locations**, in the same menu, maintains the places a pupil can be sent.
 
 ### Off Sport Alerts
 
-An off sport alert emails staff a list of the pupils who are off sport today. Each alert watches one off sport type, so a school can treat concussion differently from a sprained ankle.
+An off sport alert emails staff a list of the pupils who are off sport today, with their **Name**, **Class**, **From** and **To** dates and any **Notes**. Each alert watches one off sport type, so a school can treat concussion differently from a sprained ankle.
 
-Navigate to **Administration → Medical Administration → Manage Off Sport Alerts**. Existing alerts are shown under **Current Alerts**, with anything switched off under **Disabled Alerts**. Each row names the off sport reason it watches and everybody it emails: the staff chosen by name, followed by the subjects whose teachers are told.
+Off sport alerts are set up on the **Staff Alerts** page, with the school’s other staff alerts. Navigate to **Administration → Messaging Administration → Staff Alerts**. **Administration → Medical Administration → Manage Off Sport Alerts** opens the same page. Under **Off-sport alerts**, add one copy for each off sport type that staff need to be told about, and choose for each copy its days and times, its recipients and how it is sent.
 
-![](assets/screenshots/medical-module/medical-module-19.png)
+To give each coach a list of only the pupils they coach, choose **Subject teachers** as the recipients and limit them to the sport subjects. A coach also needs the **Receive off-sport alerts**, **View Off Sport** or **View medical information** permission, or ADAM does not send them the alert.
 
-Click **Add a new Off Sport alert**, or **edit** an existing one, and set:
-
--   **Off Sport reason:** which off sport type this alert watches. One alert watches one reason; set up several alerts to cover several reasons.
--   **Email staff:** staff who should always receive the full list, whoever they teach. This is for the director of sport or the head of the sanatorium, and should be the exception rather than the rule.
--   **Email teachers of these subjects:** choose subjects, and the teacher of each class in those subjects is emailed about the pupils they teach and nobody else. Choosing the sports subjects here is what gets each coach their own list.
-
-The email carries a table of the pupils on the list, with their **Name**, **Class**, **From** and **To** dates and any **Notes**. No email is sent to a member of staff who has nobody to be told about, and if nobody is off sport at all, nothing goes out.
-
-When editing an alert, **Save as a new alert** keeps the original and creates a copy carrying your changes, which is the quick way to build a second alert that differs only in its reason. **Save the alert** updates the one you opened.
-
-Alerts can be disabled and re-enabled rather than deleted, which moves them between the two tables.
-
-### When the Alerts Are Sent
-
-Navigate to **Administration → Site Administration → Edit site settings** and, on the **Notifications & Scheduling** tab under the **Medical Alerts** heading:
-
--   **Off Sport Alerts** sets the times of day the alerts go out. More than one time can be chosen, in which case a revised list is sent at each. The default is 14:00, which is before most schools’ sport starts.
--   **Off Sport Alert Days** sets which days of the week they are sent at all. The default is Monday to Friday.
-
-For any of this to happen, the [cron service](cron-service.md#cron-service) must be running.
+Everything about these alerts is described in [Off-sport Alerts](staff-alerts.md#off-sport-alerts), on the Staff Alerts page.
 
 ## The Medical Report
 
@@ -403,7 +384,6 @@ Navigate to **Administration → Site Administration → Edit site settings**. T
 | **Pupils & Families → Medical Information** | **Medical Information** | Chooses which additional pupil fields appear on the medical records summary. |
 | **Pupils & Families → Medical Information** | **Pupil Account Field**, **Staff Account Field** | Which field supplies the account number on the [stock transaction reports](medical-stock.md#account-numbers-on-the-reports). |
 | **Documents → Categories** | **Medical Module Categories** | Which document repository categories appear on the **Documents** tab. Leaving this empty removes the tab. |
-| **Notifications & Scheduling → Medical Alerts** | **Off Sport Alerts**, **Off Sport Alert Days** | When the [off sport alerts](#off-sport-alerts) are sent. |
 | **Attendance → Roll Call** | **Reason to show for Off Sport** | The absence reason shown in roll call for a pupil who is off sport. |
 
 ## Permissions
@@ -434,10 +414,12 @@ The medical permissions sit in the **Wellbeing** group, and are [assigned to sta
 | **Manage Causes** (`medical_causes_manage`) | Maintain the list of medical causes. |
 | **View Off Sport** (`medical_offsport_view`) | See the off sport list and a pupil’s off sport tab. |
 | **Manage Off Sport** (`medical_offsport_manage`) | Add and edit off sport entries, types and locations. |
-| **Edit Off Sport Alerts** (`offsportalert_edit`) | Create and edit the off sport alerts. |
+| **Edit Off Sport Alerts** (`offsportalert_edit`) | Set up the [off sport alerts](staff-alerts.md#off-sport-alerts) on the Staff Alerts page. |
+| **Receive off-sport alerts** (`medical:receive-offsport-alerts`) | Receive the off sport alerts the staff member is chosen for, without other access to medical records. |
 | **Manage Chargeable Entites** (`medical_billing_manage`) | Maintain the [chargeable entities](medical-stock.md#chargeable-entities). |
 | **View Medical Transactions Report** (`medical_transaction_view`) | Run the three [stock transaction reports](medical-stock.md#the-stock-transaction-reports). |
-| **Manage Medical Examination Details** (`medical_exam_manage`) | Maintain examination types and metrics. |
+| **Manage Medical Examination Details** (`medical_exam_manage`) | Maintain examination types and metrics, and set up the [medical examination alerts](staff-alerts.md#medical-examination-alerts). |
+| **Receive medical examination alerts** (`medical:receive-exam-alerts`) | Receive the medical examination alerts the staff member is chosen for, without other access to medical records. |
 | **View Medical Examination Report** (`medical_exam_report`) | Run the medical examinations report. |
 
 The **Medical report** on the **Lists and Labels** menu has its own permission, **Medical report** (`reportmedical_view`), which sits with the other pupil reports rather than in the Wellbeing group.

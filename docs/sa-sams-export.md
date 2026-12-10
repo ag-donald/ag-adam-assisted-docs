@@ -170,6 +170,9 @@ ADAM also checks:
 -   **School Info**: the details of the school being exported, such as its school name, telephone number and EMIS number. Each error links to the page where the value is corrected: the School Information page for the default profile, or the profile’s own page.
 -   **School Profiles**: that no other profile has the same EMIS number.
 -   **Principal**: that a principal has been chosen and is still on the staff. If not, the report names the person ADAM has guessed. The report also shows an error when the principal is not employed on the export date, has a **Nature of Appointment** of Not Employed, or does not have the **Post Level** Principal. See [The School Principal](#the-school-principal).
+-   **Pupil LURITS Numbers**: pupils whose LURITS number contains anything other than digits, such as a date typed into the field by mistake. The report shows the value that is stored. SA-SAMS stores the LURITS number as a number, so ADAM sends such a pupil to SA-SAMS without one, as 999999999, the number SA-SAMS uses for a learner with no LURITS number. The pupil and their absences and subjects are still exported. Correct the **LURITS Number** on the pupil’s record (**Pupils → Pupil Administration → Edit a pupil’s information**), or clear it if the pupil has none. A pupil with no LURITS number is not listed.
+
+![](assets/screenshots/sa-sams-export/sa-sams-export-10.png)
 
 Under **Notices**, ADAM lists anyone who is the principal of more than one profile, and every other educator with the **Post Level** Principal who will be sent as a Deputy Principal. Notices are not errors.
 
@@ -231,6 +234,14 @@ If your export results in an error, you will be frustrated by the lack of insigh
 
 While we wish everyone an error free experience, this is the first iteration of this feature and we kindly ask your patience as we iron out any unexpected bugs and issues that may arise!
 
+### Information SA-SAMS Refused
+
+SA-SAMS sometimes refuses some of the information while the database is being built. The download link still appears, but the page also shows a section headed **Information SA-SAMS Refused**, with the message “SA-SAMS refused some of the information while the database was built, so it is missing from the download. Correct the information in ADAM and export again.”
+
+Below the message is a list. Each entry explains in plain words what was left out and why. When SA-SAMS cannot add a learner, for example, the entry also says how many of that learner’s absences and subjects were left out with them. An entry about one learner or staff member starts with their name and Pupil ID or Staff ID, which links to the pupil’s profile or the staff member’s record.
+
+The database still downloads, and SA-SAMS opens it without complaint, but the information listed is missing from it. This section is the only place that tells you. Correct the information in ADAM, then perform the export again and download the new database. Every export builds a new database, so the corrections reach SA-SAMS only in the new one.
+
 ## What To Do Next...
 
 Now that you have downloaded the database, you will need to open it with the SA-SAMS software to verify that the information has been imported correctly and that your database is valid and meets the SA-SAMS requirements. Sadly, this is beyond the scope of this help document and you are requested to pass queries about the operations and functions of SA-SAMS to your district office for resolution.
@@ -252,13 +263,17 @@ Once installed, look for the “**EdusolSAMS**” icon in your Start menu. When 
 
 Click on “**Continue**” to open the database.
 
-The details to log into this database are as follows:
+### Logging in to the database
+
+Log in to the database with these details:
 
 |Username|Password|
 |-|-|
-| administrator| admin        |
+|adamadmin|AdamPass!|
+
+This user has the SA-SAMS profile “Principal/Management”.
 
 > [!NOTE]
-> Please note that once you’ve opened the database, SA-SAMS will require you change this password to something more complicated. Please don’t lose the password: we cannot help recover it and a new export will need to be performed.
+> SA-SAMS asks you to choose a new password the first time you log in. Please don’t lose the password: we cannot help recover it, and a new export will need to be performed. Every export builds a new database, so log in to each newly exported database with **AdamPass!** again.
 
 From this point, you will need to follow the specific instructions from your district office.

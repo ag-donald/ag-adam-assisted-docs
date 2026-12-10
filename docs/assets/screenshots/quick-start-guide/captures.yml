@@ -1,0 +1,18 @@
+- image: quick-start-guide-01.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: >
+    Staff dashboard; pressed / to move the cursor to the "Search for
+    anything..." box, then typed "mark" and waited for the list of matches
+  frame:
+    mode: span
+    selectors: >
+      div#breadcrumb (the header line with home, the logged-in message,
+      the search box and log out) down to the bottom of the open
+      #search-results popover; full 900px width
+    padding: 8
+  setup: >
+    None. "mark" was chosen because its 20 matches include all four
+    types: menu, pupil, family and staff.
+  revert: none

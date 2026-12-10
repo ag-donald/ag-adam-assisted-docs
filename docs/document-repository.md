@@ -52,7 +52,7 @@ Click on the “change” option to adjust the permissions for that group:
 
 ![](assets/screenshots/document-repository/document-repository-03.png)
 
-When done, click on the **Save privileges** button.
+When done, click on the **Save permissions** button.
 
 Note that if you change the permissions for a restricted group, ADAM will show the following warning:
 
@@ -160,7 +160,7 @@ Next to each category is a “change” option. Click on this option to change t
 
 Next to each option, click on “Read”, “Add” or “Delete” to assign that group the associated permissions.
 
-Click on the “Save privileges” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
+Click on the “Save permissions” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
 
 ### File Types Staff May Upload
 
@@ -169,6 +169,13 @@ A site setting controls which file types staff are allowed to upload into the do
 If you upload one or more documents whose type is not on this list, ADAM skips those files and shows a warning that names them and lists the accepted types, so that nothing disappears without explanation — for example *These files were not uploaded because their type is not allowed: notes.key. Accepted types: PDF document, JPEG image, …*
 
 This staff allow-list is separate from the per-slot accepted types you set for parent and applicant uploads (see [Creating Upload Spaces](#creating-upload-spaces)). The **Document Repository Banned Filetypes** setting alongside it always applies as a final backstop, regardless of what is allowed.
+
+## API Token Permissions
+
+Another program can read, add, change and delete documents through ADAM’s API, using an API token. Which categories a token may use,
+and what it may do in each, is set separately from the staff permissions above. Staff with the **Assign API tokens** permission can set it:
+navigate to **Administration → Document
+Repository → Edit API token permissions**. See [Document Category Permissions](api-access-to-adam.md#document-category-permissions).
 
 ## Uploading Documents in Bulk
 

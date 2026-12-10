@@ -38,7 +38,7 @@ To print a transfer card for each of these pupils, see [Transfer Cards](transfer
 
 This step tells ADAM which pupils should be moved up into the next grade and which pupils should not be. Although ADAM can calculate promotion decisions based on results, these calculated decisions may not always reflect accurate promotions and transfers to subsequent grades. For this reason, ADAM asks you to check which pupils must be moved to the next grade, and which should be kept in the same grade.
 
-ADAM starts with every pupil ticked, which means that every pupil will be promoted unless you untick them. The promotion decision calculated by ADAM’s promotion results is only a guide and is not used here: a pupil who reflects “Fail” in their promotion decision is still ticked until you untick them.
+ADAM starts with every pupil ticked, which means that every pupil will be promoted unless you untick them. The promotion decision calculated by ADAM’s promotion results is only a guide and is not used here: a pupil whose promotion decision is “Fail” (or the result your school gave the [final promotion decision](promotion-requirements.md#the-final-promotion-decision)) is still ticked until you untick them.
 
 Additionally, if a decision regarding a pupil’s promotion is made only after the roll-over is complete, don’t worry: it is possible to change the promotions later. Changing it after the roll-over requires a [slightly more manual approach](pupil-information.md#how-adam-works-out-a-pupils-grade) which is otherwise automated in the roll-over process.
 
@@ -160,6 +160,13 @@ Once ADAM has completed the roll-over, you will notice that as you work your way
 In roll-over mode, ADAM will assume that the date for a number of operations is 1 January of the following year. This allows you to start working on your classes.
 
 This includes the classes themselves. ADAM shows each class as it will be on 1 January. If a class has a change dated 1 January, such as next year’s teacher, that change appears everywhere the class is named, for example in class lists and drop-down lists. When you edit a class, “**Effective from**” is filled in with 1 January, so your change takes effect on that date unless you choose another. See [Setting the effective date of a change](class-management.md#setting-the-effective-date-of-a-change).
+
+It also includes staff employment contracts. As soon as the roll-over finishes, ADAM checks every contract as at 1 January:
+
+-   A contract that starts on 1 January becomes current. A new teacher can log in straight away, and appears among the current staff, for example in the **Teacher** list when you add or edit a class.
+-   A contract that ends on 31 December ends. The staff member can no longer log in, and moves to **Previous Staff Members** in the staff drop-down lists.
+
+Staff whose contracts start later in the new year appear under **Starting Later** in the staff drop-down lists, and can be given classes already. See [Staff who start later](staff-information.md#staff-who-start-later).
 
 ## Step 4: Processing New Admissions
 

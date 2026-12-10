@@ -150,13 +150,16 @@ ADAM Administrators may also want to see [Understanding Pupil Login](parent-and-
 
 ### Enabling and Disabling Pupil Logins
 
-Pupil logins can be disabled from within the [Site Settings](changing-site-settings.md#changing-site-settings). On the Security tab under the heading “Pupil and Family Login”, change the setting “Allow pupil logins” to “No”.
+Pupil logins can be disabled from within the [Site Settings](changing-site-settings.md#changing-site-settings). On the Security tab under the heading “Pupil & Family Access”, change the setting “Allow pupil logins?” to “No”.
 
 ### Default Settings
 
-Within the [Site Settings](changing-site-settings.md#changing-site-settings), navigate to the “Security” tab. Under the heading “Pupil and Family Login”, ADAM has two settings which dictate the default login options for pupils.
+ADAM has two [Site Settings](changing-site-settings.md#changing-site-settings) which dictate the default login options for pupils:
 
-The “Default Login Method” and “Default pupil & family login privileges” settings are automatically applied to any pupils when they are first added to the database. Note that changing these settings will not change any pupils’ login details: they are only used at the moment that the pupil is added to the database for the first time.
+-   “Default Pupil Login Method”, on the “Pupils & Families” tab under the heading “Pupil Defaults”.
+-   “Default pupil & family login permissions”, on the “Security” tab under the heading “Pupil & Family Access”.
+
+These settings are automatically applied to any pupils when they are first added to the database. Note that changing these settings will not change any pupils’ login details: they are only used at the moment that the pupil is added to the database for the first time.
 
 ## Parent Logins
 
@@ -164,7 +167,7 @@ Parents may wish to refer to the section on [Logging on to ADAM: A Guide for Par
 
 ADAM Administrators may also want to see [Understanding Parent Logins](parent-and-pupil-portal.md#understanding-parent-login).
 
-Parent logins can be disabled from within the [Site Settings](changing-site-settings.md#changing-site-settings). On the Security tab under the heading “Pupil and Family Login”, change the setting “Allow family logins” to “No”.
+Parent logins can be disabled from within the [Site Settings](changing-site-settings.md#changing-site-settings). On the Security tab under the heading “Pupil & Family Access”, change the setting “Allow family logins?” to “No”.
 
 ## Troubleshooting Logins
 

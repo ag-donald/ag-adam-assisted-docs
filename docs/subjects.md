@@ -80,7 +80,7 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   **DBE Subject Link**
 
--   If an Academic subject is being entered, it may happen that your school wishes to have a slightly different name than is recognised officially by the Department of Basic Education. To avoid confusion, find the official subject in this list. If the subject is non-academic or leads to a non-South African qualification, such as an IGCSE subject, then this can be omitted.
+-   If an Academic subject is being entered, it may happen that your school wishes to have a slightly different name than is recognised officially by the Department of Basic Education. To avoid confusion, find the official subject in this list. If the subject is non-academic or leads to a non-South African qualification, such as an IGCSE subject, then this can be omitted. [Promotion requirements](promotion-requirements.md#internal-and-dbe-subject-codes) that use DBE subject codes find the subject through this link.
 
 -   **Examinable**
 
@@ -116,7 +116,7 @@ The following information is asked for when adding or editing a subject. A descr
 
 -   **Add Classes to Third Party Platforms**
 
--   This setting only applies if you make use of Moodle and / or Google Apps synchronisation from ADAM. If you do, and this is set to “Yes”, then Moodle or Google Apps will have the classes, their teachers and their pupils all synchronised across to the respective platforms.
+-   This setting only applies if you make use of Moodle and / or Google Apps synchronisation from ADAM. If you do, and this is set to “Yes”, then Moodle or Google Apps will have the classes, their teachers and their pupils all synchronised across to the respective platforms. [Google Classroom](google-classroom.md#choosing-the-classes-to-sync) does not use this setting. It has its own list of subjects on the **Google Classroom settings** page.
 
 -   **Show Classes to Parents**
 

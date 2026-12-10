@@ -1,0 +1,78 @@
+- image: appearance-and-language-01.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: logged out (staff login page)
+  path: /login/staff → footer → appearance button (Match my device) clicked to open the Appearance menu
+  frame:
+    mode: viewport crop
+    selectors: >
+      Full 900x1200 viewport screenshot at scrollY 0, cropped with Pillow to
+      the box (20, 999, 880, 1196): the open #appearance-menu popover
+      (367,1007 to 564,1155) and #footercopyright (42,1138 to 858,1186),
+      with 8px padding.
+    padding: 8
+  setup: >
+    No lighting-mode cookie, browser colour scheme light, so the setting is
+    Match my device. Logged in as staff_id 1 first for the emailfromaddress
+    (testing+defaultfrom@adam.co.za) and font checks, then logged out.
+    Mouse moved off the button before capture.
+  revert: none
+  note: >
+    Headless Chromium 147 laid out the anchor-positioned popover (layout and
+    hit-testing placed it above the button) but did not paint it in
+    screenshots. Before capture the popover was pinned with inline styles
+    (position-anchor none, top and left set to the coordinates the browser
+    had computed for it), so it appears exactly where the anchored layout
+    put it.
+
+- image: appearance-and-language-02.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: logged out (staff login page)
+  path: /login/staff, first page view with a dark device and no appearance choice
+  frame:
+    mode: viewport crop
+    selectors: >
+      Full 900x1200 viewport screenshot at scrollY 0, cropped with Pillow to
+      the box (20, 935, 880, 1196): the #appearance-notice bubble in its full
+      form (296,943 to 604,1152), its arrow, the appearance button and
+      #footercopyright, with 8px padding.
+    padding: 8
+  setup: >
+    Dark mode on purpose, an exception to the light-mode rule: the image
+    shows the speech bubble that appears only when the device is dark.
+    No lighting-mode cookie; localStorage key adam.appearanceNotice.views
+    removed; page.emulateMedia({colorScheme: 'dark'}); page reloaded so the
+    bubble showed its full form (view count 1). No bubble button was
+    clicked, so no choice was saved.
+  revert: >
+    page.emulateMedia({colorScheme: 'light'}); localStorage key
+    adam.appearanceNotice.views removed; reloaded /login/staff and confirmed
+    body background rgb(239, 246, 255), no lighting-mode cookie, logged out.
+  note: >
+    As for image 01, headless Chromium did not paint the anchor-positioned
+    bubble. The bubble and its arrow were pinned with inline styles to the
+    coordinates the browser had computed for them before capture. The
+    bubble overlaps the first line of the footer because at 900px the
+    footer wraps and the appearance button sits on its second line.
+
+- image: appearance-and-language-03.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: logged out (staff login page)
+  path: /login/staff → footer → language button (English) clicked to open the Language menu
+  frame:
+    mode: viewport crop
+    selectors: >
+      Full 900x1200 viewport screenshot at scrollY 0, cropped with Pillow to
+      the box (20, 967, 880, 1196): the open #language-menu popover
+      (567,975 to 738,1131) and #footercopyright, with 8px padding.
+    padding: 8
+  setup: >
+    Light mode, language English (no lang cookie). The screenshot site runs
+    in debug mode, so the menu also listed a "Debug" language, which schools
+    never see. That list item was hidden with an inline style before the
+    menu was measured and pinned.
+  revert: none
+  note: >
+    Popover pinned to its computed position as for image 01.

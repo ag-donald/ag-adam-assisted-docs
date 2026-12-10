@@ -10,14 +10,14 @@ Online Agreements can be created for one of these audiences:
 -   Families (by Pupil Grade)
 -   Families (by Pupil Subject)
 -   Families (by Pupil Class)
--   Families (by Privilege Group)
+-   Families (by Permission Group)
 -   Families (by Registration Status)
 -   Pupils
 -   Pupils (by Grade)
--   Pupils (by Privilege Group)
+-   Pupils (by Permission Group)
 -   Pupils (by Registration Status)
 -   Staff
--   Staff (by Privilege Group)
+-   Staff (by Permission Group)
 -   Applicants
 
 Agreements can be drafted and saved via **Administration → Online Agreements → Manage Online Agreements**.
@@ -32,7 +32,7 @@ The agreement should be given a **name**. This is used to identify the broad con
 
 The **audience** can then be chosen. Parents, pupils and staff are prompted to agree to the terms the next time they log in to ADAM. The **Families** audiences are answered by parents, the **Pupils** audiences by pupils and the **Staff** audiences by staff.
 
-An audience with “by” in its name is narrowed to part of that group. When one is chosen, ADAM shows a further field for the selection: **Grades**, **Subjects**, **Classes**, **Pupil Privilege Groups**, **Staff Privilege Groups** or **Registration Statuses**. Select the entries the agreement applies to. For example, an agreement for **Families (by Pupil Grade)** with Grade 8 selected is shown to the families of Grade 8 pupils.
+An audience with “by” in its name is narrowed to part of that group. When one is chosen, ADAM shows a further field for the selection: **Grades**, **Subjects**, **Classes**, **Pupil Permission Groups**, **Staff Permission Groups** or **Registration Statuses**. Select the entries the agreement applies to. For example, an agreement for **Families (by Pupil Grade)** with Grade 8 selected is shown to the families of Grade 8 pupils.
 
 The **Applicants** audience is a special case: applicants do not log in to ADAM, so they are shown any outstanding agreements as a step *during* the [online application](online-applications.md#responding-to-online-agreements) — after they have clicked **Start Application** and before they reach the application form.
 

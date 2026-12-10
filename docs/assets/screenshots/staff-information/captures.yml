@@ -55,20 +55,34 @@
   revert: none
 
 - image: staff-information-19.png
-  captured: 2026-08-13
-  as: staff
-  path: Staff tab → Staff Administration → Staff Info (the staff selection form)
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Classes tab → Class Administration → Add new class → Teacher drop-down opened
   frame:
     mode: clip
     selectors: >
-      Union of #staff_chosen and #staff_chosen .chosen-drop, with the results
-      list scrolled so the Previous Staff Members group header sits five rows
-      down. Clipped rather than captured as a viewport span: the drop-down
-      overlays the page footer, and a full-width band caught the footer text
-      either side of the list.
+      Union of #class_class_staff_id__chosen and its .chosen-drop, with the
+      .chosen-results list scrolled so the Starting Later group header sits
+      five rows down. Captured as a viewport and cropped (x 266 to 632, y 405
+      to 734), because the drop-down overlays the form and the page is too
+      short to scroll.
     padding: 8
-  setup: none
-  revert: none
+  setup: >
+    Christos Mann (staff 203), a former staff member with one concluded
+    contract (2023-01-01 to 2023-12-31), was given a new indefinite contract
+    starting 2027-04-01 through Staff Info → employment history → Add new
+    employment contract, so that he appears under Starting Later. ADAM was not
+    in roll-over mode (its date was 2026-12-07).
+  revert: >
+    The temporary contract (record 1215) was deleted with delete on his
+    employment history. The history is back to the single 2023 contract, and
+    the Add new class page no longer shows a Starting Later section.
+  note: >
+    Replaces an image of the Staff Info drop-down with a Previous Staff
+    Members heading. Staff Info now uses the staff lookup, which has no
+    headings (see staff-information-26.png), so this image moved to the
+    "Staff who start later" section and shows the class Teacher list.
 
 - image: staff-information-20.png
   captured: 2026-08-13
@@ -298,3 +312,20 @@
     Registration Information now holds SACE Number, LURITS Number, Union
     Membership and Union Membership Number; the PERSAL Number in the old image
     is not on the default form, and the text was changed to match.
+
+- image: staff-information-26.png
+  captured: 2026-12-07
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff id 1)
+  path: Staff tab → Staff Administration → Staff Info, "Mann" typed into the Staff Member lookup
+  frame:
+    mode: clip
+    selectors: >
+      From main h1 (Staff Information) to the bottom of the open .lookup-drop
+      list, x 20 to 880 (y 225 to 604 of the viewport). Captured as a viewport
+      and cropped, because the lookup list is position: fixed.
+    padding: 8
+  setup: >
+    None. Captured before the temporary contract for staff-information-19.png
+    was added, so all three former staff named Mann are plain leavers.
+  revert: none
