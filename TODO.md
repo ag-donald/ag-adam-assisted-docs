@@ -367,11 +367,6 @@ classes**, after the steps.
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
 old screens. Recapture each on the screenshot site under the same file name.
 
-- `medical-module-03.png` (*Adding and Editing Medical Examination Types*): the example is a
-  “Covid-19: Self-declaration Form”, which the rewritten section no longer uses. The help text under
-  **Allow Completion via Parent and Pupil Portal** now says “permissions … pupil permissions groups”,
-  not “privileges … pupil privilege groups”. Capture the **Add** form for an ordinary examination
-  type, such as a height and weight check.
 - `online-agreements-01.png` (*Creating Online Agreements*): has no **Agreement is Rescindable** row.
   Choose an audience with “by” in its name, such as **Families (by Pupil Grade)**, so that its
   selection field shows as well.
@@ -424,7 +419,7 @@ Recapture each on the screenshot site under the same file name when its page is 
   `staff-information-05.png`: the section is now **Permissions**. Not every staff profile image was
   checked.
 
-`goal-setting-01.png` and `medical-module-03.png` are listed above.
+`goal-setting-01.png` is listed above.
 
 ---
 
@@ -618,22 +613,6 @@ default, which can still be overridden.
 
 (Every type on the demonstration school defaults to **No**, so a picture could not show the fault or
 the fix without changing a type first.)
-
----
-
-## Off Sport Alerts — an alert with no staff shows "Unknown"
-
-Found while creating demonstration data on 2026-09-16; not on `fix/medical-module-permissions`.
-
-On **Manage Off Sport Alerts**, an alert that emails subject teachers but no named staff lists its
-recipients as "Unknown, Grade Tutor, Register Class", with **Unknown** linked to an empty
-`mailto:`. `Alerts::displayAlerts` runs `Validation::safeInt (explode (":", $alert ['alert_email']))`:
-an empty string becomes `[0]`, and the following `if ($staff != '')` is true for `0` under PHP 8's
-comparison rules, so it prints `StaffMember::getName (0)`. The same pattern guards the subjects loop.
-
-Worth checking whether `AlertData` has the same fault when it builds the emails, since an alert with
-no named staff is an ordinary way to set one up. The manual does not mention it; the screenshot was
-taken after giving the alert a named staff member.
 
 ---
 

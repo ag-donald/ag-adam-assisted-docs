@@ -1,0 +1,104 @@
+- image: staff-alerts-01.png
+  captured: 2026-12-10
+  host: docs.localhost:8125 (development screenshot site, ADAM origin/development 4b58a3c818)
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts
+  frame:
+    mode: span
+    selectors: >
+      The "Staff alerts" h1 down to the foot of the last copy table (Off-sport alerts).
+    padding: 8
+    viewport: 1280 wide — an exception to the house 900px
+  setup: >
+    Through the page: added an Off-sport alerts copy "Off-sport: Injury" (reason Injury, Monday to
+    Friday 13:30, term dates only, email and dashboard inbox, Subject teachers limited to the six
+    Sport subjects, staff group Medical, switched on) and a Medical examination alerts copy
+    "Height and weight checks" (Height and Weight, 30 minutes after the first item, email, staff
+    group Medical, switched on). Changed the Birthday alerts copy, which the upgrade had created
+    switched off and empty: 7 days ahead, pupils and staff, Monday to Friday 07:00, Register
+    teacher role added to the existing "Receive birthday alert messages" privilege rule,
+    switched on. No cron runs against this site, so nothing was sent.
+  revert: >
+    The two new copies were deleted. The Birthday alerts copy was switched off, its Register
+    teacher role removed and its look-ahead set back to Today only. Pupils and staff, and the
+    Monday to Friday 07:00 send times, remain: the page refuses to save a copy with no kind of
+    birthday or no send times, so its empty state cannot be restored through the page. Its last
+    run moved to the capture time.
+  note: >
+    Taken at 1280px wide because at 900px the copy tables are wider than the page column and run
+    off its right edge.
+- image: staff-alerts-02.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  frame:
+    mode: span
+    selectors: >
+      The "Staff alert: Off-sport: Injury" h1 down to the Off-sport reason row. Viewport 900x2600,
+      so that the sticky Save bar sits below the form. Focus blurred.
+    padding: 8
+  setup: the Off-sport: Injury copy described under staff-alerts-01.png
+  revert: the copy was deleted after capture
+- image: staff-alerts-03.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  frame:
+    mode: span
+    selectors: >
+      The "Who receives it" heading row down to the Save and Preview recipients buttons.
+      Viewport 900x2600.
+    padding: 8
+  setup: the Off-sport: Injury copy described under staff-alerts-01.png
+  revert: the copy was deleted after capture
+- image: staff-alerts-04.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  frame:
+    mode: span
+    selectors: >
+      The "Who receives it now" h2 down to the paragraph after the "Recent sends" h2 ("Nothing
+      has been sent yet."). Viewport 900x2600.
+    padding: 8
+  setup: >
+    The Off-sport: Injury copy described under staff-alerts-01.png. The three Medical group
+    members receive it; the six sport teachers lack every off-sport viewing permission, which is
+    the warning the picture is for.
+  revert: the copy was deleted after capture
+- image: staff-alerts-05.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Height and weight checks
+  frame:
+    mode: span
+    selectors: >
+      The "When it is sent" heading row down to the Only within term dates row. Viewport 900x2600.
+    padding: 8
+  setup: the Height and weight checks copy described under staff-alerts-01.png
+  revert: the copy was deleted after capture
+- image: staff-alerts-06.png
+  captured: 2026-12-10
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (Hugo Barrett, username H494, development login bypass)
+  path: Staff tab → General → My Alerts
+  frame:
+    mode: span
+    selectors: >
+      The "My alerts" h1 down to the Save button of the one alert form.
+    padding: 8
+  setup: >
+    The Birthday alerts copy switched on with the Register teacher role, as described under
+    staff-alerts-01.png. Hugo Barrett is a Form Class teacher, so the copy reaches him through
+    that role. He receives no other staff alert.
+  revert: the copy was switched off and the role removed after capture; nothing was saved as Hugo Barrett
