@@ -686,3 +686,31 @@ These are ADAM issues found on the screenshot site while writing
    entry appears "in the academic progress block on the pupil overview" without that condition.
    The manual describes the current behaviour. If the condition is dropped, remove the sentence
    about it from the "Opening the Audit" section.
+
+---
+
+## Promotion Requirements History — DBE subjects named wrongly (for development)
+
+This is an ADAM code issue, found on the screenshot site on 2026-12-10 at `development` commit
+4b58a3c818 (phinor/adam#723). The history page, its **Rules changed** comparisons, the requirements
+in force and the **Restore this version** page describe each rule in words. For a decision whose
+**Subject Codes** are **Department of Basic Education**, those words name the wrong subjects, and
+some subjects come out blank (“From , , Creative Arts, … and .”).
+
+`PromotionRulesSummary::names ()` passes the rule’s DBE subject number to
+`DbeSubjects::getDbeSubjectName ()`, but that method looks up a *school* subject number and returns
+the DBE name linked to that school subject, or `""`. So DBE subject 4 (English Home Language) is
+shown as the DBE name of school subject 4, which on the screenshot site is Life Orientation. The rule
+editor on the edit page names the subjects correctly. Internal-code decisions are not affected.
+
+Once ADAM is fixed, take the picture below.
+
+### `promotion-requirements-16.png` — the requirements in force at the end of a period
+
+**Administration → Academic Administration → Edit promotion requirements → History of changes**,
+choose a reporting period whose last day is on or after the start of the history, and click on
+**Show requirements in force**. Frame the period list and button, the “In force at the end of …”
+heading, the paragraph under it, and the first decision with its result, grades and rule lines.
+Check that the rule lines name the same subjects as the decision’s rule editor. Place it in
+`docs/promotion-requirements.md` under **The requirements in force at the end of a reporting
+period**, after the numbered steps.

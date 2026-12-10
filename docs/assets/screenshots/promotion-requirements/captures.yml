@@ -50,36 +50,43 @@
     in this data, so the decision shown is Fail with its reasons.
   revert: none (recalculated decisions are derived data)
 - image: promotion-requirements-03.png
-  captured: 2026-12-07
-  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
   as: staff
   path: Administration → Academic Administration → Edit promotion requirements
   frame:
     mode: span
     selectors: >
       The "Promotions" h1 to the bottom of the second data row of the first
-      table (Promoted (Grades 10 - 12) D), viewport 900×818.
+      table (Promoted (Grades 10 - 12) D), full width.
     padding: 8
   setup: none. The notes under the descriptions come from the migrated rules.
   revert: none
+  note: >
+    Recaptured 2026-12-10 for issue #142: the page now has a History of
+    changes link beside Add new promotion decision, and a history action on
+    each row. Taken after the setup for promotion-requirements-14.png had been
+    put back, so the order is as found.
 - image: promotion-requirements-05.png
-  captured: 2026-12-07
-  host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
   as: staff
   path: Edit promotion requirements → edit (Promoted (Grades 10 - 12) BD, promotion 8)
   frame:
     mode: span
     selectors: >
       The "Edit Promotion Requirement" h1 to the bottom of the second
-      .promotion-rules-card (One official language at HL Level), viewport
-      900×1575.
+      .promotion-rules-card (One official language at HL Level), full width.
     padding: 8
   setup: >
     Nothing changed. The floating "Save this promotion result" bar
     (form .control.is-floating, position: sticky) was set to position: static
     with an inline style so that it did not cover the rule card; focus was
-    removed from the Description field.
-  revert: none (page reloaded afterwards; nothing saved)
+    removed from the Description field and the underline left to settle.
+  revert: none (nothing saved)
+  note: >
+    Recaptured 2026-12-10 for issue #142: the page now has a History of this
+    decision link above the form.
 - image: promotion-requirements-06.png
   captured: 2026-12-07
   host: http://docs.localhost:8125 (php -S, ADAM origin/development f9b398bdce, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
@@ -143,3 +150,48 @@
     Test clicked. The rules are the saved ones; the test writes nothing.
     Focus removed; the sticky save bar was set to position: static.
   revert: none
+- image: promotion-requirements-14.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → history (Promoted (Grade 9), promotion 4)
+  frame:
+    mode: span
+    selectors: >
+      The "History of Promoted (Grade 9)" h1 to the bottom of the fifth
+      .promotion-history-entry (the starting point), full width. The
+      "Order changed" details of the second entry were opened (details.open =
+      true in the page) to show the side-by-side order.
+    padding: 8
+  setup: >
+    Through the pages, as staff_id 1: promotion 4's Result changed from
+    "Promoted" to "Promoted to Grade 10" and its "Mathematics at 40%" minimum
+    from 40 to 50, saved; then moved up and down again on the list page;
+    then put back with Restore this version on its starting point. Journal:
+    shots/journal.log, issue-142, 2026-12-10 13:27.
+  revert: >
+    Done: the restore returned the result and rules to the starting point,
+    and the two moves cancel out. Checked against the baseline history row:
+    priority, result, rules and criteria match. The four history rows the
+    setup wrote stay; they are what the picture shows.
+- image: promotion-requirements-15.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → history (Condoned (Grade 9), promotion 6) → Restore this version (starting point)
+  frame:
+    mode: span
+    selectors: >
+      The "Restore this version" h1, .promotion-history-columns and the last
+      p in main#body (the Restore this version and Cancel buttons).
+    padding: 8
+  setup: >
+    Promotion 6 (disabled, no rules) had its Result changed from "Condoned"
+    to "Condoned to Grade 10" through the edit page, then the confirmation
+    page for its starting point was captured and Restore this version
+    clicked. A decision with no rules was chosen on purpose: the rule
+    summaries on this page name the wrong subjects for DBE decisions (see
+    TODO.md), and every decision with rules on this site uses DBE codes.
+  revert: >
+    Done by the restore: result back to "Condoned", still disabled, checked
+    against the baseline history row. Its two history rows stay.

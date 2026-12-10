@@ -84,7 +84,7 @@ The promotion requirements can be found on **Administration → Academic Adminis
 
 ![](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
 
-You can add a new promotion decision with the **Add new promotion decision** button at the top.
+You can add a new promotion decision with **Add new promotion decision** at the top. **History of changes**, beside it, lists every change made to the promotion requirements: see [Viewing the history of the promotion requirements](#viewing-the-history-of-the-promotion-requirements).
 
 Editing or disabling a decision can be done with the buttons next to each decision.
 
@@ -273,6 +273,72 @@ A test can also fail with a message:
 - “Choose a pupil in this decision’s grades.” The pupil was not in one of the decision’s grades in the chosen reporting period.
 - “This pupil has no report for that reporting period, so there are no marks to test.”
 - “These rules cannot be tested yet”, followed by the problems that would also [stop the decision being saved](#when-adam-refuses-to-save).
+
+## Viewing the history of the promotion requirements
+
+ADAM records every change to the promotion requirements: a decision added, edited, enabled, disabled, moved up or down, deleted or restored. The record starts on the day your school received this feature. On that day ADAM recorded the requirements as they stood, as the starting point. It cannot show anything older.
+
+This is a history of the requirements themselves. It does not show pupils’ promotion results.
+
+The history needs the **Modify and edit promotions requirements** permission, the same permission as the **Edit promotion requirements** page.
+
+Navigate to **Administration → Academic Administration → Edit promotion requirements**, then:
+
+- click on **History of changes**, beside **Add new promotion decision**, to see every change, newest first; or
+- click on **history** next to a decision, or on **History of this decision** at the top of its edit page, to see the changes to that decision alone. **Show all changes** returns to the full list.
+
+**Back to the promotion requirements** returns to the list of decisions.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-14.png)
+
+Each change shows when it was made, who made it, the decision’s description, and what changed:
+
+- A changed **Description**, **Result**, **Grades** or **Subject Codes** shows the old value and the new one, for example “Result: "Promoted" → "Promoted to Grade 10"”.
+- “Enabled → Disabled” or “Disabled → Enabled” shows that the decision was disabled or enabled.
+- “Qualifications changed” shows that the qualifications changed.
+- “Rules changed” shows that the rules changed. Click on **Rules changed** below the change to see the rules before and after it, side by side.
+- “Order changed” shows that a decision moved, for example “Order changed: "Promoted (Grade 9)" moved from 10th to 9th”. Click on **Order changed** below the change to see the order of the enabled decisions before and after it.
+
+The first entry for each decision says “History starts here.” and names **ADAM upgrade**: it is the starting point. A change made outside a staff member’s session names **Unknown (not attributed)**.
+
+The history of one decision also shows when another decision moved it, for example “Moved from 9th to 10th, because "Promoted (Grade 8)" was moved up”.
+
+### Restoring an earlier version of a decision
+
+**Restore this version** appears on each earlier version of a decision: its starting point, the day it was added, and each change made to it since. It does not appear on the decision’s current version, or on a decision that has been deleted.
+
+1. Click on **Restore this version** on the version you want back. ADAM shows the decision as it is **Now** beside the version you chose.
+2. Check the two, then click on **Restore this version** to confirm it. **Cancel** returns to the history without changing anything.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-15.png)
+
+Restoring copies the version’s description, result, grades, qualifications, subject codes and rules. The decision keeps its place in the order, and stays enabled or disabled as it is now.
+
+If the version’s rules name subjects that your school no longer has, the confirmation page names them. ADAM restores them with the rest of the rules, but they match no pupil.
+
+ADAM records the restore as a new change in the history, so a restore can be undone in the same way.
+
+Restoring a version does not change pupils’ results. To apply the restored rules, [recalculate the promotion decisions](#recalculating-promotion-decisions).
+
+### Restoring a deleted decision
+
+When a decision has been deleted, the promotion requirements page lists it under **Deleted Promotion Requirements**, with the date it was deleted and who deleted it. Click on **Restore** next to it to bring it back.
+
+A restored decision comes back disabled, so that no pupil’s result changes. Click on **enable** next to it when it is needed.
+
+### The requirements in force at the end of a reporting period
+
+To see how the promotion requirements stood at the end of a reporting period:
+
+1. Open the history, as above.
+2. Choose the reporting period from the list at the top.
+3. Click on **Show requirements in force**.
+
+ADAM lists the decisions that were enabled at the end of the period’s last day, in the order ADAM checked them, each with its result, grades and rules.
+
+ADAM recalculates a pupil’s results whenever their marks change. A pupil’s result may therefore have been calculated against an earlier or a later version of the requirements than the one shown.
+
+For a reporting period that ended before the history started, ADAM shows “History starts on” and the date, and “ADAM cannot show the promotion requirements in force before then.”
 
 ## Internal and DBE subject codes
 
