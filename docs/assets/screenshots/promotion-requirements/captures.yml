@@ -200,7 +200,7 @@
     against the baseline history row. Its two history rows stay.
 - image: promotion-requirements-20.png
   captured: 2026-12-10
-  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development b4896cb4e3, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
   as: staff
   path: Administration → Academic Administration → Edit promotion requirements
   frame:
@@ -215,6 +215,8 @@
   note: >
     Numbered 20 so that it cannot collide with new images for issue #142,
     which was written at the same time on the same page.
+    Recaptured 2026-12-10, same frame, after phinor/adam#725 let the
+    Actions column wrap: the buttons now stack.
 - image: promotion-requirements-21.png
   captured: 2026-12-10
   host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
