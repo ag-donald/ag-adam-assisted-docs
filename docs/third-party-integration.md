@@ -1,3 +1,7 @@
+---
+description: How to connect ADAM to third-party systems such as DevMan, Ed-Admin, Papyrus, Wonde, SOCS and SportsCap using API tokens, data query secrets and exports.
+---
+
 # Third Party Integration
 
 ## API Integration with ADAM
@@ -35,13 +39,13 @@ The Ed-Admin module is not enabled by default and it will need to be enabled bef
 
 If there are existing custom modules enabled, leave a space between existing modules and this module name. The order of the custom modules, if there is more than one, does not matter. Click on **Save Settings** to save these settings.
 
-![](assets/screenshots/third-party-integration/third-party-integration-01.png)
+![The Custom Modules tab of the Change Site Settings page, with edadminsync typed in the Custom Modules field and the Save settings button](assets/screenshots/third-party-integration/third-party-integration-01.png)
 
 ### Configuring the Integration
 
 Navigate back to the Site Settings: **Administration → Site Administration → Edit site settings** and click on the **Custom Modules** tab. A set of settings will appear beneath the **Ed-Admin Sync** header:
 
-![](assets/screenshots/third-party-integration/third-party-integration-02.png)
+![The Ed-Admin Sync settings on the Custom Modules tab, showing Enable Automatic Ed-Admin Sync, Ed-Admin Server Hostname, Ed-Admin Server API Key, Ed-Admin Sync Frequency, Ed-Admin Sync Threshold, Ed-Admin Campuses and Ed-Admin Match Method](assets/screenshots/third-party-integration/third-party-integration-02.png)
 
 The settings are discussed below:
 
@@ -64,14 +68,14 @@ Navigate to **Administration → Import & Export → Perform Ed-Admin Sync**.
 
 Click on the option to “Perform synchronisation check for Grades”.
 
-![](assets/screenshots/third-party-integration/third-party-integration-03.png)
+![The Ed-Admin Synchronisation page, saying Automatic synchronisation is turned off, with the Perform synchronisation check for Grades button](assets/screenshots/third-party-integration/third-party-integration-03.png)
 
 ADAM will query the Ed-Admin database to find a list of all grades that are in use. It will then show these grades with corresponding drop-down options next to each. Please choose the grade that ADAM should apply to those descriptors.
 
 > [!WARNING]
 > Note: The order that the grades appear in will vary from server to server. Please be careful in case the order is not sequential.
 
-![](assets/screenshots/third-party-integration/third-party-integration-04.png)
+![The Ed-Admin Grade Synchronisation page, listing each Ed-Admin grade code with a list to choose the matching ADAM grade](assets/screenshots/third-party-integration/third-party-integration-04.png)
 
 Once done, click on the **Save** button at the bottom of the page.
 
@@ -83,15 +87,15 @@ Navigate to **Administration → Import & Export → Perform Ed-Admin Sync**.
 
 Choose whether to import Staff or Pupils by clicking on the appropriate button to begin the process:
 
-![](assets/screenshots/third-party-integration/third-party-integration-05.png)
+![The Ed-Admin Synchronisation page with three buttons: Perform synchronisation check for Grades, for Pupils and for Staff](assets/screenshots/third-party-integration/third-party-integration-05.png)
 
-If you do not see these buttons, and rather only see the option to “Perform a synchronisation check for Grades”, then you must complete this step first. [Instructions are above](#setting-up-grade-definitions).
+If you do not see these buttons, and rather only see the option to “Perform a synchronisation check for Grades”, then you must complete this step first. Instructions are in [Setting Up Grade Definitions](#setting-up-grade-definitions).
 
-![](assets/screenshots/third-party-integration/third-party-integration-06.png)
+![The Ed-Admin Synchronisation page showing only the Perform synchronisation check for Grades button, as it appears before grade definitions are set up](assets/screenshots/third-party-integration/third-party-integration-06.png)
 
 A list of pupils or staff will appear. Use the options at the top of the list to select which pupils or staff should be synchronised. If no pupils or staff can be retrieved from Ed-Admin, a warning will appear:
 
-![](assets/screenshots/third-party-integration/third-party-integration-07.png)
+![The Ed-Admin Sync page with Select all Additions, Select all Updates and Select all Deregistrations tick boxes, the warning No pupils were found. Perhaps your API key is incorrect?, and the Synchronise information button](assets/screenshots/third-party-integration/third-party-integration-07.png)
 
 If this happens, check your settings and try again.
 
@@ -130,7 +134,7 @@ The API Key will need access to all the following end-points. Use the “Ctrl”
 
 ### Create Data Query Secrets for Papyrus
 
-Two DataQuery Secrets [need to be created](api-data-query.md#create-a-data-query-secret): one for staff, and one for pupils. The secrets must all be associated with the API Key that you created in the first step.
+Two DataQuery Secrets [need to be created](api-data-query.md#create-a-data-query-secret): one for staff, and one for pupils. The secrets must all be associated with the API Key that you created in [Create an API Key for Papyrus](#create-an-api-key-for-papyrus).
 
 The fields required by Papyrus are:
 
@@ -161,7 +165,7 @@ The fields required by Papyrus are:
 
 ### Configuring Papyrus
 
-Before you can configure Papyrus, please make sure you have completed the steps above. You will need your ADAM server’s URL address, the API token you generated, and the two secrets generated above. With this information in hand, contact Papyrus for instructions on how and where to enter this information.
+Before you can configure Papyrus, please make sure you have completed the steps in [Create an API Key for Papyrus](#create-an-api-key-for-papyrus) and [Create Data Query Secrets for Papyrus](#create-data-query-secrets-for-papyrus). You will need your ADAM server’s URL address, the API token you generated, and the two secrets generated in [Create Data Query Secrets for Papyrus](#create-data-query-secrets-for-papyrus). With this information in hand, contact Papyrus for instructions on how and where to enter this information.
 
 ## Wonde Integration with ADAM
 
@@ -171,7 +175,7 @@ Before you can configure Papyrus, please make sure you have completed the steps 
 
 Navigate to **Administration → Security Administration → Manage API Tokens**. Click on the option to **Add new API Token**:
 
-![](assets/screenshots/third-party-integration/third-party-integration-08.png)
+![The Manage API Tokens page with no tokens yet, and an arrow pointing to the Add new API Token button](assets/screenshots/third-party-integration/third-party-integration-08.png)
 
 The API Key will need access to all the following **Resources**. Use the “Ctrl” button on your keyboard while you click on each of them.
 
@@ -183,17 +187,17 @@ The API Key will need access to all the following **Resources**. Use the “Ctrl
 
 In the Notes field, put the text “Wonde Integration”.
 
-![](assets/screenshots/third-party-integration/third-party-integration-09.png)
+![The new API token form, with resources such as Pupils/image/get, Staff/image/get and XDevMan/currentpupils/get selected, Wonde Integration in the Notes field and the Save Token button](assets/screenshots/third-party-integration/third-party-integration-09.png)
 
 Click on the **Save Token** button.
 
 Once saved, your API Token list should include an entry like this. The most important part is to ensure that the list of resources is identical to the list shown below:
 
-![](assets/screenshots/third-party-integration/third-party-integration-10.png)
+![The Manage API Tokens list after saving, with the token's resources DataQuery/get/get, FamilyRelationships/family/get, Pupils/image/get, Staff/image/get and XDevMan/currentpupils/get outlined, and the note Wonde Integration](assets/screenshots/third-party-integration/third-party-integration-10.png)
 
 ### Create Data Query Secrets for Wonde
 
-You must first create an API Token (described [above](#create-an-api-key-for-wonde)) before you can proceed.
+You must first create an API Token (described in [Create an API Key for Wonde](#create-an-api-key-for-wonde)) before you can proceed.
 
 Three Data Query Secrets need to be created:
 
@@ -205,15 +209,15 @@ Each secret allows access to specific fields from the ADAM database. Each secret
 
 Navigate to **Administration → Security Administration → Manage Data Query API Fields**.
 
-![](assets/screenshots/third-party-integration/third-party-integration-11.png)
+![The Manage Data Query API Fields page, with a warning about the Protection of Personal Information Act, the Add a new set of fields link and an empty table](assets/screenshots/third-party-integration/third-party-integration-11.png)
 
 The following steps need to be repeated three times.
 
 Click on **Add a new set of fields**.
 
-![](assets/screenshots/third-party-integration/third-party-integration-12.png)
+![The Create Field Access form, with the Wonde Integration API Token chosen, a generated Secret, Data Source set to Current Families, Wonde Integration as the Comment and the Add Record button](assets/screenshots/third-party-integration/third-party-integration-12.png)
 
-Ensure that the **API Token** shows the same “Wonde Integration token that you created in the first step.
+Ensure that the **API Token** shows the same “Wonde Integration token that you created in [Create an API Key for Wonde](#create-an-api-key-for-wonde).
 
 Each of the three secrets that you create will use a different data source. The first will be **Current Pupils**, the second will be **Current Families** and the third will be **Current Staff**.
 
@@ -221,19 +225,19 @@ Put “Wonde Integration” as your **Comment** and then click on **Add Record**
 
 You will then see all the fields related to the data source that you chose. Here, we have fields relating to families:
 
-![](assets/screenshots/third-party-integration/third-party-integration-13.png)
+![The Editing Field Access page for the families data source, listing tick boxes for the family, primary parent and secondary parent fields](assets/screenshots/third-party-integration/third-party-integration-13.png)
 
 At the bottom of this list, click on “Show additional fields”. Some greyed fields will appear in the list.
 
-![](assets/screenshots/third-party-integration/third-party-integration-14.png)
+![The bottom of the family field list, with the Show additional fields link circled and an arrow pointing to a greyed additional field](assets/screenshots/third-party-integration/third-party-integration-14.png)
 
 Tick all the fields so that Wonde has access to all the information *(NB: for family information, don’t tick the pupil fields that appear at the bottom - this is unneeded - and similarly, for pupils, don’t tick family information that appears at the bottom)*:
 
-![](assets/screenshots/third-party-integration/third-party-integration-15.png)
+![The family field list with every family, primary parent and secondary parent field ticked, including the greyed additional fields](assets/screenshots/third-party-integration/third-party-integration-15.png)
 
 Click on **Save Details** at the bottom of the list.
 
-![](assets/screenshots/third-party-integration/third-party-integration-16.png)
+![The Manage Data Query API Fields list after saving, showing the Wonde Integration token, its secret key, comment, the families data source and edit and delete actions](assets/screenshots/third-party-integration/third-party-integration-16.png)
 
 The data source and secret now appear in the list. Repeat these steps for the other two data sources.
 
@@ -242,8 +246,8 @@ The data source and secret now appear in the list. Repeat these steps for the ot
 You need to give Wonde the following information:
 
 -   Your ADAM server URL where you log in (e.g. [https://demo.adam.co.za/](https://demo.adam.co.za/));
--   The API Key that you created in the first step; and
--   The three Secret Keys that you created in the second step.
+-   The API Key that you created in [Create an API Key for Wonde](#create-an-api-key-for-wonde); and
+-   The three Secret Keys that you created in [Create Data Query Secrets for Wonde](#create-data-query-secrets-for-wonde).
 
 People who have access to this information will have access to all personal and private information that is stored about your pupils, families and staff members. It is therefore strongly recommended that you transmit this information to Wonde using secure means and, specifically, **we strongly recommend that you do not share this information by email**.
 
@@ -259,7 +263,7 @@ To get the exports working, you will need to do the following:
 2.  Enter a **Secret Key**. This is just a long random string of characters that will be the secret password for SOCS to access ADAM. We recommend at least 20 random characters. This does not need to be memorable since you will never need to type this in. Here is a website that can help you [generate a string of random characters](https://www.random.org/strings/?num=10&len=20&digits=on&upperalpha=on&loweralpha=on&unique=on&format=html&rnd=new).
 3.  If you have sports houses captured as classes in ADAM, configure the subject as needed. If you don’t, and if your pupils’ houses are not important, you can leave this as your default registration class. The **Sports House** setting is on the **General** tab in the Site Settings.
 4.  Save these changes to your Site Settings.
-5.  Send the URL to your SOCS export to your SOCS contact. The URL is described in more detail below.
+5.  Send the URL to your SOCS export to your SOCS contact. The URL is described in more detail in [The SOCS URL](#the-socs-url).
 
 ### The SOCS URL
 

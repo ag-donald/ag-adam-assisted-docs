@@ -1,3 +1,7 @@
+---
+description: How to enable report templates, add staff signatures, print, email and refresh reports, control portal access and fix common report publishing problems in ADAM.
+---
+
 # Report Publishing
 
 ## Managing Report Templates
@@ -84,7 +88,7 @@ To begin, you will need to scan clear copies of your staff signatures. The follo
 
 The following is an example of a scanned and cropped signature. The red border is only provided for illustration and should obviously not be part of the final image! The size and quality of the image below work well in our experience.
 
-![](assets/screenshots/report-publishing/report-publishing-03.png)
+![An example of a scanned signature, cropped tightly, with a red border added only to show the edges of the image](assets/screenshots/report-publishing/report-publishing-03.png)
 
 ### Uploading the Signatures to ADAM
 
@@ -101,13 +105,13 @@ Navigate to the staff member’s profile (**Staff → Staff Administration → S
 
 If you can see the Document Repository tab within the staff profile, but don’t see the “Signatures” category, then you will [need permissions to upload documents to that category first](document-repository.md#staff-permissions).
 
-![](assets/screenshots/report-publishing/report-publishing-04.png)
+![A staff member's Document Repository, with the Signatures category open and empty, showing the Choose Files and Upload files buttons](assets/screenshots/report-publishing/report-publishing-04.png)
 
 Repeat this process for each staff member that requires a signature.
 
 Once uploaded, you should see a small preview of the signature in the thumbnail. If the thumbnail next to the file does not show the signature, then it is very possible that you have uploaded a format that is not supported. The signature must be either in PNG (preferred) or JPG format.
 
-![](assets/screenshots/report-publishing/report-publishing-05.png)
+![The Signatures category of a staff member's Document Repository after upload, listing one PNG file with a thumbnail of the signature, its upload details and edit and delete actions](assets/screenshots/report-publishing/report-publishing-05.png)
 
 The signature above is ready to go!
 
@@ -119,7 +123,7 @@ If you wish to remove signatures permanently, your templates may need to be chan
 
 #### Signature is too big or too small
 
-Most of the problems have to do with the size of the image and the manner in which it has been cropped. As described above, these can generally be fixed by providing a better cropped image.
+Most of the problems have to do with the size of the image and the manner in which it has been cropped. As described in [Scanning the Signatures](#scanning-the-signatures), these can generally be fixed by providing a better cropped image.
 
 Remember that ADAM will always re-size the signature to fill the space provided. Uploading a “smaller” image will not affect the ultimate display size and will only result in a blockier signature being displayed.
 
@@ -144,7 +148,7 @@ On the **Reporting** tab, under the **Report Publishing** heading, please have a
 
 Choose the appropriate grade or class and continue.
 
-![](assets/screenshots/report-publishing/report-publishing-07.png)
+![The View Reports page for a class, showing the Sections tick boxes, Page Multiple, Refresh Archived Copies and Print for Each Family options, the View Reports button and the Select all pupils tick box](assets/screenshots/report-publishing/report-publishing-07.png)
 
 Depending on the report template that is in use, you may get the option to produce various **Sections** of the report. Tick these as required. If you leave any section out, ADAM prints that copy but does not store it as the pupil’s archived report, so the copy on the portal stays the full report.
 
@@ -172,13 +176,13 @@ ADAM can send emailed reports to each parent of a pupil where the family is set 
 
 To begin, visit the **Reporting** tab and under the **Report Publishing** heading click on **Email a class’s reports**. (There is no option to email a grade’s reports, so you may want to create some grade-wide classes if you don’t have any).
 
-The process for emailing reports is similar to printing above. Firstly, choose a reporting period:
+The process for emailing reports is similar to [Printing Reports](#printing-reports). Firstly, choose a reporting period:
 
-![](assets/screenshots/report-publishing/report-publishing-09.png)
+![The first Email Reports screen, asking for a reporting period from the Reporting Period list, with the Next button](assets/screenshots/report-publishing/report-publishing-09.png)
 
 Next choose a class of pupils to send to. Please don’t choose a class that has pupils from multiple grades.
 
-![](assets/screenshots/report-publishing/report-publishing-10.png)
+![The Email Reports options page, with a warning that Trial Run mode is enabled because the publishing time has not been reached, and the Sections, Page Multiple, Trial Run, Delay Delivery Until After, Email to Pupils, Refresh Archived Copies and Pupils options](assets/screenshots/report-publishing/report-publishing-10.png)
 
 At the top, you can choose which sections of your report you wish to send. Note that these sections depend entirely on how your reporting template is set up and you may not see all the options shown above under the “**Sections**” heading. If you leave any section out, ADAM sends that copy but does not store it as the pupil’s archived report, so the copy on the portal stays the full report.
 
@@ -190,9 +194,9 @@ ADAM allows you to **delay delivery** of your report emails until a specific tim
 
 The next option allows you to **email the reports to the pupils** also. Normally ADAM emails them only to their parents. When delivering final reports, the reports are always be emailed to parents and this cannot be disabled. During a trial run, reports are only delivered to the user who initiates the trial run.
 
-The **refreshing of archived copies** causes ADAM to overwrite the archived copy of the report in the document repository. This setting is irrelevant if the publishing date is in the future: ADAM will always update the archived copy. However, if it is *past* the publishing date, ADAM will send out the copy that is in the document repository. This is discussed more in [the section below](#the-report-doesnt-show-new-information) that deals with report troubleshooting.
+The **refreshing of archived copies** causes ADAM to overwrite the archived copy of the report in the document repository. This setting is irrelevant if the publishing date is in the future: ADAM will always update the archived copy. However, if it is *past* the publishing date, ADAM will send out the copy that is in the document repository. This is discussed more in the report troubleshooting section [The report doesn’t show new information!](#the-report-doesnt-show-new-information).
 
-You have the option of choosing which pupils’ reports to email. By default all pupils are ticked. If families do not have permission to view reports on the portal, then the pupils cannot be selected in this list. See [the section below on publishing reports on the portal](#reports-on-the-parent-and-pupil-portal).
+You have the option of choosing which pupils’ reports to email. By default all pupils are ticked. If families do not have permission to view reports on the portal, then the pupils cannot be selected in this list. See [Reports on the Parent and Pupil Portal](#reports-on-the-parent-and-pupil-portal).
 
 Finally, click on the **Email reports** button at the bottom of the screen. A new screen will load and ADAM will update it with progress. Note that emailing of reports where the reports are being refreshed in the document repository can take a while. Please be patient and let the screen load fully.
 
@@ -208,7 +212,7 @@ Continue as if you were going to print reports for a class or grade: **Reporting
 
 On the report generation screen, click on the option which says “**Refresh archive copy**”. This is useful if you need to change a whole lot of reports at once. You can, of course, just select the single pupil whose report needs updating.
 
-![](assets/screenshots/report-publishing/report-publishing-14.png)
+![The View Reports page for a class, with the Refresh Archived Copies option ticked and circled, above the list of pupils and the View reports button](assets/screenshots/report-publishing/report-publishing-14.png)
 
 ### Delete the Document Repository copy
 
@@ -251,7 +255,7 @@ Two permissions in a group govern reports:
 
 Each permission has its own tick box for **Pupils** and for **Families**, so it is possible to let parents see a report while their children cannot (or the other way around):
 
-![](assets/screenshots/report-publishing/report-publishing-18.png)
+![The two report permissions in a permission group, View most recent report and View archived terms' reports, each with a Pupils and a Families tick box](assets/screenshots/report-publishing/report-publishing-18.png)
 
 > [!WARNING]
 > Neither of these permissions has any effect unless the **Pupil appears in portal** permission — the very first one in the list — is also ticked. Without it, the pupil does not appear on the portal at all, no matter what else is ticked.
@@ -267,7 +271,7 @@ The **Families** tick box of **View most recent report** does double duty: it is
 1.  **From the pupil’s own profile.** Navigate to the pupil’s information page and click on the **Login Permissions** section.
 2.  **From the parents’ profile.** Navigate to the family’s information page and click on the **Login Permissions** section. This is often the quicker option when a parent phones to say they cannot see a report, because the profile shows a **Login Permissions for …** block for each of the children in the family, one below the other:
 
-    ![](assets/screenshots/report-publishing/report-publishing-19.png)
+    ![The Login Permissions section of a family's profile, with a block for each child showing the current permission group, the New Permissions Group list, Notes, the Update Permissions button and a table of past changes](assets/screenshots/report-publishing/report-publishing-19.png)
 
     Choose the group you want from the **New Permissions Group** dropdown list, add a note if you wish, and click on the **Update Permissions** button. The table below the button records every permission change that has been made for that child, and by whom.
 
@@ -289,11 +293,11 @@ Navigate to **Reporting → Report Publishing → Link Custom Reports to Report 
 
 Now choose the **grade of the pupil** and the **reporting period** this report  is for.
 
-![](assets/screenshots/report-publishing/report-publishing-11.png)
+![The Link Custom Reports page, with the Grade and Reporting Period lists and the Next button](assets/screenshots/report-publishing/report-publishing-11.png)
 
 ADAM will then show a list of all the pupils that have reports available for selection. This may not be everyone in the grade. Choose the document that you uploaded earlier.
 
-![](assets/screenshots/report-publishing/report-publishing-12.png)
+![The Link Custom Reports list for a grade and reporting period, with a Report list open beside a pupil offering the uploaded report files and (Please select a report)](assets/screenshots/report-publishing/report-publishing-12.png)
 
 Once done, you can click on the **Save** button at the bottom of the screen. ADAM will confirm how many pupils in that list have custom reports selected.
 
@@ -349,7 +353,7 @@ Typically, this happens when the change has been made after the reporting period
 
 You can check whether a report is published (and thus archived) by looking at the pupil’s report list in their profile:
 
-![](assets/screenshots/report-publishing/report-publishing-13.png)
+![The previous reports table on a pupil's profile, with arrows pointing to the view icons: an editing symbol for the current term and an archive box for the two earlier terms](assets/screenshots/report-publishing/report-publishing-13.png)
 
 In the example above, the first “Term 3” report is not yet archived because it still has an editing symbol next to the “view” option. In the previous “Term 1” and “Term 2” reports, the icon has changed to an archive box, indicating that you are looking at an archived version of the report.
 
@@ -357,7 +361,7 @@ Some background to this process: Each time ADAM generates the report, it puts a 
 
 Sometimes, though, a report is marked as archived by accident. If the reporting period was set up incorrectly, it may be that the publishing date is left as the default option - which would be the date that the reporting period was created.
 
-Even if the publishing date is changed, because the report has already been marked as finalised, it will not be updated automatically. Once a report it finalised, there is no way to mark it as temporary again. In order to update its contents, one of the following three methods must be used.
+Even if the publishing date is changed, because the report has already been marked as finalised, it will not be updated automatically. Once a report it finalised, there is no way to mark it as temporary again. In order to update its contents, one of the methods in [Refreshing Archived Reports](#refreshing-archived-reports) must be used.
 
 #### Reason 2: The report data (marks and comments) haven’t changed
 
@@ -379,7 +383,7 @@ There are a few things to check.
 
 If in the list of names the pupil is crossed out and the message “this family does not have the required permissions to view the report; the report will not be emailed” is displayed next to the pupil, then the pupil belongs to a permission group that does not tick **Families** for the **View most recent report** permission. The words “required permissions” in that message are a link that takes you straight to the pupil’s **Login Permissions** section, where the group can be changed. See [Checking and Changing a Pupil’s Permission Group](#checking-and-changing-a-pupils-permission-group) above.
 
-![](assets/screenshots/report-publishing/report-publishing-15.png)
+![The Pupils list on the Email Reports page, with pupils crossed out and the note that the family does not have the required permissions to view the report, so the report will not be emailed](assets/screenshots/report-publishing/report-publishing-15.png)
 
 This must be set, even if you don’t allow access to the parent portal. Where schools do make use of the portal, they often will assign non-paying parents to a group that prevents them from accessing reports via the portal. In some cases, schools were still emailing those reports to parents in error. This cross-check ensures that it cannot happen.
 
@@ -389,8 +393,8 @@ There are two possibilities here.
 
 Firstly check that the pupil’s family members have email addresses set to receive reports. This can be done by editing the family’s information. Under the email addresses for primary and secondary parents, ensure that at least one email address is set to receive reports:
 
-![](assets/screenshots/report-publishing/report-publishing-16.png)
+![A parent's email address on the family information form, with Receive emails selected and the Receive reports option circled](assets/screenshots/report-publishing/report-publishing-16.png)
 
 Also in the family profile information, have a look at the bottom and see if the family as a whole is allowed to receive reports:
 
-![](assets/screenshots/report-publishing/report-publishing-17.png)
+![The General Information section at the bottom of the family information form, with the Requires School Reports option set to Yes and circled](assets/screenshots/report-publishing/report-publishing-17.png)

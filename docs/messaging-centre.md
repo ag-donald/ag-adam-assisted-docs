@@ -1,3 +1,7 @@
+---
+description: How staff use the ADAM Messaging Centre to email or SMS pupils, parents, staff, applicants and alumni, set the permissions it needs and manage sent batches.
+---
+
 # Messaging Centre
 
 ## Sending Messages from the Messaging Centre
@@ -17,7 +21,7 @@ The first step in any of these will be to select the module that you wish to use
 > [!WARNING]
 > Note that sending SMSs does incur costs!
 
-![](assets/screenshots/messaging-centre/messaging-centre-02.png)
+![The first Messaging Centre screen, asking Please select which messaging module you would like to use, with an Email button](assets/screenshots/messaging-centre/messaging-centre-02.png)
 
 ### Choosing an audience
 
@@ -32,7 +36,7 @@ Having chosen a module, ADAM asks you to select an audience — *“Please selec
 -   **Alumni** — pupils who have graduated.
 -   **Leavers** — pupils who have left the school.
 
-Each audience also has a menu option of its own, which takes you straight to that audience without going past this list. The three **Messaging Centre** options listed at the start of this section all lead to **Pupils by class**; the rest are:
+Each audience also has a menu option of its own, which takes you straight to that audience without going past this list. The three **Messaging Centre** options listed in [Messaging current pupils or parents](#messaging-current-pupils-or-parents) all lead to **Pupils by class**; the rest are:
 
 -   **Pupils by grade:** **Grades → Messaging and Communications → Messaging Centre (by grade)**
 -   **Pupils by filter:** **Pupils → Messaging and Communications → Messaging Centre (by filter)**
@@ -46,17 +50,17 @@ If your school has only one messaging module enabled, these menu options take yo
 
 You will then need to select a subject. By selecting a subject, ADAM will show you a list of classes in that subject and allow you to select which of those classes you would like to send your message to. Many schools will set up some classes specifically for communication so that it is easy to select a whole grade, or other specific groups of pupils/parents that you may need to communicate with on a regular basis.
 
-![](assets/screenshots/messaging-centre/messaging-centre-03.png)
+![The Messaging Centre Email screen with the Subject Category list set to General, the Subject list set to Register Class, and the Next button](assets/screenshots/messaging-centre/messaging-centre-03.png)
 
 You can now choose the classes that you would like to message by ticking the boxes that appears next to each. If you wish to send to all classes, you can click on the “Select” box in the header column to select all classes.
 
-![](assets/screenshots/messaging-centre/messaging-centre-04.png)
+![The Messaging Centre class list, with an arrow pointing to the Select tick box in the header that selects all classes, and a tick box, teacher and edit button for each class](assets/screenshots/messaging-centre/messaging-centre-04.png)
 
 Once selected, click on the **Next** button that appears at the bottom of the page.
 
 ADAM will now show you a list of pupils in the classes you selected and any staff that may be associated with those classes (either as teachers or teaching assistants):
 
-![](assets/screenshots/messaging-centre/messaging-centre-05.png)
+![The Messaging Centre recipient list, with a Next button at the top and a table of names with Pupils, Parents and Staff tick boxes in the header and beside each name](assets/screenshots/messaging-centre/messaging-centre-05.png)
 
 > [!WARNING]
 > Note that the list of staff might also include other senior teachers and management staff members who have a specific permission to receive all copies of mail sent via the messaging centre.
@@ -74,7 +78,7 @@ ADAM now shows you the messaging centre composer. This works in a very similar w
 
 The image below shows all options that are available on the Messaging Centre and you may not see all of them depending on your permissions and will depend on the message type (e.g. SMSs do not have subjects or attachments).
 
-![](assets/screenshots/messaging-centre/messaging-centre-08.png)
+![The Messaging Centre email composer, showing the To, Send email message on behalf of, Message Subject, Message, Disable rich-text editor, Confidential Message, Delivery Time and Attachments fields, with Remove, Add another attachment, Send emails and Send a test email buttons](assets/screenshots/messaging-centre/messaging-centre-08.png)
 
 -   **Send email message on behalf of:** ADAM will normally show your own name and email address as the sender of any messages from the messaging centre. However, where schools delegate the sending of messages to a central person, it is often useful for responses to be directed to the person who asked for the message to be sent rather than the person who actually sends it.
 -   **Message Subject:** Enter the subject of your message here. This field is not visible for SMS messages.
@@ -114,7 +118,7 @@ This is the quickest way to reach a whole intake, but it can only ask those thre
 
 Choose the **Admissions by filter** audience, or navigate to **Admissions → Messaging and Communications → Messaging Centre for Admissions (by filter)**. ADAM shows the heading **Message Admissions by Filter**.
 
-Instead of the three fields above, you build a filter. It is the same filter builder that the scratch lists use, with the same fields, and it is described in full under [Building a Filter](scratch-lists.md#building-a-filter). That means you can select applicants on anything ADAM records about them, including **Date of Application**, **Months Since Application**, **Previous School**, **Siblings At School**, and any custom fields your school has added.
+Instead of the three fields described in [By entering year and grade](#by-entering-year-and-grade), you build a filter. It is the same filter builder that the scratch lists use, with the same fields, and it is described in full under [Building a Filter](scratch-lists.md#building-a-filter). That means you can select applicants on anything ADAM records about them, including **Date of Application**, **Months Since Application**, **Previous School**, **Siblings At School**, and any custom fields your school has added.
 
 1.  Add your criteria, one to a row, in the **Field**, **Comparison** and **Values** columns. When the page first opens there are no criteria, so every applicant matches.
 2.  Click on **Update the filter**. ADAM reports how many applicants match, for example “12 records match the criteria supplied.” As long as the filter matches 200 applicants or fewer, ADAM lists their names underneath so that you can check you have caught the right people. An applicant is included only if they meet every criterion.
@@ -142,7 +146,7 @@ By default, ADAM includes the greeting “Dear ^n” as part of its template. Th
 
 Below the email window is a list of merge codes that can be used in your message. These are the same fields that you can call on when you draw up a [scratch list](scratch-lists.md#scratch-lists) of pupils.
 
-![](assets/screenshots/messaging-centre/messaging-centre-10.png)
+![Part of the list of merge codes under the Pupil Information heading, each code in braces beside its field, such as 1 for Admin Number and 3 for Preferred Name](assets/screenshots/messaging-centre/messaging-centre-10.png)
 
 To have ADAM include the information in your messages, you can include the code where you would like it to appear. For example, the following message:
 
@@ -193,7 +197,7 @@ Embedded pictures count towards the **Maximum total size** of the attachments.
 
 #### Getting the size right
 
-The text area of ADAM’s email is about 550 pixels wide, so save your flyer no wider than 550 pixels. Some mail programs, such as Outlook on Windows, show a wider picture at its full width, past the edge of the email. If you paste the picture into the message instead, you can resize it there, as described above.
+The text area of ADAM’s email is about 550 pixels wide, so save your flyer no wider than 550 pixels. Some mail programs, such as Outlook on Windows, show a wider picture at its full width, past the edge of the email. If you paste the picture into the message instead, you can resize it there, as described in [Pasting the picture into the message](#pasting-the-picture-into-the-message).
 
 #### Keep the details in the text as well
 
@@ -236,7 +240,7 @@ Once they can use the Messaging Centre, ADAM will need to know which messaging m
 
 Here you will see a list of permission groups along the side and a list of enabled messaging modules along the top:
 
-![](assets/screenshots/messaging-centre/messaging-centre-11.png)
+![The Edit Messaging Privileges page, a grid of security groups with Staff, Class Pupils, All Pupils, Class Families and All Families tick boxes under each enabled module, and a Site Settings link at the top](assets/screenshots/messaging-centre/messaging-centre-11.png)
 
 If you wish to set permissions for other messaging modules, you will need to enable these modules in the [Site Settings](logging-on-to-adam.md#site-settings). A link to the correct place in the site settings is provided at the top of the page. Note that while it is possible to set permissions for enabled modules, the module must have the correct configuration details supplied in the Site Settings in order for it to be capable of delivering your messages.
 
@@ -256,31 +260,31 @@ Once you’ve sent a message, you have a number of options regarding the batch, 
 
 To access the details of a specific batch, click on the **view** action.
 
-![](assets/screenshots/messaging-centre/messaging-centre-12.png)
+![The Batch viewer page, listing batches with Batch, Module, Sender, Time, Messages and Status columns and a view link for each](assets/screenshots/messaging-centre/messaging-centre-12.png)
 
 The medium of the message, the sender of the message, the time that the message was loaded and the number of recipients is shown. ADAM also indicates the batch’s current status, such as “waiting”, “processing”, “paused”, or “finished”. A batch that contains messages ADAM can no longer complete on its own is flagged as **⚠️ needs attention (stuck)** — see [Recovering stuck messages](#recovering-stuck-messages) below.
 
 ### Delaying a Batch
 
-It is possible to delay a batch in ADAM for a customised delivery time. One can either access the batch details as shown above, or immediately after sending a message:
+It is possible to delay a batch in ADAM for a customised delivery time. One can either access the batch details as shown in [Managing Messaging Centre Batches](#managing-messaging-centre-batches), or immediately after sending a message:
 
-![](assets/screenshots/messaging-centre/messaging-centre-13.png)
+![The Sending messages screen after a message is sent, saying Queued 1 message, with an arrow pointing to the link Click here to see the batch results](assets/screenshots/messaging-centre/messaging-centre-13.png)
 
 Batches will show different options based on their statuses. For example, one can abort and pause a batch that has started processing, but one cannot delay such a batch. ADAM will show the available options to you at the top of the batch. If the batch has finished processing, ADAM will not show any options.
 
 If the batch can be delayed, an option will appear at the top of the list. This option will allow you to delay the sending of any messages that have not yet been processed. If a message has already been sent, ADAM cannot delay it, nor will it attempt to send it again.
 
-![](assets/screenshots/messaging-centre/messaging-centre-14.png)
+![The Messaging Batch Status page, with an arrow pointing to the option Change the scheduled delivery date and time, above the options to delay delivery indefinitely and to abort remaining unsent messages](assets/screenshots/messaging-centre/messaging-centre-14.png)
 
 Clicking on this option brings up a screen where you can choose when you want the message delivered:
 
-![](assets/screenshots/messaging-centre/messaging-centre-15.png)
+![The Messaging Batch Delay page, giving the batch's current delivery time and a Delivery Time date and time field with the Delay batch button](assets/screenshots/messaging-centre/messaging-centre-15.png)
 
 Simply enter the date and time that you would like delivery to begin on. Note that ADAM will only allow you to choose a time in the future. If you choose a time in the past, ADAM will leave the delivery time unchanged. The same goes if you enter an invalid time.
 
 Click on the **Delay batch** button to delay any unsent messages to the time you’ve specified.
 
-![](assets/screenshots/messaging-centre/messaging-centre-16.png)
+![The Messaging Batch Delay page confirming that unsent messages in the batch have been delayed until the chosen date and time, with a link back to the batch status](assets/screenshots/messaging-centre/messaging-centre-16.png)
 
 ADAM confirms that it has changed the delivery time.
 
@@ -308,11 +312,11 @@ It is very useful to be able to message the teachers of a single pupil. To do th
 
 Type in the name of a pupil and click on the **Next** button:
 
-![](assets/screenshots/messaging-centre/messaging-centre-17.png)
+![The Email Teachers of a Pupil page, with a pupil chosen in the Pupil field and the Next button](assets/screenshots/messaging-centre/messaging-centre-17.png)
 
 The following screen appears:
 
-![](assets/screenshots/messaging-centre/messaging-centre-18.png)
+![The Email Teachers of a Pupil page for the chosen pupil, with Select None, Select All and subject category buttons, a tick box for each teacher with their subjects, and the Additional Staff box](assets/screenshots/messaging-centre/messaging-centre-18.png)
 
 The buttons at the top allow you to select different types of teachers. For example, clicking on **Select Academic** will select only the teachers who are recorded against classes in the **Academic** subject category. Your server will show customised buttons depending on which categories are available on your server.
 
@@ -322,7 +326,7 @@ Click on the **Next** button to begin composing your message.
 
 The screen shown is the standard messaging centre screen, which may have different options to those shown below, depending on your permissions:
 
-![](assets/screenshots/messaging-centre/messaging-centre-19.png)
+![The email composer for messaging a pupil's teachers, with Send email message on behalf of, Message Subject, Message, Disable rich-text editor, Mark as confidential and five Attachment rows, and the Send emails and Send a test email buttons](assets/screenshots/messaging-centre/messaging-centre-19.png)
 
 Click on **Send emails** to queue your email.
 

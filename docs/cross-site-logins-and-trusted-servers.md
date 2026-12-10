@@ -1,3 +1,7 @@
+---
+description: How to set up trusted server pairs in ADAM so that staff, parents and pupils can log in to another school's ADAM server with one click.
+---
+
 # Cross-Site Logins and Trusted Servers
 
 ADAM allows administrators to set up a trust relationship between two or more servers to allow users a one-click login to facilitate access to other servers.
@@ -8,11 +12,11 @@ Navigate to **Administration → Security administration → Manage cross-site l
 
 To begin the process of setting up a new trusted server, click on the “**Add a new trusted server**” link:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-01.png)
+![The Manage Trusted Servers page under the administration tab, showing the Add a new trusted server link above an empty table with Host, Connection and Actions columns](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-01.png)
 
 The following screen appears:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-02.png)
+![The Add a New Trusted Server form, showing an empty Hostname field, a generated Shared Secret, Yes and No options for Allow Parent Logins, Allow Staff Logins and Allow Pupil Logins, and the Add Trusted Server button](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-02.png)
 
 The **hostname** is the host name of the remote server which this server should trust. This is the part of the URL that follows the https:// portion. For example, adam.example.com.
 
@@ -24,33 +28,33 @@ Ideally, you would set up the trust relationship for both servers from the same 
 
 Finally, you can select which of **Parents**, **Staff** or **Pupils** you would like to be able to log in to the trusted servers. This can be changed later. Note that these values should be set to the same values on both servers. Otherwise, ADAM may assume that a certain type of logins are allowed on the trusted server only to have the logins rejected.
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-03.png)
+![The Add a New Trusted Server form completed for the first server, with the other server's host name entered, the shared secret kept, and parent and staff logins set to Yes and pupil logins set to No](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-03.png)
 
 Click on **Add Trusted Server** to save.
 
 After adding your first of the two servers, you will see a “connection was unsuccessful” error.
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-04.png)
+![The Manage Trusted Servers page on the first server, listing the newly added host with the message Connection was unsuccessful and edit and delete buttons](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-04.png)
 
 This is entirely expected because we have yet to set up the trusted relationship on the second server.
 
 Repeat these steps on the second server. You will, for the **hostname**, however, enter that of the first server that you were just working on. Also remember that you will now need to replace the **Shared Secret** with the same secret that was set for your first server:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-05.png)
+![The Add a New Trusted Server form on the second server, with the first server's host name entered, the same shared secret, and parent and staff logins set to Yes and pupil logins set to No](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-05.png)
 
 Again, please check that your allowed logins match! Once you save this second server, you should see a successful connection: your second server can now talk to your first server:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-06.png)
+![The Manage Trusted Servers page on the second server, listing the first server's host with the message Connection successful](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-06.png)
 
 Go back to your first server and refresh the page to ensure that the connection is successful also:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-07.png)
+![The Manage Trusted Servers page on the first server after refreshing, now listing the second server's host with the message Connection successful](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-07.png)
 
 You have now created a successful Trusted Server relationship.
 
 ## Adding a Third (or Fourth) Server
 
-While the process for adding a third or subsequent server is no different to that described above, note that Trusted Servers are created in pairs. Thus, your third server would need to have a trust relationship set up with your first server and your second server.
+While the process for adding a third or subsequent server is no different to that described in [Setting up a pair of Trusted Servers](#setting-up-a-pair-of-trusted-servers), note that Trusted Servers are created in pairs. Thus, your third server would need to have a trust relationship set up with your first server and your second server.
 
 The more servers you have, the more complex this can be!
 
@@ -83,13 +87,13 @@ In order for ADAM to allow cross-site logins, the following must be in place for
 
 Once ADAM has been configured with at least once trusted server relationship that allows logins for the appropriate type of user, the following icon will appear on their navigation bar:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-08.png)
+![The ADAM page header, with an arrow pointing to the switch servers button between the logged-in user's name and the log out button](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-08.png)
 
 Note that users must first have the appropriate permission to allow them to see this option.
 
 When  they click on that option, a list of Trusted Servers will appear:
 
-![](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-09.png)
+![The Switch to a Trusted Server page, listing a trusted school with its server address and a login button in the Actions column](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-09.png)
 
 The user should click on the “login” option next to the server. ADAM will request a login from the trusted server and, if the trusted server grants the request, the user is then logged on to the trusted server.
 

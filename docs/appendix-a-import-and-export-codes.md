@@ -1,3 +1,7 @@
+---
+description: Reference tables of the codes ADAM uses to import and export data, such as population group, language, disability, country, province and boarder codes.
+---
+
 # Appendix A: Import and Export Codes
 
 ## Population Group Codes

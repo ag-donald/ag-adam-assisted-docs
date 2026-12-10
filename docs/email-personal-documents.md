@@ -1,3 +1,7 @@
+---
+description: How staff upload one personal document per pupil, family or staff member and email each person their own document through the Messaging Centre.
+---
+
 # Email Personal Documents
 
 **Email personal documents** sends each pupil, family or staff member their own document, such as a certificate, a statement or a letter. You upload one file per person, check who each file is for, and then email the whole set from the [Messaging Centre](messaging-centre.md#messaging-centre)’s email form. ADAM attaches each person’s own document to their email.

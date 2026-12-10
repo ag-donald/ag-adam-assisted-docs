@@ -1,3 +1,7 @@
+---
+description: How to set up Change Log notifications in ADAM that email staff when chosen family, pupil, staff or site setting fields change.
+---
+
 # Change Log Notifications
 
 Change log notifications allow a staff member to be notified when specific fields in a parent, pupil or staff profile changes.
@@ -6,11 +10,11 @@ Change log notifications allow a staff member to be notified when specific field
 
 Navigate to **Administration → Change Log → Manage Change Log notifications**. At first, your notification list might be empty.
 
-![](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
+![The Manage Change Log Notifications page, showing the Add a new notification link and a table of notifications with Name, Recipients, Fields and Interval columns and edit and delete links](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
 
 Click on the option to **Add a new notification**.
 
-![](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
+![The Add a New Notification form, showing the Notification Name field, the Notification Interval list set to 1 day, the Staff Members box, and the Watch Fields and Include Fields lists starting with Family Information fields](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
 
 Enter the **name** of the notification at the top. This is used to generate the email subject, so it helps if it is named sensibly.
 
@@ -36,7 +40,7 @@ Each notification lists who made each change in the **Changed By** column. Chang
 
 As well as profile fields, you can watch your **site settings** for changes. In the field selection you will find a **Site Settings** group listing every setting that can be monitored.
 
-![](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
+![The Add a New Notification form with site settings typed in the Watch Fields box, listing settings such as Maintenance mode, System Admin's Email, Time Zone and Main School Colour](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
 
 Choose the settings you want to watch in the same way as any other field, and a notification will be sent whenever one of them changes.
 

@@ -1,3 +1,7 @@
+---
+description: How teachers take roll calls in ADAM, how administrators schedule them and record planned absences, and how to use roll call reports and absence alerts.
+---
+
 # Roll Calls
 
 ADAM allows for roll calls to be taken at school events. Roll calls can be scheduled either from the timetable, from a
@@ -31,7 +35,7 @@ teachers still have the option of adding an **On-demand Roll Call** or a **Free-
 An on-demand Roll Call is a quick way to choose one of your classes and conduct a roll call against it. From the **Take
 a Roll Call** page, click on the **Add an on-demand Roll Call** button:
 
-![](assets/screenshots/roll-calls/roll-calls-02.png)
+![The Take a Roll Call page for a teacher with no open roll calls, showing the Add an on-demand Roll Call and Add a free-attendance Roll Call buttons](assets/screenshots/roll-calls/roll-calls-02.png)
 
 Choose the class you wish to take a roll call for and enter the date and time for the roll call. Note that while it is
 possible to choose any date and time for the roll call, the normal [scheduling rules will apply](#configuring-roll-calls).
@@ -42,7 +46,7 @@ call will close too and no roll call will be able to be taken.
 If you enter the roll call for a future time and date, the roll call may be captured as still pending and the roll call
 will not be allowed to be taken until the specified time before, as configured in the roll call settings.
 
-![](assets/screenshots/roll-calls/roll-calls-03.png)
+![The New On-Demand Roll Call form, showing the Class list, the Start and End date and time fields and the Add roll call button](assets/screenshots/roll-calls/roll-calls-03.png)
 
 Click on the **Add roll call** button to add the roll call. If the roll call is currently open, you will be taken
 straight to the screen where you can record your roll call. Otherwise, you will be taken back to the list of roll calls.
@@ -61,19 +65,19 @@ examples might include:
 A free-attendance Roll Call, once the option is selected, will request a name for the roll call and the time and dates
 that the activity is active for:
 
-![](assets/screenshots/roll-calls/roll-calls-04.png)
+![The New Free-Attendance Roll Call form, with a name entered in the Name field, the Start and End date and time fields and the Add roll call button](assets/screenshots/roll-calls/roll-calls-04.png)
 
 To begin with, no pupils will appear in the roll call:
 
-![](assets/screenshots/roll-calls/roll-calls-05.png)
+![A new free-attendance roll call with its name and times, an empty Add Pupil field, the Add button and the message No pupils have been added to this roll call yet](assets/screenshots/roll-calls/roll-calls-05.png)
 
 Use the “add pupil” option at the top to search for the pupil. Once found, click on the **Add** button.
 
-![](assets/screenshots/roll-calls/roll-calls-06.png)
+![The free-attendance roll call with a pupil chosen in the Add Pupil field, ready to click the Add button](assets/screenshots/roll-calls/roll-calls-06.png)
 
 The pupil will now appear on the roll call:
 
-![](assets/screenshots/roll-calls/roll-calls-07.png)
+![The free-attendance roll call after a pupil is added, listing the pupil as present with the Reason set to Present, a Notes field and the Save button](assets/screenshots/roll-calls/roll-calls-07.png)
 
 Unlike other roll calls, pupils added to a free-attendance roll call are automatically assumed to be present.
 
@@ -89,7 +93,7 @@ expected to attend, but didn’t.
 
 Once you have chosen a roll call, you will see a screen similar to this:
 
-![](assets/screenshots/roll-calls/roll-calls-09.png)
+![The Take a Roll Call page for a class, with the Mark all as present tick box and a list of pupils, each with a present tick box, a Reason list showing Absent, Late and Left Early, and a Notes field](assets/screenshots/roll-calls/roll-calls-09.png)
 
 A list of pupils in the class will be shown in alphabetical order. Click on the checkbox to mark a pupil as present.
 Otherwise, leave the box unchecked to mark them as absent. The reasons in the dropdown list will change depending on
@@ -123,7 +127,7 @@ absences, and any future dated absences.
 Click on **Add new planned absence** at the top of the screen to add a new planned absence, and search for the pupil’s
 name in order to continue.
 
-![](assets/screenshots/roll-calls/roll-calls-11.png)
+![The New planned absence form for a pupil, showing the Reason, Starting, Ending, Certainty and Notes fields and the Save button](assets/screenshots/roll-calls/roll-calls-11.png)
 
 - **Reason**: This is the reason that will automatically be recorded in any roll calls that happen during the pupil’s
   absence.
@@ -137,7 +141,7 @@ name in order to continue.
 
 Click on **Save** to add this planned absence. The planned absence should now appear in the list of absences:
 
-![](assets/screenshots/roll-calls/roll-calls-12.png)
+![The Manage planned absences page, with the Add new planned absence button and a table showing the pupil, reason, notes, when, who recorded it and an edit button](assets/screenshots/roll-calls/roll-calls-12.png)
 
 ### Editing a Planned Absence
 
@@ -185,7 +189,7 @@ heading, set **Reason to show for Off Sport**.
 In the [Site Settings](changing-site-settings.md#changing-site-settings), the **Attendance** tab has a section with **Roll Call**
 settings.
 
-![](assets/screenshots/roll-calls/roll-calls-13.png)
+![The Roll Call section of the site settings, showing Send Reminders, Reminder Time, Open Roll Call, Close Roll Call and Add roll calls from timetable](assets/screenshots/roll-calls/roll-calls-13.png)
 
 ### Email Staff Reminders
 
@@ -234,11 +238,11 @@ If a roll call needs to be taken but has not been scheduled, it is possible for 
 call. To do this, click on the option to “take a roll call”, as normal, and, at the top, choose the option to “Add an
 on-demand roll call”:
 
-![](assets/screenshots/roll-calls/roll-calls-15.png)
+![The Take a Roll Call page, with the Add an on-demand Roll Call button and a list of available roll calls showing class, date, time, status and a take roll call button](assets/screenshots/roll-calls/roll-calls-15.png)
 
 Now choose the **Class** and the **Start** and **End** times for the roll call:
 
-![](assets/screenshots/roll-calls/roll-calls-16.png)
+![The New On-Demand Roll Call form, showing the Class list, the Start and End date and time fields and the Add roll call button](assets/screenshots/roll-calls/roll-calls-16.png)
 
 Click on the **Add roll call** button when finished.
 
@@ -261,7 +265,7 @@ single class (e.g. “Marimba Band”), or all classes within a subject (e.g. �
 To add a Scheduled Roll Call, navigate to **Administration → Roll Call → Manage scheduled roll calls**. Click on the 
 **New roll call schedule** to add a new roll-call.
 
-![](assets/screenshots/roll-calls/roll-calls-17.png)
+![The New Roll Call Schedule form, showing Schedule Name, Type, Subject, Repeat From, Repeat Until, Roll Call Start Time, Roll Call Finish Time and Week days](assets/screenshots/roll-calls/roll-calls-17.png)
 
 - A **Schedule Name** allows you to refer back to this schedule more easily in the future.
 - The **Type** specifies whether you want to choose a single class or a subject. If you choose a subject, all classes
@@ -320,11 +324,11 @@ To open it, navigate to **Pupils → Roll Call → Daily Subject Roll Call Repor
 
 Click **View Report**.
 
-![](assets/screenshots/roll-calls/roll-calls-18.png)
+![The Daily Subject Roll Call Report filter form, showing the Class list, the Date From and Date To fields and the View Report button](assets/screenshots/roll-calls/roll-calls-18.png)
 
 ADAM then shows one table per day that had roll calls, with the date as a heading (for example, “Monday, 25 May 2026”). Each table lists the pupils down the side and, across the top, the subjects they had roll calls for that day, ordered as the school day ran. The list of pupils is fixed for the whole report — it is the pupils registered in the selected class on the **Date To** date — so the rows stay consistent from one day to the next.
 
-![](assets/screenshots/roll-calls/roll-calls-19.png)
+![The Daily Subject Roll Call Report for a class, with a key for Present, Late / left early, Absent and Roll call not taken, and a table of pupils against each subject for the day](assets/screenshots/roll-calls/roll-calls-19.png)
 
 Each cell shows that pupil’s status for that subject on that day, using the key shown above the report:
 
@@ -562,7 +566,7 @@ To adjust the wording, branding, or layout of the alert email:
 
 1. Go to Administration → Site Administration → Manage Email Templates → Roll Call.
 2. Open the Roll Call Absence Alert template.
-3. Edit the subject, top HTML, and bottom HTML using the merge codes listed above.
+3. Edit the subject, top HTML, and bottom HTML using the merge codes listed in [Email](#email).
 4. Save.
 
 The default subject is:

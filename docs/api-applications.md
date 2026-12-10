@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for reading online application form fields, submitting or starting applications, attaching documents and verifying ID numbers.
 api_prefixes:
   - applications
 ---

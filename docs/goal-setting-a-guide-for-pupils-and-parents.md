@@ -1,3 +1,7 @@
+---
+description: A guide for pupils and parents on setting academic goals and strategies in ADAM and seeing them, with teacher comments, in the mark book.
+---
+
 # Goal Setting: A Guide for Pupils and Parents
 
 **Goal setting lets pupils choose a target mark for each of their subjects and write down how they plan to reach it. This guide explains how pupils set their goals in ADAM, and where parents can see them.**
@@ -30,7 +34,7 @@ Your school decides when you can set your goals. For each reporting period, the 
 1.  Log in to ADAM with **Pupil Login**.
 2.  Under the **Academic** heading, click **Academic goals**.
 
-![](assets/screenshots/goal-setting/goal-setting-06.png)
+![The Academic heading on the pupil's home page, listing links such as Most recent report, Past reports and Mark book, with the Academic goals link circled](assets/screenshots/goal-setting/goal-setting-06.png)
 
 If you cannot see **Academic goals**, see [Help! I can’t see Academic goals!](#help-i-cant-see-academic-goals)
 
@@ -74,7 +78,7 @@ If your school lets you see the mark book, your goals also appear there:
 
 Each subject has a **Goal** row that shows your goal percentage, your **Strategy:** and, if your teacher has commented, the **Teacher Comment:**. A small trophy icon next to an assessment mark shows that you reached your goal in that assessment. If you hold your mouse over the trophy, ADAM shows “You achieved your goal!”.
 
-![](assets/screenshots/goal-setting/goal-setting-10.png)
+![Two subject cards in the mark book, each with a Goal row showing the goal percentage and strategy, and trophy icons next to assessment marks where the goal was reached](assets/screenshots/goal-setting/goal-setting-10.png)
 
 If the page has a **Mark Book Summary** table at the top, that table also has a **Goal** column.
 

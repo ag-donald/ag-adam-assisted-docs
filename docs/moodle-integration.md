@@ -1,3 +1,7 @@
+---
+description: How to connect ADAM to a Moodle 3 server so that Moodle uses ADAM for logins and creates courses and enrolments from ADAM's classes.
+---
+
 # Moodle Integration
 
 ADAM stores information that is highly relevant to the management and structure of Moodle, particularly as most Moodle installations will follow the same structures of courses and class registrations that ADAM records.
@@ -10,9 +14,9 @@ In ADAM, log on with an Administrator account and, on the **Administration** tab
 
 Within the site settings, click on the **Third Party Integration** section, then scrolling down to find the **Moodle** section.
 
-![](assets/screenshots/moodle-integration/moodle-integration-01.png)
+![The Change Site Settings page, with an arrow pointing to the Third Party Integration tab](assets/screenshots/moodle-integration/moodle-integration-01.png)
 
-![](assets/screenshots/moodle-integration/moodle-integration-02.png)
+![The Moodle section of the site settings, showing Allow parent access to Moodle, Allow staff access to Moodle, Subject Category for new courses set to Academic, Course creation set to class and Template course for new courses set to template](assets/screenshots/moodle-integration/moodle-integration-02.png)
 
 ### Parent, Staff and Pupil access to ADAM
 
@@ -20,7 +24,7 @@ The first two settings determine whether the authentication plugin will authoris
 
 ### Synchronising Courses to Moodle
 
-When Moodle encounters a course in ADAM that it does not have, it can be configured to create it. When it is created, the first option, **Subject Category for new courses**, directs Moodle where to place the new course. Choose something generic. We will create this category on Moodle later.
+When Moodle encounters a course in ADAM that it does not have, it can be configured to create it. When it is created, the first option, **Subject Category for new courses**, directs Moodle where to place the new course. Choose something generic. We will create this category on Moodle later, in [Preparing Moodle for Course Synchronisation](#preparing-moodle-for-course-synchronisation).
 
 The second option, **Course creation**, instructs Moodle how we want our courses structured:
 
@@ -30,7 +34,7 @@ The second option, **Course creation**, instructs Moodle how we want our courses
 
 Most schools tend to opt for the **grade** option since this keeps grade specific information together, but also allows sharing of resources between teachers in the same subject who are teaching the same grade. It is generally a good compromise.
 
-The last option, **Template course for new courses**, allows you to specify a template course that all new courses will be based on. This means that you can create some default settings which will be copied later. In the screenshot above, the course is called **template** and this will need to be created in Moodle also.
+The last option, **Template course for new courses**, allows you to specify a template course that all new courses will be based on. This means that you can create some default settings which will be copied later. In the screenshot in [Preparing ADAM](#preparing-adam), the course is called **template** and this will need to be created in Moodle also.
 
 ### Subject settings
 
@@ -54,9 +58,9 @@ While logged on to ADAM with a site administrator account, navigate to **Adminis
 
 Click on the option to **Add a new API Token**.
 
-![](assets/screenshots/moodle-integration/moodle-integration-03.png)
+![The Manage API Tokens page, showing a generated Token, the Resources list with ExternalAuth/auth/post selected, Moodle authentication in the Notes field and the Save Token button](assets/screenshots/moodle-integration/moodle-integration-03.png)
 
-Leave the provided **token** unchanged. This is a random value. There is no benefit to changing this value and may even weaken your security by doing so. Make a temporary copy of this value - you do not need to save it or write it down: it needs to be added to Moodle later so that Moodle can authenticate itself to ADAM. Once Moodle has the value, you have no further need for it.
+Leave the provided **token** unchanged. This is a random value. There is no benefit to changing this value and may even weaken your security by doing so. Make a temporary copy of this value - you do not need to save it or write it down: it needs to be added to Moodle later, in [Configuring the Authentication Plugin](#configuring-the-authentication-plugin), so that Moodle can authenticate itself to ADAM. Once Moodle has the value, you have no further need for it.
 
 > [!WARNING]
 > Please treat this token as highly confidential. Knowing this value can allow a malicious actor to access names and usernames of your users. We suggest that it is merely copied and pasted from this screen into Moodle. There is no need to save it anywhere.
@@ -77,7 +81,7 @@ Ensure that the module is enabled, and click on the **Settings** link next to th
 
 Into the ADAM URL field, enter the full URL to your ADAM site. This should end in a “/” forward-slash character.
 
-In the “Shared Secret” field, enter the API token that you got from the section above.
+In the “Shared Secret” field, enter the API token that you got in [Configuring ADAM to allow Authentication](#configuring-adam-to-allow-authentication).
 
 While Moodle is now ready to accept logins via the plugin, any existing users may have another authentication type set. These users will need to have their Moodle profiles adjusted to allow them to authenticate with the ADAM Authentication plugin.
 
@@ -99,7 +103,7 @@ Log on to your Moodle server with an administrators account. You should have acc
 -   To create the new course to be used as a template for automatically created courses:
 
 -   Click on **Add a new course**. 
--   For both the **Course full name** and **Course short name** type in the name of the template course. In the example above, it was **template**.
+-   For both the **Course full name** and **Course short name** type in the name of the template course. In the example in [Synchronising Courses to Moodle](#synchronising-courses-to-moodle), it was **template**.
 -   Feel free to change any of the settings here to configure the Moodle course to your liking. You can change these settings later by going into this template course and changing the settings there.
 -   Click on **Save changes** to finish the process.
 
@@ -133,8 +137,8 @@ In the settings block, expand the **Plugins** section and then expand on **Enrol
 -   **New course short name field:** change this to class
 -   **New course ID number field:** change this to class
 -   **New course category id field:** leave this empty
--   **Default new course category:** change this to match the category you created earlier. In the example, this was Subject Resources
--   **New course template:** change this to match the template course you created earlier. In the example above, it was Template
+-   **Default new course category:** change this to match the category you created in [Preparing Moodle for Course Synchronisation](#preparing-moodle-for-course-synchronisation). In the example, this was Subject Resources
+-   **New course template:** change this to match the template course you created in [Preparing Moodle for Course Synchronisation](#preparing-moodle-for-course-synchronisation). In the example there, it was Template
 
 Once you have entered all that information, click on **Save changes**.
 
