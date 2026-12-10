@@ -70,7 +70,7 @@ ADAM’s promotion decision is worked out from the promotion requirements. If th
 
 The two decisions are separate. You can override one and leave ADAM to calculate the other.
 
-The list of decisions holds the **Result** of every promotion criterion that is not disabled, whatever grades it applies to, and **Fail**. To offer a decision that ADAM should never award by itself, [create a promotion decision](#adding-or-editing-a-promotion-decision) with no grades selected: it appears in this list but is never checked automatically.
+The list of decisions holds the **Result** of every promotion criterion that is not disabled, whatever grades it applies to, and the result of the [final promotion decision](#the-final-promotion-decision), which is **Fail** unless your school has changed it. To offer a decision that ADAM should never award by itself, [create a promotion decision](#adding-or-editing-a-promotion-decision) with no grades selected: it appears in this list but is never checked automatically.
 
 An overridden decision appears on the pupil’s reports and in the mark review sheets in place of ADAM’s decision. ADAM keeps it when marks change and when the grade is recalculated. On the pupil’s aggregate and promotion history page, the **Reason** shows “manual” instead of ADAM’s list of checks.
 
@@ -93,6 +93,31 @@ To change the order of the promotion decisions, use the **up** and **down** opti
 Some decisions show notes under their description. A note explains something ADAM found in the decision’s rules, such as a line it has never checked, or a reason the decision’s results may change. Read each note and check the decision’s rules.
 
 Saving the decision removes its notes. A decision that still holds an [unreadable line](#unreadable-lines) then shows “This decision has a line ADAM cannot read.” until you replace or remove the line.
+
+### The final promotion decision
+
+The last decision in the list applies to every pupil that no decision above it matched. It is called “Failure” and gives the result “Fail”, unless your school changes them. Its **Qualifications** column shows **All**.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-20.png)
+
+This decision always stays at the bottom of the list. It has no rules, and it cannot be moved or disabled, so it has only an **edit** link.
+
+To change its name or its result:
+
+1. Click on **edit** next to the last decision. ADAM opens **Edit the Final Promotion Decision**.
+2. Change the **Description**. This is the name shown in the list of promotion decisions.
+3. Change the **Result**. This is the text printed on reports and promotion schedules, for example “Not promoted” or “Repeat”.
+4. Click on **Save the final promotion decision**.
+
+![](assets/screenshots/promotion-requirements/promotion-requirements-21.png)
+
+Both fields must be filled in. If either is empty, ADAM shows “The final promotion decision was not saved: the description and the result must both be filled in.”
+
+The new result is also the one offered when you [override a pupil’s promotion decision by hand](#overriding-a-promotion-decision-by-hand).
+
+Changing the result does not change the decisions pupils already have. Pupils keep the old result until you [recalculate the promotion decisions](#recalculating-promotion-decisions) for their grades. A decision that was overridden by hand keeps the result chosen for it.
+
+The same two values are listed in [Site Settings](changing-site-settings.md), in the **Promotion** part of the **Academics** section, as **Description of the final promotion decision** and **Result of the final promotion decision**.
 
 ## National Senior Certificate Promotion Criteria
 
@@ -240,7 +265,7 @@ In a decision that uses DBE codes, two subjects linked to the same DBE subject c
 
 ## Applying a decision to every pupil
 
-Tick **Ignore all rules and apply to every pupil** in the **Rules** row for a decision that every pupil in its grades and qualifications should get, whatever their marks. Use it for a grade in which every pupil progresses, or for a last decision for pupils who met no other.
+Tick **Ignore all rules and apply to every pupil** in the **Rules** row for a decision that every pupil in its grades and qualifications should get, whatever their marks. Use it for a grade in which every pupil progresses, or for a last decision for pupils who met no other. To change only the name or the result that pupils who meet no decision receive, edit the [final promotion decision](#the-final-promotion-decision) instead.
 
 ADAM checks decisions in priority order and awards the first that applies, so place a decision with **Ignore all rules and apply to every pupil** ticked after the decisions that have rules.
 

@@ -143,3 +143,35 @@
     Test clicked. The rules are the saved ones; the test writes nothing.
     Focus removed; the sticky save bar was set to position: static.
   revert: none
+- image: promotion-requirements-20.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Administration → Academic Administration → Edit promotion requirements
+  frame:
+    mode: span
+    selectors: >
+      The last three rows of the first table.rowhighlight in main#body
+      (Current Promotion Criteria): 9. Promoted (Grade 8), 10. Promoted
+      (Grade 9) and 11. Failure, the final promotion decision.
+    padding: 8
+  setup: none. The final decision shows its defaults, Failure and Fail.
+  revert: none
+  note: >
+    Numbered 20 so that it cannot collide with new images for issue #142,
+    which was written at the same time on the same page.
+- image: promotion-requirements-21.png
+  captured: 2026-12-10
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4b58a3c818, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (11. Failure) → Edit the Final Promotion Decision
+  frame:
+    mode: span
+    selectors: >
+      The "Edit the Final Promotion Decision" h1 in main#body to the bottom
+      of form#finalpromotiondecision, full page width.
+    padding: 8
+  setup: >
+    Nothing changed and nothing saved. Focus removed from the Description
+    field, which takes it when the page opens.
+  revert: none
