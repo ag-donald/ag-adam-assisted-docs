@@ -311,6 +311,19 @@ Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Techni
 with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
 captures on the site may depend on them.
 
+## SA-SAMS Export — Information SA-SAMS Refused (`docs/sa-sams-export.md`)
+
+`sa-sams-export-11.png`: the page shown after **Generate SA-SAMS Export** when SA-SAMS refused
+something, framed from the **Download the SA-SAMS database** link down to the end of the list under
+**Information SA-SAMS Refused**. Place it in *Information SA-SAMS Refused*, after the paragraph that
+starts “Below the message is a list”. At least one entry should start with a learner's name and
+Pupil ID.
+
+This page appears only after a real conversion on ADAM EduTech's SA-SAMS conversion server, and
+only once that server sends the explanations (issue 136, ADAM PR 710). The screenshot site must not
+contact the conversion server, so this waits for a demonstration site that may, with a learner whose
+information SA-SAMS will refuse.
+
 ## Report Verification — pictures of the connected screens (`docs/report-verification.md`)
 
 Every report verification screen except **Check a Report** appears only when the school is connected

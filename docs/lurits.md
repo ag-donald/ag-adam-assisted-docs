@@ -60,6 +60,8 @@ If LURITS rejected a whole file, the report for that file begins with **LURITS E
 -   **Educator maintenance files** for staff who have left the school remove that staff member’s LURITS registration from ADAM.
 -   The remaining transaction types — school maintenance, learner biographical updates, promotions and transfers out — are reported on, but change nothing in ADAM.
 
+A LURITS number contains digits only, and the feedback import stores only a nine-digit number. If you type a pupil’s **LURITS Number** by hand, type the digits and nothing else. The [SA-SAMS export](sa-sams-export.md#verifying-information-in-adam) lists, under **Pupil LURITS Numbers**, every pupil whose number contains anything else, and sends those pupils to SA-SAMS without a LURITS number.
+
 ## When Nothing is Imported
 
 If ADAM finds nothing that it can use in any of the files, it stops with the message “The LURITS feedback was not imported. Please check the instructions and try again.” This nearly always means that the files were not the ones LURITS produced. Check that:
