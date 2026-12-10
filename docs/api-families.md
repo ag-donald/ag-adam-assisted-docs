@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for finding families and their children, updating family details and email preferences, and linking families to pupils.
 api_prefixes:
   - families
   - familylogin

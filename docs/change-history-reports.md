@@ -1,6 +1,10 @@
+---
+description: How to review the audit trails ADAM keeps of changes to staff security groups, site settings and assessment marks and comments.
+---
+
 # Change History Reports
 
-ADAM keeps an audit trail of several areas that were previously hard to review after the fact: changes to your **staff security groups**, changes to your **site settings**, and changes to **assessment marks and comments**. Each area has its own history report, described below.
+ADAM keeps an audit trail of several areas that were previously hard to review after the fact: changes to your **staff security groups**, changes to your **site settings**, and changes to **assessment marks and comments**. Each area has its own history report, described in [Group Change Audit](#group-change-audit), [Site Settings History](#site-settings-history) and [Assessment Mark Change History](#assessment-mark-change-history).
 
 These reports only show what has happened – they are read-only. They do not let you undo a change, but they do let you see exactly who did what, and when.
 
@@ -10,7 +14,7 @@ Whenever a staff security group is created, renamed, disabled, locked, or has it
 
 To open the report, navigate to **Administration → Change Log → Group changes (audit)**.
 
-![](assets/screenshots/change-history-reports/change-history-reports-01.png)
+![The opening page of the Group Change Audit, with a By group list of staff groups and a By staff member who made changes list](assets/screenshots/change-history-reports/change-history-reports-01.png)
 
 The opening page is split into two lists:
 
@@ -21,7 +25,7 @@ The opening page is split into two lists:
 
 Choosing a group from the **By group** list shows that group's changes in date order.
 
-![](assets/screenshots/change-history-reports/change-history-reports-02.png)
+![The Group Change Audit history for the Class Management group, with When, Change and By columns listing two members removed from the group](assets/screenshots/change-history-reports/change-history-reports-02.png)
 
 The table has three columns:
 
@@ -38,7 +42,7 @@ The table has three columns:
 
 Choosing a name from the **By staff member who made changes** list shows every group change made by that person.
 
-![](assets/screenshots/change-history-reports/change-history-reports-03.png)
+![The Group Change Audit list of changes made by one staff member, with the From and To date filter and Filter button highlighted above a table with When, Group, Change and By columns](assets/screenshots/change-history-reports/change-history-reports-03.png)
 
 This view adds a **Group** column so you can see which group each change affected. Because a single person may have made a great many changes, this view also offers a date filter. Enter a **From** and **To** date and time and click **Filter** to narrow the list to a particular period.
 
@@ -51,7 +55,7 @@ Every change to a site setting is recorded, and super administrators can review 
 
 To open the report, navigate to **Administration → Change Log → Site settings history**.
 
-![](assets/screenshots/change-history-reports/change-history-reports-04.png)
+![The Site Settings History table, with Time and Date, Setting, Old Value, New Value and Changed By columns, listing changes to Attendance and Pupils and Families settings](assets/screenshots/change-history-reports/change-history-reports-04.png)
 
 The table lists every setting change, newest first:
 
@@ -73,7 +77,7 @@ Separately from this report, ADAM also emails a digest whenever someone changes 
 
 ## Assessment Mark Change History
 
-ADAM records every change to a pupil’s assessment marks and comments, so you can see who entered or changed a mark, and when. Unlike the two reports above, these views live with the mark book rather than under the Change Log menu, and they are read-only.
+ADAM records every change to a pupil’s assessment marks and comments, so you can see who entered or changed a mark, and when. Unlike the [Group Change Audit](#group-change-audit) and [Site Settings History](#site-settings-history) reports, these views live with the mark book rather than under the Change Log menu, and they are read-only.
 
 There are two ways in:
 

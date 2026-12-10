@@ -1,3 +1,7 @@
+---
+description: A guide for staff on setting up two-factor authentication in ADAM with an authenticator app, signing in with codes, and using recovery codes.
+---
+
 # Two-Factor Authentication
 
 ## What is two-factor authentication?
@@ -39,7 +43,7 @@ An authenticator app makes the six-digit codes. You only need one app. These are
 - **Twilio Authy Authenticator** (it used to be called **Authy**)
 - **1Password**
 
-| ![](assets/screenshots/two-factor-authentication/two-factor-authentication-01.png) | ![](assets/screenshots/two-factor-authentication/two-factor-authentication-02.png) | ![](assets/screenshots/two-factor-authentication/two-factor-authentication-03.png) | ![](assets/screenshots/two-factor-authentication/two-factor-authentication-16.png) |
+| ![Google Authenticator app icon](assets/screenshots/two-factor-authentication/two-factor-authentication-01.png) | ![Microsoft Authenticator app icon](assets/screenshots/two-factor-authentication/two-factor-authentication-02.png) | ![Twilio Authy Authenticator app icon](assets/screenshots/two-factor-authentication/two-factor-authentication-03.png) | ![1Password app icon](assets/screenshots/two-factor-authentication/two-factor-authentication-16.png) |
 |:---:|:---:|:---:|:---:|
 | Google Authenticator | Microsoft Authenticator | Twilio Authy Authenticator | 1Password |
 
@@ -59,7 +63,7 @@ If ADAM needs you to set up two-factor authentication, it opens this page for yo
 
 ADAM shows a square black-and-white code. This is called a QR code.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-12.png)
+![The Two-factor authentication setup page, with 1 Scan this code showing a QR code and an I can't scan the code link, and 2 Enter the six digits with the Code from your app boxes and a Turn on two-factor authentication button](assets/screenshots/two-factor-authentication/two-factor-authentication-12.png)
 
 > [!NOTE]
 > The QR code in this picture will not scan. Scan the code you see **on your ADAM screen**. Every person gets a different code.
@@ -71,7 +75,7 @@ ADAM shows a square black-and-white code. This is called a QR code.
 
 The app now shows an entry for ADAM in its list. Under it is a six-digit number. The number changes every 30 seconds.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-05.png)
+![The Google Authenticator app listing three accounts, each with a six-digit code, and an arrow pointing to the + button at the bottom right](assets/screenshots/two-factor-authentication/two-factor-authentication-05.png)
 
 *This is how three accounts look in Google Authenticator. Your app may look different.*
 
@@ -83,7 +87,7 @@ The app now shows an entry for ADAM in its list. Under it is a six-digit number.
 2. Type it into the **Code from your app** boxes in ADAM.
 3. Click on **Turn on two-factor authentication**.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-13.png)
+![The setup page with six digits typed into the Code from your app boxes, outlined in red, and an arrow pointing to the Turn on two-factor authentication button](assets/screenshots/two-factor-authentication/two-factor-authentication-13.png)
 
 Did ADAM say the code was wrong? The number may have changed while you typed. Try again with the new number. Still not working? See [My code does not work](#my-code-does-not-work).
 
@@ -91,7 +95,7 @@ Did ADAM say the code was wrong? The number may have changed while you typed. Tr
 
 ADAM now shows a page called **Save your recovery codes**. It lists ten codes.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-14.png)
+![The Save your recovery codes page, confirming that two-factor authentication is now on, warning that the codes are shown only once, listing ten codes, with Print these codes, Download these codes and I have saved my recovery codes buttons](assets/screenshots/two-factor-authentication/two-factor-authentication-14.png)
 
 > [!WARNING]
 > ADAM shows these codes **only once**. Save them before you leave this page.
@@ -158,7 +162,7 @@ Your school may let ADAM remember your computer for a while. Then ADAM does not 
 
 If your school does this, you will see a **Remembered devices** box on your two-factor authentication page. It shows how many computers ADAM remembers.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-15.png)
+![The Two-factor authentication page for a protected account, with a Recovery codes box showing 10 unused and a Generate a new set button, a Remembered devices box showing 1 remembered and a Sign out all devices button, and a Remove two-factor authentication link](assets/screenshots/two-factor-authentication/two-factor-authentication-15.png)
 
 Click on **Sign out all devices** if:
 
@@ -188,7 +192,7 @@ Your new phone needs to be set up again. Do this while you still have your old p
 4. Type your ADAM password.
 5. Click on **Remove two-factor authentication**.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-09.png)
+![The Remove two-factor authentication page, asking you to confirm by entering your password, with a Password field and a Remove two-factor authentication button](assets/screenshots/two-factor-authentication/two-factor-authentication-09.png)
 
 ADAM now shows a new QR code. This means two-factor authentication is off. Your recovery codes stop working too.
 

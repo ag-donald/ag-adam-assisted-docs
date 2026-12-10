@@ -1,3 +1,7 @@
+---
+description: A guide for parents and pupils on responding to online agreements in ADAM, and for parents on viewing and rescinding their responses.
+---
+
 # Online Agreements: A Guide for Parents and Pupils
 
 **Your school may ask you to read and respond to online agreements in ADAM, such as terms of enrolment, a privacy notice or a code of conduct. This guide explains why ADAM asks you, how to respond, and how parents can view or change their responses later.**
@@ -51,22 +55,22 @@ If the school has chosen to send copies of an agreement, ADAM emails you a copy 
 
 On the main portal page, under the **Family** heading, click **Manage Online Agreements**.
 
-![](assets/screenshots/online-agreements/online-agreements-08.png)
+![The Family card on the portal page, with an arrow pointing to the Manage Online Agreements link](assets/screenshots/online-agreements/online-agreements-08.png)
 
 ADAM shows the **Manage Your Online Agreements** page. The **Current Agreements** table lists each agreement your family has responded to, with the **Agreement Date**, your **Response** and the **Date** on which you responded.
 
-![](assets/screenshots/online-agreements/online-agreements-09.png)
+![The Manage Your Online Agreements page, with a View past agreements button and a Current Agreements table showing one agreement, the response, the date and view and rescind response links](assets/screenshots/online-agreements/online-agreements-09.png)
 
 To read an agreement again, click **view** next to it. ADAM shows the text of the agreement and the response that was recorded, with the date and time. Click **Back to the agreements** to return to the list.
 
-![](assets/screenshots/online-agreements/online-agreements-10.png)
+![The Manage Your Online Agreements page showing the text of one agreement, its updated date and the response recorded, with a Back to the agreements button](assets/screenshots/online-agreements/online-agreements-10.png)
 
 To see older responses, click **View past agreements** at the top of the page. The **Past Agreements** table lists:
 
 -   responses that you have rescinded, shown crossed out, with the date on which you rescinded them; and
 -   responses to agreements that the school has since replaced with a new version or withdrawn.
 
-![](assets/screenshots/online-agreements/online-agreements-12.png)
+![The Past Agreements table, with a crossed-out response, the date it was given, the date it was rescinded and a view link, and a Back to current agreements button](assets/screenshots/online-agreements/online-agreements-12.png)
 
 Click **view** to read any of these. Click **Back to current agreements** to return to the first list.
 
@@ -81,7 +85,7 @@ The school decides whether you may change your response to each agreement. If it
 2.  Next to the agreement, click **rescind response**.
 3.  ADAM shows the response you gave and asks: “Are you sure you want to rescind your response to the agreement?”
 
-    ![](assets/screenshots/online-agreements/online-agreements-11.png)
+    ![The rescind page for an agreement, showing the recorded response, a warning asking Are you sure you want to rescind your response to the agreement? and a Rescind my response button](assets/screenshots/online-agreements/online-agreements-11.png)
 
 4.  Click **Rescind my response** to confirm, or click **Back to the agreements** if you have changed your mind.
 5.  ADAM shows the message “Your response has been rescinded. You will be prompted to respond again when you return to the main menu.”

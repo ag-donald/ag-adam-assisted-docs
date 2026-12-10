@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for reading a pupil's Records and Points entries, either the most recent entries or the full history.
 api_prefixes:
   - recordsandpoints
 ---

@@ -1,3 +1,7 @@
+---
+description: A guide for parents and pupils on setting up a passkey to log in to ADAM with a fingerprint, face or screen-lock PIN, and on managing passkeys.
+---
+
 # Passkeys: A Guide for Parents and Pupils
 
 **A passkey lets you log in to ADAM with your fingerprint, your face or your device’s screen-lock PIN, instead of typing your ID number or username and your password. This guide explains how to set one up and how to look after it.**

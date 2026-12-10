@@ -1,3 +1,7 @@
+---
+description: How developers create their own API token and Data Query definitions on the ADAM demo site to test an integration, with the requests, errors and a script.
+---
+
 # Trying the API on the Demo Site
 
 The ADAM demonstration site, `https://demo.adam.co.za`, is where developers build and test an integration before a
@@ -126,7 +130,7 @@ PUT /api/demo/dataquery/<secret>
 
 | Property | Required | Notes |
 |---|---|---|
-| `source` | Yes | The data source, as for the field list above. A secret keeps the source it was created with. |
+| `source` | Yes | The data source, as for [List the Fields of a Data Source](#list-the-fields-of-a-data-source). A secret keeps the source it was created with. |
 | `fields` | Yes | A list of at least one field `id` from the field list for this source. |
 | `comment` | No | What the definition is for. ADAM removes HTML tags and keeps the first 250 characters. |
 

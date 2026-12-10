@@ -1,3 +1,7 @@
+---
+description: How administrators edit the level descriptors of a qualification in ADAM, setting the percentage, symbol, name and description of each level.
+---
+
 # Level Descriptors
 
 In typical usage each grade is assigned to a specific [qualification](academic-qualifications.md#academic-qualifications) in the [reporting period settings](reporting-period-administration.md#reporting-period-administration). It is possible to [assign a pupil directly to a qualification](academic-qualifications.md#changing-an-individual-pupils-qualification) which would override the qualification that might otherwise apply via this mechanism.
@@ -10,28 +14,28 @@ While in typical usage, all subjects make use of the same symbols, it is possibl
 
 Navigate to the menu option **Administration → Academic Administration → Edit level descriptors**. In the first screen you will be required to choose the qualification that applies.
 
-![](assets/screenshots/level-descriptors/level-descriptors-01.png)
+![The Level Descriptor Management page, with a Qualification drop-down set to National Senior Certificate and an Edit levels button](assets/screenshots/level-descriptors/level-descriptors-01.png)
 
 Choose the qualification and click on the **Edit levels…** button.
 
 ADAM will show the existing levels and five empty level slots:
 
-![](assets/screenshots/level-descriptors/level-descriptors-02.png)
+![The Editing Level Descriptors page for National Senior Certificate, with Range, Symbol, Name and Description columns, levels 7 (80% and up) down to 1 (0% and up), and five empty rows](assets/screenshots/level-descriptors/level-descriptors-02.png)
 
 Each level has four pieces of information:
 
-1.  **The lower bound percentage.** This is the minimum mark required for ADAM to award this level. Please see [the note below](#a-note-on-percentages-for-non-mark-based-assessment-phases) if you are working on levels for the Foundation Phase or any other non-marks-based assessment setup.
+1.  **The lower bound percentage.** This is the minimum mark required for ADAM to award this level. Please see [A Note on Percentages for Non-mark-based Assessment Phases](#a-note-on-percentages-for-non-mark-based-assessment-phases) if you are working on levels for the Foundation Phase or any other non-marks-based assessment setup.
 2.  **Symbol.** This is the symbol that will be awarded.
 3.  **Name.** If the level descriptors have names, these can be captured here.
 4.  **Description.** Where relevant, you can capture descriptions for your levels here. In so doing, it becomes possible for any level description tables on your reports to be dynamically generated.
 
 The levels will automatically be sorted by percentage and so, given the example of NSC symbols 1-7 above, one could add in that 90%+ was a “7+” by going to the first empty row - in the diagram above, this would be just below “1 - Not achieved” - and entering in the information as follows:
 
-![](assets/screenshots/level-descriptors/level-descriptors-03.png)
+![The first empty row of the level descriptors table filled in with 90% and up, symbol 7+ and the name Exceptional achievement, below the level 1 Not achieved row](assets/screenshots/level-descriptors/level-descriptors-03.png)
 
 Once saved, this would automatically be sorted to the top of the list:
 
-![](assets/screenshots/level-descriptors/level-descriptors-04.png)
+![The Editing Level Descriptors page after saving, with the 90% and up level 7+ Exceptional achievement now at the top of the list](assets/screenshots/level-descriptors/level-descriptors-04.png)
 
 ### A Note on Percentages for Non-mark-based Assessment Phases
 

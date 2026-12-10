@@ -1,3 +1,7 @@
+---
+description: How to add staff members to ADAM, manage their employment contracts when they leave, return or start later, and run online staff detail updates.
+---
+
 # Staff Information
 
 ## Adding new staff to the database
@@ -113,7 +117,7 @@ Reading this screen:
 -   Each row is one contract. An **End Date** of *currently employed* marks the contract the staff member is working under now; where that contract has a known end, ADAM adds “set to end on” and the date. A contract that has not started yet reads *to be indefinitely employed*, or gives the date it is set to end.
 -   Where there is more than one contract, the record that ADAM is currently using is emphasised in bold.
 -   **Total Length of Service** adds together every period the staff member has worked, so a person who has left and returned keeps credit for their earlier service. Contracts that have not started yet are not counted.
--   The **Actions** column offers **edit**, **delete** and **terminate** for each contract. These are discussed below.
+-   The **Actions** column offers **edit**, **delete** and **terminate** for each contract. These are discussed in [Staff who leave the school](#staff-who-leave-the-school), [Fixed-term contracts and renewals](#fixed-term-contracts-and-renewals) and [Deleting an employment record](#deleting-an-employment-record).
 
 > [!NOTE]
 > You need the permission “View staff sensitive information (staff\_info\_sensitive)” to see this page at all, and “Edit staff member (staff\_edit)” for the **Add new employment contract** link and the actions in the last column. Without the second permission the page is read-only.
@@ -124,11 +128,11 @@ If a staff member leaves the school, it is usually desirable that they should no
 
 The way to stop this is simply to terminate their employment contract. Visit the staff member’s information page and click on **Employment History**:
 
-![](assets/screenshots/staff-information/staff-information-05.png)
+![A staff member’s information page with the employment history tab circled, showing the Employment Contract History table with the active contract in bold and its terminate option circled](assets/screenshots/staff-information/staff-information-05.png)
 
 If there are multiple employment records, as appear in the screenshot above, one will be highlighted in bold. Click on the **terminate** option.
 
-![](assets/screenshots/staff-information/staff-information-06.png)
+![The Terminate an Employment Contract page, showing the Commencement Date, the Termination Date circled, the Notes, and an arrow pointing to the Terminate employment button](assets/screenshots/staff-information/staff-information-06.png)
 
 Ensure that the termination date is accurate, and click on the button **Terminate employment** at the bottom of the screen. The date must be a real date on or after the contract’s commencement date; anything else is refused and you are returned to this screen.
 
@@ -281,7 +285,7 @@ Before you begin, please make sure that ADAM has been configured with the email 
 
 Add in one or more email addresses (separate them with commas if you have more than one) into the block for “Staff Detail Update Mail Recipients”:
 
-![](assets/screenshots/staff-information/staff-information-08.png)
+![The Staff Detail Update Mail Recipients site setting, holding two comma-separated email addresses](assets/screenshots/staff-information/staff-information-08.png)
 
 Save the site settings!
 
@@ -306,15 +310,15 @@ The overnight job skips anybody who already has an open request, and anybody who
 
 Click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Request staff detail updates**”. A list of current staff is shown, with everybody ticked. Untick anybody who should not be asked.
 
-Only staff who are able to update their own details are listed — see the permission note above. If any have been left out, ADAM says so above the list.
+Only staff who are able to update their own details are listed — see the permission note in [Online Staff Update Forms](#online-staff-update-forms). If any have been left out, ADAM says so above the list.
 
-![](assets/screenshots/staff-information/staff-information-22.png)
+![The Request Staff Detail Updates page, with a warning that some staff are not listed because they lack the Edit personal information permission, a ticked list of staff and the Request updates from selected staff button](assets/screenshots/staff-information/staff-information-22.png)
 
 If your school has more than one active staff update profile, an **Update Profile** drop-down appears above the button so that you can choose which form the selected staff will be given. With one profile, or none, there is nothing to choose and no drop-down is shown.
 
 Click on **Request updates from selected staff**. ADAM confirms the request — naming the profile, where one was used — and each selected staff member receives a personalised copy of the following email:
 
-![](assets/screenshots/staff-information/staff-information-10.png)
+![The email sent to a staff member asking them to review their personal details, with a link to log in to ADAM](assets/screenshots/staff-information/staff-information-10.png)
 
 > [!WARNING]
 > Two permissions are needed to use this screen. “Produce Staff Information Forms (staff\_infosheet)” in the “Staff Admin” section opens the page, and “Email details update forms (detailupdate\_email)” in the “Family Admin” section puts the button on it. A user with only the first sees the list of staff and no way to submit it.
@@ -323,9 +327,9 @@ Click on **Request updates from selected staff**. ADAM confirms the request — 
 
 The next time the staff member opens the ADAM home page, ADAM does not show it. It shows the update form instead, headed **Update Staff Details**, with their name card above it and their current information already filled in. The menu tabs are deliberately hidden: the page has two ways out and no others, and both sit together at the foot of the form.
 
-![](assets/screenshots/staff-information/staff-information-23.png)
+![The Update Staff Details form, with the staff member’s name card and General Information fields, and the Skip for now and Save information buttons at the foot](assets/screenshots/staff-information/staff-information-23.png)
 
--   **Save information**, at the foot of the form, submits the changes. They are not written to the database — they are held for approval, and an email goes to the addresses configured above. A message thanks the staff member and returns them to the ADAM home page.
+-   **Save information**, at the foot of the form, submits the changes. They are not written to the database — they are held for approval, and an email goes to the addresses configured in [Setting up ADAM](#setting-up-adam). A message thanks the staff member and returns them to the ADAM home page.
 -   **Skip for now**, beside the Save button, puts the prompt off. Nothing is recorded and the request stays open: ADAM stops asking until the staff member closes their browser, and prompts them again in their next browser session.
 
 A staff member who has been asked more than once — two profiles, say — works through the requests one at a time, oldest first. Each save clears one request and the next sign-in raises the next.
@@ -337,7 +341,7 @@ A staff member who has been asked more than once — two profiles, say — works
 
 Staff do not have to wait to be asked. At any time they can click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Update your personal information**”. The form is the same, and the changes are held for approval in exactly the same way:
 
-![](assets/screenshots/staff-information/staff-information-11.png)
+![The Update Staff Details form reached from the menu, with the staff member’s General Information fields filled in for them to check and change](assets/screenshots/staff-information/staff-information-11.png)
 
 > [!NOTE]
 > Updating this way does **not** clear an outstanding request. A staff member who has been flagged, and who then updates from the menu, will still be prompted at their next sign-in. Only the prompted form clears the request.
@@ -351,7 +355,7 @@ ADAM counts a session as recent for **ten minutes** after signing in, or after a
 -   **Reaching the form.** A staff member whose session is older than that sees a short page in place of the form, headed **Update Staff Details**, offering **Confirm your identity** and **Skip for now**. Skipping stays free: putting the prompt off records nothing, so it never needs a password. Choosing to confirm asks for the password, and the one-time PIN as well for anybody enrolled in [two-factor authentication](two-factor-authentication.md#two-factor-authentication), and then opens the form. A staff member who has registered a passkey can click on **Confirm with a passkey** instead. The passkey is enough on its own, with no one-time PIN, just as it is at the login screen.
 -   **Saving the form.** The ten minutes can also run out while the form is on screen, which is easily done on a long form. ADAM then shows a page headed **Confirm your identity**. Fill in the **Password** — and the **One Time PIN**, where enrolled — and click on **Confirm and save**, or click on **Confirm with a passkey**. Everything typed into the form is carried across and saved with it.
 
-![](assets/screenshots/staff-information/staff-information-24.png)
+![The Confirm your identity page, saying the changes have not been saved yet, with the Password field and the Confirm and save button](assets/screenshots/staff-information/staff-information-24.png)
 
 The **One Time PIN** field is only shown to staff enrolled in two-factor authentication, and the **Passkey** row only to staff who have registered a passkey; the picture above is of a staff member who has neither.
 
@@ -366,17 +370,17 @@ A passkey is checked differently again. It must be the staff member’s own: any
 
 ADAM will send the following email to the specified email addresses when a staff member updates their information:
 
-![](assets/screenshots/staff-information/staff-information-12.png)
+![The email sent to reviewers, saying a staff member’s details have been updated and need approval, with a link to review the submitted changes](assets/screenshots/staff-information/staff-information-12.png)
 
 If they click on the link, or - from the ADAM menu on the “**Staff**” tab under the heading “**Staff Administration**”, click on the option “**Review submitted changes**”
 
 A list of unapproved changes will be displayed:
 
-![](assets/screenshots/staff-information/staff-information-13.png)
+![The Review Changed Staff Details page, listing each Staff Member and the Date Submitted, with a review changes action](assets/screenshots/staff-information/staff-information-13.png)
 
 Clicking on the option to “review changes” will show the information that was changed and allow the reviewer to make further changes to that information:
 
-![](assets/screenshots/staff-information/staff-information-14.png)
+![A staff member’s submitted changes, showing each Field with its Old Value and New Value, Yes and No options under Approve Change, and the Save changes button](assets/screenshots/staff-information/staff-information-14.png)
 
 Changes can also be ignored completely by setting “Approve Change” to “No”.
 
@@ -398,7 +402,7 @@ Many report templates allow for the automatic placement of electronic signatures
 
 ADAM can hold a short recording of how a staff member’s name is said. Once one exists, a media control appears on the name card in their profile and users can click it to listen to the name.
 
-![](assets/screenshots/staff-information/staff-information-15.png)
+![A staff member’s name card on the Staff Information page, with an arrow pointing to the play button of the name pronunciation media control](assets/screenshots/staff-information/staff-information-15.png)
 
 The simplest way to provide one is to **record it in the browser**. Every staff member has a **Name Pronunciations** tab on their own profile, which plays the current recording and offers a recorder; a name recorded there is audible straight away. See [Name Pronunciations](name-pronunciations.md#name-pronunciations) for the whole feature.
 

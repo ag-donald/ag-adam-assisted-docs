@@ -1,3 +1,7 @@
+---
+description: How to create, edit and delete classes in ADAM, set the effective date of a change, and view or correct a class's history.
+---
+
 # Class Management
 
 You will need to make sure that you have created subjects in ADAM first. To read up about subjects, please [click here](subjects.md#subjects).
@@ -14,7 +18,7 @@ https://www.youtube.com/watch?v=pfIaJu2TFzA
 
 The following screen is shown:
 
-![](assets/screenshots/class-management/class-management-02.png)
+![The Add a New Class form, showing the Subject, Grade Level, Teacher, Grade, Class Description, Teaching Time, Teaching Venue(s), Reporting Teacher, Teaching Assistants and Language Of Teaching and Learning fields and the Add class button](assets/screenshots/class-management/class-management-02.png)
 
 The different headings are explained below:
 
@@ -68,7 +72,7 @@ Once you are happy with the options, click on the “**Add class**” button at 
 
 ADAM then shows you this confirmation screen:
 
-![](assets/screenshots/class-management/class-management-03.png)
+![The Success screen after adding a class, with links to Enrol students now, edit the new class now and Add another class](assets/screenshots/class-management/class-management-03.png)
 
 This allows you to [enrol pupils in this class or group](class-registration.md#class-registration), to edit and change the settings of the class (see “[Edit an existing class](#editing-an-existing-class)” below, bearing in mind that you will skip the first few steps of selecting a class) or to take you back to add a new class, as you’ve just done.
 
@@ -78,7 +82,7 @@ To edit an existing class, click on the “**Edit a class’s details**” optio
 
 Select the class to edit by first selecting its subject category, then the subject and finally, the class you wish to edit.
 
-When changing the details of the class, please take note of [the details given above about the different fields](#creating-a-new-class).
+When changing the details of the class, please take note of the details about the different fields in [Creating a new class](#creating-a-new-class).
 
 Note that a class’s **Subject** and **Grade Level** cannot be changed once the class exists — choosing a different subject or grade really means creating a different class. These two fields are therefore shown for reference only on the editing screen.
 
@@ -86,7 +90,7 @@ Note that a class’s **Subject** and **Grade Level** cannot be changed once the
 
 When you edit a class, ADAM records what changed and when, so that the class keeps a full history (see “[Viewing a class’s history](#viewing-a-classs-history)” below). At the bottom of the editing screen there is an “**Effective from**” date, which sets the date your changes take effect. It defaults to today, or to 1 January of the next year while ADAM is in [roll-over mode](year-end-functions.md#roll-over-mode), so that changes you make while preparing for the new year apply from the start of that year.
 
-![](assets/screenshots/class-management/class-management-06.png)
+![The bottom of the class editing screen, showing the Effective from date with its help text about roll-over mode and closed reporting periods, and the Delete class and Save class buttons](assets/screenshots/class-management/class-management-06.png)
 
 -   Leave it as today, or choose a future date, when the change reflects something happening now or going forward — for example, a new teacher taking over next term. Reports for earlier periods keep the previous details. A change with a future date takes effect on that date by itself: you don’t need to edit the class again. ADAM checks for such changes once a day.
 
@@ -100,7 +104,7 @@ Every change you make to a class — the teacher, class description, teaching ve
 
 The History tab shows a timeline chart showing the class versions and the reporting period dates.
 
-![](assets/screenshots/class-management/class-management-04.png)
+![The History tab of a class profile, showing a timeline of reporting periods and class versions V1 to V4, and a table of versions with Effective from, Teacher, Description, Venue, Teaching time, Language, Report text, Changed by and Actions columns](assets/screenshots/class-management/class-management-04.png)
 
 This is followed by a table. Each row is the state of the class from a particular effective date, with the most recent at the top. Cells that changed from the previous version are highlighted, and a change of teacher is shown in bold, so you can see at a glance who the teacher was during any part of the year and exactly when something changed. The “**Changed by**” column shows who recorded each change — the earliest entry is marked “cut-over”, meaning it pre-dates history tracking. A change that another program made through ADAM’s API names the API token, for example “**API: Timetabling system**” (see [Changes Made Through a Token](api-access-to-adam.md#changes-made-through-a-token)). The chart above the table shows which version each reporting period’s end date falls into, which helps you understand the details a particular report would have used.
 
@@ -110,7 +114,7 @@ The History tab is shown to staff who can administer the class: those with class
 
 If a change was recorded with the wrong details or the wrong date, you can put it right. In the “**Actions**” column of the History table, click the pencil icon next to a version to open the “**Edit class version**” screen. Here you can adjust the teacher, class description, teaching venue, teaching time, reporting teacher, language and the “**Effective from**” date, then click “**Save version**”.
 
-![](assets/screenshots/class-management/class-management-05.png)
+![The Edit class version screen, showing the Subject, Teacher, Class Description, Teaching Time, Teaching Venue(s), Reporting Teacher, Language Of Teaching and Learning and Effective from fields and the Save version button](assets/screenshots/class-management/class-management-05.png)
 
 A version can also be removed when it is safe to do so. A trash icon appears in the “**Actions**” column — and a “**Delete version**” button on the edit screen — only for versions that may be deleted. When you delete a version, the previous version extends to cover the gap it leaves behind. To protect your records, ADAM will not let you:
 

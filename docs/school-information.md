@@ -1,3 +1,7 @@
+---
+description: How to check the school information used for LURITS and SA-SAMS reports, and how to set the school's principal in ADAM.
+---
+
 # School Information
 
 This section controls the information used in administrative reports for systems such as LURITS and SA-SAMS.

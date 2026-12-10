@@ -1,3 +1,7 @@
+---
+description: How ADAM takes daily, weekly, monthly and yearly database snapshots, how many it keeps, and why backups must be copied to another machine.
+---
+
 # Backups
 
 ## Database Snapshots

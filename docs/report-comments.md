@@ -1,3 +1,7 @@
+---
+description: How teachers enter report comments, marks and levels in ADAM, use autocorrection codes, change many comments at once and fix comments that won't save.
+---
+
 # Report Comments
 
 Core to ADAM’s functionality is publishing academic reports.
@@ -14,13 +18,13 @@ A Foundation Phase teacher might want to write the comments and enter data for e
 
 Notice, in the image below, that we are looking at a report belonging to Alessandro Kannemeyer. At the top we have his set of English report results (his teacher in Mr Dicey). Below this, we have his Business Studies report (his teacher is Mr Nkosi):
 
-![](assets/screenshots/report-comments/report-comments-01.png)
+![The report comments (by pupil) screen for one pupil, with a block for each subject showing the outcome levels, the Term, Year-to-Date and Level marks, the comment box, a Last edited line and a Save button](assets/screenshots/report-comments/report-comments-01.png)
 
 A Senior or FET Phase teacher might find it better to write the report comments of a single class at once and could report via **Reporting → Report Comments → Report comments (by class)**.
 
 Look at the diagram below. Here we are looking at Mr Dicey’s English class. Notice that we start with Alessandro Kannemeyer and that the information is the same as in the previous illustration:
 
-![](assets/screenshots/report-comments/report-comments-02.png)
+![The report comments (by class) screen for an English class, with a block for each pupil showing a photograph, the outcome levels, the Term, Year-to-Date and Level marks, the comment box and a Save button](assets/screenshots/report-comments/report-comments-02.png)
 
 Importantly, how the information is captured here does not impact how it will be used later when applied to the reporting template. If you enter some of your comments in the “(by pupils)” view, that same information will be visible later if you choose to go and enter other comments “(by class)”.
 
@@ -34,7 +38,7 @@ Whichever perspective you choose, ADAM guides you through a short sequence of se
     -   **Report comments (by class)** first asks you to choose the **Subject**, then the **Class**.
     -   **Report comments (by teacher)** asks you to choose a **Staff Member** and then the **Class**. If you are only permitted to enter your own comments, ADAM skips the staff selection and takes you straight to your own classes.
     -   **Report comments (by grade and subject)** asks you to choose a **Grade** and a **Subject** together.
-3.  **Enter the comments.** Once your selections are complete, the reporting screen described below appears.
+3.  **Enter the comments.** Once your selections are complete, the reporting screen described in [Basic Principles of the Reporting Screen](#basic-principles-of-the-reporting-screen) appears.
 
 The chosen reporting period is shown as a heading at the top of each screen so that you always know which period you are working in. On the reporting screen, you can click on the pupil’s or staff member’s name card to step back and pick a different pupil or teacher without starting the whole sequence again.
 
@@ -57,7 +61,7 @@ The **Edit report comments** permission also allows you to choose any staff memb
 
 Regardless of the view you use to enter your comments, the same things will be visible and will operate in the same way. Depending on the reporting period settings that have been configured, you may or may not see the same things as illustrated below. These settings are controlled and configured by your ADAM Administrator to meet the needs of your reporting template. See the [Troubleshooting section](#troubleshooting-report-comments) later on for some helpful hints when things don’t go as expected.
 
-![](assets/screenshots/report-comments/report-comments-03.png)
+![The reporting screen for a class, with the General Syllabus Comment box at the top, a pupil index down the left and a pupil’s Term, Year-to-Date and Level marks, comment box, three icons and Save button](assets/screenshots/report-comments/report-comments-03.png)
 
 At the top of the screen, when editing reporting comments for a class (this does not show when editing individual pupils’ comments), is the **Syllabus Comment**. This is a general comment that will be added as a paragraph above the pupil’s individual comment - which follows later. Because this comment will be added automatically to the front of each pupil’s comment, it should be limited to something that is general in nature.
 
@@ -75,15 +79,15 @@ Below that, we see the comment block where you can type in your comment. A chara
 
 There are three icons below the comment block. The “speech bubble” will display the last three comments that were entered for this pupil in this subject:
 
-![](assets/screenshots/report-comments/report-comments-04.png)
+![The speech bubble icon circled below a comment box, with a Previous Comments panel listing the pupil’s comments and marks for Terms 1, 2 and 3](assets/screenshots/report-comments/report-comments-04.png)
 
 The “percent” % sign will show you the assessments that this pupil has achieved in this subject over the course of the reporting period:
 
-![](assets/screenshots/report-comments/report-comments-05.png)
+![The percent icon circled below a comment box, with a table of the pupil’s assessments for the period showing the Date, Description, Result and Comment](assets/screenshots/report-comments/report-comments-05.png)
 
 Finally, the “page” icon will show you the marks that this pupil has achieved in other subjects this term. These can be useful if you are writing a pastoral comment that needs to cover overall academic performance:
 
-![](assets/screenshots/report-comments/report-comments-06.png)
+![The page icon circled below a comment box, with a table of the pupil’s Term Result and YTD Result in each subject and their Average](assets/screenshots/report-comments/report-comments-06.png)
 
 Click on any of the icons again to hide their information.
 
@@ -91,9 +95,9 @@ Click on any of the icons again to hide their information.
 
 When you enter comments for a whole class (or for a whole subject or teacher), ADAM shows a **pupil index panel** down the left-hand side of the reporting screen. This panel travels with you as you scroll, so you can always see where you are and jump straight to any pupil.
 
-![](assets/screenshots/report-comments/report-comments-17.png)
+![The reporting screen for a class, with the pupil index panel down the left-hand side outlined in red, listing the pupils with coloured dots next to each name](assets/screenshots/report-comments/report-comments-17.png)
 
-The panel lists every pupil in the class. Click on a pupil’s name to jump directly to that pupil’s comment block - ADAM will scroll the block into view (and, for larger classes, load the correct page first, as described below). The pupil you are currently working on is highlighted in the list.
+The panel lists every pupil in the class. Click on a pupil’s name to jump directly to that pupil’s comment block - ADAM will scroll the block into view (and, for larger classes, load the correct page first, as described in [Working Through a Large Class](#working-through-a-large-class)). The pupil you are currently working on is highlighted in the list.
 
 On narrow screens, such as a phone or a small tablet, the index collapses to save space. Tap the **☰ Pupil Index** heading at the top of the panel to open or close it.
 
@@ -114,7 +118,7 @@ Next to each pupil’s name in the index is a small row of coloured dots. These 
 
 Hover your mouse over any dot to see a short label confirming what it represents (for example, the Learning Outcomes and Assessment Standards dots show the exact percentage captured).
 
-![](assets/screenshots/report-comments/report-comments-18.png)
+![The reporting screen for a class, with an arrow pointing to the green and grey completion status dots next to a pupil’s name in the pupil index](assets/screenshots/report-comments/report-comments-18.png)
 
 These dots update **live** as you work. As soon as ADAM saves a mark, comment or other value (see [Saving Report Comments](#saving-report-comments) below), the matching dot for that pupil changes colour in the index without you having to reload the page.
 
@@ -122,7 +126,7 @@ These dots update **live** as you work. As soon as ADAM saves a mark, comment or
 
 For a large class, loading every pupil at once would make the screen slow to open. When a class has more pupils than the display limit set by your ADAM Administrator, ADAM loads the pupils a **page at a time** instead. You will then see navigation controls above the pupil comment blocks:
 
-![](assets/screenshots/report-comments/report-comments-19.png)
+![The reporting screen for a large class, with the page navigation outlined in red, showing page numbers 1, 2 and 3, a Next link, a Per page list set to 10 and Switch to one-at-a-time](assets/screenshots/report-comments/report-comments-19.png)
 
 - Use the **Prev** and **Next** links, or click a **page number**, to move between pages of pupils. The page you are on is highlighted.
 - Use the **Per page** drop-down to choose how many pupils to show on each page.
@@ -141,11 +145,11 @@ You will almost never need to click on the “Save” button at the bottom of th
 
 A “Saving” message will appear at the bottom of the screen and the block that you’ve edited will turn pink:
 
-![](assets/screenshots/report-comments/report-comments-07.png)
+![A comment block turned pink while it saves, with arrows pointing to the block and to the Saving message next to the greyed-out Save button](assets/screenshots/report-comments/report-comments-07.png)
 
 Once saved, the block will turn green and the “Saving…” message will be replaced, briefly, with a “Saved!” message which will disappear. The time that the comment was saved will also change.
 
-![](assets/screenshots/report-comments/report-comments-08.png)
+![The same comment block turned green once saved, with arrows pointing to the block and to the updated Last edited time](assets/screenshots/report-comments/report-comments-08.png)
 
 If you do not see these visual clues happening, then your marks are not being saved! If a block stays red for more than 30 seconds without receiving confirmation from the server that it has been saved, an error message will appear.
 
@@ -163,15 +167,15 @@ See “[My comments won’t save](#my-comments-wont-save)” in the [Troubleshoo
 
 ADAM understands some magic commands when editing report comments. For example, if you were to write: “^n has produced work of an excellent standard this term”, then ADAM would know to substitute the ^n characters with the pupil’s name:
 
-![](assets/screenshots/report-comments/report-comments-09.png)
+![A comment box containing the text ^n has produced work of an excellent standard this term.](assets/screenshots/report-comments/report-comments-09.png)
 
 Will save and show:
 
-![](assets/screenshots/report-comments/report-comments-10.png)
+![The saved comment block, turned green, with the ^n code replaced by the pupil’s first name, which is circled](assets/screenshots/report-comments/report-comments-10.png)
 
 In addition to this name swapping, ADAM also supports gender specific autocorrections. The following list is supported by default, but ADAM Administrators can [customise this list](#customising-the-autocorrection-list).
 
-![](assets/screenshots/report-comments/report-comments-11.png)
+![The default Autocorrections list, with Find, Replace (Male) and Replace (Female) columns: ^boygirl boy or girl, ^gentlady gentleman or lady, ^heshe he or she, ^Heshe He or She, ^himher him or her, ^himherself himself or herself, ^hisher his or her, ^Hisher His or Her, ^hishers his or hers, ^Hishers His or Hers, ^manwoman man or woman](assets/screenshots/report-comments/report-comments-11.png)
 
 Note that these corrections are case-sensitive, so writing “^heshe” would produce “he” or “she”, but writing “^Heshe” would produce “He” or “She” when replaced.
 
@@ -185,7 +189,7 @@ Either click on “edit” next to an existing autocorrection to change it, or c
 
 #### The Autocorrection Settings
 
-![](assets/screenshots/report-comments/report-comments-12.png)
+![The Edit Autocorrection form, with exam in the Find box, examination in the Replace (Male) box, an empty Replace (Female) box and the Save this Autocorrection button](assets/screenshots/report-comments/report-comments-12.png)
 
 For each autocorrection, you need to supply the text that ADAM should search for in order to replace. This is put in the **Find** box. In the example above, we are searching for the abbreviation “exam” and replacing it with the full text “examination”. This replacement has been entered in the **Replace (Male)** box. You will notice that the “Female” replacement has been left empty. Where none is provided, ADAM will automatically use the “Male” replacement, even when replacing comments for Females.
 
@@ -203,7 +207,7 @@ The feature can be found via **Reporting → Reporting → Modify multiple repor
 
 First, choose the reporting period:
 
-![](assets/screenshots/report-comments/report-comments-13.png)
+![The Modify Multiple Report Comments page, asking for the Reporting Period from a list, with a Next button](assets/screenshots/report-comments/report-comments-13.png)
 
 The **Reporting Period** list offers only the periods in which you may change report comments:
 
@@ -215,7 +219,7 @@ The **Reporting Period** list offers only the periods in which you may change re
 
 In the following screen, you will type in your comment, choose what you want ADAM to do with it, and the classes that should get the comment:
 
-![](assets/screenshots/report-comments/report-comments-14.png)
+![The Modify Multiple Report Comments form, with a Comment box, an Assistance list of the codes ^n first name, ^g current grade, ^y next year’s grade, ^t teacher’s name and ^s subject name, the Method list and a list of classes](assets/screenshots/report-comments/report-comments-14.png)
 
 There are three operations that ADAM can perform with your comment:
 
@@ -237,7 +241,7 @@ In a number of instances, clearing the browser’s offline files and reloading t
 
 On your keyboard, hold down “Ctrl” and “Shift” while pressing the “Delete” / ”Del” button. Most browsers will then bring up a window that allows you to clear your offline files. Here is the window in Google Chrome:
 
-![](assets/screenshots/report-comments/report-comments-15.png)
+![The Clear browsing data window in Google Chrome, with the Time range set to All time, only Cached images and files ticked, and the Clear data button](assets/screenshots/report-comments/report-comments-15.png)
 
 Choose the option to clear “Cached images and files” and click on “Clear data”. You are welcome to clear the other aspects, but these don’t affect how ADAM saves reports. Once completed, click on the **Reporting** tab in ADAM and proceed to enter your comments as you would normally do.
 
@@ -257,7 +261,7 @@ For a reporting period that has already ended, a subject set to “No” still a
 
 If you change the mark on the reporting screen, ADAM will take special note that you do not want to use the marks generated by the mark book for that particular pupil. Any future requests to update the mark are ignored by ADAM because of the overridden result. When a mark is manually overridden, the following tick box appears on the reporting screen:
 
-![](assets/screenshots/report-comments/report-comments-16.png)
+![A pupil’s Term, Year-to-Date and Level marks, with an arrow pointing to the tick box labelled Term mark was manually edited. Tick to update from the mark book.](assets/screenshots/report-comments/report-comments-16.png)
 
 To have ADAM revert to a calculated result, simply click on the tick box.
 

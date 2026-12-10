@@ -1,3 +1,7 @@
+---
+description: How to import the LURITS feedback files from your District Office into ADAM, read the results and fix records that LURITS rejected.
+---
+
 # LURITS
 
 ADAM no longer submits data to LURITS since the District Offices took responsibility for this, using the SA-SAMS database exports. However, in order to get the LURITS numbers added to ADAM, the LURITS feedback files need to be returned from your District Office to you.
@@ -29,7 +33,7 @@ Navigate to **Administration → DBE Administration → Import LURITS feedback i
 
 ADAM shows a page headed **Import LURITS Feedback**, with the instruction “Please upload the feedback file received from LURITS.” and a reminder that “You may upload the individual XML files, or the ZIP archive they arrived in — ADAM will extract the archive for you.”
 
-![](assets/screenshots/lurits/lurits-01.png)
+![The Import LURITS Feedback page, with the upload instructions, the LURITS Feedback File (XML or ZIP) control and the Next button](assets/screenshots/lurits/lurits-01.png)
 
 -   Use the **LURITS Feedback File (XML or ZIP)** control to browse to the feedback you saved.
 -   Choose either the ZIP file itself, or the individual files ending in `.xml` if you extracted them.
@@ -67,7 +71,7 @@ A LURITS number contains digits only, and the feedback import stores only a nine
 If ADAM finds nothing that it can use in any of the files, it stops with the message “The LURITS feedback was not imported. Please check the instructions and try again.” This nearly always means that the files were not the ones LURITS produced. Check that:
 
 -   you selected the ZIP file that LURITS sent, or the files ending in “.xml” that came out of it. A RAR archive cannot be read by ADAM and must be extracted first;
--   those files are still exactly as they came out of the archive (see the warning above);
+-   those files are still exactly as they came out of the archive (see the warning in [Getting Feedback from LURITS](#getting-feedback-from-lurits));
 -   they really are the feedback returned from LURITS, and not a copy of what was submitted to them.
 
 Where a file is valid XML but is not a LURITS file, the report names the file and says *No TransactionCategoryID Tag found. Is this a valid LURITS file?*. Where the file is a LURITS file of a type ADAM has no use for, it says *I don’t know how to process this file!*.

@@ -1,3 +1,7 @@
+---
+description: How teachers and administrators add, link, edit and weight assessments in the ADAM mark book, capture and import results, and print QR code labels.
+---
+
 # Mark Book Administration
 
 ADAM comes complete with a powerful mark book that allows for complete control over the marks in a teacher’s mark book. The mark book is controlled nearly entirely by each teacher and so they are able to manipulate it to suit their classes’ assessment needs.
@@ -15,7 +19,7 @@ A new assessment is added by visiting **Assessment → Assessment Administration
 
 The next screen gives teachers an opportunity to choose which class the assessment is to be added to. Choose the class and click on the **Next** button.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-02.png)
+![The New Assessment page, with the chosen staff member, a Class drop-down and a Next button](assets/screenshots/mark-book-administration/mark-book-administration-02.png)
 
 If this assessment was written by multiple classes, don’t worry – you will get a chance to select other classes to copy the assessment to shortly.
 
@@ -23,7 +27,7 @@ Assessments can be created in two ways. The first is to enter the details manual
 
 ### Entering an Assessment Manually
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-03.png)
+![The New assessment tab, with Reporting Period, Description, Assessment Type, Assessment Category, Date, Results Release Time, Assessment Total, Adjusted (Weighted) Total, Number of Questions and Copy this assessment to other classes](assets/screenshots/mark-book-administration/mark-book-administration-03.png)
 
 On this screen, the **New Assessment** tab should already be selected, as shown above.
 
@@ -45,7 +49,7 @@ Once you are satisfied with the settings, click on the “Next” button.
 
 In the following screen, you are given the opportunity to change the mark allocations and learning outcome allocations for each question:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-05.png)
+![The question allocation screen, with three questions totalling 15, 16 and 26 marks, a learning outcome for each, and a Total of 57 with the note must be 57 to continue](assets/screenshots/mark-book-administration/mark-book-administration-05.png)
 
 Note that ADAM will not allow you to continue until the totals for each question add up to the total set for the test in the previous screen!  In the image above, this total is set at 57 marks.
 
@@ -53,19 +57,19 @@ Notice that you can change the name of the questions. These are entirely for you
 
 Clicking on the “Next” button reveals a final confirmation screen:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-06.png)
+![The Confirmation screen for a new assessment, listing its class, reporting period, description, category, dates, total, other options, the classes it is copied to and the question details, with a Create assessment button](assets/screenshots/mark-book-administration/mark-book-administration-06.png)
 
 Click on the “Next” button to finally create the assessment.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-07.png)
+![The Create Assessment screen, confirming that the assessment was created and also created for two other classes, with links to Enter marks, return to the assessment management screen, or create another assessment](assets/screenshots/mark-book-administration/mark-book-administration-07.png)
 
 A link is then provided to enter the results of the assessment.
 
 ### Copying an Assessment
 
-It is possible, in the first step, to choose an existing assessment in another teacher’s mark book to use as a template for your own assessment. Under normal circumstances, they should have copied the assessment into your mark book when they created it, but perhaps forgot. It is still possible to get that assessment into your mark book.
+It is possible, in the first step of [Adding a New Assessment](#adding-a-new-assessment), to choose an existing assessment in another teacher’s mark book to use as a template for your own assessment. Under normal circumstances, they should have copied the assessment into your mark book when they created it, but perhaps forgot. It is still possible to get that assessment into your mark book.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-08.png)
+![The Copy assessment tab, with an Assessment to copy drop-down, Link the assessments set to Link, and a Copy assessment button](assets/screenshots/mark-book-administration/mark-book-administration-08.png)
 
 The drop-down list, “Assessment to copy,” shows all of the assessments that have been added for that grade in that subject. Simply choose one to copy into your mark book.
 
@@ -73,7 +77,7 @@ You are given the option to **link** this assessment to the original. If you cho
 
 When you click on “Copy assessment”, a confirmation screen is shown giving the settings of the assessment:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-09.png)
+![The Confirmation screen for a copied assessment, listing its class, reporting period, description, category, dates, total and question details, with a Create assessment button](assets/screenshots/mark-book-administration/mark-book-administration-09.png)
 
 Click on “Next” to confirm the settings.
 
@@ -85,11 +89,11 @@ Choose the reporting period (note that without specific permissions one cannot c
 
 Next to the assessment that you wish to change, click on the **edit** action:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-10.png)
+![The Classwork category on Manage assessments and weightings, with a linked Class test and the edit action circled among results, analysis, hide, delete, merge and labels](assets/screenshots/mark-book-administration/mark-book-administration-10.png)
 
 A similar screen to the one you completed when you [added an assessment](#adding-a-new-assessment) will appear:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-11.png)
+![The Edit Assessment screen for a linked Class test, with a warning that changes will also be made in another teacher's markbook, the assessment fields and a Save assessment button](assets/screenshots/mark-book-administration/mark-book-administration-11.png)
 
 Depending on the reporting periods that are currently open, it may or may not be possible to move an assessment from one reporting period to another. If an assessment has been captured in the incorrect reporting period, it is necessary that both reporting periods are open for mark entry in order to move it. One would move it simply by changing the reporting period the assessment was associated with.
 
@@ -99,7 +103,7 @@ All other settings can be changed here. Note carefully that if you change the **
 
 When editing an assessment, a list of previous changes is shown below the assessment:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-12.png)
+![The change history below an assessment, with Time, Field, Old Value, New Value and Staff columns, showing the Assessment Weighting changed from 40.00 to 50.00](assets/screenshots/mark-book-administration/mark-book-administration-12.png)
 
 ## Linked Assessments
 
@@ -122,7 +126,7 @@ There are two ways to link an assessment.
 
 **Copy it to other classes as you add it.** Staff who may add assessments for other teachers, usually heads of subject, see a **Copy this assessment to other classes** list on the **New assessment** tab. It lists the other classes in the same subject and grade. Tick the classes that wrote the test. ADAM adds the assessment to each of them, and links all the copies.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-40.png)
+![The Copy this assessment to other classes list on the New assessment tab, with one of two Grade 11 classes ticked and a note that the assessments will be linked](assets/screenshots/mark-book-administration/mark-book-administration-40.png)
 
 This list needs one of two permissions:
 
@@ -164,7 +168,7 @@ Unlink an assessment when one class needs different settings from the others, fo
     -   **Unlink ALL assessments** separates every class’s assessment, so that none of them is linked.
 4.  Click on **Save assessment**.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-41.png)
+![The advanced settings of an assessment, with the Unlink Assessment options No change, Unlink THIS assessment and Unlink ALL assessments, and a warning that unlinking cannot be undone](assets/screenshots/mark-book-administration/mark-book-administration-41.png)
 
 Any other changes that you make on the screen at the same time are saved to this class’s assessment only. The marks already captured stay as they are.
 
@@ -177,11 +181,11 @@ Once you’ve added an assessment, there is a link provided to capture the resul
 
 Navigate to **Assessment → Assessment Administration → Change task results**. Or, from the Assessment Management screen (**Assessment → Assessment Administration → Manage assessments and weightings**), choose the **results** action that appears next to the assessment:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-13.png)
+![The Classwork category on Manage assessments and weightings, with the results action circled next to a Class test](assets/screenshots/mark-book-administration/mark-book-administration-13.png)
 
 You will then see the results entry screen for that assessment:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-14.png)
+![The results entry screen for a Romeo and Juliet Comprehension, with mark entry notes, a list of pupils, a box for each of three questions, a Total column showing Ab for every pupil and a Comments column](assets/screenshots/mark-book-administration/mark-book-administration-14.png)
 
 For each student, simply type in the number of marks scored for each question. The total and the pupils’ percentages will be calculated automatically.
 
@@ -219,11 +223,11 @@ When you open an **individual pupil’s** marks for an assessment, a **View mark
 > [!NOTE]
 > The history is only recorded from the date this feature was switched on for your school. The page always shows that date, and changes made before it are not listed. An empty list therefore means “there is no recorded change since we started keeping history”, **not** that a mark was never changed.
 
-This is a **view-only** report — being able to see the history does not grant the ability to change marks. It is available to management (who can view the history for any class) and to a subject head (who can view it for their own subject only). To see the changes made by a particular member of staff across all subjects, see [Mark change history by staff](#mark-change-history-by-staff) below.
+This is a **view-only** report — being able to see the history does not grant the ability to change marks. It is available to management (who can view the history for any class) and to a subject head (who can view it for their own subject only). To see the changes made by a particular member of staff across all subjects, see [Mark change history by staff](#mark-change-history-by-staff).
 
 ### Mark change history by staff
 
-Management can also review every mark change made by a single member of staff, across all subjects. Navigate to **Assessment → Assessment Analysis → Mark change history by staff**, choose the staff member, and ADAM lists their changes with **When**, **Pupil** and **Change** columns. The same history-start-date note above applies, and this report requires the *View mark history for any class* permission.
+Management can also review every mark change made by a single member of staff, across all subjects. Navigate to **Assessment → Assessment Analysis → Mark change history by staff**, choose the staff member, and ADAM lists their changes with **When**, **Pupil** and **Change** columns. The same history-start-date note under [Viewing Who Changed a Mark](#viewing-who-changed-a-mark) applies, and this report requires the *View mark history for any class* permission.
 
 ## Weighting Assessments and Assessment Categories
 
@@ -233,29 +237,29 @@ Navigate to **Assessment → Assessment Administration → Manage Assessments an
 
 Once again, close the class to edit and a list of their assessments will be shown. While it is possible to edit each assessment individually to change their Adjusted (Weighted) Total, ADAM provides an easier option to edit the weightings from this overview screen.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-15.png)
+![The Classwork (50%) category on Manage assessments and weightings, with the edit weightings button circled](assets/screenshots/mark-book-administration/mark-book-administration-15.png)
 
 The assessments here are split up into their assessment categories – in this case “Classwork” and “Examinations”. Each assessment is weighted to contribute towards its category total and then the category totals are weighted to come up with a term result.
 
 An example of this is illustrated below with example weightings:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-16.png)
+![A diagram of the weighting model: the Term Result is made up of Classwork (40%) and Examinations (60%), each split into its own assessments with their percentages](assets/screenshots/mark-book-administration/mark-book-administration-16.png)
 
 The individual assessments are weighted to come up with a category total and the categories are then weighted to determine a term result.
 
 To change the weightings, simply click on one of the **edit weightings** buttons next to one of the assessment categories. This will make the adjusted totals editable:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-17.png)
+![The edit weightings screen, with the Classwork and Examinations category weightings, an Adjusted box and Weighting percentage for each assessment, a linked assessments warning and a Save weightings button](assets/screenshots/mark-book-administration/mark-book-administration-17.png)
 
 As the adjusted totals are changed for each assessment, ADAM will indicate how the other weightings will be updated.
 
 Note that none of the totals need to add up to 100. ADAM will calculate the *proportions* correctly based on the total number of marks that it has to work with. In the very arbitrary example below, the Classwork assessments are weighted out of a total of 10 (1 + 2 + 7 = 10). Note how these are converted automatically to percentages (1 out of 10 is 10%, etc.):
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-18.png)
+![The Classwork assessments on the edit weightings screen with adjusted totals of 1, 2 and 7, shown as weightings of 10.0%, 20.0% and 70.0%](assets/screenshots/mark-book-administration/mark-book-administration-18.png)
 
 In the same example, we could have a total out of 25 (7 + 8 + 10 = 25). Note that the percentages are also automatically calculated: 7 / 25 = 28%, etc:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-19.png)
+![The Classwork assessments on the edit weightings screen with adjusted totals of 7, 8 and 10, shown as weightings of 28.0%, 32.0% and 40.0%](assets/screenshots/mark-book-administration/mark-book-administration-19.png)
 
 Another way of thinking about what ADAM is doing here is scaling the results of the assessments to be marks out of these adjusted totals. In this last example, the “Romeo and Juliet Comprehension” is out of 57 marks, but ADAM is scaling it to be a mark out of 10 for the purposes of working out a term mark.
 
@@ -269,7 +273,7 @@ ADAM’s weighting model does not allow for this directly, but we can still get 
 
 The primary concern here is the weighting of the individual assessments. We enter those weightings as we want and then use those weightings to determine the category weighting. It sounds complicated, but it isn’t! Here is how the example described above, would look in the mark book:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-20.png)
+![The Term Mark Calculation for a class, with Classwork weighted 35 and Examinations 65, three classwork assessments weighted 5 each and the Formal assessment weighted 20](assets/screenshots/mark-book-administration/mark-book-administration-20.png)
 
 See here that each classwork category weighting is simply to total of the weightings within the category? 5 + 5 + 5 + 20 = 35.
 
@@ -284,7 +288,7 @@ ADAM shows this in two places:
 -   On the **Manage assessments and weightings** screen, the assessment categories are listed without their percentages. The **Term Mark Calculation** block at the bottom of the screen names the calculation: “This class’s term marks are decided by an aggregated calculation: …”.
 -   After clicking **edit weightings**, each assessment category shows “Set by the term mark calculation” instead of a weighting box. A note under **Term Mark Calculation** names the calculation and explains how to use the category weightings again.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-37.png)
+![The edit weightings screen for a class whose term marks are set by an aggregated calculation, with a note naming the calculation, a Change term mark calculation button, and Set by the term mark calculation next to each category](assets/screenshots/mark-book-administration/mark-book-administration-37.png)
 
 The assessment and assessment group weightings can still be edited on this screen.
 
@@ -303,7 +307,7 @@ To change many classes at once, navigate to **Reporting → Aggregated Result Ca
 
 In the example below, the Life Orientation class already uses its weightings. The other classes still have a promotion calculation set as their term mark calculation:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-38.png)
+![The Global Aggregated Calculation Settings page for Grade 10, with Term Result and Year-to-Date Result drop-downs for each class, where only Life Orientation uses the assessment category weightings for its term result](assets/screenshots/mark-book-administration/mark-book-administration-38.png)
 
 > [!WARNING]
 > Do not set a promotion or year-end calculation as a class’s **term** mark calculation in order to show the promotion mark on a report. The calculation then replaces the term mark itself, and the class’s category weightings stop being used. Set the promotion calculation as the class’s [Year-to-Date calculation](#customising-the-year-to-date-calculation) instead, and ask for the report to show the Year-to-Date result.
@@ -331,7 +335,7 @@ Assessment groups should ideally be created before any other assessments are cre
 
 On the “Manage assessments and weightings” page for a class, the option for managing assessment groups appears at the top:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-22.png)
+![The Term Mark Calculation section of Manage assessments and weightings, with an arrow pointing to the Manage the assessment groups link above the Classwork assessments](assets/screenshots/mark-book-administration/mark-book-administration-22.png)
 
 Note that if it does not appear, the [appropriate permission](#assigning-the-permissions-for-teachers) will need to be assigned to the teachers.
 
@@ -345,43 +349,43 @@ For each group, please enter:
 
 If assessments in the “Spelling” group are to count 20% of the final term mark, then you could enter “20” for the weighting. The totals need not add up to 100. If you prefer to work out of a total of 200 or 300, that is fine. ADAM will cope with any total and work out each section as a proportion of the sum of all the groups’ totals.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-23.png)
+![The assessment groups screen for Classwork, with new groups Tests, Tutorials and Homework, each with an order and a weighting of 60, 35 and 5](assets/screenshots/mark-book-administration/mark-book-administration-23.png)
 
 Once you have entered the details for the assessment groups, please click on the “save” button at the bottom of the screen. At this point, ADAM will assign any existing assessments to the first group and begin to recalculate the pupils’ term and year-to-date marks according to the new weightings and calculations.
 
 You will only see the groups appear if they have one assessment. Here is the first look after the groups were created:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-24.png)
+![The Classwork category with a Tests group of 60.0% holding all three assessments, including the Statistics Tutorial](assets/screenshots/mark-book-administration/mark-book-administration-24.png)
 
 Notice, however, that the “statistics tutorial” is included in the “Tests” group? At the top of the screen is an option to “change assessments’ groups”:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-25.png)
+![The Classwork category, with an arrow pointing to the change assessments' groups link next to edit weightings](assets/screenshots/mark-book-administration/mark-book-administration-25.png)
 
 This allows you to select a new group for each assessment:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-26.png)
+![The change assessments' groups screen for Classwork, with a Group drop-down for each assessment, the Statistics Tutorial set to Tutorials, and a Save groups button](assets/screenshots/mark-book-administration/mark-book-administration-26.png)
 
 On saving this, we now have an updated markbook - and pupil results - indicating the new groups and associated weightings:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-27.png)
+![The Classwork category after regrouping, with the Tests group at 60.0% holding two assessments and the Tutorials group at 35.0% holding the Statistics Tutorial at 36.8%](assets/screenshots/mark-book-administration/mark-book-administration-27.png)
 
 In the screenshot above, you will notice that the “Statistics Tutorial”, the only assessment in the “Tutorials” group counts 36.8% instead of 35%. This is because there is a group missing (“Homework”) which would make up the other 5%. In other words, the Statistics Tutorial is currently 35 / (60 + 35 = 95) marks = 36.8%.
 
 If you click on the “edit weightings” option, you can change the weightings of the assessments, the groups and the assessment categories:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-28.png)
+![The edit weightings screen with assessment groups, showing editable weightings for the Classwork category, the Tests and Tutorials groups and each assessment](assets/screenshots/mark-book-administration/mark-book-administration-28.png)
 
 Please remember to save your changes when complete.
 
 One last point is that once groups have been created in a markbook, ADAM will automatically ask for a group when a new assessment is created:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-29.png)
+![The assessment form with an arrow pointing to the Assessment Group drop-down, set to Tests, below the Category field](assets/screenshots/mark-book-administration/mark-book-administration-29.png)
 
 ## Viewing a Mark Book Printout
 
 On the “Assessments” tab, under the “Assessment Analysis” tab, is an option for “Summary of results”. This will allow you to display a typical mark book summary of your class:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-30.png)
+![The Class Assessment Summary for a class, with each assessment's date, weighting and total in the heading rows, and each pupil's percentages, category subtotals, total and report mark](assets/screenshots/mark-book-administration/mark-book-administration-30.png)
 
 ## Viewing Detailed Assessment Analysis
 
@@ -391,17 +395,17 @@ ADAM has a number of tools that can be used to analyse the assessments – both 
 
 ADAM can now assist your teachers with blinded marking by producing QR codes which can be affixed to pupils’ answer sheets and scanned by a regular webcam, facilitating quick results capture of the marked script.
 
-Labels are printed that are specific to a pupil and the assessment being written. Each assessment will require new labels to be printed. See “[Scanning QR Code Labels](#scanning-qr-code-labels)” lower down for more information.
+Labels are printed that are specific to a pupil and the assessment being written. Each assessment will require new labels to be printed. See “[Scanning QR Code Labels](#scanning-qr-code-labels)” for more information.
 
 ### Printing QR Code Labels
 
 In the Weightings and Assessment Management screen (**Assessments → Assessment Administration → Manage assessments and weightings**), each assessment has a **labels** action shown on the right-hand side of the screen:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-31.png)
+![The Examinations category on Manage assessments and weightings, with arrows pointing to the labels action next to two examination papers](assets/screenshots/mark-book-administration/mark-book-administration-31.png)
 
 Clicking on this option will allow you to choose various options for the labels to be produced:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-32.png)
+![The Assessment Labels page for Examination Paper 2, with Label Size, Skip Labels, Labels per Candidate and Identifier set to Random Code, a Print labels button and a list of pupils with their random codes](assets/screenshots/mark-book-administration/mark-book-administration-32.png)
 
 The **Label Size** should be chosen to match the labels that you are printing on. Note that it is possible to add custom label sizes by [creating a new label size](labels.md#creating-a-custom-size-label).
 
@@ -418,7 +422,7 @@ Click on the **Print Labels** button to generate the labels. ADAM will generate 
 > [!NOTE]
 > We are aware that the generation of labels is currently very slow and are looking at ways to improve this.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-33.png)
+![A printed sheet of QR code labels, each showing the subject, the assessment name, the date and a random code](assets/screenshots/mark-book-administration/mark-book-administration-33.png)
 
 > [!WARNING]
 > Please take special care, when printing labels, to ensure that all “scale to page” or “scale to fit” options are turned off. ADAM measures the labels quite precisely and scaling options introduced by your computer will distort the printing, resulting in the printed content of the label spilling into the next label.
@@ -477,7 +481,7 @@ Navigate to a class’s assessment management screen by visiting: **Assessments 
 
 Scroll to the bottom of the screen and you will see the following options:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-34.png)
+![The Term Mark Calculation and Year-to-date Mark Calculation blocks, where no year-to-date calculation is set so the grade's default calculation T3-G11 - Grade 11 is used, with a Change YTD mark calculation button](assets/screenshots/mark-book-administration/mark-book-administration-34.png)
 
 Note, here, that in the block on the right, ADAM is using the “grade’s default calculation instead”. This calculation, “T3-G11 - Grade 11” is a calculation that has already been created and has been set for use in the [reporting period settings](reporting-period-administration.md#editing-a-reporting-period).
 
@@ -485,11 +489,11 @@ To set a specific calculation for this class, click on the **Change YTD mark cal
 
 In the drop-down list, please choose the calculation that you would like the class to use instead:
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-35.png)
+![The Year-to-date Mark Calculation page for a class, with the Calculation drop-down open showing the Grade 11 calculations](assets/screenshots/mark-book-administration/mark-book-administration-35.png)
 
 Click on the **Save Calculation** button when you’re done.
 
-![](assets/screenshots/mark-book-administration/mark-book-administration-36.png)
+![The Year-to-date Mark Calculation page with Maths Weightings - Grade 11 Mathematics chosen, a Save calculation button and a create it first link](assets/screenshots/mark-book-administration/mark-book-administration-36.png)
 
 ADAM will now recalculate the class’s YTD results with your new calculation.
 

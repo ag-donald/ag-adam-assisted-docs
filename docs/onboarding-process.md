@@ -1,3 +1,7 @@
+---
+description: The steps a new school goes through when moving to ADAM, from the service level agreement and server setup to data import and training.
+---
+
 # Onboarding Process
 
 Welcome to ADAM!
@@ -31,7 +35,7 @@ You will have decided by now whether you will want us to host your ADAM server i
 
 The good news is that there is very little to do here. We will take care of the setup and getting a fresh ADAM database ready for you.
 
-Depending on your domain configuration (see above!) you may need to ask your Domain host to create a CNAME entry to point to a domain that we will tell you.
+Depending on your domain configuration (see [Information Required](#information-required)) you may need to ask your Domain host to create a CNAME entry to point to a domain that we will tell you.
 
 ### Option B: Self-Hosted
 
@@ -43,7 +47,7 @@ These will include:
 -   Firewall configuration: access for SSH communication (to allow for initial server configuration), HTTP and HTTPS.
 -   Local DNS configuration.
 
-Depending on your domain configuration (see above!) you may need to ask your Domain host to create either an “A” record or “CNAME” record in your Zone file to point most commonly to your external IP address.
+Depending on your domain configuration (see [Information Required](#information-required)) you may need to ask your Domain host to create either an “A” record or “CNAME” record in your Zone file to point most commonly to your external IP address.
 
 ## Initial Configuration
 

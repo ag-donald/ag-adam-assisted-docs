@@ -1,3 +1,7 @@
+---
+description: Introduction to the ADAM manual for administrators and users, with where to get support, how to suggest changes, and the licence terms.
+---
+
 # Welcome to ADAM!
 
 This online manual is designed to lead system administrators and users through the most common aspects of managing an ADAM database. This guide should also enable administrators to provide their users with competent user support.

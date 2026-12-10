@@ -1,8 +1,12 @@
+---
+description: How to create coloured tags in ADAM, assign them to pupil, family and staff profiles to flag important information, and control who can see them.
+---
+
 # Tags for Pupils, Families and Staff
 
 ADAM can add tags to pupils’, families’ and staff name banners so that whenever the profiles are viewed, the tags can be quickly and easily seen to alert your staff to important information regarding that profile.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-01.png)
+![A pupil’s name banner on the Pupil Information page, showing a red ALLERGIES tag and a blue OVERSEAS tag next to the pupil’s name](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-01.png)
 
 While there are permissions to control who can see which type of tags (i.e. a staff member can be assigned the permission to view family tags), there is no control regarding *which* families or *which* tags they can see.
 
@@ -12,19 +16,19 @@ Please consider, carefully, using these tags to store personal, private or sensi
 
 Navigate to **Administration → Tags → Manage Tags**.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-02.png)
+![The Manage Tags page, with the Add new Tag link and a table of tags grouped under Pupils, Families and Staff, showing each Tag Name, its Display, the number of Uses and the edit, delete and report actions](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-02.png)
 
 ### Adding a new tag
 
 To add a new tag, click on the “**Add new Tag**” link at the top of the screen.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-03.png)
+![The Add Tag form, with the Tag Type options Pupil, Family and Staff, the Tag Name and Tag Description fields, the Tag Colour and Text Colour pickers and the Save this Tag button](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-03.png)
 
 Decide whether the tag is to be used for Pupil profiles, Family profiles or Staff profiles. If you require the same tag for multiple types of profiles (e.g. “Allergies” may apply to Pupils *and* Staff), then you will need to add the tag multiple times, once for each type of profile.
 
 Give a name for the tag (limited to 50 characters), and a description. The description is visible if you hover the mouse over the tag when viewing a profile:
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-04.png)
+![A pupil’s name banner with the mouse over the ALLERGIES tag, showing its description, Please check the medical records for more information.](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-04.png)
 
 You can also choose a background colour and a foreground colour. Please make sure that your foreground colour is sufficiently contrasted with the background so that it is legible!
 
@@ -45,7 +49,7 @@ Next to the tag in the table, click on the **delete** button.
 
 You will be asked to confirm your actions. Note that every pupil who is assigned to the tag will lose the tag and there is no way to undo this action. Once deleted, the tag is gone! A deleted tag would have to be manually recreated and re-assigned to the necessary pupils.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-06.png)
+![The Delete Tag page, warning that the deletion cannot be undone, showing the tag and its number of uses, with the Delete button and a return without deleting link](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-06.png)
 
 ## Assigning Tags to a Profile
 
@@ -53,11 +57,11 @@ Navigate to the profile and click on the “**Tags**” option.
 
 If you do not see a “tags” option on their profile, check first that some tags have been created. You may not have the necessary permissions to assign tags. Below the image shows a pupil profile that we are assigning tags to, but the tag screen is identical on all profile types.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-07.png)
+![A pupil’s information page with the tags option circled, showing the Tags section with no Active Tags and the ALLERGIES and OVERSEAS tags under Available Tags](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-07.png)
 
 A list of active and available tags are shown. Click on an “Available Tag” to assign it to the profile. You can click on an “Active Tag” to de-assign it.
 
-![](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-08.png)
+![The same Tags section after a tag was clicked, with ALLERGIES now under Active Tags and in the pupil’s name banner, and OVERSEAS still under Available Tags](assets/screenshots/tags-for-pupils-families-and-staff/tags-for-pupils-families-and-staff-08.png)
 
 ## Permissions For Tags
 

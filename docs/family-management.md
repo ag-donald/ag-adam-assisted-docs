@@ -1,3 +1,7 @@
+---
+description: How to edit a family's details in ADAM, link children to a family, and merge, split or swap the parents in families, including non-conventional set-ups.
+---
+
 # Family Management
 
 ## Editing a Family’s Details
@@ -16,7 +20,7 @@ To link existing pupils to a family, navigate to **Families → Family Administr
 
 Type in the name of the family that the pupil is to be linked to and click on the **Next** button.
 
-![](assets/screenshots/family-management/family-management-01.png)
+![The Add Children to the Family page, with the linked pupils and each parent's relationship at the top, a list of pupils who match the family surname below, and a search for children box](assets/screenshots/family-management/family-management-01.png)
 
 ADAM will allow you to make changes to the family structure (which we describe how to do below). After each change, it is a good idea to click on the **Update the list above** button to see the changes. Note that the changes are not made immediately and you will need to click on the **Confirm changes** button before they will be saved.
 
@@ -47,14 +51,14 @@ It is important to note that the **primary** parent in each family will be used 
 
 The primary parent of the family that you search for first will become the primary parent in the merged family. The primary parent of the family that you search for second will become the secondary parent in the merged family. If you get these the wrong way around, you can always [switch the primary and secondary parents](#swapping-parents-in-a-family) after you’ve merged.
 
-If a family you choose to merge has a secondary parent, that parent is separated from the primary parent before the merge takes place. For the **first** family, its secondary parent is [split off into a new family](#splitting-a-family-in-two). For the **second** family, its secondary parent stays behind in the original family and keeps that household’s existing history (its communication records and uploaded documents), while its primary parent joins the merged family. Please check the important notes about splitting a family in that section.
+If a family you choose to merge has a secondary parent, that parent is separated from the primary parent before the merge takes place. For the **first** family, its secondary parent is [split off into a new family](#splitting-a-family-in-two). For the **second** family, its secondary parent stays behind in the original family and keeps that household’s existing history (its communication records and uploaded documents), while its primary parent joins the merged family. Please check the important notes about splitting a family in [Splitting a Family in Two](#splitting-a-family-in-two).
 
 > [!WARNING]
 > When you merge two families, the communication records and uploaded documents belonging to the second family follow into the merged family rather than being lost. The parent who joins the merged family also keeps their own login and password.
 >
 > If you want a particular parent’s history to stay with a particular family, [swap](#swapping-parents-in-a-family) and/or [split](#splitting-a-family-in-two) the families first, so that the history sits where you want it before you merge.
 
-![](assets/screenshots/family-management/family-management-02.png)
+![The Merge Families confirmation page, showing the Primary Parent and Secondary Parent of the merged family and the Merge families button](assets/screenshots/family-management/family-management-02.png)
 
 Click on the **Merge families** button to merge the families.
 
@@ -66,7 +70,7 @@ Navigate to **Families → Family Administration → Split a family in two**.
 
 Type in the name of the family that needs to be split.
 
-![](assets/screenshots/family-management/family-management-03.png)
+![The Split a Family page, explaining that each parent becomes the primary parent of a new family and the children and addresses are copied to both, with the Split button](assets/screenshots/family-management/family-management-03.png)
 
 To confirm the operation, click on the **Split** button at the bottom of the screen.
 
@@ -86,7 +90,7 @@ Two swap the parents in a family, navigate to **Families → Family Administrati
 
 Type in the name of the family and click on the **Next** button. ADAM will show the following confirmation screen:
 
-![](assets/screenshots/family-management/family-management-06.png)
+![The Swap Parents in a Family page, naming the current primary and secondary parents to be swapped, with the Swap Parents button](assets/screenshots/family-management/family-management-06.png)
 
 Click on the **Swap parents** button to make the changes in the database.
 

@@ -1,3 +1,7 @@
+---
+description: How to record learning support categories, exam accommodations and interventions for pupils in ADAM, and produce reports on them.
+---
+
 # Learning Support and Accommodations Module
 
 ## Overview
@@ -69,15 +73,15 @@ Accommodations are access arrangements that allow learners to demonstrate their 
 4.  Select the **accommodation category** (e.g., "External Examinations" or "Internal Examinations")
 5.  You will see any existing accommodations for this category
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-01.png)
+![The Pupil Accommodations page for a pupil in the External Examinations category, showing that no accommodations have been added yet and an Accommodation Type drop-down under Add Accommodation](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-01.png)
 
 6.  Select the accommodation type from the dropdown (e.g., "Extra time - 10 min per hour")
-7.  Optionally upload supporting documents (medical reports, psychometric assessments). *Note that you will need a Document Repository category configured to receive these documents. See* *[instructions below for setting this up](#managing-document-repository-categories)**.*
+7.  Optionally upload supporting documents (medical reports, psychometric assessments). *Note that you will need a Document Repository category configured to receive these documents. See* *[Managing Document Repository Categories](#managing-document-repository-categories) for instructions on setting this up**.*
 8.  Click **Add Accommodation** to save
 
 ### Removing Accommodations
 
-1.  Navigate to the pupil's accommodation page for the relevant category (see navigation process for [adding, above](#adding-accommodations-to-a-pupil))
+1.  Navigate to the pupil's accommodation page for the relevant category (see navigation process under [Adding Accommodations to a Pupil](#adding-accommodations-to-a-pupil))
 2.  Click the **Remove** button next to the accommodation you wish to delete
 3.  Confirm the deletion
 
@@ -89,19 +93,19 @@ Interventions keep a record of the interventions that have been put into place t
 
 Navigate to **Administration → Academic Administration → Manage intervention types**. From here, click on **Add new Intervention Type**  to add a new Intervention Type:
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-02.png)
+![The Add Intervention Type form on Manage Intervention Types, with Type Name, Type Description and List Order fields and a Save this Intervention Type button](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-02.png)
 
 Click on **Save this Intervention Type** to save the information.
 
 Once added, the Intervention Types will appear in a list. Interventions can be disabled and re-ordered using the options on the right. Take careful note when editing an intervention: this will affect all pupils who have been assigned to the intervention.
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-03.png)
+![The Manage Intervention Types list, showing three intervention types such as Occupational Therapy and Speech Therapy with edit, disable, up and down buttons, and an empty Disabled Intervention Types table](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-03.png)
 
 ### Assigning Interventions to Pupils
 
 In the **Pupil Profile**, under **Learning Support**, navigate to the **Interventions** section and choose an intervention type from the list and click on **Add Intervention**.
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-04.png)
+![The Interventions section of a pupil profile, listing an active intervention with Edit and Delete buttons, and an add intervention form with Intervention Type, Notes and an Add Intervention button](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-04.png)
 
 Any specific notes regarding the intervention can be recorded - these might include the therapist’s name, and other parameters regarding the intervention. *Be careful of including sensitive information in the notes, since this record might be visible by other teachers.*
 
@@ -109,7 +113,7 @@ Existing interventions can be **edited** and **deleted**.
 
 When **editing** an intervention, one can optionally choose an end-date. This will allow historical interventions to be kept on record. Note that the “No end date” check box must be unticked in order to put an end date.
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-05.png)
+![The Edit Intervention form, with Start Date, an End Date field next to a ticked No end date (keep intervention active) box, Notes and a Save Changes button](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-05.png)
 
 If today’s date is chosen as the end date, the record will still appear in the “Active Interventions” section, but will automatically move to the “Historical Interventions” section.
 
@@ -258,15 +262,15 @@ More information on creating [Document Repository Categories](document-repositor
 
 An example of a Learning Support category created in the Pupils section is shown below:
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-06.png)
+![The Document Repository Categories list, with an arrow pointing to a Learning Support category under Pupils (Top Level)](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-06.png)
 
 Here, we show permissions being set for an abbreviated set of permission groups for the **Learning Support** category.
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-07.png)
+![The permissions page for the Learning Support document category, with General Teacher set to Read Documents Yes, if teacher, and Learning Support Team set to Yes, any for read, add and delete](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-07.png)
 
 Once saved, this should appear as follows:
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-08.png)
+![The Document Category Permissions list, showing General Teacher (t--) and Learning Support Team (RAD) against the Learning Support category](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-08.png)
 
 *Note the “t--” is the code that represents “read if teacher”, and “RAD” represents “Read, Add and Delete”.*
 
@@ -275,7 +279,7 @@ Once saved, this should appear as follows:
 
 Finally, you will need to tell ADAM which categories may be chosen to upload these support documents to. The settings are found in the [Site Settings](changing-site-settings.md#changing-site-settings) in the **Document Repository** section.
 
-![](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-09.png)
+![The Document Repository tab of Site Settings, with Learning Support chosen in the Learning Support Categories field and a list of other pupil categories to choose from](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-09.png)
 
 ## Frequently Asked Questions
 

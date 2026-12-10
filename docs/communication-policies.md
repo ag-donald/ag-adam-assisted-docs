@@ -1,10 +1,14 @@
+---
+description: How administrators override the Mandatory, Required or Optional policy that controls which ADAM emails parents can opt out of.
+---
+
 # Communication Policies
 
 ADAM allows parents to be quite specific about what each of their email addresses receives from ADAM. However, to allow schools some control, ADAM allows for a policy override so that schools can be sure that parents will receive necessary emails form the school.
 
 Navigating to **Administration → Messaging Administration → Communication preference settings**, ADAM will list the different communication modules and their policies:
 
-![](assets/screenshots/communication-policies/communication-policies-01.png)
+![The Communication Preferences Settings page, listing each communication type, such as Academic Reports, System Notifications and General Communication, with a policy drop-down set to Default (Required), Default (Mandatory) or Default (Optional), and a Save settings button](assets/screenshots/communication-policies/communication-policies-01.png)
 
 To begin with, all modules are listed as “Default”. However, the defaults will align to one of three options:
 

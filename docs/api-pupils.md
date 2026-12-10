@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for searching for pupils, reading and updating pupil records, adding a new pupil and retrieving a pupil's image.
 api_prefixes:
   - pupils
 ---

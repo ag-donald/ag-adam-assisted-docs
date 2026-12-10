@@ -1,3 +1,7 @@
+---
+description: How to export ADAM data to CSV, edit it safely in Excel and import it back, including pupil fields, absentees and class registrations.
+---
+
 # Importing and Exporting Data
 
 ADAM can import and export data directly from a number of tables in the database using CSV (Comma Separated Variable) files. These files are easily edited and manipulated in Excel which can then be imported into ADAM.
@@ -18,7 +22,7 @@ In the page that follows, choose the **Data** to export:
 -   Learning Outcomes
 -   Assessment Standards
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-01.png)
+![The Export information to a CSV file page, with the Data drop-down set to Current Pupils, Include old or deleted records set to No, a Field Delimiter of Comma and a Next button](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-01.png)
 
 You can also set **Include old or deleted records** to **Yes**. For **Current Pupils** or **Staff**, for example, this includes alumni or past staff members in the export. Otherwise, ADAM exports only current pupils and staff members.
 
@@ -32,7 +36,7 @@ ignored if you import the file back into ADAM, so you can leave them in place.
 
 ## CSV Import
 
-Importing data from CSV can be a great time saver is there is lots of information that needs to be changed. ADAM can import into any of the tables that are mentioned above. To import data, navigate to **Administration → Import & Export → Import from CSV to Database**.
+Importing data from CSV can be a great time saver is there is lots of information that needs to be changed. ADAM can import into any of the tables that are listed in [CSV Export](#csv-export). To import data, navigate to **Administration → Import & Export → Import from CSV to Database**.
 
 Importing needs the **Allow importing of data to the database** permission, which is on the **Database Admin** tab under the **Import and Export** heading when [changing the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
 
@@ -42,13 +46,13 @@ Importing needs the **Allow importing of data to the database** permission, whic
 ### Performing the Import
 
 > [!WARNING]
-> Please take special note of the sections below with regards to [structuring your import file](#structuring-your-import-file) and ensuring that your file [contains only the information that is strictly needed](#import-only-what-you-need).
+> Please take special note of the sections with regards to [structuring your import file](#structuring-your-import-file) and ensuring that your file [contains only the information that is strictly needed](#import-only-what-you-need).
 
 Navigate to **Administration → Import & Export → Import from CSV to Database**. The page is titled **Import information from a CSV file**.
 
 Click on the **Choose file** button and select your CSV file from the file selection window. You must tell ADAM what sort of **Data** you are going to import. ADAM will use this information to double check that your CSV file is properly structures, so it is very important that you get this right.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-05.png)
+![The Import information from a CSV file page, with a CSV File chosen, Data set to Classes, Field Delimiter, Import operation type set to Allow only record updates, Create records for unknown IDs set to No and a Next button](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-05.png)
 
 ADAM also allows you to manually specify a **Field Delimiter** if you wish, but it is mostly safe to allow ADAM to detect this by looking at the first row in your file which will contain the field names.
 
@@ -66,11 +70,11 @@ The first row of the import file must contain field names so that ADAM knows whi
 
 The first column of the import file must contain an “id” field so that ADAM knows which record you are updating. For example, if you are updating a pupil record, the first column will be pupil\_id.
 
-More information [about the fields can be found below](#field-information). It is often a good idea to start with an [export of the records](#csv-export) that you want to update. The export will allow you to start with the correct structure and the correct field names. If the export includes columns whose heading starts with a `#`, you don't need to remove them — ADAM ignores those columns automatically when you import the file.
+More information about the fields can be found in [Field Information](#field-information). It is often a good idea to start with an [export of the records](#csv-export) that you want to update. The export will allow you to start with the correct structure and the correct field names. If the export includes columns whose heading starts with a `#`, you don't need to remove them — ADAM ignores those columns automatically when you import the file.
 
 ### Import only what you need
 
-One important consideration is that you only need to import the information that you wish to change. This is a good practice to avoid possible corruption of other columns that might have been changed without you knowing. Further information of what might change is [discussed in the section below](#an-important-note-about-working-with-csv-files-in-microsoft-excel-and-other-spreadsheets).
+One important consideration is that you only need to import the information that you wish to change. This is a good practice to avoid possible corruption of other columns that might have been changed without you knowing. Further information of what might change is discussed in [An Important Note About Working With CSV Files in Microsoft Excel and other Spreadsheets](#an-important-note-about-working-with-csv-files-in-microsoft-excel-and-other-spreadsheets).
 
 The golden rule is: The less information you import, the less can go wrong!
 
@@ -104,25 +108,25 @@ The safest way to work with CSV files is not to double-click and open directly, 
 
 On the Data ribbon, click on “From Text” which appears in the “Get External Data” section:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-06.png)
+![The Data tab of the Excel ribbon, with an arrow pointing to From Text in the Get External Data section](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-06.png)
 
 Tell Excel that your information is Delimited (this is normally selected by default) and that “My data has headers”.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-07.png)
+![Step 1 of the Excel Text Import Wizard, with arrows pointing to the Delimited option and the ticked My data has headers box](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-07.png)
 
 Now specify the delimiters are either semicolons or commas (you can select both options, just in case):
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-08.png)
+![Step 2 of the Excel Text Import Wizard, with the Semicolon and Comma delimiters ticked and circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-08.png)
 
 Find fields, such as ID Number and phone number fields, click on the header to highlight the field, and then change the “Column data format” to “Text”. This will prevent Excel from changing these to numbers and dropping any leading zeros.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-09.png)
+![Step 3 of the Excel Text Import Wizard, with the pupil_idnumber column selected in the preview and its Column data format set to Text](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-09.png)
 
 Once done, you can click on “Finish” to import the data.
 
 When you save the file, use the “Save As” option and change the type to “CSV”:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-10.png)
+![The Excel Save As window with Save as type set to CSV UTF-8 (Comma delimited) and an arrow to the Save button](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-10.png)
 
 ### Updating vs Adding vs Deleting: Learning about the identifier column
 
@@ -158,26 +162,26 @@ Mostly, we advise users to delete these columns from the import file and avoid t
 -   Open a new blank workbook if necessary.
 -   On the DATA tab of the ribbon, look for the “Get External Data” section and click on the “From Text”:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-12.png)
+![The DATA tab of the Excel 2013 ribbon, with the tab and the From Text button in the Get External Data section circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-12.png)
 
 -    Browse to find ADAM’s export file and click “Open”.
 -   Excel will now run you through the “Text Import Wizard”. Firstly, ensure that the “Delimited” option is chosen and that the “My data has headers” option is ticked.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-13.png)
+![Step 1 of the Excel 2013 Text Import Wizard, with the Delimited option and the My data has headers box circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-13.png)
 
 -   Click on “Next”.
 -   Choose the appropriate delimiter. It will most likely be “Comma”, but could also be “Semicolon”, depending on the settings you chose when you exported the data:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-14.png)
+![Step 2 of the Excel 2013 Text Import Wizard, with the Comma delimiter ticked and circled, and the data shown in columns in the preview](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-14.png)
 
 -   Notice that the data now appears in columns below. Click on “Next” to continue.
 -   Now, click on each column in term, using the horizontal scroller below the data to scroll right if required, and for each data, choose the most appropriate data format at the top. For telephone numbers, ID numbers and so on, it is very important that you chose “Text”. Most other columns are generally ok to remain on “General”. Any date, phone and ID number fields should be changed as a priority.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-15.png)
+![Step 3 of the Excel 2013 Text Import Wizard, with the pupil_cell column selected and set to Text, and an arrow to the horizontal scroll bar under the preview](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-15.png)
 
 -   Once you’ve applied this formatting to all the columns, click on “Finish”. ADAM will ask you where you’d like to add the data. Excel should offer to add it in at “A1” in the current worksheet. You can click on “A1” if Excel suggests elsewhere. Click on “OK”.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-16.png)
+![The Excel Import Data dialog, with Existing worksheet set to cell A1 and the OK button circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-16.png)
 
 At this point, Excel will add the data to the spreadsheet for your manipulation.
 
@@ -185,15 +189,15 @@ Note that Excel will reformat all dates to appear in your computer’s configure
 
 To do this in Excel, click on the column header that contains the dates, then right-click on the selected column and choose “Format Cells”:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-17.png)
+![An Excel worksheet with the pupil_birth column selected and its right-click menu open, with Format Cells circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-17.png)
 
 In the options that appear, click on “Date” and then find the “YYYY-MM-DD” option in the list:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-18.png)
+![The Excel Format Cells dialog, with the Date category selected and the 2012-03-14 date type circled](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-18.png)
 
 Finally, click on “OK”. The dates should now show the new formatting:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-19.png)
+![The pupil_birth column in Excel, circled, with its dates now shown in the YYYY-MM-DD format](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-19.png)
 
 ## Notes on Pupil Dates ← VERY IMPORTANT!
 
@@ -214,7 +218,7 @@ Without fully understanding these implications, ADAM’s import procedure may se
 
 ## Field Information
 
-Covered here are the three most important tables that require imported data, and an explanation of each of their fields. Some of these fields require “codes” to be entered in instead of actual values. Where appropriate, these codes are provided later in this document in The Appendices.
+Covered here are the three most important tables that require imported data, and an explanation of each of their fields. Some of these fields require “codes” to be entered in instead of actual values. Where appropriate, these codes are provided in [Appendix A: Import and Export Codes](appendix-a-import-and-export-codes.md).
 
 In each case, we indicate which fields are required and which are optional. These are for NEW entries and to ensure data consistency in the database.
 
@@ -278,24 +282,24 @@ Absentee data can be imported via CSV. The following fields must be provided in 
 
 -   One of pupil\_id or pupil\_admin. If ADAM is unable to identify a unique pupil record from the pupil\_admin field, the record will be ignored.
 -   date: the date of the pupil’s absence. This should be given in ISO format: “YYYY-MM-DD”
--   reason\_id: the reason identifier. See the note below on finding the reason\_id values as they exist in ADAM.
+-   reason\_id: the reason identifier. See [Finding the reason\_id values](#finding-the-reason_id-values) for how to find the values as they exist in ADAM.
 -   absent\_notes: This is an optional field and is not required. It is used to provide further context for the absence.
 
 The following is an example of a file used for import:
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-20.png)
+![An absentee import file in a spreadsheet, with the columns pupil_admin, date, reason_id and absent_notes and one row per absence](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-20.png)
 
 ### Finding the reason\_id values
 
 Navigate to **Administration → Absentee Administration → Edit the absentee reasons**. Click on the **edit** option next to each and notice the address bar end with the text &id=.... The digits that are shown there represent the id number of the reason. This is illustrated below, where the reason\_id value is set to 1.
 
-![](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-21.png)
+![The Edit Absentee Reason page, with the end of the browser address bar, &id=1, circled to show the reason's id number](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-21.png)
 
 ## Importing Classes and Class Registrations
 
 The **Classes** import creates classes and puts pupils into them from one file. Each row of the file names one pupil and describes the class that pupil belongs in. ADAM looks for an existing class that matches the description. If it finds exactly one, it adds the pupil to that class. If it finds none, it creates the class first and then adds the pupil. Schools use this at the start of a year, or when they move to ADAM, to load class lists without adding each class by hand.
 
-To run it, follow the steps in [Performing the Import](#performing-the-import) and choose **Classes** in the **Data** list. The **Import operation type** and **Create records for unknown IDs** options have no effect on this import: ADAM always matches or creates classes as described below.
+To run it, follow the steps in [Performing the Import](#performing-the-import) and choose **Classes** in the **Data** list. The **Import operation type** and **Create records for unknown IDs** options have no effect on this import: ADAM always matches or creates classes as described in [Structuring the classes file](#structuring-the-classes-file).
 
 > [!WARNING]
 > A Classes import can move many pupils between classes at once. Make a [backup](backups.md) before you import the file.

@@ -1,4 +1,5 @@
 ---
+description: How to set up a Data Query secret in ADAM and use the DataQuery API endpoints to read a whole-school scratch list.
 api_prefixes:
   - dataquery
 ---
@@ -21,7 +22,7 @@ Please treat this feature with the utmost care. By its very definition, it gives
 
 To use this API endpoint, an additional data query token must be defined.
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-03.png)
+![The Create Field Access form under Manage Data Query API Fields, showing the API Token drop-down, the generated Secret, the Data Source set to Current Pupils, a Comment field and an Add Record button](assets/screenshots/api-access-to-adam/api-access-to-adam-03.png)
 
 Note that field access definitions can only be linked to a single API Token. Deleting the API Token also deletes its field access definitions. If multiple API tokens require access to the same fields, this process must be duplicated for each API token and a unique list created for each.
 
@@ -34,7 +35,7 @@ Click on **Add record** when done.
 
 A second screen will show, allowing you to select the fields required for this query:
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-04.png)
+![The Editing Field Access form under Manage Data Query API Fields, showing the Secret, API Token, Data Source and Comment, and Pupil Information fields with tick boxes, some of them ticked](assets/screenshots/api-access-to-adam/api-access-to-adam-04.png)
 
 Check the fields that you require and **save** your selections using the button at the bottom.
 
@@ -44,7 +45,7 @@ Check the fields that you require and **save** your selections using the button 
 GET /api/dataquery/get/<secret>
 ```
 
-OR, for a modified data structure to provide more consistency for automated systems, (see example response below), add the version parameter “2” to the end of the request.
+OR, for a modified data structure to provide more consistency for automated systems, (see the [example response](#dataquerygetget-response)), add the version parameter “2” to the end of the request.
 
 ```
 GET /api/dataquery/get/<secret>/2
@@ -52,7 +53,7 @@ GET /api/dataquery/get/<secret>/2
 
 #### Parameters {#dataquerygetget-parameters}
 
--   `<secret>` is a series of random characters as [created above](#create-a-data-query-secret).
+-   `<secret>` is a series of random characters as created in [Create a Data Query Secret](#create-a-data-query-secret).
 
 #### Response {#dataquerygetget-response}
 
@@ -141,7 +142,7 @@ Where the optional parameter “2” is included at the end, the structure of th
 
 ### DataQuery/getsince:get
 
-See above.
+See [DataQuery/get:get](#dataquerygetget).
 
 #### Request {#dataquerygetsinceget-request}
 
@@ -153,15 +154,15 @@ GET /api/dataquery/getsince/<secret>/<timestamp>[/<version>]
 
 -   `<secret>` is the secret defined for a list. This also determines what type of data and which fields are returned.
 -   `<timestamp>` is a [Unix integer timestamp](https://en.wikipedia.org/wiki/Unix_time) - the number of non-leap seconds since 1 January 1970, 00:00:00 UTC. See also [Unix Timestamp - Epoch Converter](https://www.unixtimestamp.com/).
--   `<version>` , if supplied, is the version of the data structure to be returned. See above.
+-   `<version>` , if supplied, is the version of the data structure to be returned. See [DataQuery/get:get](#dataquerygetget-request).
 
 #### Response {#dataquerygetsinceget-response}
 
-See above.
+See [DataQuery/get:get](#dataquerygetget-response).
 
 ### DataQuery/getone:get
 
-See above.
+See [DataQuery/get:get](#dataquerygetget).
 
 #### Request {#dataquerygetoneget-request}
 
@@ -173,8 +174,8 @@ GET /api/dataquery/getone/<secret>/<identifier>[/<version>]
 
 -   `<secret>` is the secret defined for a list. This also determines what type of data and which fields are returned.
 -   `<identifier>` is the identifier of the dataobject to be returned.
--   `<version>`, if supplied, is the version of the data structure to be returned. See above.
+-   `<version>`, if supplied, is the version of the data structure to be returned. See [DataQuery/get:get](#dataquerygetget-request).
 
 #### Response {#dataquerygetoneget-response}
 
-See above.
+See [DataQuery/get:get](#dataquerygetget-response).

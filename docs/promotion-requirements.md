@@ -1,3 +1,7 @@
+---
+description: How ADAM's promotion requirements decide each pupil's promotion result, and how to write, test, order, override and track promotion decisions.
+---
+
 # Promotion Requirements
 
 The promotion decisions are based on ADAM’s Promotion Requirements. The set of criteria for a pupil are based on that pupil’s grade and their qualification. If they are not specifically registered for a qualification, then the default qualification as set in the [Reporting Period Settings](reporting-period-administration.md#reporting-period-administration) is used.
@@ -8,11 +12,11 @@ In the pupil’s **aggregate and promotion history** page (Navigate to their **P
 
 To see how the pupil’s aggregate itself was worked out, open the [Result and Aggregate Audit](result-and-aggregate-audit.md#aggregate-audit) from the same menu. The aggregate and promotion history page no longer shows that calculation.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-01.png)
+![A pupil's Pupil Information page, with an arrow from the academic records tab to the aggregate and promotion history link under Academic Progress](assets/screenshots/promotion-requirements/promotion-requirements-01.png)
 
 The reasons appear in a list below the result:
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-02.png)
+![The aggregate and promotion results table, showing the Term Result and Year-to-Date Result with the Aggregate, a Promotion Decision of Fail, and a Reason list naming each rule the pupil did not meet](assets/screenshots/promotion-requirements/promotion-requirements-02.png)
 
 Each reason names the promotion decision ADAM checked, the rule the pupil did not meet, and what ADAM found. Take this reason:
 
@@ -49,7 +53,7 @@ Head to **Reporting → Promotion Results → Display Promotion Results**. Choos
 
 ADAM shows the **Promotion Decisions Report**: one row for each pupil in the grade, with their **Term Aggregate**, **Term Promotion**, **YtD Aggregate** and **YtD Promotion**. A decision that was set by hand has *(manual)* after it.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-08.png)
+![The Promotion Decisions Report for a grade and term, listing pupils with Term Aggregate, Term Promotion, YtD Aggregate and YtD Promotion, one decision marked (manual), and academic record and override buttons](assets/screenshots/promotion-requirements/promotion-requirements-08.png)
 
 The **academic record** link next to each pupil opens their aggregate and promotion history page, where ADAM lists the [reasons for its decision](#interpreting-adams-promotion-decisions).
 
@@ -66,7 +70,7 @@ ADAM’s promotion decision is worked out from the promotion requirements. If th
 5. To override the year-to-date decision, set **Automatic Calculation for Year-to-Date Result** to **No** and choose the decision in **Year-to-date Promotion**.
 6. Click on **Save decision**.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-09.png)
+![The Override a Promotion Decision page, showing the current decisions and the Automatic Calculation for Period Result set to No, Reporting Period Promotion, Automatic Calculation for Year-to-Date Result set to Yes, Year-to-date Promotion and the Save decision button](assets/screenshots/promotion-requirements/promotion-requirements-09.png)
 
 The two decisions are separate. You can override one and leave ADAM to calculate the other.
 
@@ -82,7 +86,7 @@ Overriding a promotion decision does not decide whether the pupil moves up a gra
 
 The promotion requirements can be found on **Administration → Academic Administration → Edit promotion requirements**.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
+![The Promotions page, with the Add new promotion decision and History of changes buttons and the Current Promotion Criteria table, where notes appear under some descriptions and each decision has edit, history, disable, up and down buttons](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
 
 You can add a new promotion decision with **Add new promotion decision** at the top. **History of changes**, beside it, lists every change made to the promotion requirements: see [Viewing the history of the promotion requirements](#viewing-the-history-of-the-promotion-requirements).
 
@@ -98,7 +102,7 @@ Saving the decision removes its notes. A decision that still holds an [unreadabl
 
 The last decision in the list applies to every pupil that no decision above it matched. It is called “Failure” and gives the result “Fail”, unless your school changes them. Its **Qualifications** column shows **All**.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-20.png)
+![The bottom of the promotion criteria list, where the last decision, Failure, has the result Fail, All in the Qualifications column and only an edit button](assets/screenshots/promotion-requirements/promotion-requirements-20.png)
 
 This decision always stays at the bottom of the list. It has no rules, and it cannot be moved or disabled, so it has only an **edit** link.
 
@@ -109,7 +113,7 @@ To change its name or its result:
 3. Change the **Result**. This is the text printed on reports and promotion schedules, for example “Not promoted” or “Repeat”.
 4. Click on **Save the final promotion decision**.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-21.png)
+![The Edit the Final Promotion Decision page, showing the Description set to Failure, the Result set to Fail and the Save the final promotion decision button](assets/screenshots/promotion-requirements/promotion-requirements-21.png)
 
 Both fields must be filled in. If either is empty, ADAM shows “The final promotion decision was not saved: the description and the result must both be filled in.”
 
@@ -151,7 +155,7 @@ Navigate to **Administration → Academic Administration → Edit promotion requ
 
 To add a decision, click on **Add new promotion decision** at the top of the screen. To change a decision, click on **edit** next to it.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-05.png)
+![The Edit Promotion Requirement page, showing the Description, Result, Priority, Grades, Qualifications, Subject Codes and Rules fields, the Subjects counted as one panel, a heading card and a rule card listing Home Language subjects](assets/screenshots/promotion-requirements/promotion-requirements-05.png)
 
 For each decision, enter the following information:
 
@@ -181,7 +185,7 @@ Drag a card by the handle (⋮⋮) at its top left to move it. Click on the **×
 
 A pupil meets a promotion decision only when they meet every rule in it. A decision with no rules is never awarded automatically, unless **Ignore all rules and apply to every pupil** is ticked.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-06.png)
+![A rule card for four subjects at 50% and two more at 30%, with two tiers, From set to All subjects, Life Orientation in the Except row, and a plain English summary of what the rule checks](assets/screenshots/promotion-requirements/promotion-requirements-06.png)
 
 To build a rule:
 
@@ -211,7 +215,7 @@ Clicking on **+ Choose subjects** or **+ Leave out subjects** opens a list of su
 - **Combined** holds the decision’s [subjects counted as one](#subjects-counted-as-one).
 - **Subjects** lists each subject with its code beside its name.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-10.png)
+![The subject list opened from + Choose subjects, filtered by a search for home, with a tick box for each matching subject and its code, and the Add all and Done buttons](assets/screenshots/promotion-requirements/promotion-requirements-10.png)
 
 Type in the search box to find subjects by name or code. Tick a subject to add it to the rule, and untick it to take it out. While you search, the **Add all** button adds every subject that matches. Click on **Done** to close the list. To remove a subject from a rule later, click on the **×** beside its name.
 
@@ -247,7 +251,7 @@ Use **Subjects counted as one** when a subject is taught as modules that are rep
 
 The panel sits at the top of the rule editor.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-11.png)
+![The Subjects counted as one panel, with a combined Physical Sciences subject made from two subjects, each with a weight of 1, and the + Add subject and + Combine subjects links](assets/screenshots/promotion-requirements/promotion-requirements-11.png)
 
 1. Click on **+ Combine subjects**.
 2. Type a name for the combined subject, for example “Natural Sciences”. ADAM uses this name in rules, reasons and test results.
@@ -275,7 +279,7 @@ When the box is ticked, the rule editor hides the decision’s rules. If the dec
 
 The **Test against a pupil** panel checks one pupil’s marks against the rules as they stand on the page, saved or not. It saves nothing.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-12.png)
+![The Test against a pupil panel, showing the Pupil and Reporting period choices, the Test button and a result of Not met with 3 rules failing, each rule marked with a tick or a cross and the subjects counted](assets/screenshots/promotion-requirements/promotion-requirements-12.png)
 
 1. Choose the **Pupil**. The list holds the pupils in the decision’s saved grades, grouped by grade.
 2. Choose the **Reporting period** to take the marks from.
@@ -314,7 +318,7 @@ Navigate to **Administration → Academic Administration → Edit promotion requ
 
 **Back to the promotion requirements** returns to the list of decisions.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-14.png)
+![The history of one promotion decision, with Back to the promotion requirements, Show all changes, a reporting period list and Show requirements in force at the top, and a list of changes including an expanded before and after order, and Restore this version buttons](assets/screenshots/promotion-requirements/promotion-requirements-14.png)
 
 Each change shows when it was made, who made it, the decision’s description, and what changed:
 
@@ -335,7 +339,7 @@ The history of one decision also shows when another decision moved it, for examp
 1. Click on **Restore this version** on the version you want back. ADAM shows the decision as it is **Now** beside the version you chose.
 2. Check the two, then click on **Restore this version** to confirm it. **Cancel** returns to the history without changing anything.
 
-![](assets/screenshots/promotion-requirements/promotion-requirements-15.png)
+![The Restore this version confirmation page, showing the decision as it is Now beside the chosen earlier version, with the Restore this version and Cancel buttons](assets/screenshots/promotion-requirements/promotion-requirements-15.png)
 
 Restoring copies the version’s description, result, grades, qualifications, subject codes and rules. The decision keeps its place in the order, and stays enabled or disabled as it is now.
 
@@ -355,7 +359,7 @@ A restored decision comes back disabled, so that no pupil’s result changes. Cl
 
 To see how the promotion requirements stood at the end of a reporting period:
 
-1. Open the history, as above.
+1. Open the history, as described in [Viewing the history of the promotion requirements](#viewing-the-history-of-the-promotion-requirements).
 2. Choose the reporting period from the list at the top.
 3. Click on **Show requirements in force**.
 

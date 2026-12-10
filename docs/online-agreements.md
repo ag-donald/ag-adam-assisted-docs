@@ -1,3 +1,7 @@
+---
+description: How to create, edit and disable online agreements in ADAM for families, pupils, staff and applicants, and view or rescind their responses.
+---
+
 # Online Agreements
 
 ADAM has the ability to ask staff, families and pupils to agree to, or decline, online agreements. These may include terms of enrolment, important notifications and so on.
@@ -26,7 +30,7 @@ Setting up a new agreement is as simple as clicking on the “Add new Online Agr
 
 When setting up a new agreement, the following screen is displayed:
 
-![](assets/screenshots/online-agreements/online-agreements-01.png)
+![The Add Online Agreement form, with the Agreement Name, Audience, Acceptance Required, Acceptable Responses and Email Responses fields, an Agreement Text editor, a List Order setting and the Save this Online Agreement button](assets/screenshots/online-agreements/online-agreements-01.png)
 
 The agreement should be given a **name**. This is used to identify the broad contents and purpose of the document.
 
@@ -58,7 +62,7 @@ At the bottom of the screen is an option to **change the ordering of the agreeme
 
 From the list of agreements, each agreement will show the options to be edited or to view the associated report with the responses.
 
-![](assets/screenshots/online-agreements/online-agreements-04.png)
+![The Online Agreements list for the staff audience, showing each agreement’s Required, Version and Received Responses columns and the edit, disable, up or down and report actions](assets/screenshots/online-agreements/online-agreements-04.png)
 
 The “**up**” and “**down**” options will simply change the list ordering of the agreements. Where there are long lists, it is easier to edit the agreement and, at the bottom, choose a new list position for the agreement.
 
@@ -71,7 +75,7 @@ If you edit the text of an agreement in any way, ADAM will automatically archive
 **Users who agreed to the old version will be required to agree to the new version.** For this reason, cosmetic changes to the agreement should be kept to a minimum because any changes to the agreement, even cosmetic, will be interpreted by ADAM as a new agreement.
 
 > [!WARNING]
-> Above, we mentioned that changing the email setting on old agreements would cause the agreements to be emailed out. This only holds if the text of the agreement is not changed when the setting is turned on. If the text is changed, then the instruction to email the agreements is saved with the **new** agreement and not the old one.
+> In [Creating Online Agreements](#creating-online-agreements), we mentioned that changing the **Email Responses** setting on old agreements would cause the agreements to be emailed out. This only holds if the text of the agreement is not changed when the setting is turned on. If the text is changed, then the instruction to email the agreements is saved with the **new** agreement and not the old one.
 
 ### Disabling and Enabling Agreements
 
@@ -86,7 +90,7 @@ Next to the appropriate agreement, click on the “report” option. Currently A
 
 The report shows those who have responded as well as their response and, in a second list, those who have viewed the agreement but who have not yet responded:
 
-![](assets/screenshots/online-agreements/online-agreements-07.png)
+![The responses report for a staff agreement version, with a Responses table of Name, Date and Time and Response, and an empty Views with no response table](assets/screenshots/online-agreements/online-agreements-07.png)
 
 ## Online Agreements in the Parent Portal
 

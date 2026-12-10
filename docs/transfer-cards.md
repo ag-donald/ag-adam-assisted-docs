@@ -1,3 +1,7 @@
+---
+description: How to print ADAM transfer cards for pupils who have left or are about to leave, and what each card shows.
+---
+
 # Transfer Cards
 
 A transfer card is a one-page summary of a pupil that the school prints when the pupil leaves for another school. It gives the pupil’s details, their subjects and their family’s contact details. Parents and pupils cannot see transfer cards.
@@ -20,7 +24,7 @@ Each way opens the cards in a new tab, with one pupil on each printed page. Prin
 
 Navigate to **Alumni → Lists and Labels → Transfer Cards**.
 
-![](assets/screenshots/transfer-cards/transfer-cards-01.png)
+![The Transfer Cards page, with Year Left set to 2026, a ticked list of the pupils who left that year with Select All, and a Generate Transfer Cards button](assets/screenshots/transfer-cards/transfer-cards-01.png)
 
 1.  Choose the **Year Left**. The list offers each year in which at least one pupil left the school, latest first.
 2.  ADAM lists the pupils who left in that year, and ticks all of them. Untick any pupil who does not need a card. **Select All** ticks or unticks every pupil in the list.
@@ -30,7 +34,7 @@ Navigate to **Alumni → Lists and Labels → Transfer Cards**.
 
 Navigate to **Alumni → Lists and Labels → Future-dated Transfer Cards**. The page is titled **Future-Dated Transfer Cards**.
 
-![](assets/screenshots/transfer-cards/transfer-cards-02.png)
+![The Future-Dated Transfer Cards page, with a Date, a Registration Status list with Withdrawal Notice Received chosen, a ticked list of matching pupils, and a Generate Transfer Cards button](assets/screenshots/transfer-cards/transfer-cards-02.png)
 
 1.  Enter the **Date** on which the pupils will leave. The card prints this date as the **Date of Exit**, and prints the grade the pupil will be in on that date as the **Grade of Exit**. If you leave the date empty, both are blank.
 2.  Choose a **Registration Status**, or several. Hold down the Ctrl key (or the Command key on a Mac) to choose more than one. Only the statuses for current pupils are listed. A school usually chooses the status it gives pupils who have given notice that they are leaving. ADAM lists the pupils who have any of the chosen statuses, and ticks all of them.
@@ -47,7 +51,7 @@ For a pupil who has left, the card shows the date they left and the grade they l
 
 This is the card of a Grade 11 pupil, printed from **Future-dated Transfer Cards**:
 
-![](assets/screenshots/transfer-cards/transfer-cards-03.png)
+![A transfer card for a Grade 11 pupil, with the school badge and name, the pupil details table including Date of Exit and Grade of Exit, an Academic Subjects section and a Family Information table for both parents](assets/screenshots/transfer-cards/transfer-cards-03.png)
 
 ### Pupil details
 
@@ -77,7 +81,7 @@ A card for a pupil in Grade 10 or higher has an **Academic Subjects** section. I
 
 A card for a pupil in Grade 9 or lower does not list subjects. It has a **First Additional Language** line instead, which names the pupil’s first additional language, for example “Afrikaans First Additional Language”:
 
-![](assets/screenshots/transfer-cards/transfer-cards-04.png)
+![The pupil details on a transfer card for a Grade 9 pupil, with blank Date of Exit and Grade of Exit, and a First Additional Language line reading Afrikaans First Additional Language](assets/screenshots/transfer-cards/transfer-cards-04.png)
 
 ADAM recognises a first additional language from the subject’s **DBE Subject Link** (see [Editing a Subject](subjects.md#editing-a-subject)). It looks at the academic subjects of the pupil’s most recent report, or their current subjects if they have no reports, and names the first one linked to a DBE first additional language. If none of the pupil’s subjects is linked to one, the line is left off the card. A school whose language subject is not linked to a DBE first additional language should set the link on the subject.
 

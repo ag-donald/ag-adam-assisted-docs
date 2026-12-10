@@ -1,3 +1,7 @@
+---
+description: How to name and upload staff photographs in ADAM, and how to choose which photograph is displayed for a staff member.
+---
+
 # Staff Photographs
 
 ADAM stores staff photographs in the Document Repository and uses one of them as a primary display image for the staff member.
@@ -17,11 +21,11 @@ The surname and first initial also work, separated by a space, such as `Clark B.
 
 Photographs can be uploaded for staff members by visiting **Staff → Names and Faces → Upload new staff photographs**. ADAM matches the pictures against current staff.
 
-![](assets/screenshots/staff-photographs/staff-photographs-01.png)
+![The Upload Pictures page for staff, listing the file naming rules and the upload limits, with a Choose files button next to Pictures and an Upload pictures button](assets/screenshots/staff-photographs/staff-photographs-01.png)
 
 Click on the **Choose Files** button next to **Pictures**. A normal file selection window will appear. Click on a batch of files to upload, bearing in mind the limits that your server has in place. The page displays these limits for you — the maximum number of files you may upload at a time and the maximum total size — so you can select your batch accordingly. A ZIP file counts as one file. Click on the “Open” button at the bottom (this may differ depending on your web browser)
 
-![](assets/screenshots/staff-photographs/staff-photographs-02.png)
+![A file selection window with four JPG pictures selected, each named after a person, and the Open button](assets/screenshots/staff-photographs/staff-photographs-02.png)
 
 Click on the **Upload pictures** button. ADAM does not save anything yet. Files that are not JPG pictures are left out, and ADAM names them in a warning that starts “These files were not uploaded, because they are not JPG pictures or could not be read”.
 
@@ -29,7 +33,7 @@ ADAM then shows the review page, “Upload staff pictures”. Check the matches 
 
 After you confirm, ADAM saves the photographs and shows the results.
 
-![](assets/screenshots/staff-photographs/staff-photographs-03.png)
+![The Upload Pictures results, saying 3 pictures were saved, showing each picture with the staff member's name and file name, a list of pictures that were not saved with the reason Ignored, and an Upload more pictures link](assets/screenshots/staff-photographs/staff-photographs-03.png)
 
 A line at the top says how many pictures were saved. Each saved picture is shown with the staff member’s name, which links to their profile, and the file name. Under the pictures, “These pictures were not saved:” lists each picture you ignored or that ADAM could not save, with the reason. The **Upload more pictures** link takes you back to the upload form.
 
@@ -37,13 +41,13 @@ A line at the top says how many pictures were saved. Each saved picture is shown
 
 Now, when searching for a staff member or viewing their profile, their picture will be displayed:
 
-![](assets/screenshots/staff-photographs/staff-photographs-05.png)
+![A search on the Pupil Information page, with each matching pupil listed with their photograph](assets/screenshots/staff-photographs/staff-photographs-05.png)
 
-![](assets/screenshots/staff-photographs/staff-photographs-06.png)
+![The Overview of a pupil's profile, showing their photograph next to their details](assets/screenshots/staff-photographs/staff-photographs-06.png)
 
 ## Manually Changing Photos
 
-When using the upload feature described above, ADAM will automatically search for a staff member, place the photograph in that staff member’s Document Repository and set the staff member’s current photograph to use that version. However, in some instances, it may be preferable to perform some or all of these operations manually.
+When using the upload feature described under [Uploading Staff Photographs](#uploading-staff-photographs), ADAM will automatically search for a staff member, place the photograph in that staff member’s Document Repository and set the staff member’s current photograph to use that version. However, in some instances, it may be preferable to perform some or all of these operations manually.
 
 Some examples include:
 
@@ -61,12 +65,12 @@ Expand the **Photographs** section and use the **Choose Files** button to select
 > [!WARNING]
 > One might also take this opportunity of removing any incorrect photographs.
 
-Simply uploading a photograph to the document repository will *not* automatically change the photograph that ADAM displays. This must be done in a second step.
+Simply uploading a photograph to the document repository will *not* automatically change the photograph that ADAM displays. This must be done in a second step, described under [Changing Which Photograph ADAM Displays](#changing-which-photograph-adam-displays).
 
 ### Changing Which Photograph ADAM Displays
 
 Navigate to **Staff → Names and Faces → Switch staff photograph**. Type in the name of the pupil whose photograph you’d like to change.
 
-![](assets/screenshots/staff-photographs/staff-photographs-09.png)
+![The Change Pupil Picture page, with the Current Photograph at the top and Other Photographs to choose from below it, including the generic image](assets/screenshots/staff-photographs/staff-photographs-09.png)
 
 ADAM will show the current picture at the top and any other pictures that are available at the bottom. This includes the generic image. Simply click on a picture at the bottom to have it selected as the current photograph.

@@ -1,3 +1,7 @@
+---
+description: What the Incorrect Validation Token error in ADAM means, why it often appears on mobile devices, and how to avoid or fix it.
+---
+
 # Appendix B: Common Errors and their Meanings
 
 We are slowly growing this section with errors that users come across.

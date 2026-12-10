@@ -1,4 +1,5 @@
 ---
+description: API endpoints for listing, viewing, downloading, uploading, updating and deleting documents stored in ADAM, and the document category permissions they need.
 api_prefixes:
   - documents
 ---
@@ -212,7 +213,7 @@ Uploads a new document and links it to an entity.
 POST /api/documents/upload
 ```
 
-The request body must be JSON with the following fields:
+The request body must be JSON with the fields listed under [Parameters](#documentsuploadpost-parameters).
 
 #### Parameters {#documentsuploadpost-parameters}
 
@@ -267,7 +268,7 @@ Updates the metadata of an existing document. Can change the name, notes, or mov
 PATCH /api/documents/document/<documentId>
 ```
 
-The request body must be JSON with one or more of the following fields:
+The request body must be JSON with one or more of the fields listed under [Parameters](#documentsdocumentpatch-parameters).
 
 #### Parameters {#documentsdocumentpatch-parameters}
 

@@ -1,3 +1,7 @@
+---
+description: How staff permissions work in ADAM, and how to create staff groups, set their permissions and members, and audit who can do what.
+---
+
 # Security Administration for Staff
 
 ## Security Principles
@@ -52,7 +56,7 @@ At the top of the page is a link to “**Add new Staff Group**”.
 
 The following screen should appear:
 
-![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-02.png)
+![The Add Staff Group form, showing the Group name and Notes fields, the Initial permissions, Show this staff group to general users and This group has permissions assigned options, and the Save this Staff Group button](assets/screenshots/security-administration-for-staff/security-administration-for-staff-02.png)
 
 The **Group name** can be anything you like, up to 50 characters. Enter something that will tell you about what permissions the group assigns. This will help you later when you determine which groups you need to add a staff member to.
 
@@ -74,7 +78,7 @@ Once you’ve named your group and chosen the settings, click on **Save this Sta
 
 ### Editing a group
 
-Click on the **edit** link next to a group to change its name, notes and settings (see above in how to add a group). The edit screen is also where you read a group’s notes.
+Click on the **edit** link next to a group to change its name, notes and settings (see [Adding a new Staff Group](#adding-a-new-staff-group)). The edit screen is also where you read a group’s notes.
 
 Every change to a group, including a change to its notes, is recorded in the [Group Change Audit](change-history-reports.md#group-change-audit).
 
@@ -99,7 +103,7 @@ Descriptions of each permission are given next to the permission. If you require
 
 By clicking on the **membership** option next to each group, you will be presented with a screen similar to this:
 
-![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
+![The Staff Group Membership page for a group, with the Registered staff list on the left, the Not Registered list on the right, the add and remove buttons between them, and the privileges assigned to the group below](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
 
 Each of the existing members of the group are listed on the left (there are two in the diagram opposite) and those who are not in the group are listed on the right.
 
@@ -116,7 +120,7 @@ To see which staff members are members of the groups, it can be useful to see th
 
 Navigate to **Administration → Staff Groups → Edit group membership en masse**.
 
-![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-07.png)
+![The Mass Group Membership Changes page, a grid with a column for each staff group and a row of tick boxes for each staff member](assets/screenshots/security-administration-for-staff/security-administration-for-staff-07.png)
 
 This screen will show all the security groups along the top of the screen, and all the staff members going down. Make any changes and click on **Save** at the bottom of the screen.
 
@@ -124,13 +128,13 @@ This screen will show all the security groups along the top of the screen, and a
 
 ADAM provides a few techniques for staff to have their permissions audited and checked. Because the permissions are assigned to groups, it is important to understand that staff members get permissions by virtue of the groups that they belong to in ADAM. If a permission is added or removed from a group, it will affect all the members of that group.
 
-Remember that site administrators do not get their permissions via the Staff Group mechanism. A site administrator is allowed to perform any action in ADAM regardless of what their permissions indicate they should be able to do. Please [read more about Site Administrators above](#site-administrator-users).
+Remember that site administrators do not get their permissions via the Staff Group mechanism. A site administrator is allowed to perform any action in ADAM regardless of what their permissions indicate they should be able to do. Please read more about Site Administrators in [Site Administrator Users](#site-administrator-users).
 
 ### Individual Permission Audits
 
 To investigate the permissions of a staff member, navigate to the staff information page: **Staff → Staff Administration → Staff Info**. Search for the staff member you want, and visit the **permissions** section:
 
-![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-08.png)
+![The permissions section of a staff member's information page, showing a normal account in the General Teacher and HOD groups, the Edit group memberships link, and the assigned permissions with the granting group in italics](assets/screenshots/security-administration-for-staff/security-administration-for-staff-08.png)
 
 With the user above, we can see that they are a “normal account” (i.e. not a site administrator) who belongs to two groups, including the “General Teacher” group.
 
@@ -156,4 +160,4 @@ It may be easier to deal with this report in a spreadsheet. You can copy and pas
 
 For an easier-to-read report, although perhaps more difficult to cross-check, can be found at **Administration → Security Administration → View group permission report**. This report shows all the members of each group and all the permissions assigned to each.
 
-![](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)
+![The Staff Group Membership and Privilege Report, listing the members of a group and the privileges assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)

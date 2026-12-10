@@ -1,4 +1,5 @@
 ---
+description: The XDevMan API endpoints in ADAM for exporting lists of current pupils, leavers and alumni, and the details of a single alumnus.
 api_prefixes:
   - xdevman
 ---
