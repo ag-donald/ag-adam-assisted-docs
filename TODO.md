@@ -662,6 +662,20 @@ where they belong (see the `auditing-api-docs` skill) and write the entries.
 
 ---
 
+## Document Repository API Permissions — subcategories are not indented (for development)
+
+This is an ADAM code issue, found on 2026-12-10 while capturing `api-access-to-adam-07.png`.
+`DocRepApiPermissionController::edit` writes each category name from the category outline, which
+indents a subcategory with leading spaces (`"      IEB Documentation"`). HTML collapses those
+spaces, so on the grid a subcategory looks like a sibling of its parent. A tick covers only the
+category it is on, so a reader cannot tell from the grid which rows they must also tick.
+
+`docs/api-access-to-adam.md` (Document Category Permissions) tells readers to check the category
+list in the Document Repository. Once the grid indents subcategories, remove that sentence and
+recapture `api-access-to-adam-07.png`.
+
+---
+
 ## Pupils/image:get — the `Content-Type` header is wrong (for development)
 
 This is an ADAM code issue, not a documentation one. `DocRep::getApiImage` sets the response's
