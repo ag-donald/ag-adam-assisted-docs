@@ -1,3 +1,7 @@
+---
+description: 'How to set up academic Goal Setting in ADAM: pupil and staff permissions, reporting period settings, time frames, and where goals are shown.'
+---
+
 # Goal Setting
 
 ADAM includes the ability for pupils to set their own academic goals for each reporting period. The pupils can decide on a goal and enter in their strategy for achieving these goals. Their teachers can comment and advise them on their goals. Their goals are visible in the pupil portal to them and, potentially, their parents. Teachers see the goals when capturing results for pupils and on many of the academic printouts. This allows the teachers to be informed participants in the pupils’ journey to academic success.
@@ -12,7 +16,7 @@ Individual [pupil login groups](security-administration-for-families-and-pupils.
 
 We won’t discuss exactly *how* to set up the permissions for the pupil login groups here ([this information is provided elsewhere in this guide](security-administration-for-families-and-pupils.md#managing-login-groups)). However, the following permissions are relevant:
 
-![](assets/screenshots/goal-setting/goal-setting-01.png)
+![The Academic Goal Setting permissions for pupil login groups: Capture academic goals, ticked for Pupils only, and View academic goals, ticked for Pupils and Families, each with its description](assets/screenshots/goal-setting/goal-setting-01.png)
 
 There are two permissions that apply: **Capture academic goals** and **View academic goals**.
 
@@ -22,9 +26,9 @@ Pupils and parents do not need **View academic goals** to see goals in the porta
 
 ADAM checks **View academic goals** only when an app that a pupil or parent has connected to ADAM asks for goals. With this permission, the app can read the goals for every reporting period, not only for the periods whose mark book the pupil or parent can open.
 
-The interface that pupils will see and interact with is discussed later in this section.
+The interface that pupils will see and interact with is discussed in [Capturing Goals: Instructions for Pupils](#capturing-goals-instructions-for-pupils).
 
-Note that the ability to set goals alone is not sufficient and more action is required from the school’s side! Please see the section below on [setting up a time frame for goal setting](#setting-up-a-reporting-period-for-goal-setting).
+Note that the ability to set goals alone is not sufficient and more action is required from the school’s side! Please see the section on [setting up a time frame for goal setting](#setting-up-a-reporting-period-for-goal-setting).
 
 ### Staff Permissions
 
@@ -32,7 +36,7 @@ Staff members have the ability to see, comment and amend pupils’ goals. There 
 
 We won’t discuss the mechanics of setting up staff permissions ([those are done elsewhere in this guide](security-administration-for-staff.md#managing-security-groups)) but the relevant permissions are found under the **Academic Admin** section of the permissions, under the subheading **Goal Setting**:
 
-![](assets/screenshots/goal-setting/goal-setting-02.png)
+![The Goal Setting staff permissions, listing three Comment permissions, three Modify permissions and four View permissions, each with its description](assets/screenshots/goal-setting/goal-setting-02.png)
 
 There are a number of permissions here and many share similarities. We will discuss the three broad actions that a teacher can have (“comment”, “modify” and “view”) and the different options within these.
 
@@ -54,7 +58,7 @@ The permissions above can be combined if required. This might allow for subject 
 
 The next three permissions control which teachers are allowed to modify the actual goals set by pupils. Again, the permissions that are necessary here will heavily depend on how the school wishes to approach the goal setting exercise.
 
-In an identical fashion to [above](#commenting-on-pupils-academic-goals), the three options here allow for a global permission, a permission for pupils that are taught by a teacher, and a permission for a default teacher (register or homeroom teacher, for example) to modify the goals.
+In an identical fashion to [Commenting on Pupils’ Academic Goals](#commenting-on-pupils-academic-goals), the three options here allow for a global permission, a permission for pupils that are taught by a teacher, and a permission for a default teacher (register or homeroom teacher, for example) to modify the goals.
 
 The three permissions that allow teachers to do this are:
 
@@ -70,11 +74,11 @@ The permissions all allow for the editing of the actual goal and the strategies 
 
 This permission allows a teacher to view a pupil’s academic goals and strategies, as well as the teacher’s comments and internal notes on those goals.
 
-While similar to the permissions described above for [commenting](#commenting-on-pupils-academic-goals) and [modifying](#modifying-a-pupils-academic-goals) pupils’ goals, there are a number of different levels for viewing pupils’ goals; but with an additional option.
+While similar to the permissions described for [commenting](#commenting-on-pupils-academic-goals) and [modifying](#modifying-a-pupils-academic-goals) pupils’ goals, there are a number of different levels for viewing pupils’ goals; but with an additional option.
 
 1.  View all academic goals: This allows a teacher to view every academic goal for any pupil in the school. This might be given to the academic head of the school.
 2.  View all academic goals for pupils in their default class: This allows a teacher to view all the academic goals for any pupils that are in their default class (e.g. register class).
-3.  View all academic goals for pupils they teach: This permission is one that is not mirrored above. It allows any teacher of a pupil to see all the other academic goals of a pupil provided that they teach the pupil in an academic capacity (i.e. only academic subjects are considered here). This means that a Mathematics teacher could see the English goals of any of the pupils that are in the class. The could not see the academic goals of any other pupil in the school.
+3.  View all academic goals for pupils they teach: This permission is one that is not mirrored in the [commenting](#commenting-on-pupils-academic-goals) or [modifying](#modifying-a-pupils-academic-goals) permissions. It allows any teacher of a pupil to see all the other academic goals of a pupil provided that they teach the pupil in an academic capacity (i.e. only academic subjects are considered here). This means that a Mathematics teacher could see the English goals of any of the pupils that are in the class. The could not see the academic goals of any other pupil in the school.
 4.  View subject academic goals for pupils they teach: This allows teachers to see the academic goals only of pupils that they teach and for the subjects taught. This would allow the Mathematics teacher to see the Mathematics goals, but not the Geography goals for the pupils they teach.
 
 ## Setting up a Reporting Period for Goal Setting
@@ -83,10 +87,10 @@ While similar to the permissions described above for [commenting](#commenting-on
 
 In the reporting period settings, **Reporting → Reporting Period Administration → Edit reporting period**, each grade has a new setting at the bottom determining which grades should set their goals or not:
 
-![](assets/screenshots/goal-setting/goal-setting-03.png)
+![The bottom of a grade's reporting period settings, with an arrow pointing to the Enable Goals setting set to Yes, above the Save reporting period button](assets/screenshots/goal-setting/goal-setting-03.png)
 
 > [!WARNING]
-> This setting should be set properly before the time frames, discussed below, are opened. Note that if this setting is changed **after** a pupil sets their goals, ADAM will continue to show those goals as it normally would. Most of the logic surrounding whether to display goal information in ADAM depends on whether the goals exist or not. Once added, they cannot be removed for that reporting period.
+> This setting should be set properly before the time frames, discussed in [Creating a Time Frame](#creating-a-time-frame), are opened. Note that if this setting is changed **after** a pupil sets their goals, ADAM will continue to show those goals as it normally would. Most of the logic surrounding whether to display goal information in ADAM depends on whether the goals exist or not. Once added, they cannot be removed for that reporting period.
 
 ### Creating a Time Frame
 
@@ -94,7 +98,7 @@ Once pupils have the correct permissions to capture their Goals, they will need 
 
 At the bottom of the list of time frames available is **Capture Goals (for pupils)**:
 
-![](assets/screenshots/goal-setting/goal-setting-05.png)
+![The reporting period time frames grid, with the Capture Goals (for pupils) row circled at the bottom of the list of actions, with add and clear options](assets/screenshots/goal-setting/goal-setting-05.png)
 
 Use the options at the bottom of this screen to add a new timeframe. More details on [adding timeframes can be found elsewhere in this document](reporting-period-administration.md#reporting-period-time-frames).
 
@@ -114,7 +118,7 @@ Staff have the opportunity to comment on the pupil’s strategies and to provide
 
 Staff can review and comment on goals by visiting **Pupils → Goal Setting → Add teacher comments to goals**.
 
-![](assets/screenshots/goal-setting/goal-setting-09.png)
+![The Add teacher comments to goals form for one pupil, showing the Pupil Goal percentage, Pupil Strategies, and Teacher Comments and Internal Comments boxes](assets/screenshots/goal-setting/goal-setting-09.png)
 
 Teachers can add in comments for each pupil. There are two comments available: “Teacher Comments” are visible to the pupil and their parents, while “Internal Comments” are only available to the teacher and any other [staff members who have permissions](#staff-permissions) to see those goals.
 
@@ -122,7 +126,7 @@ Teachers can add in comments for each pupil. There are two comments available: �
 
 When pupils and parents view the markbook, they will see the goals and the strategies listed:
 
-![](assets/screenshots/goal-setting/goal-setting-10.png)
+![Two subject cards from a pupil's mark book, each showing the goal and strategy above the classwork marks, with trophy icons beside the Afrikaans assessments where the goal was met](assets/screenshots/goal-setting/goal-setting-10.png)
 
 If the teacher has commented, they will also see the teacher’s comment.
 
@@ -134,16 +138,16 @@ Like pupils and parents, staff will see the goals listed in the pupil’s detail
 
 However, staff will be made aware of goals when capturing assessment results:
 
-![](assets/screenshots/goal-setting/goal-setting-11.png)
+![An assessment capture page with a Goal column circled, and the information icon beside one pupil's goal opened to show the strategy, teacher comments and internal comment](assets/screenshots/goal-setting/goal-setting-11.png)
 
 Clicking on the “(i)” information icon next to each goal will remind the teacher of the strategies that the pupil put into place, their comments and their internal notes. This can allow the teacher to provide more meaningful feedback in the assessment comment.
 
 Additionally, the goals - but not the strategies - are shown in the assessment summary page:
 
-![](assets/screenshots/goal-setting/goal-setting-12.png)
+![The Class Assessment Summary for an English class, with a Goal column, circled, between each pupil's name and their assessment results](assets/screenshots/goal-setting/goal-setting-12.png)
 
 Finally, the teacher will be reminded of the goals that have been set when reporting.
 
-![](assets/screenshots/goal-setting/goal-setting-13.png)
+![A pupil's report capture form with the Goal of 85% circled beside the Term and Year-to-Date marks, and an arrow to the trophy icon below the comment box that opens the Goal Strategies panel](assets/screenshots/goal-setting/goal-setting-13.png)
 
 Where a goal has been captured, it is shown next to the reporting results. Clicking on the trophy icon below the comment box will slide out the pupil’s strategies, the teacher’s comment and internal notes. Again, the goal is to provide the teacher with information to write more meaningful comments and summaries of the pupil’s performance over the term.

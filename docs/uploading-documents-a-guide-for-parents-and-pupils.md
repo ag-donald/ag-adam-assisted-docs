@@ -1,3 +1,7 @@
+---
+description: A guide for parents and pupils on uploading documents the school asks for in ADAM, what happens next, and viewing documents the school shares.
+---
+
 # Uploading Documents: A Guide for Parents and Pupils
 
 **Your school may ask you to send it documents through ADAM, such as a copy of an ID document, a doctor’s note or a signed indemnity form. This guide explains how to upload those documents, what happens to them afterwards, and how to view documents that the school has shared with you.**
@@ -21,7 +25,7 @@ ADAM has two upload options. You will only see the ones that your school has swi
 -   **Upload pupil documents** is for documents about one child. It appears on that child’s card, under the **General** heading. Parents see it on each child’s card. Pupils who log in themselves see it on their own card.
 -   **Upload family documents** is for documents about the whole family, such as a parent’s ID document. It appears under the **Family** heading. Only parents see this option.
 
-![](assets/screenshots/document-repository/document-repository-08.png)
+![A parent's portal page, with Upload pupil documents under the General heading on a child's card and Upload family documents under the Family heading](assets/screenshots/document-repository/document-repository-08.png)
 
 Click the option you need. ADAM opens a page called **Upload Documents for** followed by the child’s name or the family name. To return to the portal at any time, click **Back to the main page**.
 
@@ -35,7 +39,7 @@ The upload page shows a box for each set of documents that the school has asked 
 -   a **Choose file** button;
 -   a short note on what you have already uploaded (see [What happens after you upload](#what-happens-after-you-upload)).
 
-![](assets/screenshots/document-repository/document-repository-09.png)
+![An Upload Documents page with one box of requested documents, each with a description, an Accepted line listing PDF, JPEG and PNG, a Choose file button and the note Nothing uploaded yet, and an upload button at the bottom of the box](assets/screenshots/document-repository/document-repository-09.png)
 
 The school decides which documents to ask for, and the list can be different for each child. For example, a child who is applying to the school may be asked for different documents from a child who is already at the school. If the school has not asked for anything, ADAM shows the message *There are no upload slots available for document submissions here.*
 
@@ -62,7 +66,7 @@ If you upload a file of another kind, ADAM does not save it. It shows a message 
 
 Each document has a size limit, set by the school. If you choose a file that is larger than the limit, ADAM may warn you straight away with a message titled **Document is too large.** that tells you the limit in MB:
 
-![](assets/screenshots/document-repository/document-repository-10.png)
+![A Document is too large message saying a limit of 5 MB has been specified for this document, with an Okay button](assets/screenshots/document-repository/document-repository-10.png)
 
 Click **Okay**. The upload button for that box is now greyed out and reads **Documents too large...** until you fix the problem. To fix it, click **Choose file** again and choose a smaller file. In some browsers, you can also click **Cancel** in the window that opens to clear the file without choosing another one.
 

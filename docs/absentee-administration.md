@@ -1,3 +1,7 @@
+---
+description: How to set up absentee reasons, record absentees individually, by class or in bulk, and configure absentee alerts, reports, SMSs and the kiosk in ADAM.
+---
+
 # Absentee Administration
 
 ADAM allows for the daily recording of absentees using any number of customisable absentee reasons. Typically, the absentee reasons should be as broad as possible to save you from having to create a new reason every time there is a new excuse to stay away from school. As most school secretaries will agree, parents and pupils can be very inventive!
@@ -23,11 +27,11 @@ Absentee Reasons allow us to categorise the pupil’s absence from school. While
 
 To manage the list of absentee reasons, click on the **Administration** tab and then, under the **Absentee Administration** heading, click on the option **Edit the absentee reasons**.
 
-![](assets/screenshots/absentee-administration/absentee-administration-01.png)
+![The Manage Absentee Reasons page, showing the Add new Absentee Reason button and a list of reasons with their Counts as Absent value and edit and disable links](assets/screenshots/absentee-administration/absentee-administration-01.png)
 
 To add a new absentee reason, click on the link at the top of the page **Add new Absentee Reason**. You can also choose to edit an existing reason by clicking on the **edit** link next to the reason.
 
-![](assets/screenshots/absentee-administration/absentee-administration-02.png)
+![The Add Absentee Reason form, showing the Absentee Reason field, the Counts as Absent Yes and No options and the Save this Absentee Reason button](assets/screenshots/absentee-administration/absentee-administration-02.png)
 
 In this screen you can give a name for the absentee reason (or change it, if you are editing an existing reason). The second option, **Counts as Absent**, will tell ADAM whether this reason should count as absent. The third, **Include in Family Alerts**, decides whether absences recorded against this reason are reported to parents in the periodic [Family Alerts](family-alerts.md#absentee-records) email. Set it to “No” for reasons parents do not need to be told about — a pupil marked “Present”, for example.
 
@@ -51,7 +55,7 @@ However, there can be many reasons that cause a pupil to miss morning registrati
 
 The default behaviour, when doing a class’s absentees, is for ADAM to show all pupils as “present”:
 
-![](assets/screenshots/absentee-administration/absentee-administration-04.png)
+![A class absentee list with Pupil, Absent Reason and Notes columns, where every pupil's Absent Reason is set to PRESENT by default](assets/screenshots/absentee-administration/absentee-administration-04.png)
 
 A teacher must now mark pupils who are absent as such.
 
@@ -61,7 +65,7 @@ A teacher could select “Unknown” from the list above and this would avoid th
 
 ### Dealing with unaccounted for pupils
 
-In the above scenario, two teachers added conflicting information and the person who saved their absentee records last was the record that remained.
+In the morning meeting scenario under [Default Absentee Reasons](#default-absentee-reasons), two teachers added conflicting information and the person who saved their absentee records last was the record that remained.
 
 To avoid this and to force more accountability on teachers when taking absentees, ADAM can default this decision to “Unknown”. If a pupil is marked as “Unknown”, ADAM does not make any attempt to save the absentee record. Such pupils will appear on the “Unaccounted for” list of the [daily absentee report](#daily-absentees).
 
@@ -79,7 +83,7 @@ Type in the name of the pupil and click on the **Next** button.
 
 The following screen is shown:
 
-![](assets/screenshots/absentee-administration/absentee-administration-05.png)
+![The individual absentee form, showing the Date From, Date To, Exclude Weekends, Type and Notes fields and the Update absentee record button](assets/screenshots/absentee-administration/absentee-administration-05.png)
 
 Choose the “**Date From**” and “**Date To**” (if the pupil has been off for multiple days). Both dates will start off showing the current date.
 
@@ -101,13 +105,13 @@ If you add a date by accident, you simply need to enter in the erroneous date ag
 
 One can either select a specific subject and class - useful for schools that perform registration during lesson 1, for example - or you can click on the option immediately under the heading which will take you to select one of the classes belonging to the “Default Subject”.
 
-![](assets/screenshots/absentee-administration/absentee-administration-06.png)
+![The Class Absentees page, showing a link to skip ahead to choose a Registration Class class, a subject category drop-down list and a Next button](assets/screenshots/absentee-administration/absentee-administration-06.png)
 
 Once you have selected your class, confirm that you wish to enter absentees for today’s date (you can change it if you wish).
 
 You will then see a list of pupils in that class. All pupils are assumed present unless otherwise indicated.
 
-![](assets/screenshots/absentee-administration/absentee-administration-07.png)
+![The Class Absentees page for a chosen date, listing the pupils in the class with each Absent Reason set to not absent, a Notes field for each and a Save changes button](assets/screenshots/absentee-administration/absentee-administration-07.png)
 
 Once you have selected the reason for the absent pupils and recorded it, you should click on the **Save changes** button at the bottom of the screen. Any notes will also be recorded.
 
@@ -129,11 +133,11 @@ To enable the reminders, navigate to the Site Settings (**Administration → Sit
 
 Add in a **Time at which to send absentee recording reminders**.
 
-![](assets/screenshots/absentee-administration/absentee-administration-08.png)
+![The Time at which to send absentee recording reminders setting in the site settings, set to 08:00](assets/screenshots/absentee-administration/absentee-administration-08.png)
 
 To stop ADAM sending these reminders, remove the time.
 
-![](assets/screenshots/absentee-administration/absentee-administration-09.png)
+![The Time at which to send absentee recording reminders setting in the site settings, cleared so that no time is set](assets/screenshots/absentee-administration/absentee-administration-09.png)
 
 Don’t forget to save the site settings by clicking on the **Save** button at the bottom of the page.
 
@@ -151,11 +155,11 @@ Navigate to **Administration → Absentee Administration → Edit absentee alert
 
 Click on “Add a new absentee alert”:
 
-![](assets/screenshots/absentee-administration/absentee-administration-10.png)
+![The Modify the Absentee Alerts page, with the Add a new absentee alert link circled above the Current Alerts table](assets/screenshots/absentee-administration/absentee-administration-10.png)
 
 The following screen will appear:
 
-![](assets/screenshots/absentee-administration/absentee-administration-11.png)
+![The Add a new absentee alert form, showing the Absentee alert name, Absentee reason, Starting threshold, Ending threshold, Alert period, Email staff and Email teachers of these subjects fields](assets/screenshots/absentee-administration/absentee-administration-11.png)
 
 The **Absentee alert name** is used as a heading within the mail to indicate which type of alert this is. Examples might be:
 
@@ -187,7 +191,7 @@ Once you’ve set up these options, click on **Save Changes**. Your alert is now
 
 Next to each Absentee Alert is the option to **edit** or **disable** it:
 
-![](assets/screenshots/absentee-administration/absentee-administration-12.png)
+![The Current Alerts table on the Modify the Absentee Alerts page, with the disable and edit links in the Actions column circled](assets/screenshots/absentee-administration/absentee-administration-12.png)
 
 ### Customising when the alerts are sent
 
@@ -211,7 +215,7 @@ To enable the reminders, navigate to the Site Settings (**Administration → Sit
 
 Add in a **Time at which to send absentee recording report**. Also add in one or more email addresses in the **Recipients for absentee recording report** setting.
 
-![](assets/screenshots/absentee-administration/absentee-administration-13.png)
+![The site settings for the absentee recording report, showing the Time at which to send absentee recording report set to 09:00 and the Recipients for absentee recording report field with two email addresses](assets/screenshots/absentee-administration/absentee-administration-13.png)
 
 Don’t forget to click on the **Save** button at the bottom of the screen!
 
@@ -223,7 +227,7 @@ The text of the email that is sent can be customised by editing the **Absentee R
 
 A list of daily absentees can be generated by visiting **Pupils → Absentees → Daily Absentee List**. When opening this link, a number of options are provided.
 
-![](assets/screenshots/absentee-administration/absentee-administration-14.png)
+![The Absentee List options, showing the Date field, the Show unaccounted for pupils, Show Enrolment Information and Show recording information options and the Display Absentees button](assets/screenshots/absentee-administration/absentee-administration-14.png)
 
 Change the **Date** to show absentees from another date if required. This should always have today’s date in by default.
 
@@ -242,7 +246,7 @@ ADAM allows a user with the appropriate permissions to send SMS notifications to
 
 Navigate to **Pupils → Absentee Administration → Send absentee SMSs**.
 
-![](assets/screenshots/absentee-administration/absentee-administration-15.png)
+![The Send Absentee SMS Messages page, showing the Absentee Reasons and Grades lists, the Include Unaccounted For Pupils tick box, the Date, and message templates for Parents, Pupils and Staff Members. The template codes are ^N = Name, ^D = Date, ^A = Absent pupil(s), ^has = has / have, and ^P = School phone number](assets/screenshots/absentee-administration/absentee-administration-15.png)
 
 Here you can choose which absentee reasons you would like to select to send to. By default, only absentee reasons that are considered **absent** will be selected.
 
@@ -268,7 +272,7 @@ The module can be configured with a start time, two windows (one to record pupil
 
 The times for these windows are configured in the **Site Settings** (navigate to **Administration -→ Site Administration → Edit site settings**). On the **Attendance** tab under the **Automatic Registration** heading, have a look at the **Absentees - Automatic Registration** settings:
 
-![](assets/screenshots/absentee-administration/absentee-administration-16.png)
+![The Absentees - Automatic Registration site settings, with Earliest Capture Time 06:00, Start of Late Capture Time 07:30, Late Reason set to Late and Last Late Capture Time 10:00](assets/screenshots/absentee-administration/absentee-administration-16.png)
 
 In the example above, no scans will be accepted prior to 06h00. People scanned in between 06h00 and 07h30 will be marked as present. Those scanned between 07h30 and 10h00 will be marked as “Late” - the exact reason may be chosen. After 10h00, no scans will be accepted. This means that pupils who are very late should report to the office, for example, to be processed in.
 
@@ -278,7 +282,7 @@ Once configured, please remember to **Save** the site settings.
 
 The QR Codes can be made available in a number of ways - including the printing of physical student cards, or by accessing the QR Code via the Pupil Portal.
 
-Pupils will need the ability to log into the Portal as well as be assigned permissions to see their QR Code. These processes are discussed elsewhere in this document.
+Pupils will need the ability to log into the Portal as well as be assigned permissions to see their QR Code. These processes are discussed in [Parent and Pupil Portal](parent-and-pupil-portal.md#accessing-the-qr-code) and [Security Administration for Families and Pupils](security-administration-for-families-and-pupils.md).
 
 ### Accessing the Absentee Kiosk
 
@@ -286,10 +290,10 @@ Navigate to **Pupils → Absentee Administration → Absentee Kiosk**. Once here
 
 Once permission has been granted, the web camera’s view will be shown on the browser screen. A pupil QR Code can now be held up to the scanner, and the absentee record will be captured. A confirmation message will be shown below:
 
-![](assets/screenshots/absentee-administration/absentee-administration-17.png)
+![The Absentee Kiosk scanning a pupil's QR code, with a green message saying the pupil was registered as Present](assets/screenshots/absentee-administration/absentee-administration-17.png)
 
-![](assets/screenshots/absentee-administration/absentee-administration-18.png)
+![The Absentee Kiosk scanning a pupil's QR code, with an orange message saying the pupil was registered as Late](assets/screenshots/absentee-administration/absentee-administration-18.png)
 
-![](assets/screenshots/absentee-administration/absentee-administration-19.png)
+![The Absentee Kiosk scanning a pupil's QR code, with a red message saying the pupil was NOT registered](assets/screenshots/absentee-administration/absentee-administration-19.png)
 
 The absentee records are updated based on the time of the scan, and make use of the server’s time to determine whether the scan was in time or not.

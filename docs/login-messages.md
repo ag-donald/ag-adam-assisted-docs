@@ -1,3 +1,7 @@
+---
+description: How site administrators add login messages to the ADAM home page, and set their audience, expiry date, maximum views and status.
+---
+
 # Login Messages
 
 It is possible for site administrators to add notifications to the home page for users to see. These messages are either highlighted in red or green to make them stand out and be easily visible.

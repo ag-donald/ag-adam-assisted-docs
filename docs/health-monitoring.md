@@ -1,3 +1,7 @@
+---
+description: How staff use Health Monitoring in ADAM to examine many pupils in turn, record each pupil's attendance at the same time, and report on the results.
+---
+
 # Health Monitoring
 
 Health Monitoring lets staff examine many pupils, one after another, and record at the same time whether each pupil stays at school. It brings together the Medical and Absentee modules. Each check saves a [medical examination](medical-module.md#medical-examinations) against the pupil and sets the pupil’s attendance for the day: present, or absent with a reason.
@@ -12,7 +16,7 @@ Under **Medical Exam**, choose the [Medical Examination](medical-module.md#medic
 
 If the examination type has a [medical examination alert](staff-alerts.md#medical-examination-alerts), ADAM sends that alert for every pupil you check: one message per pupil.
 
-![](assets/screenshots/health-monitoring/health-monitoring-01.png)
+![The Health Monitoring start page, showing the Medical Exam drop-down list, the Show recent results from list of examination types and the Perform Health Monitoring button](assets/screenshots/health-monitoring/health-monitoring-01.png)
 
 Under **Show recent results from**, you can choose one or more other examination types. For each pupil, ADAM then shows when that pupil last had each of those examinations. This lets the person doing the check see whether an earlier examination has been done, and when. Click **Perform Health Monitoring** to begin.
 
@@ -28,7 +32,7 @@ The QR Code scanning can be done on any device with a web camera and a modern we
 
 Once a pupil has been identified, complete the necessary health information and determine whether the pupil is permitted to stay at school or not.
 
-![](assets/screenshots/health-monitoring/health-monitoring-02.png)
+![The Health Monitoring page for a pupil, showing Previous Medical Examinations with a show details link, and the Current Medical Examination with Temperature, Fatigue, Absentee Reason and Notes fields and the Record Health Monitoring button](assets/screenshots/health-monitoring/health-monitoring-02.png)
 
 If you chose examination types under **Show recent results from**, ADAM lists them under **Previous Medical Examinations** and says when each was last conducted for this pupil. If the pupil has never had one, ADAM says “No recent medical examinations were found.” Staff with the **View Medical Examination Report** permission also see a **show details...** link, which shows the readings from that examination. Other staff see only the date.
 
@@ -46,7 +50,7 @@ For more information on following-up on pupils who have not been recorded as pre
 
 A medical examinations report can be printed off for each grade by navigating to **Pupils → Medical Records → Medical Examinations Report**.
 
-![](assets/screenshots/health-monitoring/health-monitoring-03.png)
+![The Medical Examination Report page, showing the Medical Examination Type list, the Grade, From Date and To Date fields and the Generate Report button](assets/screenshots/health-monitoring/health-monitoring-03.png)
 
 Click on **Generate Report** to be able to see this report.
 

@@ -1,3 +1,7 @@
+---
+description: How to set up sign-up categories, events and appointments in the ADAM Sign-up module, sign pupils up, and run family sign-ups such as parent-teacher meetings.
+---
+
 # Sign-up Module
 
 The Sign-up module is designed to allow staff, pupils and parents the ability to sign up for lists, events and appointments. Most events are booked by or for a pupil. An event can instead be set up so that a family books it as itself — see [Family Sign-ups](#family-sign-ups). The sign-up module has the following data structure:
@@ -71,13 +75,13 @@ Here are some examples to illustrate the differences to you.
 
 On the “**Pupils”** tab, under the “**Sign Ups”** heading, click on the option to “**Manage event categories**”.
 
-![](assets/screenshots/sign-up-module/sign-up-module-01.png)
+![The Sign-up Categories list, with an Add new Sign-up Category link, edit, disable and events links for each category, and an empty Disabled Sign-up Categories list](assets/screenshots/sign-up-module/sign-up-module-01.png)
 
 ### Adding a new Signup Category
 
 At the top of the page, click on the “**Add new Sign-up Category**” link.
 
-![](assets/screenshots/sign-up-module/sign-up-module-02.png)
+![The Add Sign-up Category form, with Category Description, About this category, Notify teacher for each sign-up, Notify teacher of final sign-up list and Limit number of signups fields, and a Save this Sign-up Category button](assets/screenshots/sign-up-module/sign-up-module-02.png)
 
 The fields have the following meanings:
 
@@ -89,19 +93,19 @@ The fields have the following meanings:
 
 Click on “**Save this Sign-up Category**” to save it.
 
-Once saved, you should be taken back to the “Sign-up Categories” list shown above. Click on the “events” option in the table next to the new category.
+Once saved, you should be taken back to the “Sign-up Categories” list shown in [Managing Event Categories](#managing-event-categories). Click on the “events” option in the table next to the new category.
 
-![](assets/screenshots/sign-up-module/sign-up-module-03.png)
+![The Sign-up Categories list with the new Catering Lists category added and its events link highlighted](assets/screenshots/sign-up-module/sign-up-module-03.png)
 
 ### Creating Events
 
 This will display any events that have been created for this category. Because ours is still new, it shows nothing. Click on the link “**Add a new event**”.
 
-![](assets/screenshots/sign-up-module/sign-up-module-04.png)
+![The Create New Event form, with Event name, Category, Organising Teacher, Event information, Limit pupil signups, Limit to classes, Confirmation reminders, Appointment Approval and Approving Subject Teacher fields](assets/screenshots/sign-up-module/sign-up-module-04.png)
 
 The fields on this page are explained as follows:
 
--   **Event name:** Type in the name of the event. See the [examples above](#terminology-event-categories-vs-events-vs-appointments) for ideas.
+-   **Event name:** Type in the name of the event. See the examples in [Terminology: Event Categories vs Events vs Appointments](#terminology-event-categories-vs-events-vs-appointments) for ideas.
 -   **Category:** This shows the category you chose. To move the event to a different category, edit the event after you have saved it.
 -   **Appointment Type:** This sets the kind of appointments the event has, and so which details you enter for each appointment when you [create the appointment slots](#creating-appointment-slots). Choose one of these:
     -   **Team or group sign-up:** several separate options, each with its own description and a date when it finishes, such as sports teams or clubs.
@@ -117,7 +121,7 @@ Please note that only future appointments count towards a pupil’s limit. If an
 -   **Sign up by:** Choose **Pupil (each pupil signs up)** for an ordinary event. Choose **Family (a family signs up, no pupil recorded)** when parents book as a family, such as parent-teacher meetings. See [Family Sign-ups](#family-sign-ups) for how these differ.
 -   **Limit per family:** For a family sign-up, this is how many appointments one family may book for this event. It is ignored for pupil sign-ups.
 
-![](assets/screenshots/sign-up-module/sign-up-module-17.png)
+![Part of the event form, with Sign up by set to Family (a family signs up, no pupil recorded), Limit per family set to 1, and the Limit pupil signups and Limit to classes fields](assets/screenshots/sign-up-module/sign-up-module-17.png)
 
 -   **Limit to classes:** The event and its appointments will only be shown to pupils who are members of the selected classes. If no classes are selected, it will be available to all pupils. It may be useful, for example, when setting up appointments for pupils to see teachers to limit those appointments to appear for pupils taught by the organising teacher. For a family sign-up, the event is shown to families who have a child in one of the selected classes.
 -   **Confirmation reminders:** Choose when ADAM should send a reminder to the people who signed up, or **No reminders**.
@@ -141,7 +145,7 @@ We will work through each appointment type:
 
 #### Team or Group Sign-up
 
-![](assets/screenshots/sign-up-module/sign-up-module-06.png)
+![The Add appointments page for a team or group sign-up, with one row of Descrp., Limit, Signup Start and Signup End fields, a del link, an Add a new appointment link and a Save appointments button](assets/screenshots/sign-up-module/sign-up-module-06.png)
 
 -   In this instance, the description (**Descrp.**) is the most important option since it will differentiate it from the other appointments.
 -   The **Finish Date** and **Finish Time** are when the activity finishes, for example the end of the season.
@@ -154,7 +158,7 @@ Click on the bin icon at the end of any row to remove the appointment, except th
 
 Here is an example of what a “Team sign-up” set of appointments may look like:
 
-![](assets/screenshots/sign-up-module/sign-up-module-07.png)
+![The Add appointments page with five team sign-up appointments, Hiking, Sailing, Reading, Sky Diving and Running, each with its own limit and the same signup start and end dates](assets/screenshots/sign-up-module/sign-up-module-07.png)
 
 Notice that the limits on each appointment are entirely independent of each other. In this example, each activity has approximately one week to sign up for the activities, with each providing a limit to the number of spaces available for that. Only 10 people, for example, can sign up for “Sky Diving”.
 
@@ -162,7 +166,7 @@ Notice that the limits on each appointment are entirely independent of each othe
 
 This is a single event which generally has a time and date associated with it, but which happens only once. This might be attending a specific presentation or activity.
 
-![](assets/screenshots/sign-up-module/sign-up-module-08.png)
+![The Add appointments page for a once-off event, with one row of Descrp., Date, Start, End, Limit, Signup Start and Signup End fields and no option to add another appointment](assets/screenshots/sign-up-module/sign-up-module-08.png)
 
 With this particular appointment type, there is no option to add a second appointment.
 
@@ -172,11 +176,11 @@ This option allows you to create similar appointments on successive days.
 
 For this particular type of appointment, a description is not necessary since it will be possible to distinguish between the appointments based on their date. Notice that here there is only a date for the appointment and no time, since it is assumed that the time is either constant or irrelevant to the sign-up.
 
-![](assets/screenshots/sign-up-module/sign-up-module-09.png)
+![The Add appointments page for a single daily appointment, with a Date but no time, and Add next day and Add for rest of reporting period links](assets/screenshots/sign-up-module/sign-up-module-09.png)
 
 Clicking on the “**Add next day**” option will add a new appointment for the next day, including Saturdays and Sundays. Weekend rows are shaded darker so that you can spot them. It will also advance the sign-up *end date* by a day also, but keep the signup start date the same. In the example below, on the second entry, ADAM kept the sign-up start date for the event the same (2 Feb), but changed the end date to a day later (9 Feb).
 
-![](assets/screenshots/sign-up-module/sign-up-module-10.png)
+![The Add appointments page after Add next day, with the second row's date and signup end date highlighted, each one day later than the first row's](assets/screenshots/sign-up-module/sign-up-module-10.png)
 
 Clicking on the option for “**Add for rest of reporting period**” will add an appointment for every day, weekends included, from the last date in the form until the end of the reporting period.
 
@@ -186,15 +190,15 @@ If you do not want appointments on certain days (e.g. weekends or Fridays), clic
 
 This option allows you to set starting and finishing times for your appointment and to add in consecutive appointments based on the previously entered appointment. Here is an example of an appointment slot for pupil meetings:
 
-![](assets/screenshots/sign-up-module/sign-up-module-11.png)
+![The Add appointments page for multiple daily appointments, with one 15-minute appointment from 14:00 to 14:15 and Add a new consecutive appointment and Add next day links](assets/screenshots/sign-up-module/sign-up-module-11.png)
 
 By clicking on the “**Add a new consecutive appointment**” option, ADAM will create a new appointment that starts where the previous one ends and for the same duration as the previous appointment. Note that it does not affect the signup start or end time:
 
-![](assets/screenshots/sign-up-module/sign-up-module-12.png)
+![The Add appointments page after Add a new consecutive appointment, with a second appointment from 14:15 to 14:30 on the same day and the same signup dates](assets/screenshots/sign-up-module/sign-up-module-12.png)
 
 If, however, you click on the option “**Add next day**”, ADAM will add in a new appointment for the next day, but at the same time as the last appointment. The signup ending time is also changed:
 
-![](assets/screenshots/sign-up-module/sign-up-module-13.png)
+![The Add appointments page after Add next day, with a third appointment highlighted on the next day at the same time as the last one, and its signup end date a day later](assets/screenshots/sign-up-module/sign-up-module-13.png)
 
 Therefore you may have to adjust the appointment time before adding in new consecutive appointments.
 
@@ -202,7 +206,7 @@ Once you’re happy with your appointments, click on “**Save appointments**”
 
 ADAM then takes you back to the “**View appointments**” page, which lists the appointments we created:
 
-![](assets/screenshots/sign-up-module/sign-up-module-15.png)
+![The View appointments page for a Hot Lunches event, listing one appointment per day with an Attendance of 0 / unlimited and edit and cancel links](assets/screenshots/sign-up-module/sign-up-module-15.png)
 
 The **Attendance** column shows who has signed up for each appointment. If between one and nine people have signed up, it lists their names. Otherwise, it shows the number signed up and the limit, for example “0 / unlimited”.
 
@@ -218,7 +222,7 @@ The **edit**, **cancel** and **reinstate** links are shown to staff with the **M
 
 ## Navigating through without creating a new event
 
-We navigated through all the screens above by creating a new event. If you need to get back to any of them, use the menu items on the **“Pupils”** tab under the “**Sign Ups**” heading.
+We navigated through all the screens in [Managing Event Categories](#managing-event-categories) by creating a new event. If you need to get back to any of them, use the menu items on the **“Pupils”** tab under the “**Sign Ups**” heading.
 
 -   To see a list of events, click on “**Manage events**”. From there, you will be able to view and edit events. You can also see the event appointments from that screen. The **Signs up** column shows whether each event is booked by a **Pupil** or a **Family**.
 -   Alternatively, the option “**View appointment slots for an event**” will also allow you to view the appointments, attendance lists and to cancel specific appointments.
@@ -231,7 +235,7 @@ Staff members can sign up pupils for events, and pupils can sign themselves up f
 
 Navigate to the pupil’s profile and click on the “**Sign-Up**” link:
 
-![](assets/screenshots/sign-up-module/sign-up-module-16.png)
+![The Sign-Up page of a pupil's profile, listing the pupil's recent and future events, with cancel links and a withdraw link for one appointment whose approval is still outstanding](assets/screenshots/sign-up-module/sign-up-module-16.png)
 
 The top of the page shows any recent and upcoming events that the pupil has signed up for. Notice that for the last one, the pupil has signed up for it, but approval for the event is still pending.
 
@@ -321,7 +325,7 @@ Parents book family events on the family portal, under the **Family** heading, b
 
 The steps that parents follow are described in [Sign-ups: A Guide for Parents and Pupils](sign-ups-a-guide-for-parents-and-pupils.md#for-parents-booking-for-your-family). You can send that page to parents. For the permission that families need, see [Giving families access](#giving-families-access).
 
-![](assets/screenshots/sign-up-module/sign-up-module-18.png)
+![The Family Sign-ups page of the family portal, with the family's booking under Your family's sign-ups and the open appointments under Sign Up for Other Events, with withdraw buttons](assets/screenshots/sign-up-module/sign-up-module-18.png)
 
 ### Seeing Who Has Booked
 
@@ -332,7 +336,7 @@ On the list of appointments for a family event, click on the **attendees** link 
 -   **Details:** when the family booked and, if the event needs approval, who approved it and when.
 -   **Actions:** **remove** cancels the booking and tells the family it was removed. If the booking is waiting for approval and you may approve it, **approve** and **reject** also appear.
 
-![](assets/screenshots/sign-up-module/sign-up-module-19.png)
+![The View Attendance List for a family sign-up appointment, with Scratch list of the pupils and Book a family buttons and Family, Pupils, Details and Actions columns with remove, approve and reject buttons](assets/screenshots/sign-up-module/sign-up-module-19.png)
 
 The link **Scratch list of the pupils** opens a scratch list of every child the bookings concern.
 
@@ -348,7 +352,7 @@ This link is shown to staff with the **Manage Events** permission, and to the ev
 
 If a family event needs the organiser’s approval, the organiser receives an email when a family books, with a link to the approvals page. On the **Pupils** tab, under the **Sign Ups** heading, click on **Approve signups**. Family requests appear next to pupil requests. The **Attendee** column shows the family name followed by the children the booking concerns. Click **approve** or **reject**. The family receives an email either way.
 
-![](assets/screenshots/sign-up-module/sign-up-module-20.png)
+![The Approve Appointments page, listing a family booking with the family's children in the Attendee column and approve and reject buttons, above a Recently Approved Appointments list](assets/screenshots/sign-up-module/sign-up-module-20.png)
 
 The organiser needs the **Approve designated signups** permission. Staff with **Approve any signups** can approve any family booking.
 

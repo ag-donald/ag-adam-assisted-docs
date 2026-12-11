@@ -1,3 +1,7 @@
+---
+description: How schools set up and manage online applications in ADAM, from the application form, documents and emails to reviewing and approving applications.
+---
+
 # Online Applications
 
 ## How Does It Work?
@@ -152,7 +156,7 @@ During the application process, ADAM always sends two emails: the link that star
 
 The contents of the emails that ADAM sends [can be customised](email-message-templates.md#email-message-templates).
 
-![](assets/screenshots/online-applications/online-applications-01.png)
+![The Applications section of Manage Email Messages, listing New Application, Notify Parent of Application Approval, Rejection and Submission, and Notify School of Completed Application, each with an edit link](assets/screenshots/online-applications/online-applications-01.png)
 
 In the “**Applications**” section, you will find the emails that are relevant here. Three of them carry a link, and it is crucial that each one keeps its “{link}” or “{button:…}” code, or parents will have no way to continue.
 
@@ -169,7 +173,7 @@ Because you are customising the template for your school, you do not have to mak
 
 The three additional emails are enabled via the site settings. Under the **Admissions** tab, look for the section on **Online Applications**. The three settings that control the three emails are shown below:
 
-![](assets/screenshots/online-applications/online-applications-02.png)
+![The three Send Automated Email settings, after submission of application, after Application Approval and after Application Rejection, each set to No](assets/screenshots/online-applications/online-applications-02.png)
 
 Change the relevant settings to “Yes” where you’d like ADAM to send the emails.
 
@@ -177,9 +181,9 @@ Note, again, that we **do not recommend that the Rejection email is sent automat
 
 ### Testing the Application Form
 
-Once you have completed the steps outlined above, you are encouraged to complete the application form to ensure that you are happy with its content. To do this, follow the [instructions for parents](#the-application-process-procedure-for-parents) below.
+Once you have completed the steps under [Setting up Online Applications](#setting-up-online-applications), you are encouraged to complete the application form to ensure that you are happy with its content. To do this, follow the [instructions for parents](#the-application-process-procedure-for-parents).
 
-Once the application process has been completed, you will need to put on your “staff member” hat in order to finalise the admission. More of this is provided in the [instructions for staff](#application-process-procedure-for-staff) below.
+Once the application process has been completed, you will need to put on your “staff member” hat in order to finalise the admission. More of this is provided in the [instructions for staff](#application-process-procedure-for-staff).
 
 ## Online Application Reminder Emails
 
@@ -204,7 +208,7 @@ To enable automatic reminder emails:
 
 When disabled, no reminder emails will be sent regardless of other settings.
 
-![](assets/screenshots/online-applications/online-applications-03.png)
+![The reminder settings on the Admissions tab: Enable Reminder Emails set to No, Days for Not Started Reminders 3,7,14, Days for Incomplete Reminders 5,10,15 and Maximum Reminders per Application 3](assets/screenshots/online-applications/online-applications-03.png)
 
 ### Configuration Settings
 
@@ -420,7 +424,7 @@ Every telephone number in the lists is a link, and so is every email address in 
 
 By default, the email is sent on Monday to Friday at 07:00.
 
-ADAM sends the email from its scheduled tasks, which run every few minutes (see [Cron Service](cron-service.md#cron-service)). The email therefore arrives a few minutes after the time you set. If the scheduled tasks are not running at that time, the email goes when they next run. If they miss several send times, ADAM sends one email when they start again, and its **new** count covers the time since the previous send time, as described above.
+ADAM sends the email from its scheduled tasks, which run every few minutes (see [Cron Service](cron-service.md#cron-service)). The email therefore arrives a few minutes after the time you set. If the scheduled tasks are not running at that time, the email goes when they next run. If they miss several send times, ADAM sends one email when they start again, and its **new** count covers the time since the previous send time, as described under [What the Email Contains](#what-the-email-contains).
 
 After ADAM is updated to include this email, the first run of the scheduled tasks only notes the time; it sends nothing. The first email goes at the next send time after that, and it covers the time since the update.
 
@@ -441,7 +445,7 @@ Do not clear **Online Applications Recipients** to stop the status email. That s
 
 ### Changing Who Is Listed
 
-The 24 hours and the 3 days in the lists above are both settings. In the site settings, on the **Admissions** tab under the **Online Applications** heading:
+The 24 hours and the 3 days in the lists described under [What the Email Contains](#what-the-email-contains) are both settings. In the site settings, on the **Admissions** tab under the **Online Applications** heading:
 
 -   **Status email: hours before "not confirmed"** is how many hours after giving their details a parent who has not clicked the link is listed as not confirmed. The default is 24.
 -   **Status email: days before expiry** is how many days before it expires an application that has not been submitted is listed as expiring. The default is 3. If you make this the same as **Expire applications (days)**, every application that has not been submitted will be listed every day.
@@ -500,13 +504,13 @@ E.g. https://demo.adam.co.za**/apply**
 
 Everybody starts on the same short form, whether or not the school already knows them. Parents fill in **Your ID or Passport Number**, their **Email Address**, **Confirm Email Address**, a **Contact Telephone Number** and the **Number of Children Applying**, then click **Next**:
 
-![](assets/screenshots/online-applications/online-applications-04.png)
+![The opening Online Application form, with Your ID or Passport Number, Email Address, Confirm Email Address, Contact Telephone Number and Number of Children Applying, a Next button and an Already use the parent portal? Log in first. link](assets/screenshots/online-applications/online-applications-04.png)
 
-Parents who already use the parent portal can click **Already use the parent portal? Log in first.** beneath the form and begin from there instead — see [Starting from the parent portal](#starting-from-the-parent-portal) below.
+Parents who already use the parent portal can click **Already use the parent portal? Log in first.** beneath the form and begin from there instead — see [Starting from the parent portal](#starting-from-the-parent-portal).
 
 ADAM then thanks them and tells them that a link is on its way, that the application must be completed within the number of days set in **Expire applications (days)**, and that the link is valid for 24 hours. This screen is the same for everyone.
 
-![](assets/screenshots/online-applications/online-applications-05.png)
+![The Thank you! screen, saying a link has been emailed, giving the date by which the application must be completed, and saying that existing parents get the link at the address the school holds, valid for 24 hours](assets/screenshots/online-applications/online-applications-05.png)
 
 Where that email goes, however, depends on the ID or passport number:
 
@@ -515,7 +519,7 @@ Where that email goes, however, depends on the ID or passport number:
 
 ADAM sends at most three of these start emails to the same parent in any 24 hours.
 
-![](assets/screenshots/online-applications/online-applications-07.png)
+![An Online Application Form email from the school, with a link to continue the application and a note that the email will stop working after 7 days](assets/screenshots/online-applications/online-applications-07.png)
 
 The contents of both emails [are customisable](email-message-templates.md#email-message-templates).
 
@@ -527,7 +531,7 @@ Parents the school does not yet know simply check the details they typed. If som
 
 Parents the school does know are asked where to send the rest of the correspondence. **Email Address** offers each address ADAM holds for them, plus **(use an alternate address)**, which reveals an **Alternate Email Address** box. They also give a **Contact Telephone Number** and the **Number of Children Applying**.
 
-![](assets/screenshots/online-applications/online-applications-17.png)
+![The confirmation screen for a parent the school already knows, with an Email Address drop-down of the addresses ADAM holds, Contact Telephone Number, Number of Children Applying and a Start Application button](assets/screenshots/online-applications/online-applications-17.png)
 
 If anything is typed incorrectly here, ADAM says so and shows the screen again without using up the link.
 
@@ -537,9 +541,9 @@ The link stops working once **Start Application** has been clicked, or once 24 h
 
 ### Starting from the Parent Portal
 
-A parent who is already logged into the [Parent and Pupil Portal](parent-and-pupil-portal.md#parent-and-pupil-portal) does not need the emailed link at all. Under the **New Pupil Application** heading, they click **Submit an online application for a new pupil**, which takes them straight to the same confirmation screen described above, with the email addresses ADAM holds for them already offered. Clicking **Start Application** creates the application at once.
+A parent who is already logged into the [Parent and Pupil Portal](parent-and-pupil-portal.md#parent-and-pupil-portal) does not need the emailed link at all. Under the **New Pupil Application** heading, they click **Submit an online application for a new pupil**, which takes them straight to the same confirmation screen described under [Confirming the Details](#confirming-the-details), with the email addresses ADAM holds for them already offered. Clicking **Start Application** creates the application at once.
 
-![](assets/screenshots/online-applications/online-applications-18.png)
+![The New Pupil Application heading on the parent portal, with the Submit an online application for a new pupil link](assets/screenshots/online-applications/online-applications-18.png)
 
 ### Continuing to the Application Form
 
@@ -555,7 +559,7 @@ If the school has not set up any agreements for applicants, this step is skipped
 
 ADAM now presents the application form one page at a time. Parents complete their own details on the **Parents** page first, then a page for each child. Families the school already knows skip the **Parents** page. Each page ends with a **Save and continue** button, which saves the page and opens the next one. A page can be saved at any time, even with required fields still empty; ADAM lists anything still missing below the form.
 
-![](assets/screenshots/online-applications/online-applications-08.png)
+![A child's page of the application form, with the progress bar showing Parents, each child, Documents and Review & Submit, required personal information fields and a Save and continue button](assets/screenshots/online-applications/online-applications-08.png)
 
 The contents of this application form can be customised by controlling which fields appear in the application form within the [core database field management screen](database-field-management.md). Some questions may appear only once the parent has given a particular earlier answer, such as a grade of entry, because the school has given them a [**Show when** rule](database-field-management.md#show-when-rules).
 
@@ -571,7 +575,7 @@ If the school has set up [supporting documents to collect during the application
 
 Each document is shown with its name, a short description, and the file types it accepts (shown as *Accepted: …*). Depending on how the school configured the slot, it may also carry a badge: a **Requested** badge means the school would like the document but will still accept the application without it, and a red **Required** badge means the application cannot be submitted until it is uploaded. A document with neither badge is entirely optional. Documents that apply to a particular child are repeated for each child and labelled with the child’s first name, or “Child 1”, “Child 2” and so on if the child’s first name has not been saved yet.
 
-![](assets/screenshots/online-applications/online-applications-16.png)
+![The Supporting Documents step, showing 1 of 8 requested documents uploaded, and a slot for each document per child with its Required or Requested badge, accepted file types and a Choose file or remove button](assets/screenshots/online-applications/online-applications-16.png)
 
 To upload a document, the parent clicks **Choose file** next to the slot and selects the file. The file is uploaded immediately and the slot shows a tick alongside the file name. If a parent uploads the wrong file, they can click the **remove** option next to it and choose another. If a file is larger than the maximum size set for that slot, it will be rejected and the parent asked to choose a smaller file. Likewise, if the parent selects a file whose type is not accepted for that slot, ADAM rejects it with a message listing the accepted types — for example *'birth-certificate.key' must be one of: PDF document, JPEG image.*
 
@@ -585,33 +589,33 @@ The **Review & Submit** step shows the proposed date and grade of entry for each
 
 Below the details is the message set in **Confirm Submitting**, followed by the **Confirm and Submit Application** button. If any Requested documents have not been uploaded, a warning above the message lists them. This is a reminder only.
 
-![](assets/screenshots/online-applications/online-applications-10.png)
+![The Review & Submit step, showing each child's proposed date and grade of entry, the parents' contact information, a warning listing requested documents not uploaded, and the Confirm and Submit Application button](assets/screenshots/online-applications/online-applications-10.png)
 
 If anything required is still missing, the review screen shows a **Still needed** list instead of the **Confirm and Submit Application** button. The list is grouped by page — **Parents**, each child, and **Documents** — and each group heading links straight back to that page. It includes required fields, the proposed date and grade of entry, the ID number used to start the application if it no longer belongs to either parent, and any **Mandatory** documents. Once the list is empty the button appears. **Requested** documents that are missing are shown as a reminder only, and do not stop the application being submitted.
 
-![](assets/screenshots/online-applications/online-applications-19.png)
+![The Review & Submit step with a Still needed list in place of the submit button, grouping the missing fields and the missing required document under the child and Documents headings](assets/screenshots/online-applications/online-applications-19.png)
 
 Finally, they click on the **Confirm and Submit Application** button. ADAM shows the **Receipt of Application** message, with a tick against every step in the progress bar. The application is now with the school, and the parent can no longer change it. Following the email link again gives the message *Sorry - this application has already been submitted. No more changes are possible.*
 
-![](assets/screenshots/online-applications/online-applications-11.png)
+![The final application screen, with a tick against every step in the progress bar and a thank you message confirming receipt of the application](assets/screenshots/online-applications/online-applications-11.png)
 
 ## Application Process: Procedure for Staff
 
-At this point a notification is sent to the system administrator, or the configured contact in site settings if one has been set.
+When a parent submits an application, a notification is sent to the system administrator, or the configured contact in site settings if one has been set.
 
-![](assets/screenshots/online-applications/online-applications-12.png)
+![The New Online Application email sent to the school, saying that a new online application has been received for a named child in Grade 8](assets/screenshots/online-applications/online-applications-12.png)
 
 The content of this email can be [changed in the email templates](email-message-templates.md#email-message-templates). This template is called “Notify School of Completed Application”.
 
 The staff member can now visit **Admissions → Online Applications → Manage online applications** within ADAM. Here they will see a list of all the applications and their statuses. This list will include any applications that might be incomplete, might have expired (not completed within the number of days set in **Expire applications (days)**) or which were rejected. Parents who have not yet clicked the link ADAM emailed them have no application yet. They are shown separately, in the [**Unconfirmed Applications**](#unconfirmed-applications) table near the top of the page.
 
-![](assets/screenshots/online-applications/online-applications-13.png)
+![The Manage Online Applications page, with tables for Currently Waiting Approval, Incomplete Applications, Expired Applications, and the last 25 approved and rejected applications, each with a view action](assets/screenshots/online-applications/online-applications-13.png)
 
 Note that applications can be revived from any status here by clicking on the “view” button. However, if an expired application is not viewed and approved within 3 weeks of it being requested by the parents, it will be deleted. Note that this expiry and deletion only happens if the application was never submitted to the school in the final step. However, it is possible for you to pick up an application that has expired (before it is deleted) and perform the enrolment from there.
 
 Click on **view** next to the application you’d like to see. ADAM brings up the parents’ answers as a single form, with the family and every child on one page. Required fields must be filled in before the application can be approved.
 
-![](assets/screenshots/online-applications/online-applications-14.png)
+![The View Application Form page, with a Submitted Documents panel, a warning listing outstanding required documents, the First Parent fields of a new household, and an Approve Application button](assets/screenshots/online-applications/online-applications-14.png)
 
 The admissions officer can make changes to this form, correcting spelling, or making sure that the data conforms to the required standards. There is no separate save: changes made here are kept only when the application is approved, and are lost if the application is rejected or the page is left.
 
@@ -619,7 +623,7 @@ If the school collects [supporting documents during the application](#collecting
 
 At the bottom of this form are two options:
 
-![](assets/screenshots/online-applications/online-applications-15.png)
+![The Approve Application and Reject Application buttons at the bottom of the application form](assets/screenshots/online-applications/online-applications-15.png)
 
 -   **Approving the Application** will add the pupil and family (if it is new) to the database. The pupil is added as an applicant in the [default admissions status](enrolment-process.md#managing-the-registration-statuses). This does *not* guarantee them a place or add them as a current pupil. *Remember that no communication is sent by ADAM.* Any documents the parent uploaded during the application are filed automatically into the document repository against the new pupil and family at this point — there is no separate document approval step for them.
 -   **Reject Application** will remove the application from the pile. Typically, applicants are rejected here for technical reasons (incomplete form, incorrect grades, incorrect gender for monastic schooling, and so on). Rejection here essentially means tossing the application form into the bin. The pupil and the family will *not* be added to the database.

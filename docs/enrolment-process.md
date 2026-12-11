@@ -1,3 +1,7 @@
+---
+description: How ADAM's registration stages and statuses work, and how to move pupils through admissions, enrolment, deregistration and re-registration.
+---
+
 # Enrolment Process
 
 ADAM has a customisable admissions feature which allows schools to create an admissions process that maps to their current workflow.
@@ -37,14 +41,14 @@ Each of the three main categories has a default stage. When a pupil is first ass
 
 The stages work in sequence, as follows:
 
-![](assets/screenshots/enrolment-process/enrolment-process-01.png)
+![A flow diagram of the registration stages: Application leads to Current by Enrol and Current to Alumnus by Graduate, each stage can be deregistered to an inactive stage, and reregistering from any inactive stage returns the pupil to Application](assets/screenshots/enrolment-process/enrolment-process-01.png)
 
 Notice, that on re-registration, all pupils become applicants once again.
 
 It is possible, in the case of Applicants and Alumni to move between active and inactive statuses using feature provided on the “**Admissions**” tab under the “**Enrolment Administration**” heading: “**Manage admissions**”. On this page are two options: one is to manage the registration statuses of admissions pupils and the other is to manage the registration statuses of alumni. It is possible, here, to simply change the statuses as one chooses.
 
 > [!WARNING]
-> Current pupils cannot simply change from an inactive to an active status and must be re-registered and enrolled as normal. Please see “Re-registering a Pupil” on page .
+> Current pupils cannot simply change from an inactive to an active status and must be re-registered and enrolled as normal. Please see [Re-registering a Pupil](#re-registering-a-pupil).
 
 ## A Simple Example Workflow
 
@@ -66,7 +70,7 @@ When a space becomes available in the school, the list of “Current applicants�
 
 This process can be illustrated as follows:
 
-![](assets/screenshots/enrolment-process/enrolment-process-03.png)
+![A flow diagram of a simple admissions workflow: a position available is offered, then Accepted changes the status to confirmed admission, Rejected and Deferred changes the entry date, and Rejected Outright deregisters the pupil](assets/screenshots/enrolment-process/enrolment-process-03.png)
 
 When the new term starts, all pupils who are in the “confirmed admissions” category can be enrolled into the school.
 
@@ -78,15 +82,15 @@ To manage the Registration Statuses, click on the “**Admissions**” tab, then
 
 The following screen shows the default registration statuses:
 
-![](assets/screenshots/enrolment-process/enrolment-process-04.png)
+![The Manage Registration Statuses page, listing the Admissions, Current Pupils and Alumni statuses with Active and Default columns and edit, disable, up, down and alerts actions, where default statuses have no edit or disable](assets/screenshots/enrolment-process/enrolment-process-04.png)
 
 Next to each option you will see listed whether that stage is active or inactive and whether it is the default option or not. Notice that it is not possible to edit the default actions.
 
 ### Adding a new Registration Status
 
-At the top of the “Manage Registration Statuses” screen (see the previous section on how to find this screen), click on the option for “**Add new Registration Status**”:
+At the top of the “Manage Registration Statuses” screen (see [Managing the Registration Statuses](#managing-the-registration-statuses) on how to find this screen), click on the option for “**Add new Registration Status**”:
 
-![](assets/screenshots/enrolment-process/enrolment-process-05.png)
+![The Add Registration Status form, showing the Registration Status, Active Pupil, Registration Stage, Show Pupil on Family Portal, LURITS reason for leaving school, Formal Enrolment and List Order fields](assets/screenshots/enrolment-process/enrolment-process-05.png)
 
 -   Enter the name of the **registration status**. This name should be unique since you don’t want to confuse yourself with other statuses.
 -   Indicate whether pupils that are assigned to this status are **active** on your system (e.g. waiting for admissions, are currently enrolled, etc.).
@@ -106,11 +110,11 @@ Next to each registration status in the list provided on the “[Manage Registra
 
 Clicking on this option allows you to select specific staff members who will be notified by ADAM whenever a pupil is added to this registration status.
 
-![](assets/screenshots/enrolment-process/enrolment-process-06.png)
+![The Registration Status Alerts page for a registration status, showing the Staff members field and the Save alert button](assets/screenshots/enrolment-process/enrolment-process-06.png)
 
 The registration status alerts are sent daily at set times. These can be configured in the [Site Settings](changing-site-settings.md#changing-site-settings) on the **Notifications & Scheduling** tab, under the heading **Registration Status Alerts**, with the **Times to send registration alerts** setting.
 
-![](assets/screenshots/enrolment-process/enrolment-process-07.png)
+![The Registration Status Alerts site setting, with Times to send registration alerts set to 08:00](assets/screenshots/enrolment-process/enrolment-process-07.png)
 
 ## Moving Pupils from one Admissions Status to Another
 
@@ -120,19 +124,19 @@ When you first add a pupil to the ADAM database, they are assigned to the defaul
 
 1.  It is possible to change just a single pupil’s admissions status by finding that pupil’s information profile (Pupils >> Pupil Administration >> Pupil Info) and clicking on the “**Admissions Record**” section of the profile:
 
-![](assets/screenshots/enrolment-process/enrolment-process-08.png)
+![The admissions record section of an applicant's Pupil Information page, with registration options including Update the admissions registration status, and the pupil's registration record](assets/screenshots/enrolment-process/enrolment-process-08.png)
 
 2.  Click on the “**Update the admissions registration status**” option:
 
-![](assets/screenshots/enrolment-process/enrolment-process-09.png)
+![The Change Registration Status page for an applicant, showing the Current Status, a New Status drop-down list, a Notes field and the Save button](assets/screenshots/enrolment-process/enrolment-process-09.png)
 
 3.  Choose the new status from the list and provide a note on why the status change has happened.
 
 > [!WARNING]
-> You will only be able to choose the same type of registration status. For example, if the pupil is currently an active admission, you will only be able to choose other “active admission” statuses. To change the pupil to an inactive status, you must “Deregister” the pupil. See later in this section for deregistering pupils.
+> You will only be able to choose the same type of registration status. For example, if the pupil is currently an active admission, you will only be able to choose other “active admission” statuses. To change the pupil to an inactive status, you must “Deregister” the pupil. See [Deregistering a Pupil](#deregistering-a-pupil).
 
 > [!NOTE]
-> Once a pupil has been deregistered they can only choose from other inactive statuses using this method. To change this to an active status, the pupil must be “Re-registered”. See later in this section for re-registering pupils.
+> Once a pupil has been deregistered they can only choose from other inactive statuses using this method. To change this to an active status, the pupil must be “Re-registered”. See [Re-registering a Pupil](#re-registering-a-pupil).
 
 ### Changing pupils’ admissions statuses – many pupils at a time
 
@@ -166,7 +170,7 @@ It is possible to change the proposed date of entry for any pupils who are not o
 
 Navigate to **Admissions → Enrolment Administration → Manage admissions**. On this page, select the option to **Roll over entry years**.
 
-![](assets/screenshots/enrolment-process/enrolment-process-13.png)
+![The Roll-over entry years page, with the Applicant and Waitlist statuses selected but not CONFIRMED ADMISSION, Current year of entry 2018, Roll-over to year 2019, Old pupils to register as Withdrawn Applicant, and the Confirm roll-over button](assets/screenshots/enrolment-process/enrolment-process-13.png)
 
 Select the admissions statuses that need to be rolled over.
 
@@ -211,23 +215,23 @@ Deregistering a pupil moves them from an active to an inactive state on the syst
 
 Pupils can be deregistered from their information page, in the **Admissions Record** section.
 
-![](assets/screenshots/enrolment-process/enrolment-process-16.png)
+![The admissions record section of a current pupil's Pupil Information page, with the Deregister current pupil now option at the top of the registration options](assets/screenshots/enrolment-process/enrolment-process-16.png)
 
 Once selected, you will be given an opportunity to choose the reason for the deregistration, give a date and make any notes that you may require.
 
 The same effect can be achieved by navigating to **Admissions → Enrolment Administration → Deregister a pupil**. You will be asked to first search for a pupil. In the subsequent screen, provide the new registration status, the date of exit and any notes surrounding the change in registration.
 
-![](assets/screenshots/enrolment-process/enrolment-process-17.png)
+![The Deregister a pupil page, showing the New Registration Status, Exit Date and Notes fields and the Deregister button](assets/screenshots/enrolment-process/enrolment-process-17.png)
 
 ### Deregistering pupils in bulk
 
 Navigate to **Admissions → Enrolment Administration → Deregister pupils in bulk**.
 
-![](assets/screenshots/enrolment-process/enrolment-process-18.png)
+![The Deregister Pupils in Bulk page, showing the Registration Status drop-down list and the Next button](assets/screenshots/enrolment-process/enrolment-process-18.png)
 
 At the top of the screen you can set a deregistration date and add a note. These details will apply to all pupils you select below.
 
-![](assets/screenshots/enrolment-process/enrolment-process-19.png)
+![The Deregister Pupils in Bulk list, with the Date of Deregistration and Deregistration Note fields at the top and an Action drop-down list for each pupil, one set to Transferred and the rest to (no change)](assets/screenshots/enrolment-process/enrolment-process-19.png)
 
 Next to the pupils you’d like to deregister, change their status to an appropriate one. Those that are not to be deregistered should be set to “(no change)”. At the bottom of the page, click on the button to **Deregister Selected Pupils**.
 
@@ -245,7 +249,7 @@ All pupils can be re-registered individually. To do this:
 4.  Click on the option to “**Re-register**” the pupil.
 5.  Enter a new date of entry and a reason relating to the re-registration.
 
-![](assets/screenshots/enrolment-process/enrolment-process-20.png)
+![The admissions record section of a deregistered pupil's Pupil Information page, with the option to re-register the pupil now as an applicant](assets/screenshots/enrolment-process/enrolment-process-20.png)
 
 The pupil will now appear in the **admissions lists as a new applicant** to the school and should be enrolled the same as any other new applicant.
 
@@ -269,7 +273,7 @@ These pupils will now appear in the **admissions lists as new applicants** and s
 
 At the bottom of the **Admissions Record** section of the pupil’s profile is the **Registration Status Log**. This can be edited by users with the necessary permissions. This is allowed to correct comments or statuses.
 
-![](assets/screenshots/enrolment-process/enrolment-process-22.png)
+![The registration status log in a pupil's admissions record, listing each change with its Date, Stage, Status, Notes and Staff, and an edit button for each entry](assets/screenshots/enrolment-process/enrolment-process-22.png)
 
 The permission to edit the admissions log should not be given out lightly and can have unintended consequences.
 
@@ -309,7 +313,7 @@ All of these issues should resolve once the reporting period’s date passes.
 
 ### “A re-registered pupil no longer shows up on my class list!”
 
-Occasionally, it can happen that a pupil is deregistered during the course of a reporting period. From above, remember that this will future-date their removal from their classes. However, it can happen that the decision to deregister the pupil is changed and the pupil re-joins the school.
+Occasionally, it can happen that a pupil is deregistered during the course of a reporting period. From [Deregistration During A Reporting Period](#deregistration-during-a-reporting-period), remember that this will future-date their removal from their classes. However, it can happen that the decision to deregister the pupil is changed and the pupil re-joins the school.
 
 Initially, there doesn’t appear to be any problems and things carry on as normal. Then, suddenly, one day, the pupil disappears from all their classes! This is because the future-date deregistration takes effect. It is important to take into account that a re-registration does *not* adjust any class registrations and so the future-dated deregistrations are not undone simply because the pupil is re-registered into the school.
 

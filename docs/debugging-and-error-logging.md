@@ -1,3 +1,7 @@
+---
+description: How system administrators view ADAM's SQL and PHP error logs from the debug panel, for example when reporting a fault to the ADAM Helpdesk.
+---
+
 # Debugging and Error Logging
 
 System administrators are able to have a look at ADAM’s error logging. This is useful when reporting errors to the ADAM Helpdesk ([help@adam.co.za](mailto:help@adam.co.za)). There are two aspects to the error logging: SQL errors and PHP errors.

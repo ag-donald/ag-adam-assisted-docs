@@ -1,3 +1,7 @@
+---
+description: How school staff record pupil consultations, allergies, chronic medication, vaccinations, medical examinations and off sport in the ADAM medical module.
+---
+
 # Medical Module
 
 The medical module is where a school records what happens in its sick bay. It holds a medical record for every pupil — the consultations they have had, the conditions and allergies they live with, the medication they take, the operations and vaccinations on their history, and the periods they have been excused from sport. It also runs the medical examinations a school conducts, and keeps the [stock ledger](medical-stock.md#medical-stock) for the medicines that get dispensed.
@@ -18,7 +22,7 @@ The top of the page shows a summary, drawn from the pupil’s own record:
 -   **Allergies and Chronics** and **Chronic Medication**, gathered from the tabs below so that the whole picture is visible at a glance;
 -   a link to the pupil’s [Medical Report](#the-medical-report).
 
-![](assets/screenshots/medical-module/medical-module-14.png)
+![The Medical Records summary for a pupil, showing Medical Notes, Allergies in red, Preferred Doctor, Medical Aid details, Primary Barrier to Learning, Allergies and Chronics, Chronic Medication and a Medical Report link, above the record tabs](assets/screenshots/medical-module/medical-module-14.png)
 
 > [!NOTE]
 > The labels on the summary come from your school’s own [field definitions](database-field-management.md#database-field-management), so a school that has renamed **Preferred Doctor** to **General Practitioner** will see its own wording here.
@@ -57,17 +61,17 @@ The form records:
 -   **Diagnosis:** chosen from the school’s [list of ailments](#managing-the-list-of-ailments).
 -   **Cause:** chosen from the school’s [list of causes](#medical-causes) — how the injury or illness came about, as distinct from what it is.
 -   **Notes:** free text.
--   **Medication:** the items dispensed. See below.
+-   **Medication:** the items dispensed. See [Dispensing Medication During a Consultation](#dispensing-medication-during-a-consultation).
 
 Click **Save information** to record the consultation.
 
-![](assets/screenshots/medical-module/medical-module-15.png)
+![The New Medical Consultation form, with Date/Time, Medical Attendant, Consultation Type, Diagnosis, Cause, Notes and a Medication table, beside a panel of the pupil's allergies, chronics and chronic medication](assets/screenshots/medical-module/medical-module-15.png)
 
 ### Dispensing Medication During a Consultation
 
 The **Medication** field is a table of the items given out. Click **Add a new transaction entry** to add a row, and start typing in **Medication Description**: ADAM offers the matching stock items, each annotated with its stock group and, for items under stock control, the quantity remaining. Choose the item and enter the **Quantity**.
 
-![](assets/screenshots/medical-module/medical-module-16.png)
+![The Medication Description box with tablets typed in, offering matching stock items with their stock group and the quantity in stock, one marked No stock](assets/screenshots/medical-module/medical-module-16.png)
 
 Each row is saved as an **Issue** transaction against the [stock ledger](medical-stock.md#medical-stock), and the stock on hand is reduced as soon as the consultation is saved. Because the transaction is tied to the consultation, the stock reports can show not just what went out but what it was given for, and who should be billed.
 
@@ -180,13 +184,13 @@ A Medical Examination is conducted by a medical professional and several values 
 
 To view a history of a pupil’s medical examinations, visit the pupil’s profile, click on **medical records** and in the list of tabs below, choose **Medical Exams**.
 
-![](assets/screenshots/medical-module/medical-module-01.png)
+![The Medical Exams tab of a pupil's medical records, with a table of past examinations showing weight, height and vision readings, and a graph of weight over time](assets/screenshots/medical-module/medical-module-01.png)
 
 ### Managing the Medical Examinations
 
 To add, or remove Medical Examinations, navigate to **Administration → Medical Administration → Manage Medical Examination Types**.
 
-![](assets/screenshots/medical-module/medical-module-02.png)
+![The Manage Medical Examination Types page, with an Add new Medical Examination Type button and a list of types showing Parent/Pupil Completion and Parent/Pupil Summary, each with edit, disable and metrics buttons](assets/screenshots/medical-module/medical-module-02.png)
 
 To add a new examination, click on the “**Add**” button at the top. Enter a name for the examination and save.
 
@@ -200,7 +204,7 @@ Click on the “**metrics**” option to adjust the measurements that are reques
 
 When adding a new Medical Examination Type or editing an existing one, ADAM will show the following screen:
 
-![](assets/screenshots/medical-module/medical-module-03.png)
+![The Add Medical Examination Type form, with Exam Type Description, Allow Completion via Parent and Pupil Portal, Show on Summary Parent and Pupil Portal, and the Instructions shown to staff and to parents or pupils boxes](assets/screenshots/medical-module/medical-module-03.png)
 
 The **Exam Type Description** will be used as a heading to describe the reason for the Medical Examination.
 
@@ -228,19 +232,19 @@ The **Instructions shown to parents or pupils** appear at the top of the form on
 
 A list of metrics in the test, and those available for use, are shown in two tables:
 
-![](assets/screenshots/medical-module/medical-module-05.png)
+![The Manage Medical Examination Metrics page for the Regular examination, with a Metrics In Test table with remove, up and down buttons, and a Metrics Available table with add buttons](assets/screenshots/medical-module/medical-module-05.png)
 
 One can **add** or **remove** metrics. The order can be changed using the **up** and **down** options next to those metrics that appear in the test. This order can be adjusted for easier data capture.
 
 The changes are saved as you make them. Changing the fields available in a test does not change previously conducted tests and no data will be lost by removing a metric from a test. This might happen if you decide not to record this any more. All data that was previously recorded will remain on the system.
 
-To add or remove metrics, please see the [section below](#managing-the-metrics).
+To add or remove metrics, please see [Managing the Metrics](#managing-the-metrics).
 
 ### Managing the Metrics
 
 Navigate to **Administration → Medical Administration → Manage Medical Examination Measurements**.
 
-![](assets/screenshots/medical-module/medical-module-06.png)
+![The Manage Medical Examination Metrics list, with an Add new Medical Examination Metric button and metrics such as BMI, Height, Temperature and Weight with their units and edit buttons](assets/screenshots/medical-module/medical-module-06.png)
 
 Here you can add (using the button at the top) new matrics and edit existing ones.
 
@@ -251,9 +255,9 @@ Here you can add (using the button at the top) new matrics and edit existing one
 
 To add a new metric, click on the **Add a new Medical Examination Metric** button  that appears at the top of the table.
 
-![](assets/screenshots/medical-module/medical-module-07.png)
+![The Add Medical Examination Metric form, with Description, Unit, Graph Type, Maximum Data Points, Input Type, Default Value and Options for Choice fields and a Save this Medical Examination Metric button](assets/screenshots/medical-module/medical-module-07.png)
 
-The **Description** is the name of the field and appears next to the input box. On the list of metrics that appeared above, these are listed in the left-hand column.
+The **Description** is the name of the field and appears next to the input box. On the list of metrics under [Managing the Metrics](#managing-the-metrics), these are listed in the left-hand column.
 
 The **Unit** field will be displayed next to the input box. Examples of this are things like “cm”, “°C” or “mmHg”. This is to aid the data capturer in guiding them to choose the correct information.
 
@@ -276,7 +280,7 @@ The **Default Value** of the field will be entered or selected automatically. Us
 
 Finally, the **Options for Choices** text box allows the different options to be used in the **Choice** option above. Adding a “Yes / No” choice, for example, would require you to enter the data as shown below:
 
-![](assets/screenshots/medical-module/medical-module-08.png)
+![The Options for Choice box with Yes and No entered on separate lines](assets/screenshots/medical-module/medical-module-08.png)
 
 When you’re done, you can click on **Save this Medical Examination Metric**.
 
@@ -308,7 +312,7 @@ The list shows current and forthcoming entries — anything that has already end
 
 Above the table are dropdown filters for **Class**, **Grade**, **Location**, **Type**, **Absent** and **Concussion**, and there is a **Search** box above the table itself for anything else, such as a pupil’s name or a word in the comments. This is the screen a sports department works from at the start of an afternoon.
 
-![](assets/screenshots/medical-module/medical-module-17.png)
+![The Off Sport Entries list, with filters for Class, Grade, Location, Type, Absent and Concussion, a Search box, and columns for each pupil's dates, location, type, Absent, Concussion, Antibiotics and comments](assets/screenshots/medical-module/medical-module-17.png)
 
 ### Adding a Pupil to the Off Sport List
 
@@ -323,7 +327,7 @@ Record:
 -   **Concussion** and **Antibiotics**, two flags a school needs to be able to find quickly;
 -   any **Comments**.
 
-![](assets/screenshots/medical-module/medical-module-18.png)
+![The off sport entry form, with Start Date, End Date, Location, Type, Counts as Absent for Roll Call, Concussion, Antibiotics and Comments, and a Save this Off Sport Entry button](assets/screenshots/medical-module/medical-module-18.png)
 
 **Counts as Absent for Roll Call** starts at **No** for every new entry. When you choose a **Type**, the form sets it to that type’s own absent setting (see [Managing Off Sport Types and Locations](#managing-off-sport-types-and-locations)). You can still change it before saving: set it to **Yes** for a pupil who will be away from roll calls, not merely sitting out a practice.
 

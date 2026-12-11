@@ -1,6 +1,10 @@
+---
+description: How ADAM is kept up to date, and how a school applies database updates or an emailed update file by hand when an update is not applied automatically.
+---
+
 # Updating ADAM
 
-Updates for ADAM are released regularly - at least twice per month and even up to once per day, depending on the reason for the update. Most updates are applied automatically overnight and do not require any user intervention. The process below is only for updates that are not applied automatically and, if there is such an update, you will receive an email warning you of such in advance of the update being made available.
+Updates for ADAM are released regularly - at least twice per month and even up to once per day, depending on the reason for the update. Most updates are applied automatically overnight and do not require any user intervention. The process in [Applying Updates Manually](#applying-updates-manually) is only for updates that are not applied automatically and, if there is such an update, you will receive an email warning you of such in advance of the update being made available.
 
 Notifications of large updates with significant changes in functionality are communicated via our mailing list. If you would like to be added to the mailing list, please ask us! Send an email to [help@adam.co.za](mailto:help@adam.co.za).
 

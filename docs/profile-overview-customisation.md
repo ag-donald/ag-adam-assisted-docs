@@ -1,3 +1,7 @@
+---
+description: How administrators design the layouts of the pupil, family and staff overview screens in ADAM, and how staff choose or are assigned a layout.
+---
+
 # Profile Overview Layouts
 
 The overview screen of a pupil, a family or a staff member is built from a **layout**: a named,
@@ -10,7 +14,7 @@ use. A staff member never builds a page of their own from scratch; they pick one
 administrator can also put staff members onto a layout directly, rather than waiting for them to
 choose.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-11.png)
+![The Pupil Information page for a pupil, with the overview tab highlighted and an arrow pointing to the change this layout option in the Overview section](assets/screenshots/profile-overview-customisation/profile-overview-customisation-11.png)
 
 > [!NOTE]
 > A layout only ever shows a viewer the information that they are already allowed to see. If a
@@ -65,7 +69,7 @@ To [assign the permissions](security-administration-for-staff.md#security-admini
 open the **permissions** view of the appropriate staff group and, under **Pupil Admin**, **Staff
 Admin** or **Family Admin**, look for the **Overview heading**.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-16.png)
+![The Overview heading in a staff group’s permissions, with Choose own Pupil Overview layout ticked and Manage Pupil Overview layouts not ticked](assets/screenshots/profile-overview-customisation/profile-overview-customisation-16.png)
 
 It is entirely reasonable to give most teachers the "choose own" permission, and to keep the "manage"
 permission for the handful of people who look after the school's layouts.
@@ -82,7 +86,7 @@ As usual, a site administrator automatically has all six permissions.
 Open any pupil, family or staff overview screen and click on **change this layout** at the top of
 the page.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-12.png)
+![The Choose your Pupil Overview layout page, saying the school’s default layout is in use, with each layout listed with its description and a preview link, the Use this layout button and an edit the available layouts link](assets/screenshots/profile-overview-customisation/profile-overview-customisation-12.png)
 
 ADAM lists every layout available for that screen, with its description, and shows which one you are
 using at the moment and why — whether it is one you chose yourself, one your administrator set for
@@ -100,7 +104,7 @@ the school's default again — and you will pick up any later improvements made 
 If you have the permission to manage layouts, the same **change this layout** screen offers a link to
 **edit the available layouts**. This opens the catalogue of layouts for that screen.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-13.png)
+![The Pupil Overview Layouts catalogue, with create a new layout and see who is using which layout links and a table of Layout, Description, Blocks and People, with edit, preview, people, duplicate, make default and delete actions](assets/screenshots/profile-overview-customisation/profile-overview-customisation-13.png)
 
 The catalogue lists each layout with its description, how many blocks it contains and how many staff
 members are currently using it. The default layout is marked as such. The **People** count is itself
@@ -131,7 +135,7 @@ ADAM then takes you straight to the block editor so that you can add some conten
 
 The block editor is where the page is actually assembled.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-07.png)
+![The block editor for the Default pupil overview layout, with the Name and Description fields and blocks showing their up, down and remove controls and the Heading, Colour, Width, Contents, Widgets or Fields options](assets/screenshots/profile-overview-customisation/profile-overview-customisation-07.png)
 
 The **Name** and **Description** of the layout appear at the top of the screen and can be changed
 here at any time.
@@ -165,11 +169,11 @@ Within each block are the following options:
 As an example, this is how the familiar red *Allergies* block is put together — a red, one-third
 block containing a field list of exactly one field:
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-09.png)
+![A block in the editor with the Heading Allergies, Colour Red, Width One third, Contents Field list and the single field Allergies](assets/screenshots/profile-overview-customisation/profile-overview-customisation-09.png)
 
 Which appears on the overview screen like this:
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-10.png)
+![The finished red allergies block on an overview screen, showing the heading and the pupil’s allergy entry, None](assets/screenshots/profile-overview-customisation/profile-overview-customisation-10.png)
 
 When you are happy, click on the **Save** button at the bottom of the screen.
 
@@ -189,7 +193,7 @@ Click on **preview this layout** (in the editor) or **preview** (in the catalogu
 chooser). ADAM asks you to choose a pupil, family or staff member, and then renders that person's
 overview screen using the layout.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-14.png)
+![The Preview: Default page, with a preview against someone else link, showing a pupil’s overview with the photograph, a red allergies block and the pupil information block](assets/screenshots/profile-overview-customisation/profile-overview-customisation-14.png)
 
 > [!NOTE]
 > The preview shows what **you** would see. A staff member with fewer permissions will see less.
@@ -209,7 +213,7 @@ The list names every current staff member, the layout they are on, and how they 
 -   **following the default** — they have no layout of their own, so they get the school's default.
     ADAM shows the name of the default layout in brackets.
 
-![](assets/screenshots/profile-overview-customisation/profile-overview-customisation-15.png)
+![The Pupil Overview: who uses what list, with a Select tick box per row and the Staff member, Layout and How columns, showing own choice, assigned or following the default (Default)](assets/screenshots/profile-overview-customisation/profile-overview-customisation-15.png)
 
 Click on any column heading to sort the list by that column. Sorting by **Layout** or **How** brings
 together the people you are likely to move as a group.

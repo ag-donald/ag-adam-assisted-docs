@@ -1,3 +1,7 @@
+---
+description: How to upload school logos and email banners to the ADAM document repository and choose which ones ADAM shows on screen, on reports and in emails.
+---
+
 # School Logos
 
 Uploading and changing the school logo that is shown on ADAM, shown on your reports (in many, but not all instances) and uploading banner and footer images for your email communications, is done via a two step process.
@@ -8,7 +12,7 @@ Any logos should be uploaded to the Site Document Repository, into the Logos cat
 
 In the **Logos** category, upload your new school logo.
 
-![](assets/screenshots/school-logos/school-logos-01.png)
+![The Logos category of the Site Document Repository, listing uploaded logo files with edit and delete buttons, and the Choose Files and Upload files buttons](assets/screenshots/school-logos/school-logos-01.png)
 
 Click on the **Choose Files** button, find the file you want to upload and then click on the **Upload files** button.
 
@@ -23,6 +27,6 @@ Once uploaded, navigate to the Site Settings: **Administration → Site Administ
 
 If you would rather not have a logo, leave the selection as “(none selected)”.
 
-![](assets/screenshots/school-logos/school-logos-03.png)
+![The Logos section of the site settings, with drop-down lists for the Screen Logo, Print Logo, Default Report Signature, Email Header Banner and Email Footer Banner, the two banners set to (none selected)](assets/screenshots/school-logos/school-logos-03.png)
 
 Remember to click on the **Save settings** button at the bottom of the page.

@@ -1,3 +1,7 @@
+---
+description: How to set up pupil reflection types, readers, permissions and time frames in ADAM, and how staff read, correct and print reflections on reports.
+---
+
 # Pupil Reflections
 
 A reflection is a short piece of writing in which a pupil looks back on their learning. Your school chooses which reflections are asked for each term and grade, who reads them, and whether they appear on reports.

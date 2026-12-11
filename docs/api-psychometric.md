@@ -1,4 +1,5 @@
 ---
+description: API endpoints for listing the active psychometric assessments in a category in ADAM, with request format, parameters and response.
 api_prefixes:
   - psychometric
 ---

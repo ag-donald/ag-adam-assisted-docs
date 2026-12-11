@@ -1,3 +1,7 @@
+---
+description: How ADAM administrators configure two-factor authentication for staff, track who has set it up, and remove it or sign out devices for a staff member.
+---
+
 # Two-Factor Authentication for Administrators
 
 ## Introduction
@@ -18,7 +22,7 @@ We would suggest, in order: train your staff, encourage them to set it up volunt
 
 Click on the **Administration tab**, then under the **Site Administration** heading click on **Edit site settings**. Choose the **Security** tab and find the **Two-Factor Authentication** heading.
 
-![](assets/screenshots/two-factor-authentication/two-factor-authentication-11.png)
+![The Login Settings section of the Security tab, with arrows pointing to Remember logged-in machines for, Two Factor Authentication Window, Two Factor Authentication Method and Two Factor Authentication Forced For Staff](assets/screenshots/two-factor-authentication/two-factor-authentication-11.png)
 
 ### Requiring two-factor authentication
 
@@ -69,7 +73,7 @@ If your staff sign in with Google or Microsoft, and your Google Workspace or Mic
 
 Click on the **Administration tab**, then under the **Security Administration** heading click on **Manage Two-Factor Authentication for staff**.
 
-![](assets/screenshots/two-factor-authentication-for-administrators/two-factor-authentication-for-administrators-01.png)
+![The Two-factor authentication coverage screen, with the headline 4 of 331 staff are set up, the count of each table, a sentence saying when two-factor authentication becomes required, and the Not set up table](assets/screenshots/two-factor-authentication-for-administrators/two-factor-authentication-for-administrators-01.png)
 
 The screen opens with a single line telling you where the school stands — for example, “**34 of 51 staff are set up**”. Under the headline, ADAM lists how many people are in each table, for example “Listed below: Not set up (12), Never signed in (3), Suspended (2) and Set up (34).” These numbers always add up to the total in the headline. If the **Not set up** table seems one or two short, look in **Never signed in** and **Suspended** further down the page.
 
@@ -98,7 +102,7 @@ The card disappears as soon as they enrol. There is nothing to configure, and a 
 
 ## Managing another staff member
 
-Both actions below appear next to a staff member's name in the **Set up** table on the [coverage screen](#the-coverage-screen).
+Both actions, [Removing someone's two-factor authentication](#removing-two-factor-for-another-staff-member) and [Signing out their remembered devices](#signing-out-their-remembered-devices), appear next to a staff member's name in the **Set up** table on the [coverage screen](#the-coverage-screen).
 
 ### Removing someone's two-factor authentication { #removing-two-factor-for-another-staff-member }
 
@@ -115,7 +119,7 @@ If your school requires two-factor authentication, the staff member is asked to 
 
 #### When ADAM cannot check someone's authenticator codes
 
-A staff member may tell you that ADAM *cannot check codes from your authenticator app*. This follows a fault on the ADAM server, not anything they did. Two-factor authentication stays on for them, so they still appear in the **Set up** table, and ADAM still asks them for a second factor when they sign in. A recovery code still signs them in, and they can then remove two-factor authentication themselves and set it up again — see [ADAM says it cannot check codes from my authenticator app](two-factor-authentication.md#authenticator-codes-cannot-be-checked). If they have no recovery codes left, click **remove 2FA** next to their name, as above, and they can set it up again.
+A staff member may tell you that ADAM *cannot check codes from your authenticator app*. This follows a fault on the ADAM server, not anything they did. Two-factor authentication stays on for them, so they still appear in the **Set up** table, and ADAM still asks them for a second factor when they sign in. A recovery code still signs them in, and they can then remove two-factor authentication themselves and set it up again — see [ADAM says it cannot check codes from my authenticator app](two-factor-authentication.md#authenticator-codes-cannot-be-checked). If they have no recovery codes left, click **remove 2FA** next to their name, as described under [Removing someone's two-factor authentication](#removing-two-factor-for-another-staff-member), and they can set it up again.
 
 If several staff report this message at about the same time, contact ADAM support before you remove anyone's two-factor authentication. A fault that affects the whole school can often be repaired on the server, and then everyone's existing authenticator app works again without anyone setting it up from the start.
 

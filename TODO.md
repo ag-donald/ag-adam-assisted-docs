@@ -14,8 +14,9 @@ Two standing rules from [`CONTRIBUTING.md`](CONTRIBUTING.md) apply to every scre
 
 - Capture against the **demonstration school**, never a live site. No real pupil, family or staff
   information may appear.
-- Save each image at the given path under `docs/assets/screenshots/`, and add the `![](...)`
-  reference to the page at the point described.
+- Save each image at the given path under `docs/assets/screenshots/`, and add the reference to the
+  page at the point described, with alt text that describes the new picture. A recapture under an
+  existing name needs its alt text checked too: the alt text describes the old picture.
 
 Most pupil screenshots in the manual use the demo pupil **Brandon Dayne Jarred Clark** (admin number
 48619), but the Profile Overview Layouts captures were taken against **Riley Anderson** (admin
@@ -469,6 +470,132 @@ Recapture each on the screenshot site under the same file name when its page is 
   checked.
 
 `goal-setting-01.png` is listed above.
+
+---
+
+## Pictures that disagree with their text, found on 2026-12-10
+
+Found while writing alt text for every screenshot. In each case either the picture or the text is
+wrong, and which one needs checking against ADAM. The alt text describes the picture as it is, so
+change it with the picture.
+
+- **Absentee Administration:** `-02` has no **Include in Family Alerts** option. `-05` says **Exclude
+  Weekends** and **Update absentee record** where the text says “ignore weekends” and **Record
+  absenteeism**. `-07` (2015) lists “- (not absent)” where the text says PRESENT. `-11` says
+  **Starting threshold** and **Ending threshold**; the text says Start and End threshold.
+- **Academic Points:** the buttons read **Add new rule set** and **Add a new criterion**; the text
+  has them the other way round.
+- **Academic Qualifications:** `-02` shows **Result Description**; the text says **Description**.
+- **Admission Point Score:** `-07` and `-08` look swapped: `-08` follows “if no definitions are
+  enabled” but shows a full grade list.
+- **Aggregated Results:** `-17` and `-18` are titled **Recalculate Report Marks and Symbols**; the
+  menu path in the text says “Recalculate Marks and Symbols”.
+- **Change History Reports:** `-03` shows names in the Change column unblurred, where `-02` blurs them.
+- **Change Log Notifications:** `-01` shows a notification where the text says the list may be empty.
+- **Class Registration:** `-10` shows the newer **Change Class Registrations** options, which may
+  replace the bottom-of-page options the text describes from the old `-14`.
+- **Communication Settings in ADAM:** `-01` says **SMTP Server Verify SSL**; the text says “SMTP
+  Server Requires SSL”.
+- **Configuring Logins:** `-01` still has an **Authentication Provider: POP3** section, which the text
+  says was removed on 1 October 2026, and has none of the **Failed login limit** or **Lockout time**
+  the text names.
+- **Database Field Management:** `-05` and `-07` are icon crops with stray text, and the icon differs
+  from the arrows in `-04`.
+- **Document Repository:** `-06` has a **Required** column (Yes/No) where the text describes
+  **Requirement** (Optional, Requested, Mandatory), and shows a different upload from the text's
+  “Sports Tour to Zimbabwe” example.
+- **Email Message Templates:** the text says “the four merge codes”; `-03` lists 12. `-01` has no
+  **Reply-To Email Address** field.
+- **Enrolment Process:** `-04`'s statuses do not match the text's defaults (Confirmed Enrolment,
+  Alumnus (Active)/(Inactive), no Deceased, Applicant rather than Current Applicant). `-05` shows
+  **Show Pupil on Family Portal** and a typo in ADAM itself: “Reson for Leaving School”.
+- **Family Detail Updates:** `-02` shows the **overview** tab, not **General Information**. `-04` has
+  no **Courtesy email** control. `-08` heads fields **First Parent** rather than prefixing each.
+  `-10` says “No automatic updates”; the option is **No forced updates**. `-11` shows **Log in with a
+  passkey**; the text says **Confirm with a passkey**. `-05` is a 2018 email with the old
+  `familyupdate.php` link.
+- **Labels:** `-03`'s measurements are on the right, not the left; the page is titled **Edit Label
+  Sizes**, the text says “Manage Label Sizes”.
+- **Learning Support and Accommodations:** `-09` shows the old Site Settings tabs.
+- **Mark Book Administration:** `-06` and `-09` show **Create assessment** where the text says
+  “Next”. `-08` copies from the teacher's own class with **Link** chosen, which the text says never
+  happens. `-15` repeats the `-10`/`-13` crop and has no Examinations section. `-29` shows an existing
+  assessment where the text describes a new one.
+- **Medical Module:** `-02` and `-06` say **Add new Medical Examination Type/Metric**; the text says
+  **Add**. `-03`'s help text says staff instructions appear on the form, which the page's warning
+  denies. `-07` says **Options for Choice**.
+- **Messaging Centre:** `-19` is an old attachment screen (five fixed rows, **Mark as confidential**)
+  that contradicts `-08` and the text.
+- **Moodle Integration:** `-02` sets the course category to “Academic”; the running example says
+  “Subject Resources”.
+- **Online Applications:** `-01` lists five email templates; the text lists eight.
+- **Online Applications (parents' guide):** `-04` shows the error below the fields; the text says
+  above the form.
+- **Parent and Pupil Portal:** `-04` is the old Parent Login page, without passkeys.
+- **Psychometric Testing:** `-01` to `-11` are an older interface: `-03` says **Add new Psychometric
+  Assessment**, `-06` lacks **Comment** and **Report**, `-10` shows every pupil as “0 years 7 months”,
+  `-11` is titled **Edit Evaluation Results**.
+- **Pupil Comments:** `-03` is headed **Student Comments**; `-04` says “privileges to view sensitive
+  information” where the text says “permissions to view sensitive comments”.
+- **Pupil Information:** `-02`'s button is **Add these pupils to the family**.
+- **Records and Points Administration:** `-03` describes an **Options** points type the text omits;
+  `-04` has no **Qty** column.
+- **Report Comments:** `-03`, `-17`, `-18`, `-19` say **General Syllabus Comment**.
+- **Reporting Period Administration:** `-05` shows a term with no year, which the text says is now
+  always shown.
+- **Result and Aggregate Audit:** `-02` shows a pull of −2.67 in red; the text says red means 5 marks
+  or more.
+- **Roll Calls:** `-17` says **Roll Call Finish Time** (text: End Time); `-19`'s key shows Absent as a
+  red dotted circle (text: a red cross).
+- **SA-SAMS Export:** `-03` shows the Administration menu where the text expects the validation
+  report.
+- **Sign-up Module:** `-02` uses the old setting names (the text has the **Default …** names).
+- **SMS Services:** `-06` has no API token or **Regenerate** button; `-07`, `-08`, `-10` list no
+  SMSGuys.
+- **Staff Information:** `-11` has no name card or **Skip for now**, unlike `-23` and the text.
+- **Staff Photographs:** `-05`, `-06` and `-09` are pupil screens, and the text says “pupil” in two
+  places. The page also says a repository upload does not change the photo; Pupil Photographs says it
+  does.
+- **Subjects:** `-07` has 13 language fields; the text says eleven official languages.
+- **Third Party Integration:** `-02` has no **Ed-Admin Grade Definitions** field.
+- **Timetable Module:** `-19` has a date filled in; the text says one is yet to be chosen. `-13` says
+  “N lessons assigned”, not classes.
+- **Two-Factor Authentication for Administrators:** `two-factor-authentication-11` shows the old
+  **Window** setting, not **Time Drift**; `-01`'s **Last Signed In** column is not mentioned.
+- **Old styling only**, no contradiction found: Configuring Logins `-07`, Deleting Information `-01`,
+  Enrolment Process `-13`, `-18`, `-19`, Mail Logging `-02`, Mark Book Administration `-20`, `-22` to
+  `-30`, Medical Module `-01`, Records and Points `-07`, Reporting Period Administration `-01`, `-11`
+  to `-16`, Staff Information `-08`, `-13`, `-14`, Subjects `-01`, Aggregated Results `-04`.
+
+---
+
+## Text faults found on 2026-12-10
+
+Found while writing the glossary and fixing “see above” references. Check each against ADAM first.
+
+- **LURITS:** `lurits.md` says ADAM no longer submits to LURITS, but `school-information.md` and
+  `sa-sams-export.md` still refer to “the LURITS export”.
+- **Grades:** `grade-settings.md` says -3 to 12; `api-reporting.md` says -3 to 13 (Post Matric).
+- **Roll calls:** the Role Rules table in `roll-calls.md` says “on-demand (Free) roll calls”, as if
+  the two types were one.
+- **Attendance registers:** `attendance-registers.md` says adding registers ends with 2026;
+  `roll-calls.md` says the whole module goes.
+- **Academic Points:** “one of three things”, followed by four.
+- **Document Repository:** “All uploads are optional and cannot be forced”, then a **Mandatory**
+  setting. Line 9 has a broken “(see page )”.
+- **POPI Act:** called pending in `database-field-management.md` and `pupil-comments.md`, in force
+  in `api-access-to-adam.md`.
+- **Wrong links:** “SA-SAMS exports” in `staff-absentees.md` and `year-end-functions.md` goes to
+  `roll-calls.md`; “publishing date” in `report-publishing.md` goes to time frames, not *Adding a new
+  Reporting Period*.
+- **Cron Service:** says every 5 minutes; the crontab line `* * * * *` runs every minute.
+- **Communication Policies:** gives the ECT Act as 2005; it is believed to be 2002.
+- **CSV:** expanded as “Comma Separated Variable” in two places.
+- **References with no target**, left as they were: “the Active Directory/LDAP authentication
+  mentioned above” (`moodle-integration.md`), “the actions in the Active section”
+  (`family-detail-updates.md`), “categories (see above)” (`database-field-management.md`), “the same
+  colour coding as above” (`sign-up-module.md`), and “The screen that follows shows some commonly
+  used shortcuts” with no picture (`pupil-information.md`).
 
 ---
 

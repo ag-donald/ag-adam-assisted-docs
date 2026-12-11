@@ -1,3 +1,7 @@
+---
+description: A checklist of reporting settings to review in ADAM at the end of a term or semester, before reports are published, emailed or printed.
+---
+
 # Reporting Checklist
 
 At the end of a term or a semester, it’s useful to have a list of things to check and ensure that you’ve done. Not all of the following apply to every scenario, but hopefully this is a useful list to help you cover every base. If there is something that you would like us to add, please email it through!
@@ -32,7 +36,7 @@ At the end of a term or a semester, it’s useful to have a list of things to ch
 
 -   [Emailing reports](report-publishing.md#emailing-reports)
 
--   As before, review the permissions and ensure that parents have the permission to view reports on the portal. Even if you do not make use of the portal, ensure that they have this permission otherwise ADAM will not email them their report.
+-   As in the Parent and Pupil Portal checks, review the permissions and ensure that parents have the permission to view reports on the portal. Even if you do not make use of the portal, ensure that they have this permission otherwise ADAM will not email them their report.
 -   Do a dummy run!
 -   Make sure that you choose the option to refresh the archived copy as you send the reports to prevent possibly old versions of reports.
 

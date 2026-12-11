@@ -1,3 +1,7 @@
+---
+description: How ADAM administrators create, suspend and manage API tokens and document permissions, and how programs authenticate and call the ADAM API.
+---
+
 # API Access to ADAM
 
 ## Introduction the ADAM API
@@ -22,7 +26,7 @@ random set of characters to be used as the API key and you are strongly encourag
 > [!WARNING]
 > It is vitally important that the token is kept confidential between the person issuing it and the person using it.
 > Anyone who knows the token will be able to access the API. Please read
-> the [Best Practices](#best-practice-security-principals) section below for further information.
+> the [Best Practices](#best-practice-security-principals) section for further information.
 
 Each API token can be given access to one or more [API resources](#api-resources). Anyone who knows the API token can
 access all the resources that have been allocated to that token.
@@ -38,7 +42,7 @@ In ADAM: Navigate to **Administration → Security Administration → Manage API
 A list of existing API tokens will be shown. Click on **Add new API Token** to begin the process of creating a new
 Token.
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-01.png)
+![The Manage API Tokens form for a new token, showing the generated Token value, a Resources list with endpoints such as APIRequests/test/get, a Notes field and the Save Token button](assets/screenshots/api-access-to-adam/api-access-to-adam-01.png)
 
 1. A random 30-character **token** will be generated. This should be left unmodified unless you have a very specific
    reason to do so. Once set, token values cannot be changed. If you need to change the token, you must delete the
@@ -79,7 +83,7 @@ its resources and notes, but is rejected by the API until it is reactivated. Thi
 service from accessing ADAM temporarily — for example while you investigate unexpected activity — without losing the
 token and having to reconfigure the external system with a new one later.
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-05.png)
+![The Manage API Tokens list with Token, Resources, Notes, Modified, Staff Member, Status and Actions columns, two Active tokens, and the suspend button circled in the first row](assets/screenshots/api-access-to-adam/api-access-to-adam-05.png)
 
 To suspend an active token, click **suspend** in the **Actions** column of that token’s row. You will be asked to
 confirm with the message “Suspend API token? This immediately blocks all requests using this token.” Once confirmed,
@@ -88,7 +92,7 @@ the token’s **Status** changes to **Suspended** and ADAM shows the message “
 A suspended token is clearly marked in the list, and its **Actions** column offers **reactivate** in place of
 **suspend**.
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-06.png)
+![The Manage API Tokens list showing a token with the Status Suspended, and the reactivate button circled in its Actions column](assets/screenshots/api-access-to-adam/api-access-to-adam-06.png)
 
 To bring a suspended token back into use, click **reactivate** in the **Actions** column of that token’s row. Its
 **Status** returns to **Active** and ADAM shows the message “The API token has been reactivated.”
@@ -151,7 +155,7 @@ category, grouped under **Families**, **Pupils**, **Site** and **Staff**. There 
 the token holds, such as `documents/list:get` or `documents/upload:post`. Tick a box to let the token call that endpoint
 on that category, then click **Save Permissions**.
 
-![](assets/screenshots/api-access-to-adam/api-access-to-adam-07.png)
+![The document category permissions grid, with one row per category under Families and Pupils and columns for documents/list:get, document:get, download:get, upload:post and document:patch, with Admissions ticked in every column](assets/screenshots/api-access-to-adam/api-access-to-adam-07.png)
 
 In this example, the token may list, read and download documents in four categories. In **Admissions** it may also
 upload documents, and rename or move them.
@@ -204,19 +208,19 @@ All API requests should be authenticated using a Bearer Token.
 Authenticating with the token value svyzBvkuuXLdJwV7YcdYsQFVX5ha54 would yield the following header:
 
 ```
-Authorize: Bearer svyzBvkuuXLdJwV7YcdYsQFVX5ha54
+Authorization: Bearer svyzBvkuuXLdJwV7YcdYsQFVX5ha54
 ```
 
-ADAM also will accept a Basic Authorization header with an arbitrary username. Authenticating with the username apitoken
-token value `svyzBvkuuXLdJwV7YcdYsQFVX5ha54` would yield the following header:
+ADAM also accepts HTTP Basic authentication, with any username and the token as the password. Authenticating with the
+username `apitoken` and the token value `svyzBvkuuXLdJwV7YcdYsQFVX5ha54` would yield the following header:
 
 ```
-Authorize: Basic YXBpdG9rZW46c3Z5ekJ2a3V1WExkSndWN1ljZFlzUUZWWDVoYTU0
+Authorization: Basic YXBpdG9rZW46c3Z5ekJ2a3V1WExkSndWN1ljZFlzUUZWWDVoYTU0
 ```
 
 ### API Requests
 
-All API requests, as listed below, should be prefixed with the “api” folder to make the URL end-point:
+All API requests, as listed under [API Resources](#api-resources), should be prefixed with the “api” folder to make the URL end-point:
 
 ```
 https://*adam.example.com*/api/
@@ -284,6 +288,14 @@ The ADAM API is organised by module. Each page below documents the endpoints for
 - [Reporting](api-reporting.md)
 - [Subjects](api-subjects.md)
 - [Other Endpoints](api-other-endpoints.md)
+
+### OpenAPI Specification
+
+The same endpoints are published as an [OpenAPI 3.1 specification](https://help.adam.co.za/openapi.json), which
+tools such as Postman and Insomnia, client-code generators and AI coding assistants can read directly. It is generated
+from these pages every time the manual is published, so the two always agree. Each operation's description is the
+entry from these pages, and its `x-adam-permission` names the resource to grant to a token, such as
+`pupils/image:get`. Set the server's `host` to your school's ADAM address.
 
 ## Trying the API
 

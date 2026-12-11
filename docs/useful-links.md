@@ -1,3 +1,7 @@
+---
+description: How to create, order and delete Useful Links in ADAM, and choose whether each link is shown to staff, families or pupils.
+---
+
 # Useful Links
 
 Useful Links are short, named web links that ADAM displays to your users. They are an easy way to point staff, parents and pupils to the resources they use most often, such as your school website, a library catalogue, a homework portal, a calendar of events or a payment page.
@@ -12,7 +16,7 @@ Each user only ever sees the links that have been flagged for them:
 * **Families** see their links on the Family Portal home page.
 * **Pupils** see their links on the Pupil Portal home page.
 
-![](assets/screenshots/useful-links/useful-links-03.png)
+![A Useful Links card showing two links, School Website and School Policies, each with an external-link icon](assets/screenshots/useful-links/useful-links-03.png)
 
 The family and pupil links are only useful once you have opened the portals to those audiences. See [Parent and Pupil Portal](parent-and-pupil-portal.md#parent-and-pupil-portal) for how to enable portal access.
 
@@ -26,13 +30,13 @@ To manage your links, go to the “**Administration**” tab, and under the “*
 
 This screen lists every link you have created, showing its **Name**, **URL** and which audiences — **Staff**, **Families** and **Pupils** — it is visible to. Each link has its own **edit**, **up**, **down** and **delete** buttons in the **Actions** column.
 
-![](assets/screenshots/useful-links/useful-links-01.png)
+![The Manage Useful Links page, with the Add new Link button and a list of links showing Name, URL, whether each is shown to Staff, Families and Pupils, and edit, up, down and delete buttons](assets/screenshots/useful-links/useful-links-01.png)
 
 ### Adding or Editing a Link
 
 Click the “**Add new Link**” button to create a link, or the “**edit**” button beside an existing one. Either way you are presented with the same form, grouped into sections.
 
-![](assets/screenshots/useful-links/useful-links-02.png)
+![The Add Link form, with Link Name, Link URL, Link Description and Open in new window under Link Information, Show to staff set to Yes and Show to families and pupils set to No under Visible to, List Order under Sorting, and the Save this Link button](assets/screenshots/useful-links/useful-links-02.png)
 
 Under **Link Information**:
 
@@ -65,4 +69,4 @@ To remove a link, click the “**delete**” button beside it and confirm when p
 
 Access to the management screen is governed by a permission, grouped under **Site Admin → Useful Links** when [editing a staff permission group](security-administration-for-staff.md#security-administration-for-staff). The option reads “**Edit the ‘Useful Links’ that appear for staff, families and pupils**”. Grant it to the staff members who should be able to add, edit and remove these links.
 
-![](assets/screenshots/useful-links/useful-links-04.png)
+![The Useful Links permission, a ticked box reading Edit the 'Useful Links' that appear for staff, families and pupils (links_edit), with its description](assets/screenshots/useful-links/useful-links-04.png)

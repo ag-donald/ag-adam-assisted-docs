@@ -1,8 +1,14 @@
+---
+description: Introduction to the ADAM manual for administrators and users, with where to get support, how to suggest changes, and the licence terms.
+---
+
 # Welcome to ADAM!
 
 This online manual is designed to lead system administrators and users through the most common aspects of managing an ADAM database. This guide should also enable administrators to provide their users with competent user support.
 
 The whole manual is also available as a single PDF, for offline reading or printing: [download the ADAM Instruction Manual](/adam-manual.pdf).
+
+If a term in the manual is unfamiliar, whether it is one of ADAM's own or a South African education term such as LURITS or SA-SAMS, the [Glossary](glossary.md#glossary) explains it.
 
 ## Additional Support
 

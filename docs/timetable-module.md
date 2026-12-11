@@ -1,3 +1,7 @@
+---
+description: How to set up timetables, daily schedules, lessons and calendar days in ADAM, import from Timetabler, and subscribe to a timetable in a calendar app.
+---
+
 # Timetable Module
 
 The timetable module displays current timetables in ADAM for staff and pupils, and allows both to subscribe to their timetables using third-party calendar software, including Google Calendar, Microsoft Outlook and the Calendar App on iPhones and iPads.
@@ -10,11 +14,11 @@ The process of creating a timetable is a reasonably simple one. Usefully, one sc
 
 Start by visiting the **Administration** tab. Look under the **Timetables** heading and click on **Manage timetables**
 
-![](assets/screenshots/timetable-module/timetable-module-02.png)
+![The Manage timetables page, with the Add new Timetable link and the Timetables table listing a timetable with edit, disable, days and lessons actions](assets/screenshots/timetable-module/timetable-module-02.png)
 
 To add a new timetable, click on the **Add new Timetable** option at the top of the page.
 
-![](assets/screenshots/timetable-module/timetable-module-03.png)
+![The Add Timetable form, with the Time Table Name and Time Table Notes fields and the Save this Timetable button](assets/screenshots/timetable-module/timetable-module-03.png)
 
 #### Adding Days to a Timetable
 
@@ -22,15 +26,15 @@ A timetable will be made up of a number of days. It is useful to clarify some te
 
 Timetables that have a simple five-day schedule where Mondays are Mondays (which sounds obvious!) or perhaps have a two week schedule where Mondays could be “Monday A” or “Monday B” are said to be **fixed timetables**. Some schools use a rolling schedule where the first day of school is “Day 1” which is followed by “Day 2”. Once you reach the end of a cycle, you start back at “Day 1” again. These are called **rolling timetables**.
 
-This difference will be important later when setting up the calendar.
+This difference will be important when setting up the calendar (see [Adding Days to a Calendar](#adding-days-to-a-calendar)).
 
 Once you have added your timetable, click on the **days** link that appears next to it:
 
-![](assets/screenshots/timetable-module/timetable-module-04.png)
+![The Timetables table, listing a timetable with its edit, disable, days and lessons actions](assets/screenshots/timetable-module/timetable-module-04.png)
 
 On the next screen, enter as many days as you need for your timetable:
 
-![](assets/screenshots/timetable-module/timetable-module-05.png)
+![The Edit Timetable Days page, with a Day Number, Day Name and Short Name for each day, from Monday A to Friday B, three blank rows, and the Save this schedule button](assets/screenshots/timetable-module/timetable-module-05.png)
 
 Initially, only 10 days will be shown. If you require more days, simply save the first ten and then three blank days will be added to the bottom. You can continue to add an indefinite number of days.
 
@@ -48,23 +52,23 @@ Importantly, at a minimum, a schedule applies to one grade on one day. A single 
 
 To add a new schedule, navigate to **Administration**, then under the **Timetables** heading, click on **Manage schedules**.
 
-![](assets/screenshots/timetable-module/timetable-module-07.png)
+![The Manage Daily Schedules page, with the Add new Time Table Schedule link and a table of schedules showing each one’s Short name and Notes, with edit, disable and schedule actions](assets/screenshots/timetable-module/timetable-module-07.png)
 
 To add a new schedule click on the **Add new Time Table Schedule** link. To edit one, please click on the corresponding **edit** option.
 
-![](assets/screenshots/timetable-module/timetable-module-08.png)
+![The Edit Time Table Schedule form, with the Schedule Name, Short and Schedule Notes fields and the Save this Time Table Schedule button](assets/screenshots/timetable-module/timetable-module-08.png)
 
 Note that if you disable a schedule that is already in use (either for a day gone by or perhaps a day still coming in your timetable calendar), it will not have any impact. However, it will no longer show as an option for an available schedule when you edit the day in the calendar.
 
 To edit the times for a schedule, click on the corresponding **schedule** link shown on the right in the table of schedules that you’ve created.
 
-![](assets/screenshots/timetable-module/timetable-module-09.png)
+![The Change Time Table Schedule page for a weekday schedule, listing each Period with its Name, Start and End times, and the Save this schedule button](assets/screenshots/timetable-module/timetable-module-09.png)
 
 For each lesson, simply enter the start and end times. Each period also has an optional **Name**, which is useful where a period is known by something other than its number — a registration period or an assembly, for example.
 
 Note that if, for example, a certain schedule requires that you move lesson 7 to the start of the day, that this is easily achieved. It is also possible to drop a lesson. The schedule below illustrates two points:
 
-![](assets/screenshots/timetable-module/timetable-module-10.png)
+![The Change Time Table Schedule page for the Guest speaker schedule, where period 1 has no times and period 7 runs from 0800 to 0845, before period 2 at 0845](assets/screenshots/timetable-module/timetable-module-10.png)
 
 Firstly, note that lesson 1 has no times associated with it. In this schedule, there will not be a lesson 1. Note also the start and end times of lesson 7. This lesson will be scheduled to happen first in the day, ending at 08h45 and this is then followed by lesson 2 which starts at 08h45.
 
@@ -72,27 +76,27 @@ Firstly, note that lesson 1 has no times associated with it. In this schedule, t
 
 https://www.youtube.com/watch?v=wkhb8lUUIfc
 
-The steps above setup the framework for the timetable. It is now time to capture the actual lessons.
+The steps in [Creating a Timetable](#creating-a-timetable) and [Creating Daily Schedules](#creating-daily-schedules) setup the framework for the timetable. It is now time to capture the actual lessons.
 
 From the **Manage timetables** menu option, click on the **lessons** link next to the corresponding timetable.
 
-![](assets/screenshots/timetable-module/timetable-module-12.png)
+![The Timetables table, listing a timetable with its edit, disable, days and lessons actions](assets/screenshots/timetable-module/timetable-module-12.png)
 
 Next to each grade, ADAM shows the number of classes that have been assigned to lessons. Click on the **edit** link to edit a particular grade’s timetable:
 
-![](assets/screenshots/timetable-module/timetable-module-13.png)
+![The Edit Timetable Lessons page, listing each grade with the number of lessons assigned and edit and view actions](assets/screenshots/timetable-module/timetable-module-13.png)
 
 At the top of the screen is a list of all the classes that are assigned to that grade, along with instructions for the screen and a note of the maximum number of lessons that any of your enabled schedules allows:
 
-![](assets/screenshots/timetable-module/timetable-module-14.png)
+![The top of the lesson screen for Grade 12, with the instructions, the maximum number of lessons in any enabled schedule, a Filter box and the list of the grade’s classes](assets/screenshots/timetable-module/timetable-module-14.png)
 
 The **Filter** box allows you to type any part of a class as it is displayed, in order to limit the classes that are shown. You can filter by part of the subject name, part of the teacher’s name, or part of the class description. If your timetable has a group of subjects that are always timetabled together — often called “lines” or “choices” in high school timetables — you might include the line number in the class description, and can then filter on that. Below, the list has been narrowed to the Mathematics classes:
 
-![](assets/screenshots/timetable-module/timetable-module-15.png)
+![The Filter box with Mat typed in it, so that the class list shows only the four Grade 12 Mathematics classes](assets/screenshots/timetable-module/timetable-module-15.png)
 
 Lessons are captured by **dragging a class from the list at the top and dropping it onto a lesson slot** in the grid below. The list of classes stays in view as you scroll down the grid, so it is always within reach.
 
-![](assets/screenshots/timetable-module/timetable-module-16.png)
+![The class list at the top of the lesson screen above the timetable grid, where each lesson slot for Monday A holds cards for the classes in that period, with a detail link at the end of the row](assets/screenshots/timetable-module/timetable-module-16.png)
 
 Each class sits in its lesson as a small card. To take a class out of a lesson, click the **×** on its card. A class already on the timetable can be moved to a different lesson by dragging it there; hold **Ctrl** as you drop it to leave the original in place and put a copy in the new lesson.
 
@@ -101,7 +105,7 @@ Each class sits in its lesson as a small card. To take a class out of a lesson, 
 
 Where the same change is needed in more than one place, click the cards to select them first — a selected card is outlined — and then drag any one of them to move or copy the whole selection in a single action. Selections in the list at the top and selections in the grid are independent of one another: selecting in one clears the other.
 
-![](assets/screenshots/timetable-module/timetable-module-17.png)
+![The timetable grid with two cards for the same Grade 12 Mathematics class outlined as selected, in lessons 3 and 5 on Monday A](assets/screenshots/timetable-module/timetable-module-17.png)
 
 Above, two of Mr Mann’s Grade 12 Mathematics lessons have been selected, in lessons 3 and 5 on Monday A.
 
@@ -147,7 +151,7 @@ Each teacher in the file has a list of staff. ADAM matches a teacher by surname 
 
 **Subjects for new classes**
 
-This section appears only when the import will create new classes (see below). For each subject code in the file, choose the ADAM subject that the new classes belong to.
+This section appears only when the import will create new classes (see [Checking What the Import Will Do](#checking-what-the-import-will-do)). For each subject code in the file, choose the ADAM subject that the new classes belong to.
 
 Click **Save and continue**. If you ticked or unticked **Split this grade by line**, ADAM shows this page again, so that you can choose the ADAM grade for each line.
 
@@ -155,7 +159,7 @@ Click **Save and continue**. If you ticked or unticked **Split this grade by lin
 
 The **Check what the import will do** page shows what the import will create. If an item still needs a choice, the page says so and offers **Back to the mappings**.
 
-![](assets/screenshots/timetable-module/timetable-module-26.png)
+![The Check what the import will do page, with a warning that one grade was not imported, a summary of the new timetable, the Timetable name field, the Needs your choice section and the Import the timetable button](assets/screenshots/timetable-module/timetable-module-26.png)
 
 Warnings at the top of the page say, for example, that the file has more periods a day than your largest schedule. Lessons in those periods are imported, but do not appear on anyone’s timetable until a schedule has that many periods. If you left anything out of the import, a warning lists it.
 
@@ -179,7 +183,7 @@ If you unticked every class for an item under **Needs your choice**, ADAM shows 
 
 You can leave part of the file out of an import. On the **Check how the timetable matches ADAM** page, tick **Do not import** below a grade to leave its lessons out. You do not need to choose an ADAM grade for it, or match teachers who teach only in that grade, so a grade that does not match ADAM cannot stop the rest of the timetable from importing. Tick **Do not import the staff meetings** to leave out the meetings. The **Check what the import will do** page lists what is left out.
 
-![](assets/screenshots/timetable-module/timetable-module-25.png)
+![Part of the Check how the timetable matches ADAM page, with Do not import ticked below a grade’s list of ADAM grades, and the Do not import the staff meetings tick box](assets/screenshots/timetable-module/timetable-module-25.png)
 
 This lets a school import its timetable in two parts, for example the junior and senior grades now and the Sixth Form later. Each import creates its own timetable. Leave the staff meetings out of the second import, or every meeting is created twice.
 
@@ -223,11 +227,11 @@ For example, you may wish to schedule Grade 12s separately so that you can take 
 
 It is possible to edit existing days or add individual days to the timetable. To do this, click on the **edit** link next to a day, or on **Add a single date to the calendar**. Both lead to the same form, which is shown below with a date yet to be chosen.
 
-![](assets/screenshots/timetable-module/timetable-module-19.png)
+![The Add a Day form, with a warning that existing calendar entries for the date will be replaced, a Date field, a Day and Schedule list for each grade, and the Save the calendar entries button](assets/screenshots/timetable-module/timetable-module-19.png)
 
 On this page, you can change the schedule for one or more grades and change the day that is associated with each grade.
 
-If you have a guest speaker on a specific day, you can change the schedule for that day by first creating a new schedule (see above) and then assigning that schedule to the grades.
+If you have a guest speaker on a specific day, you can change the schedule for that day by first creating a new schedule (see [Creating Daily Schedules](#creating-daily-schedules)) and then assigning that schedule to the grades.
 
 If you wish to run the timetable from a different day, simply choose the new day from the dropdown list. Note that ADAM does not do any checking to ensure that there are no clashes. Thus if you mix days that result in any timetabling clashes - intentionally or accidentally - ADAM will not alert you to this fact in any way.
 
@@ -237,7 +241,7 @@ It is also possible to set no lessons for a particular grade (perhaps they are o
 
 On public holidays, you may wish to remove the lessons from the timetable. From the screen that lists the calendar days, click on the **remove** link next to the date of a public holiday.
 
-![](assets/screenshots/timetable-module/timetable-module-20.png)
+![The list of calendar days, showing the timetable day and schedule for each grade on each date, with edit and remove actions](assets/screenshots/timetable-module/timetable-module-20.png)
 
 ## Subscribing to a Timetable
 
@@ -250,7 +254,7 @@ The exact method of adding a calendar to these programs is different and you are
 1.  Your ADAM installation must be visible from the greater Internet. Typically, if you can work on ADAM from home, this is in place.
 2.  You will need the URL of your timetable. ADAM provides this as a **Subscribe to …’s Calendar** link at the top of the calendar, whether staff or pupil. Clicking the link hands the calendar to whichever application your computer uses for calendars; if that does not work, the note alongside it leads to step-by-step instructions for the common ones. You can also right-click the link, copy the link address, and paste it into your calendar app yourself.
 
-![](assets/screenshots/timetable-module/timetable-module-22.png)
+![The Calendar section of a staff member’s timetable, with View Timetable and PDF Timetable links and a Subscribe link to the staff member’s calendar, with a note leading to further instructions](assets/screenshots/timetable-module/timetable-module-22.png)
 
 > [!NOTE]
 > Please note that [pupils require permissions](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) to view and subscribe to their calendars in the Parent and Pupil Portal.
@@ -261,7 +265,7 @@ When you copy the timetable URL for the first time, ADAM will generate a random 
 
 However, it may happen that you wish to change this random key to prevent someone who has access to your timetable from continuing to receive updates to it. This can be done using the option at the foot of your calendar:
 
-![](assets/screenshots/timetable-module/timetable-module-24.png)
+![The foot of a staff member’s calendar, with a note that all subscriptions can be stopped by resetting the calendar link](assets/screenshots/timetable-module/timetable-module-24.png)
 
 > [!WARNING]
 > Changing this calendar link will cause *all* existing calendar subscriptions to break. You will need to resubscribe any calendars that you use to the new link.

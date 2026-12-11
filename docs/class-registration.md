@@ -1,3 +1,7 @@
+---
+description: How to register pupils into classes in ADAM, by class or by pupil, including back-dated registrations and changing registration dates.
+---
+
 # Class Registration
 
 While the word “Class” implies an academic group of pupils, please be aware that ADAM uses a very broad definition and this covers any group of pupils that has a teacher in charge. This includes, for example, sports teams, clubs and societies as well as academic classes.
@@ -22,7 +26,7 @@ https://www.youtube.com/watch?v=CN8B3F93-_M
 
 Once you have chosen a class, you will be presented with two lists – the left showing pupils currently in the class, and the right showing pupils who are not registered for any classes in the subject.
 
-![](assets/screenshots/class-registration/class-registration-04.png)
+![The class registration page with a Registered list of pupils on the left, a Not registered list on the right, add and remove buttons between them, and the Show students from and Add students from an existing class options below](assets/screenshots/class-registration/class-registration-04.png)
 
 ### To add individual pupils to the class
 
@@ -51,33 +55,33 @@ Navigate to **Classes → Registration Administration → Enter back-dated regis
 
 Choose the reporting period that you would like to register the pupil for:
 
-![](assets/screenshots/class-registration/class-registration-06.png)
+![The first step of Back-Dated Class Registration, with a Reporting Period drop-down and a Next button](assets/screenshots/class-registration/class-registration-06.png)
 
 Now select the name of the pupil to register:
 
-![](assets/screenshots/class-registration/class-registration-07.png)
+![The Back-Dated Class Registration page for Term 1, with a pupil chosen in the Pupil field and a Next button](assets/screenshots/class-registration/class-registration-07.png)
 
 ADAM will then show a list of classes that the pupil was registered for when the selected reporting period ended. Choose a new subject from the list at the bottom and click on **Add Subject**.
 
-![](assets/screenshots/class-registration/class-registration-08.png)
+![The Back-Dated Class Registration page listing the classes a pupil was registered for during Term 1, with a New subject drop-down set to IsiZulu and an Add subject button](assets/screenshots/class-registration/class-registration-08.png)
 
 Finally, choose the class that the pupil should be added to and click on the button:
 
-![](assets/screenshots/class-registration/class-registration-09.png)
+![The Back-Dated Class Registration page for the IsiZulu subject, with a New class drop-down and a Back-date a registration to this class button](assets/screenshots/class-registration/class-registration-09.png)
 
 The pupil is now registered in that class for that reporting period.
 
 ### Changing the Registration Dates for a Pupil
 
-It may be necessary to change the start and end dates for a pupil’s registration into a class - this can be useful if the back-dated registrations (above) doesn’t solve the problem. This can also be used to remove pupils from a class retroactively.
+It may be necessary to change the start and end dates for a pupil’s registration into a class - this can be useful if the back-dated registrations (see [Registering a Pupil into a class for past reporting periods](#registering-a-pupil-into-a-class-for-past-reporting-periods)) doesn’t solve the problem. This can also be used to remove pupils from a class retroactively.
 
 Call up the pupil’s profile and visit their **classes** section. Scroll down to view the **Class Change Record**.
 
-![](assets/screenshots/class-registration/class-registration-10.png)
+![A pupil's Class Change Record, listing each class registration with its start date, the word present and a grey pencil edit icon, beside the Change Class Registrations options](assets/screenshots/class-registration/class-registration-10.png)
 
 Next to each entry is a light-grey pencil icon. You can click on the icon to edit the record.
 
-![](assets/screenshots/class-registration/class-registration-11.png)
+![The Modify class registration dates page, showing the Pupil, Class, Registration Start Date, Current Registration set to Yes, an empty Registration End Date, Last Change By and a Save dates button](assets/screenshots/class-registration/class-registration-11.png)
 
 Modify the start date to reflect the required date.
 
@@ -94,13 +98,13 @@ If you wish to register classes for an **individual pupil**, which you might wis
 
 On the “**Classes**” tab, click on “**Subject registrations for a pupil**” under the “**Registration Administration**” heading.
 
-![](assets/screenshots/class-registration/class-registration-13.png)
+![The Subject Registrations search page, with a Pupil's Name field and a Next button](assets/screenshots/class-registration/class-registration-13.png)
 
 Search for the pupil you wish to enrol and click on the **Next >** button.
 
 At list of current classes is shown for the pupil:
 
-![](assets/screenshots/class-registration/class-registration-14.png)
+![The Subject Registrations list for a pupil, with Subject, Assigned Classes, Teacher and Options columns and drop and change buttons for each subject](assets/screenshots/class-registration/class-registration-14.png)
 
 Next to each subject is an option to **drop** the subject altogether or to **change** classes within the same subject. The distinction is important here. Dropping will remove any marks from open Reporting Periods whereas changing will transfer marks from one class to another.
 
@@ -110,12 +114,12 @@ One can also add a single new class if required.
 
 Clicking on **drop** will produce this confirmation page in ADAM:
 
-![](assets/screenshots/class-registration/class-registration-15.png)
+![A confirmation page asking whether the pupil must drop Swimming, with Yes and No buttons](assets/screenshots/class-registration/class-registration-15.png)
 
 Confirm by clicking on **Yes**.
 
 If you change a class, ADAM will show other available classes in the same grade as the pupil to choose from:
 
-![](assets/screenshots/class-registration/class-registration-16.png)
+![The Change Classes page, with a drop-down of other Afrikaans classes and Save the Change and Cancel buttons](assets/screenshots/class-registration/class-registration-16.png)
 
 Once the correct class has been chosen, click on **Save the Change** to confirm.

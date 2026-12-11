@@ -1,4 +1,5 @@
 ---
+description: The Reporting API endpoints in ADAM for reading reporting periods, results, markbooks, reports, comments, outcomes, standards and indicators.
 api_prefixes:
   - reporting
 ---
@@ -70,7 +71,7 @@ GET /api/reporting/results/<reportingperiod>
 
 #### Parameters {#reportingresultsget-parameters}
 
-- `<reportingperiod>` is the value of the reporting period identifier. See the `period_id` property returned in the Reporting/periods/get request above.
+- `<reportingperiod>` is the value of the reporting period identifier. See the `period_id` property returned in the [Reporting/periods:get](#reportingperiodsget-response) request.
 
 #### Response {#reportingresultsget-response}
 
@@ -332,7 +333,7 @@ GET /api/reporting/comments/<pupil>/<period>
 #### Parameters {#reportingcommentsget-parameters}
 
 - `<pupil>`: ADAM internal pupil identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportingcommentsget-response}
 
@@ -394,7 +395,7 @@ GET /api/reporting/outcomes/<pupil>/<period>
 #### Parameters {#reportingoutcomesget-parameters}
 
 - `<pupil>`: ADAM internal pupil identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportingoutcomesget-response}
 
@@ -451,7 +452,7 @@ GET /api/reporting/standards/<pupil>/<period>
 #### Parameters {#reportingstandardsget-parameters}
 
 - `<pupil>`: ADAM internal pupil identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportingstandardsget-response}
 
@@ -501,7 +502,7 @@ GET /api/reporting/indicators/<pupil>/<period>
 #### Parameters {#reportingindicatorsget-parameters}
 
 - `<pupil>`: ADAM internal pupil identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportingindicatorsget-response}
 
@@ -538,7 +539,7 @@ pupil.
 
 Each row carries two extra leading keys — `pupil_id` and `pupil_admin` — identifying the pupil the row
 belongs to. The remaining keys are exactly those of the pupil-scoped endpoint. The publication rules and
-`null` handling described in the note above apply identically.
+`null` handling described in the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response) apply identically.
 
 #### Request {#reportinggradecommentsget-request}
 
@@ -550,7 +551,7 @@ GET /api/reporting/grade/comments/<grade>/<subject>/<period>
 
 - `<grade>`: The grade identifier (required). Values are integers between -3 (Grade 0000) and 13 (Post Matric); negative values denote pre-primary grades.
 - `<subject>`: The internal subject identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportinggradecommentsget-response}
 
@@ -606,7 +607,7 @@ GET /api/reporting/grade/outcomes/<grade>/<subject>/<period>
 
 - `<grade>`: The grade identifier (required). Values are integers between -3 (Grade 0000) and 13 (Post Matric); negative values denote pre-primary grades.
 - `<subject>`: The internal subject identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportinggradeoutcomesget-response}
 
@@ -629,7 +630,7 @@ GET /api/reporting/grade/standards/<grade>/<subject>/<period>
 
 - `<grade>`: The grade identifier (required). Values are integers between -3 (Grade 0000) and 13 (Post Matric); negative values denote pre-primary grades.
 - `<subject>`: The internal subject identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportinggradestandardsget-response}
 
@@ -652,7 +653,7 @@ GET /api/reporting/grade/indicators/<grade>/<subject>/<period>
 
 - `<grade>`: The grade identifier (required). Values are integers between -3 (Grade 0000) and 13 (Post Matric); negative values denote pre-primary grades.
 - `<subject>`: The internal subject identifier (required).
-- `<period>`: Reporting period identifier (required). The period must be published (see the note above).
+- `<period>`: Reporting period identifier (required). The period must be published (see the Report detail endpoints and publication note in [Reporting/previousreports](#reportingpreviousreportsget-response)).
 
 #### Response {#reportinggradeindicatorsget-response}
 

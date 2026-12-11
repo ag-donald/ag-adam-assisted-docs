@@ -1,3 +1,7 @@
+---
+description: How staff set up and use passkeys to log in to ADAM with a fingerprint, face or screen lock, and how administrators revoke them.
+---
+
 # Passkey Authentication
 
 > [!NOTE]

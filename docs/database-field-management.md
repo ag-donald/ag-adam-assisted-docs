@@ -1,3 +1,7 @@
+---
+description: How administrators manage personal information fields, custom fields, input forms with Show when rules, and scratch list fields in ADAM.
+---
+
 # Database Field Management
 
 While the fields in ADAM are reasonably standard, there might be reason for a school to want to edit the headings and order of the fields. Some schools may choose not to use certain fields and would like to streamline the interface so that only the necessary fields appear.
@@ -8,11 +12,11 @@ With the arrival of the Protection of Personal Information (POPI) Act in the nea
 
 To manage sensitive information fields, please visit **Administration → Database Administration → Manage personal information fields**.
 
-![](assets/screenshots/database-field-management/database-field-management-01.png)
+![The Manage Personal Information Fields page, with a Select Data Fields drop-down set to Pupil Fields and an Edit button](assets/screenshots/database-field-management/database-field-management-01.png)
 
 You can manage personal information for Pupils, Staff and Families. Note carefully that this setting is used to ensure that these fields are erased when the information is no longer relevant. This should include, as examples, medical information and contact information. However, you should **not** set fields such as Names here since they will be erased and you will have unidentifiable information stored in your database. This is problematic from an archival perspective since if you are requested for historical educational records, you won’t have a way to access it.
 
-![](assets/screenshots/database-field-management/database-field-management-02.png)
+![The Pupil Fields list on Manage Personal Information Fields, with a data loss warning and Field Name, Field Description and Personal Info columns, where fields such as Allergies, Date of Birth and Cell Phone Number are ticked](assets/screenshots/database-field-management/database-field-management-02.png)
 
 Tick the fields that you consider to be sensitive and then click on the **Save** button at the bottom of the screen.
 
@@ -55,7 +59,7 @@ You will need to [add your custom data field to one or more input forms](#managi
 
 ### Editing custom fields
 
-You can edit any custom field by clicking on the **edit** link next to its entry. A description of the fields is [provided above](#adding-a-new-custom-field).
+You can edit any custom field by clicking on the **edit** link next to its entry. A description of the fields is provided under [Adding a new custom field](#adding-a-new-custom-field).
 
 ### Deleting custom fields
 
@@ -67,15 +71,15 @@ ADAM has a number of core and custom fields that can be customised. To manage th
 
 A list of customisable input forms will be displayed:
 
-![](assets/screenshots/database-field-management/database-field-management-03.png)
+![The Manage Input Forms list, with Table, Audience, Name and Actions columns, listing internal and external forms for families, pupils and staff, each with an edit button](assets/screenshots/database-field-management/database-field-management-03.png)
 
 Each form has an audience (internal vs external) which tells you whether the action is going to be performed by a staff member (which would be considered *internal*) or a parent (which would be considered *external*).
 
 Click on the **edit** button next to the form you would like to customise.
 
-![](assets/screenshots/database-field-management/database-field-management-04.png)
+![The Form Fields table for Online Application - Pupil Details, with Field, Section, Label, Help, Required and Show when columns and a remove button for each field](assets/screenshots/database-field-management/database-field-management-04.png)
 
-For each field, ADAM shows the internal field name, a Section header, a Label, Help and whether the field is required or not. You can also drag the ![](assets/screenshots/database-field-management/database-field-management-05.png) icon in order to change the ordering of the fields, and click on the **remove** button to remove the field from the form.
+For each field, ADAM shows the internal field name, a Section header, a Label, Help and whether the field is required or not. You can also drag the ![double-headed arrow](assets/screenshots/database-field-management/database-field-management-05.png) icon in order to change the ordering of the fields, and click on the **remove** button to remove the field from the form.
 
 -   The **Section** is the header that the fields appear under. All the fields in a single section should be ordered together here. You can use any section names that you’d like.
 
@@ -90,14 +94,14 @@ For each field, ADAM shows the internal field name, a Section header, a Label, H
 -   Again, this text can be customised to contain any information you want, but once more it is important to realise that this will not change how ADAM treats and interprets the field.
 
 -   The **Required** tick box will tell ADAM whether the value must be entered or not. The user will not be able to submit the form if they have not captured any data. A field that a [**Show when** rule](#show-when-rules) has hidden is never required.
--   The **Show when** column appears only on the forms that parents fill in. It lets you ask a question only when an earlier answer calls for it, and is described [below](#show-when-rules).
+-   The **Show when** column appears only on the forms that parents fill in. It lets you ask a question only when an earlier answer calls for it, and is described under [Showing a field only when it applies](#show-when-rules).
 -   ADAM allows for fields to be removed from the form by clicking on the **remove** button next to the field.
 
 -   Please be careful about removing fields that ADAM requires. Removing important fields can have deleterious consequences. Please reach out to the ADAM support for guidance if you are not sure.
 
 At the bottom of the page is a list of fields that can be added to the form.
 
-![](assets/screenshots/database-field-management/database-field-management-06.png)
+![The Unused Fields table at the bottom of the form, with Field, Section, Label, Help and Required columns and an add button for each unused field](assets/screenshots/database-field-management/database-field-management-06.png)
 
 Click on the **add** button and drag the field into the correct position on the form.
 
@@ -107,7 +111,7 @@ Click on **Save form information** when done.
 
 ADAM ships with one form for each purpose, but a school can create further external forms — for example a short pupil form that asks only for medical information, for use in a [detail update profile](family-detail-updates.md#configuring-an-update-profile).
 
-Click on **Create New External Form** at the top of the list of forms. Type a **Form Name** and an optional **Description**, choose the **Table** the form belongs to (**Pupils**, **Families** or **Staff**), and click on **Create Form**. ADAM copies every field from the matching default update form — **Online Update - Pupil Details**, **Online Update - Family Details** or **Update Personal Staff Details** — including its sections, labels, help, **Required** settings and **Show when** rules. Then edit the new form as described above.
+Click on **Create New External Form** at the top of the list of forms. Type a **Form Name** and an optional **Description**, choose the **Table** the form belongs to (**Pupils**, **Families** or **Staff**), and click on **Create Form**. ADAM copies every field from the matching default update form — **Online Update - Pupil Details**, **Online Update - Family Details** or **Update Personal Staff Details** — including its sections, labels, help, **Required** settings and **Show when** rules. Then edit the new form as described under [Managing Data Input Forms](#managing-data-input-forms).
 
 A form that your school created shows a **delete** button in the list, as long as no detail update profile uses it. ADAM’s own forms cannot be deleted.
 
@@ -190,7 +194,7 @@ The options for managing the scratch list fields are found on the **Administrati
 
 Choose which type of scratch list fields you want to manage and click on the **edit** button.
 
--   Ordering the fields: If you wish to change the order that the fields are displayed in, you can do so by dragging the ![](assets/screenshots/database-field-management/database-field-management-07.png) icon up and down.
+-   Ordering the fields: If you wish to change the order that the fields are displayed in, you can do so by dragging the ![double-headed arrow](assets/screenshots/database-field-management/database-field-management-07.png) icon up and down.
 -   Field description: If you wish to change the field name that is displayed, you can do so. If the field name is removed entirely, ADAM will restore the default field name.
 -   Category: ADAM will group the fields under different headings as specified.
 -   Each field has two options:
@@ -213,13 +217,13 @@ That means a customisation can always be undone:
 -   To restore a **single field**, click on the **Reset** button at the end of its row. ADAM asks you
     to confirm, and then restores that field’s name, category and options to the shipped defaults.
 
-    ![](assets/screenshots/database-field-management/database-field-management-08.png)
+    ![The Pupil Fields scratch list settings, with Field Description, Category and Options columns, enabled and hidden tick boxes, and a Reset button on each row](assets/screenshots/database-field-management/database-field-management-08.png)
 
 -   To restore **every field of this type at once**, click on **Restore all defaults** at the bottom
     of the screen. This discards every customisation for the fields on this screen, so ADAM asks you
     to confirm before doing it.
 
-    ![](assets/screenshots/database-field-management/database-field-management-09.png)
+    ![The bottom of the scratch list fields screen, showing the last field rows, the Save button and the Restore all defaults button](assets/screenshots/database-field-management/database-field-management-09.png)
 
 Neither option deletes any pupil, family or staff information — they only affect how the fields
 themselves are named, grouped and offered.

@@ -1,4 +1,5 @@
 ---
+description: API endpoints that return calendar subscription links for all current pupils and all current staff in ADAM, with example requests and responses.
 api_prefixes:
   - calendar
 ---

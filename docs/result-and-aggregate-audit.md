@@ -1,3 +1,7 @@
+---
+description: How to use the result and aggregate audit in ADAM to see how a pupil's term marks, year-to-date marks and aggregates were calculated.
+---
+
 # Result and Aggregate Audit
 
 The result and aggregate audit explains how ADAM calculated a pupil’s marks for one reporting period. It shows how each subject’s term mark and year-to-date mark were worked out, and how the pupil’s term and year-to-date aggregates were worked out. Use it to answer a parent’s query about a mark without recalculating the mark by hand.
@@ -10,7 +14,7 @@ Open the pupil’s profile (**Pupils → Pupil Administration → Pupil Info**) 
 
 Every academic records page opens with the same menu of pages, and the page you are on is highlighted:
 
-![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-01.png)
+![The academic records menu, with result and aggregate audit highlighted, above the Result and Aggregate Audit list of reporting periods by year, with the period on view in bold](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-01.png)
 
 Use this menu to move from one page to the next without going back to the academic records overview. The menu keeps the reporting period you are looking at. If you are looking at a term on the **assessment history** page, the audit opens on the same term. If the next page has nothing for that term, it opens on its latest reporting period instead.
 
@@ -27,7 +31,7 @@ The audit used to be split over two pages. The result audit sat behind a **show 
 
 The **Result Audit** explains each subject’s term mark and year-to-date mark. It begins with a summary table, with one row for each subject the pupil takes in the reporting period:
 
-![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-02.png)
+![The result audit summary table, with Subject, Term, Stored Term, Biggest Pull on Term, YTD, Stored YTD and Biggest Pull on YTD columns, some pulls in red, and a row for each subject that can be opened below it](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-02.png)
 
 | Column | Meaning |
 | ------ | ------- |
@@ -50,7 +54,7 @@ Below the summary, each subject is listed as a row that can be opened. Click a s
 
 The detail explains the term mark first and the year-to-date mark second. On a wide screen the two sit side by side. Each has the same parts:
 
-![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-03.png)
+![A subject's detail in the result audit, with the term mark, its calculation, stored and recalculated marks that match, a chart of the assessments with a dashed line at the final mark, and the table of inputs](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-03.png)
 
 1. **The heading**, with the mark: for example “College Trinity Term 2026 mark: 79.71” or “Year-to-date mark: 77.64”.
 2. **The calculation**: what produced the mark, and where it is set. A term mark is usually worked out from the category weightings in the class’s mark book, and the line names the class and its teacher. If the class has a [term calculation](mark-book-administration.md#when-the-term-mark-is-set-by-a-calculation), the line names that calculation instead. A year-to-date mark names its aggregated result calculation and its inputs, and says whether the calculation was set in the class’s mark book or in the grade’s [reporting period settings](aggregated-results.md#using-an-aggregated-result-calculation-as-a-year-to-date-result).
@@ -59,8 +63,8 @@ The detail explains the term mark first and the year-to-date mark second. On a w
     - *“Entered by hand on the report”*: the mark was typed in on the reporting screen, so ADAM did not calculate it. ADAM’s own calculation still follows, for comparison. See [cancelling an override](report-comments.md#my-marks-on-the-reporting-screen-are-wrong-and-wont-update).
     - *“No YTD calculation is set for this class or grade, so the YTD mark is the term mark.”* No chart is drawn for the year-to-date mark.
     - *“Absent: this grade requires every category to have a mark, and …”*: the grade requires a mark in every assessment category, and the category named has none.
-5. **The chart** (described below).
-6. **The table** (described below).
+5. **The chart** (see [The chart](#the-chart)).
+6. **The table** (see [The table](#the-table)).
 
 #### The chart
 
@@ -74,7 +78,7 @@ Each column in the chart is one input to the mark. For a term mark, the inputs a
 
 Hover over a column to see the input’s full name, its percentage and its share of the mark. Hover over a bracket to see its whole caption. The table below the chart also gives every name in full.
 
-A wide column that sits far below the dashed line is pulling the mark down. A column shown in red meets the warning rule below.
+A wide column that sits far below the dashed line is pulling the mark down. A column shown in red meets the warning rule under [The table](#the-table).
 
 #### The table
 
@@ -103,7 +107,7 @@ Two notes may appear under the table:
 
 The **Aggregate Audit** explains the pupil’s term and year-to-date aggregates. If the pupil has no report for the period, it says *“The pupil has no report for this reporting period, so there is no aggregate to audit.”* In the same way, if the pupil has no subjects in the period, the **Result Audit** says *“The pupil has no subjects in this reporting period, so there are no results to audit.”*
 
-![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-04.png)
+![The aggregate audit table, with the Report ID, Calculation: Other, and each subject's ID, term and year-to-date results and status, such as Counted or Not in the best 3](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-04.png)
 
 The section opens with the **Report ID** and the **Calculation**: the [aggregate calculation](aggregate-calculations.md#calculation-methods) set for the pupil’s grade in this reporting period. If none is set, it reads **None set for this grade and period**. A [custom calculation](aggregate-calculations.md#custom-aggregate-calculations) reads **Other**.
 
@@ -132,7 +136,7 @@ The status explains each subject:
 
 Below the table, the term aggregate and the year-to-date aggregate each have their own part, headed **Term Aggregate** and **Year-to-Date Aggregate**.
 
-![](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-05.png)
+![The Term Aggregate part of the aggregate audit, with the aggregate saved on the report beside the aggregate calculated now, and a chart of the counted subjects with a dashed line at the aggregate](assets/screenshots/result-and-aggregate-audit/result-and-aggregate-audit-05.png)
 
 Each part starts with the aggregate **Saved on the report** beside the aggregate **Calculated now from the marks above**. If the two differ, ADAM warns: *“These differ: the marks or the aggregate settings have changed since the aggregate was saved.”*
 

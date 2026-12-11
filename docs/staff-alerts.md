@@ -1,3 +1,7 @@
+---
+description: How to set up the birthday, off-sport and medical examination staff alerts in ADAM, choose who receives them, and stop an alert on My Alerts.
+---
+
 # Staff Alerts
 
 A staff alert is an email, or a note on the staff dashboard, that ADAM sends to staff members by itself: a list of the birthdays coming up, the pupils who are off sport today, or the readings of a medical examination that has just been saved. All three are set up on one page, **Staff Alerts**. Each staff member can see the alerts they receive, and why, on their own **My Alerts** page.
@@ -136,7 +140,7 @@ Click **Preview recipients** to see who would receive the copy as the form now s
 **Who receives it now** lists:
 
 -   the staff members who would receive the copy, and any email addresses;
--   a warning naming the recipients who lack the permission the alert needs, as described above;
+-   a warning naming the recipients who lack the permission the alert needs, as described in [The Permission a Recipient Needs](#the-permission-a-recipient-needs);
 -   the staff members who have stopped receiving it on their My Alerts page.
 
 For a role, the list shows everyone who could hold the role, such as every teacher of the chosen subjects. Each of them is sent only the items for their own pupils.

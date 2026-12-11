@@ -1,3 +1,7 @@
+---
+description: How to manage the sick bay's medical stock in ADAM, set up chargeable entities and run the stock transaction reports used for billing.
+---
+
 # Medical Stock
 
 The medical module keeps a stock ledger of the medicines and consumables held in the sick bay. Every item dispensed during a [medical consultation](medical-module.md#dispensing-medication-during-a-consultation) draws the stock level down, and the stock transaction reports turn those movements into a list the bursar can bill from.
@@ -10,7 +14,7 @@ Navigate to **Administration → Medical Administration → Manage Medical Stock
 
 The table lists every stock item with its **Description**, **Schedule**, **San Code**, **Unit of Measurement**, **Quantity** and whether stock control is enabled. Items are grouped by their **Group**, so all the pharmacy items appear together, all the chargeable items together, and so on.
 
-![](assets/screenshots/medical-stock/medical-stock-01.png)
+![The Medical Stock Items table, grouped under Chargeable, Consolidated, Pharmacy and Old, with each item’s Schedule, San Code, Unit of Measurement, Quantity, stock control setting and edit, receive and adjust actions](assets/screenshots/medical-stock/medical-stock-01.png)
 
 ### Adding and Editing a Stock Item
 
@@ -23,7 +27,7 @@ Click on **Add new Medical Stock Item** at the top of the table to add a new sto
 -   **Unit of Measurement:** the unit in which the item is counted, such as “tablet”, “ml” or “dressing”. This is shown next to every quantity field, so it is worth being consistent.
 -   **Enable stock control:** whether ADAM should track the quantity on hand and refuse to issue more than there is. See [Stock Control](#stock-control) below.
 
-![](assets/screenshots/medical-stock/medical-stock-02.png)
+![The Medical Stock Management form for a stock item, with the Description, Group, Schedule from NA to S7, San Code, Unit of Measurement and Enable stock control fields and the Save this Medical Stock Item button](assets/screenshots/medical-stock/medical-stock-02.png)
 
 An **Export all stock to excel** link at the top of the page downloads the whole stock table as a spreadsheet.
 
@@ -57,7 +61,7 @@ Click the **adjust** action next to an item. The **Adjustment Type** decides wha
 
 For a **Direct Issue**, **Charge To** determines who carries the cost — a **Pupil**, a **Staff** member, or **Other**, which bills a [chargeable entity](#chargeable-entities). Complete the matching field below, then the **Date**, the **Quantity** and any **Notes**, and click **Save**.
 
-![](assets/screenshots/medical-stock/medical-stock-03.png)
+![The adjust form for a stock item, with Direct Issue chosen as the Adjustment Type, Pupil chosen under Charge To, a pupil selected, and the Date, Quantity (tablet) and Notes fields above the Save button](assets/screenshots/medical-stock/medical-stock-03.png)
 
 > [!WARNING]
 > Stock levels change the moment you save. There is no confirmation step and no undo — a write-off entered against the wrong item has to be put back with an **Adjustment**, which leaves both transactions on the report.
@@ -70,7 +74,7 @@ A chargeable entity is anybody who can be billed for medication who is neither a
 
 Navigate to **Administration → Medical Administration → Manage Chargeable Entities**. Each entity records an **Entity Name**, an **Entity Account Code** and an **Entity Description**. The account code is what appears in the **Account No** column of the transaction reports, so it should match whatever the school’s accounting system expects.
 
-![](assets/screenshots/medical-stock/medical-stock-05.png)
+![The chargeable entities table, listing each entity’s Entity Name, Entity Account Code and Entity Description, with edit and disable actions](assets/screenshots/medical-stock/medical-stock-05.png)
 
 Entities can be disabled, which keeps their history but takes them out of the lists on the consultation and adjustment screens. To remove an entity altogether, disable it first: a **delete** option then appears next to it in the list of disabled entities, but only if nothing has ever been charged to it. An entity that has been used can only be disabled.
 
@@ -85,7 +89,7 @@ Each report is split into a section per charge type, so the pupil transactions, 
 All three share the same criteria:
 
 -   a **Start Date** and **End** date and time (on the report by stock item the first is labelled **Start**);
--   a **Transaction Type**, from **Issue**, **Direct Issue**, **Adjustment**, **Received** and **Write Off** (the grouped report offers fewer; see below);
+-   a **Transaction Type**, from **Issue**, **Direct Issue**, **Adjustment**, **Received** and **Write Off** (the grouped report offers fewer; see [Grouped Stock Transaction Report](#grouped-stock-transaction-report));
 -   a **Consultation Type** and a **Charge Type**, which filter on the consultation a transaction belongs to;
 -   an **Output Format** of either **Web Browser** or **Excel**.
 
@@ -103,7 +107,7 @@ It defaults to the previous calendar month, which is the period most schools bil
 
 **View Grouped Medical Stock Transaction Report** totals the quantities by pupil and by stock item, so a pupil who was given six headache tablets across a term appears once with a quantity of six rather than on six separate rows. The columns are the pupil’s details, the **Stock Code**, **Stock Description**, **Stock Group** and the total **Quantity**.
 
-![](assets/screenshots/medical-stock/medical-stock-04.png)
+![The Pupil Stock Transaction Report for a date range, with one row per pupil and stock item showing the Account No, Admin No, pupil’s name, Class, Grade, Stock Code, Stock Description, Stock Group and total Quantity](assets/screenshots/medical-stock/medical-stock-04.png)
 
 The **Transaction Type** list here offers only **Issue** and **Direct Issue**, since receipts and write-offs are not chargeable to anybody. This is the report to use for billing.
 

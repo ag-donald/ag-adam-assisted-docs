@@ -1,3 +1,7 @@
+---
+description: How to connect ADAM to an SMTP server to send email, including Google Workspace and Office 365, test it, and troubleshoot delivery problems.
+---
+
 # Communication Settings in ADAM
 
 ## Introduction
@@ -6,7 +10,7 @@ In order to send emails from ADAM’s [Messaging Centre](messaging-centre.md#mes
 
 Navigate to **Administration → Site Administration → Edit site settings**. On the **Communications** tab, scroll down to the **Email Settings** section.
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-01.png)
+![The Email Settings section of the site settings, showing the E-mail Return Name, E-mail From Address, SMTP Server for Outgoing Mail, SMTP Server Port, SMTP Server Verify SSL, SMTP Username, SMTP Password, SMTP Session Limit and Sending Mode fields](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-01.png)
 
 The **Email Return Name** and **Email “From” Address** fields are used only when ADAM sends an automated notification email - in other words, an email that wasn’t sent by a person.
 
@@ -29,7 +33,7 @@ If you’re in doubt, experiment with these in order from 1 to 5 to see which wo
 
 To test these sending settings, you can navigate to **Administration → Messaging Administration → Send test emails**.
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-02.png)
+![The Test mail sending page, with a Deliver To field, a From option set to You or ADAM, and a Send button](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-02.png)
 
 Enter your own email address in the **Deliver To** field and click on the **Send** button. Note that changing the “From” option allows you to test the difference between an automated email (from ADAM) vs a message sent by a person from the Messaging Centre (“from You”).
 
@@ -37,7 +41,7 @@ When you click on the Send button, ADAM will immediately send you an email. Chec
 
 If you get an error message reported, you may need to check the error logs to see what problem ADAM encountered.
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-03.png)
+![A red error message reading The email was not delivered. Please check the logs for more information.](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-03.png)
 
 ### Checking the Error Logs
 
@@ -45,11 +49,11 @@ Navigate to **Administration → Debugging and Error Logging → View error log*
 
 In the log, within the first few rows, you may see one or more “Warnings” that are associated with the page “classes/ADAM/EmailMessage”:
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-04.png)
+![The error log with Warning rows highlighted whose error_page is classes/ADAM/EmailMessage.php](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-04.png)
 
 On the right-hand side (you may need to scroll across, horizontally to see it), you should see an error message (in the diagram below, we’ve covered up some confidential information!):
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-05.png)
+![The error_text column of the error log, showing An exception was thrown while sending mail: Connection could not be established with host, ending in Connection timed out, with the host details blacked out](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-05.png)
 
 Be sure to pass this error message on to your network support personnel for them to assist in resolving the issue.
 
@@ -59,7 +63,7 @@ If you sent the message and received a success notification, it means that ADAM 
 
 If you don’t receive the email from ADAM, you can check your junk mail or spam folder to see if it’s there. If not, you’ll have to get further help from your network support personnel who can investigate further.
 
-Have a look at the section below on [improving email deliverability](#improving-email-deliverability).
+Have a look at the section on [improving email deliverability](#improving-email-deliverability).
 
 ## Improving Email Deliverability
 
@@ -161,7 +165,7 @@ On the **Communications** tab, scroll down to **Email Settings**. Update the fol
 ## Alternative Configuration for Microsoft’s O365
 
 > [!WARNING]
-> Kindly note that these are theoretical settings that have not been tested. They may be more reliable than the method discussed above, but have much more stringent controls with regards to the volume of messages that can be sent. **Try this at your own risk and make sure to [monitor the messaging centre batches](#troubleshooting-email-delivery-issues-in-adam) for failure notifications.**
+> Kindly note that these are theoretical settings that have not been tested. They may be more reliable than the method discussed in [Sending email from ADAM if you use Microsoft’s O365](#sending-email-from-adam-if-you-use-microsofts-o365), but have much more stringent controls with regards to the volume of messages that can be sent. **Try this at your own risk and make sure to [monitor the messaging centre batches](#troubleshooting-email-delivery-issues-in-adam) for failure notifications.**
 
 This method makes use of a single address to send email from ADAM. We recommend creating a single user in your O365 control panel for this purpose. The user should be sufficiently generic (e.g. “Example School’s ADAM”. The user should have a strong password associated with it.
 
@@ -175,19 +179,19 @@ Navigate to the ADAM Site Settings: **Administrator → Site Administration → 
 
 On the **Communications** tab, scroll down to **Email Settings**. Update the following settings as indicated:
 
--   **Email From Name:** give the name of the user chosen above. A good example of this would be “*Example School’s* ADAM”
--   **Email From Address:** give the address of the user chosen above.
+-   **Email From Name:** give the name of the user chosen in [Alternative Configuration for Microsoft’s O365](#alternative-configuration-for-microsofts-o365). A good example of this would be “*Example School’s* ADAM”
+-   **Email From Address:** give the address of the same user.
 -   **SMTP Server for Outgoing Mail:** smtp.office365.com
 -   **SMTP Server Port for Outgoing Mail:** 587
 -   **SMTP Server Requires SSL:** Yes
--   **SMTP Username:** give the address of the user chosen above.
--   **SMTP Password:** give the password of the user chosen above.
+-   **SMTP Username:** give the address of the same user.
+-   **SMTP Password:** give the password of the same user.
 -   **SMTP Session Limit:** 50
 -   **Sending Mode:** 5. Deliver from ‘SMTP username’ with ‘reply-to’ as sending user.
 
 ## Troubleshooting Email Delivery Issues in ADAM
 
-Have a look at the section above on [improving email deliverability](#improving-email-deliverability).
+Have a look at the section on [improving email deliverability](#improving-email-deliverability).
 
 ADAM does not deliver mail directly to the recipients. It requires an intermediate server to take over the delivery of the mail. This is done for a number of reasons:
 
@@ -201,7 +205,7 @@ ADAM processes email in a queue, and sends messages one at a time. This means th
 
 The first thing for a site administrator to do is to check the messaging batch records. These can be found **Administration → Messaging Administration → View Messaging Centre Batches**.
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-06.png)
+![The Batch viewer list of messaging batches, with Batch, Module, Sender, Time, Messages and Status columns and a view link for each batch](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-06.png)
 
 Click on the **view** link to view the details of a batch.
 
@@ -209,7 +213,7 @@ Here, ADAM records whether an email was sent and, depending on the email program
 
 ADAM will list the time that the email message was processed if it was successful, or list the fact that there was an error at that time. If ADAM shows an Error, then the message was not sent.
 
-![](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-07.png)
+![The Messaging Batch Status page for one batch, with the batch details and a list of recipients whose Processed column shows Yes and a time, and whose Delivered column shows when some messages were opened](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-07.png)
 
 If ADAM did not send the messages (there is an “Error” listed under “Processed”), then you will need to investigate:
 

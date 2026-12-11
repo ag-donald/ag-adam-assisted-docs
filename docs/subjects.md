@@ -1,3 +1,7 @@
+---
+description: How to manage subjects and subject categories in ADAM, including subject settings, heads of subject, subject order and translated subject names.
+---
+
 # Subjects
 
 A subject can be thought of as any activity or pursuit that a student is associated with. The most common form that subjects take on is that of an academic subject such as English, History or Physical Science. However sports can also be thought of as subjects as well as other extra-curricular or cultural activities. In addition a reporting item like “Principal’s Comment” can also be thought of as a subject. Subjects can (but don't have to be) reported on also. Thus it is possible for comments to be captured for sports teams and other activities.
@@ -17,7 +21,7 @@ These categories are especially important in terms of reporting. Many report tem
 
 These categories can be managed by clicking on the **Subjects** tab, under the **Subject Administration** section, click on the **Edit the Subject Categories** option.
 
-![](assets/screenshots/subjects/subjects-01.png)
+![The Manage Subject Categories page, with an Add new Subject Category link and the Academic, Sport, Society and General categories, each with edit, disable, up and down actions](assets/screenshots/subjects/subjects-01.png)
 
 From this screen subject categories can be added, edited, re-ordered and disabled. The order of these categories is largely redundant and for display purposes only. These categories are fully customisable and can be changed to suit your school’s needs.
 
@@ -25,7 +29,7 @@ From this screen subject categories can be added, edited, re-ordered and disable
 
 To manage the subjects, click on the **Edit the subjects** menu option, found on the **Subjects** tab under the **Subject Administration** heading. You should see a screen that looks similar to this:
 
-![](assets/screenshots/subjects/subjects-02.png)
+![The Manage Subjects page, with the Add new Subject button and the subjects grouped by category, showing columns such as Short, DBE, Rep, Agg, Wtg and Group and edit, disable, up, down and translations actions](assets/screenshots/subjects/subjects-02.png)
 
 At the top of the screen, there is an option to **Add a new Subject**.
 
@@ -45,11 +49,11 @@ A new subject can be added by clicking on the **Subjects** tab, under the **Subj
 
 https://www.youtube.com/watch?v=Wc0_U8x9F-I
 
-![](assets/screenshots/subjects/subjects-04.png)
+![The top of the Add Subject form, showing Subject Name, Subject Short Name, Subject Category, Learning Area, Subject Group, DBE Subject Link, Examinable, Report on This Subject, Subject Starts on a New Page and Subject Has Signature Line](assets/screenshots/subjects/subjects-04.png)
 
-![](assets/screenshots/subjects/subjects-05.png)
+![The bottom of the Add Subject form, showing the Aggregate Calculation, Third Party Integration and Sorting settings and the Save this Subject button](assets/screenshots/subjects/subjects-05.png)
 
-For more information about this screen, please see the “**Editing a subject**” section below.
+For more information about this screen, please see [Editing a Subject](#editing-a-subject).
 
 ### Editing a Subject
 
@@ -150,16 +154,16 @@ Click on the **Edit the subjects** menu option, found on the **Subjects** tab un
 
 On the **Manage Heads of Subject** screen, choose one or more staff members under **Staff Members**, and click on **Save**. To remove somebody, click on the small **×** next to their name and save again.
 
-![](assets/screenshots/subjects/subjects-08.png)
+![The Manage Heads of Subject screen for a subject, with two staff members chosen in the Staff Members box and the Save button](assets/screenshots/subjects/subjects-08.png)
 
 The staff members you choose are then listed in the **Head(s)** column back on the list of subjects, so you can see at a glance which subjects have heads and which do not.
 
-![](assets/screenshots/subjects/subjects-09.png)
+![The list of subjects with a Head(s) column, where one subject lists its two heads, and a heads action beside each subject](assets/screenshots/subjects/subjects-09.png)
 
 > [!NOTE]
 > The **heads** option only appears for staff who hold the **Manage Head of Subject assignments** permission, found on the **Academic Admin** tab under the **Subjects** heading.
 
-If you save a head of subject who holds none of the permissions listed below, ADAM warns you that the assignment has no effect on its own, but still saves it. That is deliberate: assigning the heads first and granting the permissions afterwards is a perfectly normal order of work.
+If you save a head of subject who holds none of the permissions listed in [The Permissions a Head of Subject Can Hold](#the-permissions-a-head-of-subject-can-hold), ADAM warns you that the assignment has no effect on its own, but still saves it. That is deliberate: assigning the heads first and granting the permissions afterwards is a perfectly normal order of work.
 
 #### The Permissions a Head of Subject Can Hold
 
@@ -188,9 +192,9 @@ None of these permissions is granted by any of the permission groups that ship w
 
 The order that the subjects are listed in here is used throughout ADAM and on the reports themselves.
 
-When looking at the list of subjects, as [described above](#managing-the-subjects), subjects can be moved using the **up** and **down** options next to each subject. This is only useful for moving a subject a small number of places. If you need to move the subject more than a few positions, click on the **edit** option next to the subject and change its sortorder to reflect its desired position in the list:
+When looking at the list of subjects, as described in [Managing the Subjects](#managing-the-subjects), subjects can be moved using the **up** and **down** options next to each subject. This is only useful for moving a subject a small number of places. If you need to move the subject more than a few positions, click on the **edit** option next to the subject and change its sortorder to reflect its desired position in the list:
 
-![](assets/screenshots/subjects/subjects-06.png)
+![The Sorting section at the bottom of the subject form, with the List Order list and the Save this Subject button](assets/screenshots/subjects/subjects-06.png)
 
 When complete, click on **Save this Subject**.
 
@@ -198,7 +202,7 @@ When complete, click on **Save this Subject**.
 
 If your school is parallel medium and you wish to have the names on subjects appear on the report in the language of teaching and learning, then you can click on the **translations** option next to the subject and enter in the translated names for the subject in each of the eleven official languages:
 
-![](assets/screenshots/subjects/subjects-07.png)
+![The subject translations form, with a field for each language, Afrikaans and English filled in, and the Save translations button](assets/screenshots/subjects/subjects-07.png)
 
 Click on **Save translations** when done.
 

@@ -1,3 +1,7 @@
+---
+description: How to prepare school information, profiles, subjects and the principal in ADAM, then verify and generate an SA-SAMS database export.
+---
+
 # SA-SAMS Export
 
 ADAM allows for school data to be exported to an SA-SAMS compatible database. This database can be used for submission to district offices of the provincial departments of education for their reporting purposes.
@@ -74,13 +78,13 @@ Navigate to **Subjects → Subject Administration → Edit the Subjects**.
 
 ADAM will show you a list of subjects. You will notice that the third column has the heading “DBE”. This column should show the official name of the subject, if it has been linked. If it has not been linked, the column will be blank.
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-01.png)
+![The Subjects list, with columns including Subject, Short and DBE, where Mathematical Literacy, the fifth subject, has an empty DBE column](assets/screenshots/sa-sams-export/sa-sams-export-01.png)
 
 In the example above, notice that Mathematical Literacy, listed fifth in the table, does not have an entry in the DBE column.
 
 To fix this, please click on the **edit** button next to any subject, and then choose the appropriate subject from the list for the **DBE Subject Link** option:
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-02.png)
+![The Official Classification section of a subject’s edit page, with the DBE Subject Link list open and Mathematical Literacy selected](assets/screenshots/sa-sams-export/sa-sams-export-02.png)
 
 More details on how to edit subjects can be found [elsewhere in this documentation](subjects.md#editing-a-subject).
 
@@ -99,7 +103,7 @@ The principal is chosen in the **Principal** field, under the **Principal Detail
 In the SA-SAMS database, the principal is recorded only in the list of educators, and SA-SAMS recognises the principal by their post level. Every educator is sent with two pieces of information from their staff record, both found under **Employment Information**:
 
 -   **Post Level** — one of Educator, HOD, Deputy Principal, Principal, Administrative or Other.
--   **Personnel Category** — sent as its SA-SAMS equivalent (see below). If the staff member is acting in a different post, **Acting Personnel Category** is sent as well.
+-   **Personnel Category** — sent as its SA-SAMS equivalent (see [Checking the SA-SAMS equivalent of a personnel category](#checking-the-sa-sams-equivalent-of-a-personnel-category)). If the staff member is acting in a different post, **Acting Personnel Category** is sent as well.
 
 Staff with a **Post Level** of Administrative or Other are sent as general staff, not as educators.
 
@@ -159,7 +163,7 @@ It should also be said that as yet, we have not had any of these databases submi
 
 To verify the information visit: **Administration → DBE Administration → Perform SA-SAMS export**. Choose the date and, if your school has [school profiles](#school-profiles), the school to export. ADAM will then show its validation report.
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-03.png)
+![The Administration menu, with Perform SA-SAMS export highlighted under the dbe administration heading, above Perform EMIS export and Import LURITS feedback information](assets/screenshots/sa-sams-export/sa-sams-export-03.png)
 
 The first note is that if a pupil or teacher is marked as a South African citizen, they should have an ID number that validates. Their genders and dates of birth are also checked against their ID numbers for possible errors. If they do not, their reason for not having an ID number will be marked in SA-SAMS as “Other”.
 
@@ -172,7 +176,7 @@ ADAM also checks:
 -   **Principal**: that a principal has been chosen and is still on the staff. If not, the report names the person ADAM has guessed. The report also shows an error when the principal is not employed on the export date, has a **Nature of Appointment** of Not Employed, or does not have the **Post Level** Principal. See [The School Principal](#the-school-principal).
 -   **Pupil LURITS Numbers**: pupils whose LURITS number contains anything other than digits, such as a date typed into the field by mistake. The report shows the value that is stored. SA-SAMS stores the LURITS number as a number, so ADAM sends such a pupil to SA-SAMS without one, as 999999999, the number SA-SAMS uses for a learner with no LURITS number. The pupil and their absences and subjects are still exported. Correct the **LURITS Number** on the pupil’s record (**Pupils → Pupil Administration → Edit a pupil’s information**), or clear it if the pupil has none. A pupil with no LURITS number is not listed.
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-10.png)
+![The Pupil LURITS Numbers check in the verification report, listing a pupil whose LURITS number is a date, with the note that the export sends 999999999 in its place](assets/screenshots/sa-sams-export/sa-sams-export-10.png)
 
 Under **Notices**, ADAM lists anyone who is the principal of more than one profile, and every other educator with the **Post Level** Principal who will be sent as a Deputy Principal. Notices are not errors.
 
@@ -182,7 +186,7 @@ When your school has profiles, the pupil and staff checks cover only the pupils 
 
 Choose an effective date for the Export.
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-04.png)
+![The SA-SAMS Export page asking for the Date on which to make the export, with a Next button](assets/screenshots/sa-sams-export/sa-sams-export-04.png)
 
 > [!NOTE]
 > Note that by choosing a date in December, ADAM will automatically include progression information for your pupils.
@@ -191,7 +195,7 @@ If your school has [school profiles](#school-profiles), ADAM next asks which sch
 
 ADAM will then show a verification report, with the name of the school being exported in the heading. Kindly note that this is not as thorough as the SASAMS checks that will be done with your deployed database, but does provide a good starting point for issues. Try to correct as many errors as you can.
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-05.png)
+![The Principal check in the verification report, saying the chosen principal does not have the post level Principal, with a link to School Info, above the Generate SA-SAMS Export button](assets/screenshots/sa-sams-export/sa-sams-export-05.png)
 
 When your school has profiles, the export for a profile includes:
 
@@ -228,7 +232,7 @@ In summary, the process works as follows:
 
 ## When Things Go Wrong
 
-If the database is removed by one of the mechanisms described above, you will know because your browser won’t start downloading a file, and instead you will be directed back to the verification screen with the button to begin the export again.
+If the database is removed by one of the mechanisms described in [Some notes about the performance of the database export](#some-notes-about-the-performance-of-the-database-export), you will know because your browser won’t start downloading a file, and instead you will be directed back to the verification screen with the button to begin the export again.
 
 If your export results in an error, you will be frustrated by the lack of insight that the error message provides. If you do get an error message, please do try the export again, but if it results in an error message, please send an email to [help@adam.co.za](mailto:help@adam.co.za) stating your school and, most importantly, the time that you tried to generate the database.
 
@@ -259,7 +263,7 @@ There are **three** components to the installation and you must run the setup in
 
 Once installed, look for the “**EdusolSAMS**” icon in your Start menu. When opening the database, choose the “**On the Network**” option and then click on the  “**Browse…**” button to find the database you saved:
 
-![](assets/screenshots/sa-sams-export/sa-sams-export-07.png)
+![The SA-SAMS Ver 17.0.0 start-up window, with arrows pointing to the On the Network option, the Browse button for the database file and the Continue button](assets/screenshots/sa-sams-export/sa-sams-export-07.png)
 
 Click on “**Continue**” to open the database.
 

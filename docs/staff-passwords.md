@@ -1,3 +1,7 @@
+---
+description: How staff log in to ADAM, where to find a staff member's login name, and how to set up, reset and change staff passwords.
+---
+
 # Staff Logins and Passwords { #staff-passwords }
 
 This page explains how a staff member logs in to ADAM, where their login name is kept, and how to set up, reset and change staff passwords.
@@ -48,7 +52,7 @@ When you add a new staff member (**Staff** tab, **Staff Administration** heading
 
 -   **User Name**: the login name that the staff member will type when they log in.
 -   **Initial Internal Password**: a first password. Fill this in only if the staff member will use **Internal Password**.
--   **Authentication Method**: how ADAM checks the staff member’s password. See [Authentication methods](#authentication-methods) below.
+-   **Authentication Method**: how ADAM checks the staff member’s password. See [Authentication methods](#authentication-methods).
 
 Click on **Save information** to save the staff member.
 
@@ -143,7 +147,7 @@ The reason is that if a password appears in this database, someone has used it b
 
 If you see a message like this, the password appears in the database of stolen passwords and should not be used. Please choose another password.
 
-![](assets/screenshots/staff-passwords/staff-passwords-04.png)
+![A Warning! pop-up over the Change a Staff Password page, reading: THIS IS A COMMON, WEAK PASSWORD. The password you've chosen appears often on a list of passwords from websites that have suffered data breaches. You must choose a more secure password.](assets/screenshots/staff-passwords/staff-passwords-04.png)
 
 See [Passwords and Security Information](passwords-and-security-information.md#passwords-and-security-information) for more about how ADAM checks and stores passwords.
 

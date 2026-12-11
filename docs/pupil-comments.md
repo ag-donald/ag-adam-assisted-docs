@@ -1,3 +1,7 @@
+---
+description: How to set up comment categories, record confidential pupil comments and control who sees them in ADAM, and how AI summaries of comments work.
+---
+
 # Pupil Comments
 
 ADAM allows for the recording of categorised incident comments on a pupil’s profile. These are not termly report comments, but rather comments that relate to specific incidences or interventions. Examples of such comments could be feedback on a behavioural incident, comments about a meeting with parents, and so on.
@@ -6,7 +10,7 @@ ADAM allows for the recording of categorised incident comments on a pupil’s pr
 
 The categories into which the comments are placed can be managed by visiting **Administration → Pastoral Administration → Edit the comment categories**.
 
-![](assets/screenshots/pupil-comments/pupil-comments-01.png)
+![The Manage Comment Categories page, with the Add new Comment Category button and tables of Comment Categories and Disabled Comment Categories showing whether each is Mailed To Parents, with edit and disable actions](assets/screenshots/pupil-comments/pupil-comments-01.png)
 
 To edit an existing comment category, click on the **edit** option that appears to the right. **Disabled** comment categories will continue to exist (thereby preserving and captured comments), but the category will not be available for any future comments.
 
@@ -16,7 +20,7 @@ To add a new category, click on the button at the top of the screen.
 
 When adding or editing a comment category, the following screen will appear:
 
-![](assets/screenshots/pupil-comments/pupil-comments-02.png)
+![The Add Comment Category form, with the Comment category description, Email comments to parents set to Never, Template Text holding a meeting outline of Attended, Agenda and Discussion, and the Save this Comment Category button](assets/screenshots/pupil-comments/pupil-comments-02.png)
 
 The **Comment category description** is the name that the end user will see in the list of available categories and will choose from.
 
@@ -39,13 +43,13 @@ Once complete, remember to **Save the comment category**.
 
 Pupil comments can either be captured by using the option from the menu (**Pupils → Pupil Administration → Pupil’s personal comments**), from the home page (in the **Your Classes** block, click on **Pupils** next to one of your classes, and then below the pupil’s image and name, click on the **Comment** option), or from the **Pupil’s Info** page, as shown below, by clicking on the **Add a new comment** option:
 
-![](assets/screenshots/pupil-comments/pupil-comments-03.png)
+![The comments tab circled on a pupil’s information page, with the Student Comments heading and the Add a new comment option below it](assets/screenshots/pupil-comments/pupil-comments-03.png)
 
 The following screen is shown:
 
-![](assets/screenshots/pupil-comments/pupil-comments-04.png)
+![The Add a comment form for a pupil, with the Category, Visible to and Limit to staff groups fields, Email staff tick boxes by subject category and by staff member, Email Parents, the Comment box, Supporting Documentation and Save comment](assets/screenshots/pupil-comments/pupil-comments-04.png)
 
-The **Category** refers to the comment categories that were [described above](#comment-categories).
+The **Category** refers to the comment categories that were described in [Comment Categories](#comment-categories).
 
 The next two settings, **Visible to** and **Limit to staff groups** require some explanation because the two settings work in concert with each other to restrict who can see the pupil’s comment. Note that all the staff who can see the comment will be shown in the list below the option **Email staff**. That setting only controls whether they receive an email copy of the comment. Even if they don’t receive an emailed copy, *any listed staff member* would see the pupil’s comment appear on their profile.
 
@@ -96,7 +100,7 @@ By default, ADAM’s in-house assistant writes the summaries on ADAM’s own ser
 
 To choose, go to **Administration → Site Administration → Edit site settings**, open the **Integrations** tab, and under the **AI Summaries** heading click **Choose who writes AI summaries**. This opens the **AI summaries** page. It needs the **Edit Site Settings** permission, which is on the **Site Admin** tab.
 
-![](assets/screenshots/pupil-comments/pupil-comments-05.png)
+![The AI summaries page, with a box naming the current provider and this month’s usage, the Provider list set to Claude (Anthropic), and the Model, API key, Remove names and Confirmation fields above the Check and save button](assets/screenshots/pupil-comments/pupil-comments-05.png)
 
 The box at the top of the page names the provider that writes the summaries now, who enabled it and when, and how many summaries were requested this month.
 

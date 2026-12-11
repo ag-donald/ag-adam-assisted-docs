@@ -1,4 +1,5 @@
 ---
+description: The FamilyRelationships API endpoints in ADAM for reading and changing how each parent in a family is related to a pupil.
 api_prefixes:
   - familyrelationships
 ---
@@ -128,7 +129,7 @@ On success, the **data** attribute contains the relationship as it now stands. `
 ```
 
 - Code 200: The relationship was updated.
-- Code 400: The body is empty, is not valid JSON, contains a field other than `primary` or `secondary`, or contains a value that is not in the list above. The response.error property describes the problem.
+- Code 400: The body is empty, is not valid JSON, contains a field other than `primary` or `secondary`, or contains a value that is not in the [list of relationship values](#familyrelationshipsfamilypatch-parameters). The response.error property describes the problem.
 - Code 404: The pupil is not linked to the family, or neither field has a value.
 
 ### FamilyRelationships/pupil:get

@@ -1,3 +1,7 @@
+---
+description: A guide for parents and pupils on finding, completing and viewing the results of medical examinations on the ADAM portal.
+---
+
 # Medical Examinations: A Guide for Parents and Pupils
 
 **Your school may ask you to fill in a medical examination on the ADAM portal. This is a short form the school sets up, such as a health screening questionnaire or a record of a measurement. This guide explains where to find the form, how to complete it, and how to see the results afterwards.**
@@ -26,7 +30,7 @@ The medical examination options sit under the **Medical Records** heading on the
 -   **Complete Medical Examination** opens a form for you to fill in.
 -   **View Medical Examination Reports** shows the results recorded so far.
 
-![](assets/screenshots/medical-module/medical-module-09.png)
+![A pupil's card on the portal main page, with Complete Medical Examination and View Medical Examination Reports under the Medical Records heading](assets/screenshots/medical-module/medical-module-09.png)
 
 ### If you are a parent
 
@@ -41,7 +45,7 @@ Your portal shows one card: your own. Look under its **Medical Records** heading
 1.  Under the **Medical Records** heading, click **Complete Medical Examination**. ADAM opens the **Pupil Medical Examination** page.
 2.  If the school has more than one examination available, choose the one you need from the **Medical Examination** list and click **Next**. If the school has only one, ADAM skips this step and opens the form straight away.
 
-    ![](assets/screenshots/medical-module/medical-module-11.png)
+    ![The Pupil Medical Examination page, with a Medical Examination list set to Covid-19 Health Questionnaire and a Next button](assets/screenshots/medical-module/medical-module-11.png)
 
 3.  Read the top of the form. Under the examination’s name, ADAM tells you when information was last saved for this examination (for example, “58 minutes ago”). If nothing has been saved yet, it says “No recent information for this medical examination has been recorded.” Check this before you carry on, so that you do not submit the same examination twice by mistake.
 4.  Read the **Instructions**. Your school writes these, and they tell you what the school needs from you.
@@ -49,7 +53,7 @@ Your portal shows one card: your own. Look under its **Medical Records** heading
 6.  If you have anything else to tell the school, type it in **Other notes**. This box is optional.
 7.  Click **Save Examination**. The button stays greyed out until you have answered every question.
 
-![](assets/screenshots/medical-module/medical-module-12.png)
+![An example Covid-19 Health Questionnaire, showing when information was last saved, the school's instructions, No and Yes questions, an Other notes box and a greyed-out Save Examination button](assets/screenshots/medical-module/medical-module-12.png)
 
 The form above is an example only. Your school’s form will have its own name, instructions and questions.
 
@@ -57,7 +61,7 @@ The form above is an example only. Your school’s form will have its own name, 
 
 ADAM shows the message “The medical examination information has been saved.”
 
-![](assets/screenshots/medical-module/medical-module-13.png)
+![The Pupil Medical Examination page with the message: The medical examination information has been saved.](assets/screenshots/medical-module/medical-module-13.png)
 
 The examination is saved on the pupil’s medical records with today’s date, where the school’s staff can see it. If your school has set this up, ADAM also sends the results to particular staff members.
 
@@ -85,7 +89,7 @@ If there is no **Medical Records** heading on the pupil’s card, or the option 
 
 If you click **Complete Medical Examination** and ADAM shows “There are no medical examinations available for completion.”, the school has not made any examination available on the portal at the moment. Please contact the school if you expected to see one.
 
-![](assets/screenshots/medical-module/medical-module-10.png)
+![The Pupil Medical Examination page with the message: There are no medical examinations available for completion.](assets/screenshots/medical-module/medical-module-10.png)
 
 Kindly note that the developers of ADAM cannot assist with the resolution of this issue.
 

@@ -1,3 +1,7 @@
+---
+description: How ADAM matches uploaded files and imported values to pupils or staff, how to confirm matches on the review page, and how to manage remembered matches.
+---
+
 # Matching Uploads to People
 
 Some uploads hold files or values that ADAM must match to pupils or staff members. ADAM matches them first and then shows a review page. On that page you check the matches before ADAM saves anything. Open the rows marked **Check** or **No match**, choose the right person or tick **Ignore**, then click **Confirm**. ADAM remembers the choices you confirm, for you only.

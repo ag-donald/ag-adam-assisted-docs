@@ -1,3 +1,7 @@
+---
+description: 'How to set up the ADAM parent and pupil portal: login groups, pupil and parent logins, site settings, troubleshooting, birthdays and QR codes.'
+---
+
 # Parent and Pupil Portal
 
 Many schools open the parent and pupil portals to improve the information that is available to parents. There are a number of different steps that need to be taken before parent and pupil access can be successfully given. This particular section in the manual will provide you with links to other parts that will guide you through the tasks in more detail.
@@ -18,17 +22,17 @@ The first is using a username or password. Most schools will either have this ma
 
 The username and authentication method can be set individually for each pupil. If you require a lot of pupils to be changed, please let us know so that we can update the database for you. In a user’s profile, check that their username and authentication method are set under the **ADAM Access** heading.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-01.png)
+![The ADAM Access section of a pupil's profile, showing the Username field and the Method of Authentication options, with Active Directory Server selected](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-01.png)
 
 If a pupil has an *internal* password and it needs to be changed, this can be done by a staff member by navigating to **Pupils → Security → Change a pupil’s password**.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-02.png)
+![The Change password for a pupil page, with New password and Confirm password fields and a greyed-out Change password button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-02.png)
 
 If the passwords match and are secure, ADAM will allow you to click on the “Change password” button.
 
 ADAM can also set a class’s passwords to a random password by navigating to **Pupils → Security → Change a class’s passwords**. Here, ADAM will prompt you to click on a button:
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-03.png)
+![The Change password for a class page, explaining that every pupil in the class will get a random 8-character password that is shown only once, with a Change passwords button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-03.png)
 
 After this, it will show you a list of randomly generated passwords. You will not see this list again, so make sure to copy it to a spreadsheet if you need it! The passwords generated are case-sensitive.
 
@@ -44,13 +48,13 @@ It is also possible to enable logins using your organisation’s Google or Micro
 
 Parents do not use a username to log into ADAM. Instead they type in their ID number (or passport number in the case of foreign parents):
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-04.png)
+![The Parent Login page, with ID or Passport Number and Password fields, a Remember Me option, a Login button and a New account? Forgotten password? button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-04.png)
 
 ### Logging in for the First Time
 
 If you have never logged into ADAM before, click on the button at the bottom of the screen “**New Account? Forgotten password?**”
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-05.png)
+![The Password Reset page, with an ID or Passport Number field and a Send me a reset link button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-05.png)
 
 Enter your ID number or Passport number and click on the **Send me a reset link**.
 
@@ -60,7 +64,7 @@ Check your inbox for the email to arrive. You may also want to make sure that it
 
 If they forget their password, a button is provided at the bottom of the login page for them to click on to get a password reset link sent to their email.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-06.png)
+![The Password Reset page, with an ID or Passport Number field and a Send me a reset link button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-06.png)
 
 ### Guide for Parent Logins
 
@@ -78,7 +82,7 @@ When parents attempt to log in with an ID number that is duplicated, administrat
 
 Similarly, when parents attempt to change their passwords and provide a duplicated ID number, ADAM will not be able to determine which profile should have its password change. In this instance, no email is sent to the parent and they will not be able to change their password. However, as with the login attempts above, the ADAM Administrator will receive an email notification that the duplicated ID number exists on the system.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-07.png)
+![An email to the ADAM Administrator saying a login was blocked because the username has been assigned to multiple profiles, with the school and username blurred](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-07.png)
 
 ### Spam Email and Email Delivery Problems
 
@@ -100,7 +104,7 @@ Once the permissions are set up, you must enable the portal for parents and/or p
 
 Navigate to **Administration → Site Administration → Edit site settings**. Once the settings are loaded, click on the **Security** tab and scroll down to **Pupil & Family Access**.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-08.png)
+![The Pupil and Family Access section of the Security tab in Site Settings, showing Allow pupil logins, Allow family logins, Default pupil and family login permissions and Family Detail No ID Number Found Reports](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-08.png)
 
 **Family Detail - “No ID Number Found” Reports:** If a parent attempts a login to ADAM but their ID number cannot be found on the system, ADAM will offer to send a report to the school alerting them of the parent and their attempt to log in. ADAM will request some identifying information from the parent so that the school can manually follow up with the parent concerned and investigate the matter.
 
@@ -155,7 +159,7 @@ Note that this QR Code is meant only for scanning by ADAM when searching for a p
 
 Parents and pupils can be shown a short list of the pupils whose birthday falls on the current day. It appears under the heading **Today’s Birthdays** at the foot of the portal front page, below the children’s information and the family menu. Each pupil is listed with their name and age and, if the school chooses, their photograph. The names are not links, because parents and pupils have no access to another pupil’s profile.
 
-Nothing is shown until the school grants the permission described below, so no birthdays are shared with anybody by default. If none of the pupils in view has a birthday today, the section is left out of the page altogether rather than appearing empty.
+Nothing is shown until the school grants the permission described in [Allowing parents and pupils to see birthdays](#allowing-parents-and-pupils-to-see-birthdays), so no birthdays are shared with anybody by default. If none of the pupils in view has a birthday today, the section is left out of the page altogether rather than appearing empty.
 
 ### Allowing parents and pupils to see birthdays
 
@@ -163,13 +167,13 @@ The list is controlled by the **View birthdays** permission, which appears under
 
 As with most permissions, there are separate tick boxes for **Pupils** and **Families**, so the list can be shown to parents only, to pupils only, or to both. Only pupils who are currently registered at the school are considered, both as viewers and as names in the list.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-09.png)
+![Pupil login group permissions, with the View birthdays permission under the Birthdays heading ticked for both Pupils and Families](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-09.png)
 
 ### Choosing whose birthdays are shown
 
 Navigate to **Administration → Site Administration → Edit site settings**, click on the **Pupils & Families** tab and scroll down to the **Widgets** heading.
 
-![](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-10.png)
+![The Widgets section of the Pupils and Families tab in Site Settings, showing the Birthdays visible in the portal options, Show photographs in the portal birthday widget and Names in the portal birthday widget](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-10.png)
 
 **Birthdays visible in the portal:** this decides how wide the list is.
 
@@ -186,7 +190,7 @@ A parent with more than one child at the school sees everything that any of thei
 
 ### Choosing how much is shown about each pupil
 
-Two further settings, in the same place, decide how much the list gives away about each pupil. Both start on the more private option.
+Two further settings, under the **Widgets** heading of the **Pupils & Families** tab in Site Settings, decide how much the list gives away about each pupil. Both start on the more private option.
 
 **Show photographs in the portal birthday widget:** set this to **Yes** to include each pupil’s photograph. It starts as **No**.
 
@@ -197,7 +201,7 @@ Two further settings, in the same place, decide how much the list gives away abo
 
 ### What staff members see
 
-Staff members have their own birthday list on the ADAM front page, under the heading **Today’s Birthday List**. It is older than the portal list, it always shows photographs and full names, and none of the three settings above apply to it.
+Staff members have their own birthday list on the ADAM front page, under the heading **Today’s Birthday List**. It is older than the portal list, it always shows photographs and full names, and none of the three portal birthday settings in [Choosing whose birthdays are shown](#choosing-whose-birthdays-are-shown) and [Choosing how much is shown about each pupil](#choosing-how-much-is-shown-about-each-pupil) apply to it.
 
 It is governed instead by three staff permissions, on the **Site Admin** tab under the **Birthdays** heading: **See birthdays of pupils**, which is limited to the pupils that the staff member teaches, **See birthdays of all pupils**, and **See birthdays of all staff**. Staff birthdays appear only on this list — they are never shown to parents or pupils.
 

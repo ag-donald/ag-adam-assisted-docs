@@ -1,3 +1,7 @@
+---
+description: How to set the names, short names and application-form descriptions of grades in ADAM, and choose entry and graduating grades.
+---
+
 # Grade Settings
 
 ADAM is capable of showing different names for grades depending on your school’s requirements. Internally, ADAM represents the grades as a number from -3 to 12.
@@ -10,7 +14,7 @@ By default, if ADAM hasn’t been configured otherwise, ADAM will use the grade 
 
 Navigate to **Administration → Academic Administration → Edit grade settings**.
 
-![](assets/screenshots/grade-settings/grade-settings-01.png)
+![The Edit Grade Settings page, listing grades 8 to 12 with Description, Short Name and External Description fields and Entry and Graduate tick boxes, where Grade 12 (Form 5) is not an entry grade but is a graduating grade](assets/screenshots/grade-settings/grade-settings-01.png)
 
 ADAM will show you the grades that your school offers and allows you to type in a description for each grade. If a **description** is provided here, ADAM will use that description exactly as it appears here.
 

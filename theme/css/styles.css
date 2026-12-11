@@ -119,7 +119,7 @@ article {
 }
 
 /* Tables ------------------------------------ */
-#bodycontainer div.content {
+#bodycontainer .content {
     & table {
         width: 100%;
         border-collapse: collapse;
@@ -475,6 +475,13 @@ nav ul.menu2 > li.selected {
 
 .site-footer p:last-child {
     margin-bottom: 0;
+}
+
+/* The date of a page's last change, at the end of its content (main.html). */
+.page-updated {
+    margin-top: 32px;
+    font-size: 10pt;
+    color: #595959;
 }
 
 /* Print ----------------------------------------------------------------- */
