@@ -14,7 +14,7 @@ To create a new class, click on the “**Add new class**” option on the “**C
 
 To create many classes at once and put pupils into them from one file, use the [Classes import](importing-and-exporting-data.md#importing-classes-and-class-registrations).
 
-https://www.youtube.com/watch?v=ja4UXR6qvuI
+https://www.youtube.com/watch?v=UZq1j28OFcs
 
 The following screen is shown:
 
@@ -77,6 +77,8 @@ ADAM then shows you this confirmation screen:
 This allows you to [enrol pupils in this class or group](class-registration.md#class-registration), to edit and change the settings of the class (see “[Edit an existing class](#editing-an-existing-class)” below, bearing in mind that you will skip the first few steps of selecting a class) or to take you back to add a new class, as you’ve just done.
 
 ## Editing an existing class
+
+https://www.youtube.com/watch?v=d0HQOHy9e_8
 
 To edit an existing class, click on the “**Edit a class’s details**” option on the “**Classes**” tab under the “**Class Administration**” heading.
 

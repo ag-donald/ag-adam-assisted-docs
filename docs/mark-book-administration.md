@@ -15,7 +15,7 @@ To manage assessments for a class, navigate to **Assessment → Assessment Admin
 
 ## Adding a New Assessment
 
-https://www.youtube.com/watch?v=zDyd848FfPU
+https://www.youtube.com/watch?v=7rs-ZeFHl04
 
 A new assessment is added by visiting **Assessment → Assessment Administration → Add a new assessment task**.
 
@@ -109,6 +109,8 @@ When editing an assessment, a list of previous changes is shown below the assess
 
 ## Linked Assessments
 
+https://www.youtube.com/watch?v=jZ0SspHggsM
+
 A linked assessment is one test shared by several classes in the same subject and grade. Each class has the assessment in its own mark book, but the classes share its settings. When a teacher changes the settings in one class, ADAM makes the same change in every linked class.
 
 These settings are shared:
@@ -179,7 +181,7 @@ Any other changes that you make on the screen at the same time are saved to this
 
 ## Capturing Assessment Results
 
-https://www.youtube.com/watch?v=edo4mJK_jwA
+https://www.youtube.com/watch?v=2WRWiMzLSg8
 
 Once you’ve added an assessment, there is a link provided to capture the results immediately. However, it might not be a convenient time to capture the results at that point and so you will need to come back later to do so.
 
@@ -234,6 +236,8 @@ This is a **view-only** report — being able to see the history does not grant 
 Management can also review every mark change made by a single member of staff, across all subjects. Navigate to **Assessment → Assessment Analysis → Mark change history by staff**, choose the staff member, and ADAM lists their changes with **When**, **Pupil** and **Change** columns. The same history-start-date note under [Viewing Who Changed a Mark](#viewing-who-changed-a-mark) applies, and this report requires the *View mark history for any class* permission.
 
 ## Weighting Assessments and Assessment Categories
+
+https://www.youtube.com/watch?v=v99AXCyQesM
 
 After the marks are collected, it will be necessary to ensure that the weightings for the assessment is done correctly. A handy management screen is available to adjust these weightings without having to revisit each assessment.
 
@@ -317,6 +321,8 @@ In the example below, the Life Orientation class already uses its weightings. Th
 > Do not set a promotion or year-end calculation as a class’s **term** mark calculation in order to show the promotion mark on a report. The calculation then replaces the term mark itself, and the class’s category weightings stop being used. Set the promotion calculation as the class’s [Year-to-Date calculation](#customising-the-year-to-date-calculation) instead, and ask for the report to show the Year-to-Date result.
 
 ## Assessment Groups
+
+https://www.youtube.com/watch?v=50O5h9JGjns
 
 To simplify the management of large markbooks with many assessments, it is often useful to make use of “Assessment Groups”.  Assessment groups are automatically copied across into all teachers’ mark books of the same subject and grade. The weightings are also shared.
 

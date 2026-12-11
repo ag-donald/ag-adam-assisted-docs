@@ -10,6 +10,8 @@ Schools typically assign qualifications to different grade years. For example, G
 
 Schools that run parallel qualification streams (such as NSC and IB, or Cambridge), will need qualifications set up for each but in this instance will need to assign the qualifications to pupils specifically since the same grade offers multiple qualifications.
 
+https://www.youtube.com/watch?v=V-cRlKX_WXA
+
 ## Adding and Editing Academic Qualifications
 
 To add or edit a new academic qualification, please navigate to **Administration → Academic Administration → Edit the qualifications**.

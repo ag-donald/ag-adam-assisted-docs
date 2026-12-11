@@ -8,7 +8,7 @@ A subject can be thought of as any activity or pursuit that a student is associa
 
 Classes, within this paradigm, then form the groups of pupils within that activity. Thus we might have "Red House" and "Blue House" as two groups (or classes) within the subject 'Sports House'."
 
-https://www.youtube.com/watch?v=mVrQG_NjP5A
+https://www.youtube.com/watch?v=hgtPNpTF8As
 
 ## Subject Categories
 
