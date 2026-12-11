@@ -24,6 +24,8 @@ The surname and first initial also work, separated by a space, such as `Alcock K
 
 ## Uploading Pupil Photographs
 
+https://www.youtube.com/watch?v=6gwXtLJcP3A
+
 Photographs can be uploaded for Pupils by visiting **Pupils → Names and Faces → Upload new pupil photographs**. The same page is on the Admissions tab, as **Admissions → Pupil Administration → Upload pupil photos (in a batch)**.
 
 ![The Upload Pictures page for pupils, listing the file naming rules and the upload limits, with Choose Pupil Dataset set to Current Pupils, a Choose files button and an Upload pictures button](assets/screenshots/pupil-photographs/pupil-photographs-01.png)

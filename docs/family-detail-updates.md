@@ -16,6 +16,8 @@ A field on an update form can also be given a [**Show when** rule](database-fiel
 
 ## Hard copy detail update forms
 
+https://www.youtube.com/watch?v=kRys-JI3REU
+
 A hard copy form prints the family's current details on the left of each row and leaves an empty box on the right for corrections:
 
 ![A printed family information form, with instructions at the top, the family and children named, and the First Parent fields showing current details on the left and empty boxes for corrections on the right](assets/screenshots/family-detail-updates/family-detail-updates-01.png)
@@ -41,6 +43,8 @@ To print a stack of forms in one pass, use **Families → Detail Updates → Det
 ADAM only produces an update form for the youngest (or, if you prefer, eldest) child in each family. This is configurable from the [Site Settings](changing-site-settings.md#changing-site-settings) — when printing for a class, some pupils will therefore not receive a sheet.
 
 ## Online detail updates
+
+https://www.youtube.com/watch?v=6sXRi-bFnf0
 
 Online detail updates revolve around a single idea: when a parent next signs in to the family portal, ADAM intercepts the session and walks them through any outstanding update forms before releasing them to the rest of the portal. A request to update is called a **trigger**. Each trigger points at one **update profile**, and a family can carry several open triggers at once — for example one for contact details and another for medical information. The parent works through the queue one form at a time, and the portal unlocks once it is empty.
 

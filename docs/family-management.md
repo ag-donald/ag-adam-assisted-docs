@@ -14,6 +14,8 @@ Each parent has an **ID or Passport Number** field. Parents use this number to l
 
 ## Linking Children to a Family
 
+https://www.youtube.com/watch?v=aX5WTeXCoAI
+
 If you are adding a new pupil to the database, once you’ve saved the pupil, ADAM will provide a short-cut link at the end of that process to add a new family or link the pupil to an existing family. However, it is not always convenient to add a family at that point. It can always be done later in the following manner.
 
 To link existing pupils to a family, navigate to **Families → Family Administration → Link Children to a Family**.
@@ -64,6 +66,8 @@ Click on the **Merge families** button to merge the families.
 
 ## Splitting a Family in Two
 
+https://www.youtube.com/watch?v=USPb4bBfNpw
+
 From time to time, it may be necessary to separate the parents of a family, each into their own families. This might be necessary after a divorce, for example.
 
 Navigate to **Families → Family Administration → Split a family in two**.
@@ -95,6 +99,8 @@ Type in the name of the family and click on the **Next** button. ADAM will show 
 Click on the **Swap parents** button to make the changes in the database.
 
 ## Non-Conventional Family Setups
+
+https://www.youtube.com/watch?v=qMpxDDQNeuM
 
 ### Separated parents
 In the instance where the biological parents of a pupil have separated, it is advisable to keep these parents in separate families. This allows each to be addressed separately and, importantly, for new partners to be recorded in the database. Use the [Split Family](#splitting-a-family-in-two) function to separate the individuals.

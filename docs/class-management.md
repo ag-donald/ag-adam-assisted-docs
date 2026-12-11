@@ -14,7 +14,7 @@ To create a new class, click on the “**Add new class**” option on the “**C
 
 To create many classes at once and put pupils into them from one file, use the [Classes import](importing-and-exporting-data.md#importing-classes-and-class-registrations).
 
-https://www.youtube.com/watch?v=pfIaJu2TFzA
+https://www.youtube.com/watch?v=ja4UXR6qvuI
 
 The following screen is shown:
 

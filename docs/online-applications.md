@@ -74,6 +74,8 @@ The pupils would typically end up in one of two broad categories of applicant: â
 
 ## Setting up Online Applications
 
+https://www.youtube.com/watch?v=d-6CaoVOWz4
+
 ### Checking your site settings
 
 There are a few things that need to be checked first. In the [Site Settings](changing-site-settings.md#changing-site-settings), check the following settings:
@@ -600,6 +602,8 @@ Finally, they click on the **Confirm and Submit Application** button. ADAM shows
 ![The final application screen, with a tick against every step in the progress bar and a thank you message confirming receipt of the application](assets/screenshots/online-applications/online-applications-11.png)
 
 ## Application Process: Procedure for Staff
+
+https://www.youtube.com/watch?v=pWo0mgWtNFw
 
 When a parent submits an application, a notification is sent to the system administrator, or the configured contact in site settings if one has been set.
 

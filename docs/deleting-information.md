@@ -8,6 +8,8 @@ description: Why deleting pupils, families and staff in ADAM is permanent, how t
 
 There are some exceptions to this rule. In most places, where ADAM says “delete”, it really means “hide”. However, the following are very important exceptions to this rule: [Deleting Pupils](#deleting-pupils), [Deleting Families](#deleting-families) and [Deleting Staff](#deleting-staff).
 
+https://www.youtube.com/watch?v=Gu2D8rGEsUI
+
 ## Deleting Pupils
 
 On occasion, duplicate pupils are entered into the database. It is important to work out which pupils should be kept and which should be deleted. Some considerations to make here are:
