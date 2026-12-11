@@ -78,6 +78,8 @@ All pupils who were waitlisted and to whom places were not offered can then eith
 
 ## Managing the Registration Statuses
 
+https://www.youtube.com/watch?v=nOuHSoa32-Y
+
 To manage the Registration Statuses, click on the “**Admissions**” tab, then under the “**Enrolment Administration**” click on “**Edit the registration statuses**”.
 
 The following screen shows the default registration statuses:
@@ -117,6 +119,8 @@ The registration status alerts are sent daily at set times. These can be configu
 ![The Registration Status Alerts site setting, with Times to send registration alerts set to 08:00](assets/screenshots/enrolment-process/enrolment-process-07.png)
 
 ## Moving Pupils from one Admissions Status to Another
+
+https://www.youtube.com/watch?v=bC-ZadP2B48
 
 When you first add a pupil to the ADAM database, they are assigned to the default admissions status (Admissions: Applicant). It is possible to move them to different statuses as the need arises. For example, after a first round of notifying parents, some may respond and wish to progress to the next round of admissions at which point you will need to change their admissions status.
 
@@ -192,6 +196,8 @@ ADAM will then show a list of pupils who will be affected by this change and ask
 
 ## Processing Enrolments of Pupils
 
+https://www.youtube.com/watch?v=Op6lrQ99cu0
+
 At the end of the admission process, it is necessary to register those pupils as current pupils. This is normally done prior to the start of the academic year in order to assign those pupil to new classes. This procedure moves pupils from the “Admissions” stage to the “Current Pupils” stage and automatically assigns them to the default Current Pupil registration status.
 
 > [!WARNING]
@@ -236,6 +242,8 @@ At the top of the screen you can set a deregistration date and add a note. These
 Next to the pupils you’d like to deregister, change their status to an appropriate one. Those that are not to be deregistered should be set to “(no change)”. At the bottom of the page, click on the button to **Deregister Selected Pupils**.
 
 ## Re-registering a Pupil
+
+https://www.youtube.com/watch?v=zJ5lSKtElU0
 
 If a pupil has been deregistered, there are a few options to re-register them.
 

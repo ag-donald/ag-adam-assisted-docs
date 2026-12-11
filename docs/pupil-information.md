@@ -4,7 +4,11 @@ description: How to add a pupil to ADAM, fill in the key pupil information field
 
 # Pupil Information
 
+https://www.youtube.com/watch?v=u2L9q7so7N8
+
 ## Adding a New Pupil
+
+https://www.youtube.com/watch?v=XR-3YGh5eps
 
 ### Introduction
 

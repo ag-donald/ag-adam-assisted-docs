@@ -8,6 +8,8 @@ A subject can be thought of as any activity or pursuit that a student is associa
 
 Classes, within this paradigm, then form the groups of pupils within that activity. Thus we might have "Red House" and "Blue House" as two groups (or classes) within the subject 'Sports House'."
 
+https://www.youtube.com/watch?v=mVrQG_NjP5A
+
 ## Subject Categories
 
 Each subject is associated with a subject category. These categories exist for purposes of logical organisation and reporting. The default subject categories in ADAM are as follows:
@@ -46,8 +48,6 @@ Each of these functions is discussed in more detail below.
 ### Adding a new subject
 
 A new subject can be added by clicking on the **Subjects** tab, under the **Subject Administration** section, click on the **Edit the Subjects** option. Clicking on the link near the top **“Add a new subject”** will show the screen depicted alongside.
-
-https://www.youtube.com/watch?v=Wc0_U8x9F-I
 
 ![The top of the Add Subject form, showing Subject Name, Subject Short Name, Subject Category, Learning Area, Subject Group, DBE Subject Link, Examinable, Report on This Subject, Subject Starts on a New Page and Subject Has Signature Line](assets/screenshots/subjects/subjects-04.png)
 
