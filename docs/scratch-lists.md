@@ -109,6 +109,8 @@ Below the button which would otherwise produce and display the scratch lists to 
 
 ### Output:
 
+https://www.youtube.com/watch?v=hAgtGSKDo4I
+
 ADAM allows you 5 different ways to display your data. These are:
 
 -   **Web browser:** This is the most common option and is selected by default. The lists will be generated in a new window and can be printed directly from your web browser. If there are multiple lists (e.g. more than one class), then each list will automatically start on a new page when printed, even though it might look as if they are running into each other on the screen.

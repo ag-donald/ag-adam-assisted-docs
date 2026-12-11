@@ -15,6 +15,8 @@ To manage assessments for a class, navigate to **Assessment → Assessment Admin
 
 ## Adding a New Assessment
 
+https://www.youtube.com/watch?v=zDyd848FfPU
+
 A new assessment is added by visiting **Assessment → Assessment Administration → Add a new assessment task**.
 
 The next screen gives teachers an opportunity to choose which class the assessment is to be added to. Choose the class and click on the **Next** button.
@@ -176,6 +178,8 @@ Any other changes that you make on the screen at the same time are saved to this
 > Unlinking cannot be undone. Once an assessment is unlinked, ADAM cannot link it again.
 
 ## Capturing Assessment Results
+
+https://www.youtube.com/watch?v=edo4mJK_jwA
 
 Once you’ve added an assessment, there is a link provided to capture the results immediately. However, it might not be a convenient time to capture the results at that point and so you will need to come back later to do so.
 

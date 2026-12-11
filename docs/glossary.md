@@ -216,7 +216,7 @@ A code in braces, such as `{3}`, that the Messaging Centre replaces with each re
 
 ### NSC
 
-National Senior Certificate, the qualification for Grades 10 to 12. ADAM comes with NSC promotion decisions, which are disabled until a school enables them, and a built-in NSC [Admission Point Score](#admission-point-score) on the NSC 7-level scale. See [Promotion Requirements](promotion-requirements.md#national-senior-certificate-promotion-criteria).
+National Senior Certificate, the qualification for Grades 10 to 12. ADAM comes with NSC promotion decisions, which are enabled in a new school and disabled in a school set up before ADAM had default promotion requirements, and a built-in NSC [Admission Point Score](#admission-point-score) on the NSC 7-level scale. See [Promotion Requirements](promotion-requirements.md#national-senior-certificate-promotion-criteria).
 
 ## O
 

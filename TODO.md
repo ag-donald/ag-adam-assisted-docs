@@ -420,10 +420,6 @@ old screens. Recapture each on the screenshot site under the same file name.
 - `online-agreements-01.png` (*Creating Online Agreements*): has no **Agreement is Rescindable** row.
   Choose an audience with “by” in its name, such as **Families (by Pupil Grade)**, so that its
   selection field shows as well.
-- `online-applications-13.png` (*Application Process: Procedure for Staff*): dates from 2018. The
-  current **Manage Online Applications** page has an **Unconfirmed Applications** table, **Email**
-  and **Phone** columns, and **resend link**, **edit** and **expire** on incomplete applications. The
-  old image also shows a staff member's own name as a family name.
 - `roll-calls-13.png` (*Configuring Roll Calls*): the **Roll Call** heading on the **Attendance**
   tab now starts with **Cron interval (minutes)** and ends with **Reason to show for Leaves** and
   **Reason to show for Off Sport**. The image has none of the three.
@@ -883,3 +879,21 @@ heading, the paragraph under it, and the first decision with its result, grades 
 Check that the rule lines name the same subjects as the decision’s rule editor. Place it in
 `docs/promotion-requirements.md` under **The requirements in force at the end of a reporting
 period**, after the numbered steps.
+
+---
+
+## Promotion Requirements defaults — two Technical Occupational subjects count as other subjects (for development)
+
+This is an ADAM code issue, found on 2026-12-11 while documenting phinor/adam#727 (`development`
+commit 1ba50cbc3c). The “Other subjects” rule in ADAM’s default **Promoted (Senior Phase)** and
+**Promoted (Intermediate Phase)** decisions (`resources/promotion_defaults/senior-phase.json` and
+`intermediate-phase.json`) is meant to leave out every Technical Occupational subject. Its
+**Except** list holds every DBE subject whose name starts “TO:” except two: 156
+**TO: Plumbing** and 175 **TO: Maintenance**. A pupil’s mark in either of them therefore counts as
+one of the other subjects.
+
+`docs/promotion-requirements.md` (The requirements for Grade R to Grade 9) says that a Technical
+Occupational subject never counts as one of the other subjects, as the defaults intend. Once ADAM
+adds the two subjects to the list (with a new `version` for each default), nothing in the manual
+needs to change. Schools set up before the fix keep the old list until they add the two subjects
+themselves.
