@@ -8,6 +8,8 @@ A reporting period is equivalent in many ways to a school term. Each reporting p
 
 ## Adding a new Reporting Period
 
+https://www.youtube.com/watch?v=i5gUJCNoRqQ
+
 At the start of each new term, a new reporting period needs to be created. These can be created for the year in advance, but it is not advised to create any reporting periods beyond the end of the current academic year.
 
 On the **Reporting** tab, under the **Reporting Administration** section, click on the **Add reporting period** option.
@@ -144,6 +146,8 @@ Below **Enable Pupil Goals**, the **Pupil Reflections** heading decides which [p
 Leave both empty if the grade writes no reflections in this reporting period. The full setup, including the time frames, is described in [Setting Up a Reporting Period for Reflections](pupil-reflections.md#setting-up-a-reporting-period-for-reflections).
 
 ## Reporting Period Time Frames
+
+https://www.youtube.com/watch?v=-pTw7K_SBUI
 
 Each time, after you add or edit a reporting period’s information, or click on the **Edit reporting period time frames** from the main menu (**Reporting → Reporting Administration → Edit reporting period time frames**), you can edit the deadlines associated with each reporting period.
 

@@ -6,6 +6,8 @@ description: How teachers enter report comments, marks and levels in ADAM, use a
 
 Core to ADAM’s functionality is publishing academic reports.
 
+https://www.youtube.com/watch?v=inYGUXj7ouY
+
 ## Before You Begin, Administrators
 
 Administrators should be careful to follow the [Quick Start Guide](quick-start-guide.md#quick-start-guide) before attempting to have staff members capture report comments. If the necessary classes have not been set up, nor the reporting period configured, it will not be possible for teachers to capture their report comments.
