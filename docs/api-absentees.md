@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for listing absent pupils, counting days absent, reading a pupil's absentee log and registering arrivals from a kiosk.
 api_prefixes:
   - absentees
   - absenteekiosk

@@ -1,10 +1,14 @@
+---
+description: How to edit, restore and customise the wording and HTML of the automated email templates that ADAM sends to parents, pupils and staff.
+---
+
 # Email Message Templates
 
 Many of the automated emails sent to parents and staff can be customised to meet your language requirements. To find the templates, navigate to **Administration → Site Administration → Manage Email Messages**.
 
 Click on **edit** next to the template you wish to edit.
 
-![](assets/screenshots/email-message-templates/email-message-templates-01.png)
+![The Login Notification template on the Manage Email Messages page, showing the Email Subject field, the Top of Message editor, the list of Valid Merge Codes and the Save Message button](assets/screenshots/email-message-templates/email-message-templates-01.png)
 
 Depending on the template you are editing, you may see one or more of the following sections:
 
@@ -95,7 +99,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Staff Alerts | Staff Alert Privilege Review (to Administrator) | Tells the site administrator which staff no longer receive a staff alert because they lack a permission. |
 
 > [!TIP]
-> The wording of most of these emails can be tailored to your school in exactly the way described above — click **edit** next to the template, change the **Email Subject** and message sections, then click **Save Message**. The **Valid Merge Codes** shown on each template tell you which `{codes}` that particular email understands. To undo your changes, see [Restoring the Default Wording](#restoring-the-default-wording).
+> The wording of most of these emails can be tailored to your school in exactly the way described in [Email Message Templates](#email-message-templates) — click **edit** next to the template, change the **Email Subject** and message sections, then click **Save Message**. The **Valid Merge Codes** shown on each template tell you which `{codes}` that particular email understands. To undo your changes, see [Restoring the Default Wording](#restoring-the-default-wording).
 
 ## Editing the Default Template
 
@@ -106,11 +110,11 @@ Where schools have demanding CI requirements, ADAM allows for the customisation 
 
 Navigate to **Administration → Site Administration → Manage Email Messages**. Click on **edit** next to the **All Email** template, listed under the **General** heading.
 
-![](assets/screenshots/email-message-templates/email-message-templates-02.png)
+![The General heading on the Manage Email Messages page, listing the All Email template with an edit button](assets/screenshots/email-message-templates/email-message-templates-02.png)
 
 Unlike other message templates, this one does not provide a “rich” text editor and, instead, provides the raw HTML that is used to format every message - including the other templates that ADAM lists.
 
-![](assets/screenshots/email-message-templates/email-message-templates-03.png)
+![The All Email template on the Manage Email Messages page, showing raw HTML in the Top of Message box and Valid Merge Codes for the body, banners, footer, staff signature and sender details](assets/screenshots/email-message-templates/email-message-templates-03.png)
 
 Note carefully the four merge codes. Importantly, the `{body}` and `{footer}` merge codes MUST be included in the template.
 

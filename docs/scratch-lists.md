@@ -1,3 +1,7 @@
+---
+description: How to produce pupil, staff and family scratch lists in ADAM, choose fields and output formats, build pivot tables and control who sees each field.
+---
+
 # Scratch Lists
 
 A “scratch list” is often referred to as simply a class list. However, they go beyond just class lists in that you can produce a scratch list for a grade or even using a filter. You can choose a number of different field and output mechanisms when producing a scratch list.
@@ -72,7 +76,7 @@ The last of these is described in more detail under [Finding current, past and f
 
 It is also possible to produce scratch lists with families as the primary area of focus at **Families → Lists and Labels → Family scratch list by Grade**.
 
-This is essentially no different from the pupil grade list mentioned above, except that families are listed first and in order of family surname.
+This is essentially no different from the pupil grade list mentioned in [Pupil Scratch Lists](#pupil-scratch-lists), except that families are listed first and in order of family surname.
 
 ### Building a Filter
 
@@ -97,9 +101,9 @@ When the list is right, click on the button at the bottom of the page. It reads 
 
 ## Choosing the List Options
 
-Each scratch lists will have a slightly different path from the options you choose above. This manual will not attempt to describe them all! However, once you have made the choices for which subject, teacher, class, grade and so on, there are some standard options that you will be faced with at the end which bear some discussion. The options might change for pupils, alumni, families and staff, but the principles will remain the same.
+Each scratch lists will have a slightly different path from the options you choose in [Choosing Your Data](#choosing-your-data). This manual will not attempt to describe them all! However, once you have made the choices for which subject, teacher, class, grade and so on, there are some standard options that you will be faced with at the end which bear some discussion. The options might change for pupils, alumni, families and staff, but the principles will remain the same.
 
-![](assets/screenshots/scratch-lists/scratch-lists-01.png)
+![The scratch list options, with the Output choices Web browser, Excel, Pivot Table, Photo List and Comma-separated variable (CSV), the Columns list set to 4, and Pupil Information field tick boxes](assets/screenshots/scratch-lists/scratch-lists-01.png)
 
 Below the button which would otherwise produce and display the scratch lists to you, there are several options that you can customise.
 
@@ -119,15 +123,15 @@ In the Web browser and Excel output modes, you can choose for ADAM to include a 
 
 ### Field Information:
 
-In the screen shot above, you will notice that there is the heading **Pupil Information**. Some of the fields are ticked and will be ticked when you first get to this screen. If you need any additional information to appear on your list, you can simply tick the field.
+In the screen shot in [Choosing the List Options](#choosing-the-list-options), you will notice that there is the heading **Pupil Information**. Some of the fields are ticked and will be ticked when you first get to this screen. If you need any additional information to appear on your list, you can simply tick the field.
 
-If you are using the pivot table, [discussed later](#pivot-tables), then you should choose the different fields that you want to summarise your information by.
+If you are using the pivot table, discussed in [Pivot Tables](#pivot-tables), then you should choose the different fields that you want to summarise your information by.
 
 ### Class Registration Information:
 
 Additionally, if you select a list of pupils that involves currently registered pupils (i.e. not admissions lists or alumni), then there are additional options right at the bottom of the screen:
 
-![](assets/screenshots/scratch-lists/scratch-lists-02.png)
+![The Classes option at the bottom of the scratch list options, with Show subject registration details not ticked, Class Description chosen to show, and Tutor Group in the subject list](assets/screenshots/scratch-lists/scratch-lists-02.png)
 
 For some schools, this is turned on by default, for others it isn’t. In the image above, the option is not ticked and therefore is not turned on.
 
@@ -139,11 +143,11 @@ Here you can choose whether ADAM should show information about subject registrat
 
 Your final set of options should look like this:
 
-![](assets/screenshots/scratch-lists/scratch-lists-03.png)
+![The Classes option with Show subject registration details ticked, Teacher chosen to show, and Mathematics (NSC) as the only subject](assets/screenshots/scratch-lists/scratch-lists-03.png)
 
 Other common uses are to see which second languages a pupil is registered for. We could change the settings to include both Afrikaans and IsiZulu:
 
-![](assets/screenshots/scratch-lists/scratch-lists-04.png)
+![The Classes option with Show subject registration details ticked, Class Description chosen to show, and Afrikaans First Additional Language (A) and IsiZulu (B) as the subjects](assets/screenshots/scratch-lists/scratch-lists-04.png)
 
 Where a pupil is registered for one of the subjects (say “Afrikaans”) their class details (we’ve chosen “Class Description” above) will appear in the “Afrikaans” column. The Zulu column for that pupil would be empty. The opposite would be true for pupils who take Zulu and not Afrikaans.
 
@@ -160,7 +164,7 @@ In order to work through the pivot tables, we will make use of an example to ill
 
 ADAM will show the following on your screen (obviously your numbers will be different!):
 
-![](assets/screenshots/scratch-lists/scratch-lists-05.png)
+![A pivot table of the Whole School Scratch List, with the selected fields Last Name, Preferred Name, Age Group, Grade Text, Gender and Register Class along the top, Count Pupils, and a total of 495 pupils](assets/screenshots/scratch-lists/scratch-lists-05.png)
 
 Notice that the fields we’ve selected are displayed along the top of the table. If you select many of them, they may appear down the left column.
 
@@ -168,19 +172,19 @@ We tell the pivot table how to summarise our data by dragging these field names 
 
 For example, if I drag the “Grade Text” field into the row space, ADAM will summarise the information by Grade, adding each grade on a different row:
 
-![](assets/screenshots/scratch-lists/scratch-lists-06.png)
+![The pivot table with Grade Text dragged into the row space, showing the number of pupils in each grade from Grade 8 to Grade 12 and the total](assets/screenshots/scratch-lists/scratch-lists-06.png)
 
 Now, lets break up each grade into Male and Female columns by dragging the “Gender” field into the column space:
 
-![](assets/screenshots/scratch-lists/scratch-lists-07.png)
+![The pivot table with Gender dragged into the column space, showing the Female and Male pupils in each grade with totals](assets/screenshots/scratch-lists/scratch-lists-07.png)
 
 If we drag “Age Group” down into the column space, next to Gender, note what happens:
 
-![](assets/screenshots/scratch-lists/scratch-lists-08.png)
+![The pivot table with Gender and then Age Group in the column space, showing each age group from U13 to U19 beneath Female and Male for each grade](assets/screenshots/scratch-lists/scratch-lists-08.png)
 
 You can change the order of the fields within either the column space or the row space. Note what happens if the “Age Group” field is dragged to before “Gender”:
 
-![](assets/screenshots/scratch-lists/scratch-lists-09.png)
+![The pivot table with Age Group moved before Gender in the column space, showing Female and Male beneath each age group from U13 to U19 for each grade](assets/screenshots/scratch-lists/scratch-lists-09.png)
 
 It’s the same information, but just arranged slightly differently. See now that instead of each age group appearing beneath each gender, we now have each gender appearing below each age group.
 
@@ -195,15 +199,15 @@ https://www.youtube.com/watch?v=Aup59n6XZhM
 
 Navigate to **Administration → Database Administration → Manage scratch list field permissions**.
 
-![](assets/screenshots/scratch-lists/scratch-lists-11.png)
+![The Control field visibility page, with collapsed headings for the data types, from Alumni to Pupils and Staff, and a Save button](assets/screenshots/scratch-lists/scratch-lists-11.png)
 
 A list of data types will appear. Click on one of the headings to expose the fields that exist under each heading:
 
-![](assets/screenshots/scratch-lists/scratch-lists-12.png)
+![The Pupils heading opened on the Control field visibility page, listing each field under The field and the groups under Is visible to staff, with ALL STAFF set for each](assets/screenshots/scratch-lists/scratch-lists-12.png)
 
 Next to each field, you can choose the groups that are able to see each group. You can select one or more groups for each field.
 
-![](assets/screenshots/scratch-lists/scratch-lists-13.png)
+![The Is visible to staff list opened for a pupil field, showing the staff groups that can be chosen, with General Teacher already selected](assets/screenshots/scratch-lists/scratch-lists-13.png)
 
 It is not necessary to select any other groups if you choose “ALL STAFF” as one of the groups.
 

@@ -1,3 +1,7 @@
+---
+description: How administrators set up staff, parent and pupil logins in ADAM, including Active Directory, Google and Microsoft Sign-In and login notifications.
+---
+
 # Configuring Logins
 
 All login configurations take place in the Site Settings. These can be accessed from the “Administration” tab, under the “Site Administration” heading, by clicking on the “Edit site settings” option. Once in the site settings, click on the “Security” section.
@@ -6,7 +10,7 @@ All login configurations take place in the Site Settings. These can be accessed 
 
 The login security settings, found on the **Administration** tab, under **Site Settings**, are shown in the screenshot below.
 
-![](assets/screenshots/configuring-logins/configuring-logins-01.png)
+![The whole Security tab of Change Site Settings, with sections for Access Control, Authentication Provider: Active Directory, LDAP, OAuth and POP3, Login Settings, Passwords, Pupil & Family Access, Rate Limiting and Two-Factor Authentication](assets/screenshots/configuring-logins/configuring-logins-01.png)
 
 The general settings are shown at the top. These control what happens to users who repeatedly get their passwords wrong. The “Failed login limit” is the number of times a user can get their password wrong before the lock-out time is imposed on their computer’s IP address.
 
@@ -14,7 +18,7 @@ During the “Lockout time”, they are unable to attempt any further logins.
 
 The “Login time out” is the number of minutes that ADAM will keep a user logged in without them performing any functions on ADAM in that time. Note that as soon as they close their web browser, they will also be logged out.
 
-Other settings, discussed later, are shown also.
+Other settings, discussed under [Configuring Active Directory Authentication](#configuring-active-directory-authentication), [Google Sign-In](#google-sign-in-for-staff-and-pupils), [Microsoft Sign-in](#microsoft-sign-in-for-staff-and-pupils) and [Login Notifications](#login-notifications), are shown also.
 
 ## Staff Logins
 
@@ -88,7 +92,7 @@ Staff can change their passwords by clicking on the “**Staff**” tab and then
 
 In the window that appears, the user will have to type in their existing password, and their new password *twice* for confirmation:
 
-![](assets/screenshots/configuring-logins/configuring-logins-07.png)
+![The Change Your Password page, with Current password, New password and Confirm new password fields and a Change password button](assets/screenshots/configuring-logins/configuring-logins-07.png)
 
 The password is finally changed by clicking on the “Change password” button.
 
@@ -102,11 +106,11 @@ Schools that make use of Google’s Workspace for their email, can make use of t
 9.  Your staff and pupils must have their Google Workspace addresses included as their **work or school email addresses**. This email address must match their Google Workspace account. Note that users who have email aliases stored in ADAM may not be able to sign on using Google Sign-In.
 10.  Enable Google Sign-in for either Staff, Pupils or both. This is done in the Site Settings, on the **Security** tab, under the heading “**Authentication Provider: OAuth**” - don’t forget to save the settings!
 
-![](assets/screenshots/configuring-logins/configuring-logins-08.png)
+![The Authentication Provider: OAuth section of the Security tab, with Enable Google Sign-In for Staff and for Pupils set to Yes and the Microsoft Sign-In and Skip ADAM Two-Factor settings set to No](assets/screenshots/configuring-logins/configuring-logins-08.png)
 
 Once saved, a “Sign-in with Google” link will appear on the login screen:
 
-![](assets/screenshots/configuring-logins/configuring-logins-09.png)
+![The login screen, showing a Sign-in with Google button under Log in with External Services, above the Login Name and Password fields](assets/screenshots/configuring-logins/configuring-logins-09.png)
 
 Click on the logo to begin the login process. If required, Google will ask you for username and passwords to get access to ADAM.
 
@@ -120,11 +124,11 @@ Schools that make use of Microsoft 365 for their email, can make use of the “S
 2.  Your staff and pupils must have their Microsoft 365 addresses included as their **work or school email addresses**. This email address must match their Microsoft 365 account. Note that users who have email aliases stored in ADAM may not be able to sign on using Microsoft Sign-In.
 3.  Enable Microsoft Sign-in for either Staff, Pupils or both. This is done in the Site Settings, on the **Security** tab, under the heading “**Authentication Provider: OAuth**” - don’t forget to save the settings!
 
-![](assets/screenshots/configuring-logins/configuring-logins-10.png)
+![The Authentication Provider: OAuth section of the Security tab, with Enable Microsoft Sign-In for Staff and for Pupils set to Yes and the Google Sign-In and Skip ADAM Two-Factor settings set to No](assets/screenshots/configuring-logins/configuring-logins-10.png)
 
 Once saved, a “Sign-in with Microsoft” link will appear on the login screen:
 
-![](assets/screenshots/configuring-logins/configuring-logins-11.png)
+![The login screen, showing a Sign-in with Microsoft button under Log in with External Services, above the Login Name and Password fields](assets/screenshots/configuring-logins/configuring-logins-11.png)
 
 Click on the logo to begin the login process. If required, Microsoft will ask you for username and passwords to get access to ADAM.
 
@@ -232,7 +236,7 @@ In the **Site Settings**, navigate to the **Security** tab and scroll down to th
 
 The login notification email appears as follows:
 
-![](assets/screenshots/configuring-logins/configuring-logins-15.png)
+![A Login Notification email giving the time, date and IP address of a successful login, a link to click to prevent further logins if it was not you, and a note that it is sent on a new computer or after 30 days](assets/screenshots/configuring-logins/configuring-logins-15.png)
 
 In the email, a link is presented that will allow the user to block their ADAM user. This will have the effect of logging out all currently logged in instances of their user account (throwing a possible intruder out of the system) as well as preventing any future logins.
 

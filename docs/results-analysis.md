@@ -1,3 +1,7 @@
+---
+description: How to use the subject averages and results summary by grade reports in ADAM to see how grades and subjects performed in a reporting period.
+---
+
 # Results Analysis
 
 The **Results Analysis** heading, on both the **Assessment** tab and the **Reporting** tab, lists reports that look at the results of a whole grade or of the whole school. Parents and pupils cannot see these reports. This page describes **View subject averages** and **View results summary (by grade)**. The other reports under the heading are not yet described in this manual.
@@ -19,7 +23,7 @@ The page is titled **School Subject Averages**. It needs the **View mark review 
 
 The page opens with a short form:
 
-![](assets/screenshots/results-analysis/results-analysis-01.png)
+![The School Subject Averages form, with the Reporting Period list, Show Summary Results set to Term Marks, and the Next button](assets/screenshots/results-analysis/results-analysis-01.png)
 
 -   **Reporting Period**: the reporting period to look at. Every reporting period is listed, grouped by year, with the latest first.
 -   **Show Summary Results**: the result that is averaged.
@@ -59,7 +63,7 @@ The page is titled **Reporting Period Summary of Results**. It needs the **View 
 
 The page opens with a short form:
 
-![](assets/screenshots/results-analysis/results-analysis-02.png)
+![The Reporting Period Summary of Results form, with Reporting Period and Compare Results Against set to the same period, Grade, Show Results set to Term Results, Distinctions From 80 %, Failures Below 30 % and the Next button](assets/screenshots/results-analysis/results-analysis-02.png)
 
 -   **Reporting Period**: the reporting period to summarise. ADAM selects a reporting period that is under way today, if there is one.
 -   **Compare Results Against**: an earlier reporting period. The summary lists the pupils whose position in the grade changed most between this period and the **Reporting Period**. ADAM selects the second period in the list. That is not always the period before the one you are summarising, and it can be the same period, as in the picture above. Check this choice before you continue.
@@ -76,7 +80,7 @@ Click **Next**. The summary opens in a new tab or window, so the form stays open
 
 The heading names the grade and the reporting period, for example “Reporting Period Summary of Results: Grade 10: College Trinity Term 2026”. The summary counts the pupils who were in the grade on the last day of the reporting period and who have an aggregate for that period. A pupil without an aggregate is left out of every part of the summary. The summary uses the results as they are now, whether or not the reports have been published.
 
-![](assets/screenshots/results-analysis/results-analysis-03.png)
+![The results summary for Grade 10, with a Term Results Distribution bar graph of pupils in each ten-point band, a table of Promotion Decision and Number of Pupils, and the View the full promotions report link](assets/screenshots/results-analysis/results-analysis-03.png)
 
 #### Results distribution
 
@@ -92,7 +96,7 @@ The table below the graph lists each promotion decision given in the grade, with
 
 The next table compares each pupil’s position in the grade with their position in the **Compare Results Against** period:
 
-![](assets/screenshots/results-analysis/results-analysis-04.png)
+![The Biggest drops since and Biggest improvements since tables side by side, headed with the comparison period and 15 positions or more, listing each Pupil, Class and the number of Positions moved](assets/screenshots/results-analysis/results-analysis-04.png)
 
 ADAM ranks the pupils in the grade by aggregate in each period. Pupils with the same aggregate share a position. The comparison follows the same pupils: when the comparison period is in an earlier year, ADAM ranks them within the grade they were in that year. Only pupils who have an aggregate in both periods are compared.
 

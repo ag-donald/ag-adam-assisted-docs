@@ -6,7 +6,7 @@
     <title>ADAM Help{% if page and page.title and not page.is_homepage %} - {{ page.title|striptags }}{% endif
         %}</title>
     {% if page and page.meta and page.meta.description %}
-    <meta name="description" content="{{ page.meta.description }}">
+    <meta name="description" content="{{ page.meta.description|striptags|e }}">
     {% else %}
     <meta name="description" content="{{ config.site_description|default('') }}">
     {% endif %}
@@ -59,9 +59,28 @@
     <article>
         <div id="bodycontainer">
             {% include "ag-adam/search.html" %}
-            <div class="content">
+            {#- <main> marks the page's own content, as distinct from the navigation
+                that precedes it on every page. Readers that fetch a page and keep
+                only its text (screen readers' landmark navigation, reader modes,
+                and the tools AI assistants use to read a page) look for this
+                element; without it they take the whole document, starting with
+                a hundred-odd navigation links. -#}
+            <main class="content">
                 {{ page.content }}
-            </div>
+                {% if page.update_date and not page.is_homepage %}
+                {#- `page.update_date` is the date of the last commit that touched
+                    this page's Markdown, set by hooks/sitemap_lastmod.py, or the
+                    build date where git cannot say. Either way it is the
+                    YYYY-MM-DD string the sitemap also uses. -#}
+                {%- set ymd = (page.update_date|string).split('-') %}
+                {%- set months = ['January', 'February', 'March', 'April', 'May', 'June', 'July',
+                    'August', 'September', 'October', 'November', 'December'] %}
+                {%- if ymd|length == 3 %}
+                <p class="page-updated">Last updated <time datetime="{{ ymd|join('-') }}">{{ ymd[2]|int }}
+                    {{ months[ymd[1]|int - 1] }} {{ ymd[0] }}</time></p>
+                {%- endif %}
+                {% endif %}
+            </main>
             {% include "footer.html" %}
         </div>
     </article>

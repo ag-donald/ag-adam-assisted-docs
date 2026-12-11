@@ -1,3 +1,7 @@
+---
+description: How the unsupported Mail Logging feature records family email from an Exchange journaling mailbox in ADAM, and how to set it up and control access.
+---
+
 # Mail Logging
 
 > [!WARNING]
@@ -16,7 +20,7 @@ ADAM scans the mail every five minutes and processes a batch of mail. Thus most 
 
 Edit the family concerned and, next to each of their email addresses choose whether to enable or disable mail logging for that address.
 
-![](assets/screenshots/mail-logging/mail-logging-02.png)
+![The email address options on a family's record, with Send bulk mail, Receive reports and Log correspondence choices, and the Log correspondence and Do not log correspondence options highlighted](assets/screenshots/mail-logging/mail-logging-02.png)
 
 Note that with staff, it may be preferable to disable both mother and father even if only one is an employee of the school. This is because the server may intercept personal communication from one of the parties and store it.
 

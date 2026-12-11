@@ -1,3 +1,7 @@
+---
+description: How to set up certificate layouts and templates in ADAM and print pupil certificates from Records and Points or as one-off awards.
+---
+
 # Certificates
 
 ADAM can print certificates for pupils in two ways:
@@ -26,7 +30,7 @@ A certificate template is a PDF that ADAM prints the pupil’s details on top of
 
 Navigate to **Administration → Document Repository → View the Site Document Repository** and upload the PDF into the “Certificates” category. See [Site Document Repository](document-repository.md#site-document-repository).
 
-![](assets/screenshots/certificates/certificates-01.png)
+![The Site Document Repository with the Certificates category open, showing the Choose Files button and the Upload files button](assets/screenshots/certificates/certificates-01.png)
 
 Kindly note the following:
 
@@ -130,7 +134,7 @@ The **Printing Certificates** page lists the records for that date, together wit
 
 Below these settings is the list of records. Those that are ticked in the **Print** column will be printed:
 
-![](assets/screenshots/certificates/certificates-06.png)
+![The list of records on the Printing Certificates page, with Name, Award, Notes, Original Date, Teacher and Print columns, where most records are ticked to print and one is not](assets/screenshots/certificates/certificates-06.png)
 
 Records for pupils who have already attended show the date and the staff member who marked them, and cannot be ticked. The **Class** block shows the pupil’s class on the date you chose.
 

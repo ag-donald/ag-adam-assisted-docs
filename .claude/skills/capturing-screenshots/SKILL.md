@@ -190,11 +190,25 @@ docs/assets/screenshots/<chapter-slug>/<chapter-slug>-NN.png
 Two digits, zero-padded. A re-capture **keeps its existing filename** — the Markdown reference is
 already in place and must not need editing.
 
-Reference it with empty alt text and a path relative to `docs/`:
+Reference it with a path relative to `docs/`, and alt text that says what the picture shows:
 
 ```markdown
-![](assets/screenshots/<chapter-slug>/<chapter-slug>-NN.png)
+![The ADAM Access section of the Edit Staff Member page, showing the User Name field and the Authentication Method options](assets/screenshots/<chapter-slug>/<chapter-slug>-NN.png)
 ```
+
+Never leave the alt text empty. Screen readers, and the AI assistants and search tools that read the
+manual as text, see nothing else of the picture. Write it from the capture itself, not from the prose
+around it:
+
+- name the screen or section first, then what the step relies on: the fields, options, buttons,
+  columns or messages in view;
+- usually one sentence, under about 200 characters. Quote on-screen text exactly when the picture
+  carries information the prose does not, such as an error message;
+- never start with "Screenshot of" or "Image of";
+- no names, email addresses or phone numbers from the picture. Say "a pupil's record";
+- no square brackets, line breaks or Markdown formatting.
+
+A re-capture that changes what is shown needs its alt text updated too, even though the filename stays.
 
 ## Setting a shot up
 

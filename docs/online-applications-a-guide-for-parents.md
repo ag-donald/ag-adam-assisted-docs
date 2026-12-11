@@ -1,3 +1,7 @@
+---
+description: A guide for parents on applying online for a place for their child at a school that uses ADAM, from the first form to submitting the application.
+---
+
 # Online Applications: A Guide for Parents
 
 **Many schools that use ADAM let you apply for a place for your child online. You complete the application form in your web browser, upload any documents the school asks for, and submit the application to the school. This guide explains each step.**
@@ -50,7 +54,7 @@ Everyone starts on the same short form, whether or not the school already knows 
 
 Then click **Next**.
 
-![](assets/screenshots/online-applications/online-applications-04.png)
+![The first Online Application form, showing the Your ID or Passport Number, Email Address, Confirm Email Address, Contact Telephone Number and Number of Children Applying fields, a list of missing required fields, the Next button and the Already use the parent portal? Log in first. link](assets/screenshots/online-applications/online-applications-04.png)
 
 If something is missing or does not look right, ADAM shows a message above the form, for example *Your email addresses must match.* Correct the form and click **Next** again.
 
@@ -88,7 +92,7 @@ Click the button or link in the email. ADAM opens a screen that shows the detail
 
 Then click **Start Application**.
 
-![](assets/screenshots/online-applications/online-applications-17.png)
+![The Online Application screen for a parent the school already knows, showing the Email Address drop-down list, the Contact Telephone Number and Number of Children Applying fields and the Start Application button](assets/screenshots/online-applications/online-applications-17.png)
 
 If you make a typing mistake on this screen, ADAM tells you and shows the screen again. A mistake does not use up your link.
 
@@ -99,7 +103,7 @@ If you already log in to the parent portal, you do not need an emailed link to s
 1.  Log in to the parent portal.
 2.  Under the **New Pupil Application** heading, click **Submit an online application for a new pupil**.
 
-![](assets/screenshots/online-applications/online-applications-18.png)
+![The New Pupil Application heading on the parent portal, with the link Submit an online application for a new pupil](assets/screenshots/online-applications/online-applications-18.png)
 
 ADAM opens the same screen that parents the school already knows see in [Confirming your details](#confirming-your-details). Choose the **Email Address** where ADAM should send further information, or choose **(use an alternate address)** and type another address. Fill in your **Contact Telephone Number** and the **Number of Children Applying**, then click **Start Application**. ADAM creates your application at once.
 
@@ -131,7 +135,7 @@ ADAM shows the application form one page at a time:
 
 Each page ends with a **Save and continue** button, which saves the page and opens the next one.
 
-![](assets/screenshots/online-applications/online-applications-08.png)
+![A child's page of the application form, with the progress bar showing Parents and the first child complete and Child 2 needing attention, required personal information fields and the Save and continue button](assets/screenshots/online-applications/online-applications-08.png)
 
 You can save a page at any time, even if some of it is still empty. ADAM lists anything that is still missing below the form, with the message *Some required information is still missing. You can save now and complete it later.* You must complete everything marked as required before you can submit the application.
 
@@ -169,7 +173,7 @@ Please remember:
 
 If your school asks for supporting documents, ADAM shows a **Supporting Documents** screen after you save the last child’s page. If the school does not ask for documents, you go straight to the review screen.
 
-![](assets/screenshots/online-applications/online-applications-16.png)
+![The Supporting Documents screen, with a counter of documents uploaded and each child's documents listed with Required or Requested badges, accepted file types, a Choose file button and, for an uploaded file, a remove button](assets/screenshots/online-applications/online-applications-16.png)
 
 A counter at the top shows how many documents you have uploaded so far, out of every document on the screen, including optional ones.
 
@@ -206,13 +210,13 @@ The **Review & Submit** screen shows the proposed date of entry and grade of ent
 
 Below the details is a message from the school, followed by the **Confirm and Submit Application** button. If you have not uploaded some **Requested** documents, a warning above the button lists them. This is a reminder only.
 
-![](assets/screenshots/online-applications/online-applications-10.png)
+![The Review & Submit screen, showing each child's Proposed Date of Entry and Grade of Entry, the Parent Contact Information, a warning listing requested documents not uploaded, and the Confirm and Submit Application button](assets/screenshots/online-applications/online-applications-10.png)
 
 If anything required is still missing, ADAM shows a **Still needed** list instead of the button. See [Help! I can’t submit my application!](#help-i-cant-submit-my-application)
 
 When you are satisfied that everything is correct, click **Confirm and Submit Application**. ADAM shows **Thank you!** and a message from the school, with a tick against every step in the progress bar.
 
-![](assets/screenshots/online-applications/online-applications-11.png)
+![The Thank you! message after submitting, with a tick against every step of the progress bar](assets/screenshots/online-applications/online-applications-11.png)
 
 > [!WARNING]
 > Once you have submitted the application, you cannot change it. If you notice a mistake afterwards, contact the school.
@@ -260,7 +264,7 @@ Kindly note that the developers of ADAM cannot assist with the resolution of thi
 
 If something required is still missing, the **Review & Submit** screen shows a **Still needed** list, with the message *You cannot submit this application until the following information has been provided.* The **Confirm and Submit Application** button does not appear until the list is empty.
 
-![](assets/screenshots/online-applications/online-applications-19.png)
+![The Review & Submit screen with a Still needed list under the message You cannot submit this application until the following information has been provided, grouped by child and Documents](assets/screenshots/online-applications/online-applications-19.png)
 
 The list is grouped by page: **Parents**, each child, and **Documents**. Click a group’s heading to go straight back to that page. Complete the missing items, save the page, and return to **Review & Submit**.
 

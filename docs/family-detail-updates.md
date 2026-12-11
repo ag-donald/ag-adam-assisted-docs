@@ -1,3 +1,7 @@
+---
+description: How to keep family details current in ADAM with printed update forms or online detail updates that parents complete and staff approve.
+---
+
 # Family Detail Updates
 
 ADAM offers two ways to keep family contact and personal information current. A **hard copy** form can be printed, given to the parent and re-entered into ADAM by staff once it is returned. **Online detail updates** ask the parent to do the typing: the parent's next visit to the family portal is interrupted by a form sequence, and the submitted values are staged for a member of staff to approve before they reach the live records. The online flow can also fall back to a magic-link email for families who do not use the portal.
@@ -14,7 +18,7 @@ A field on an update form can also be given a [**Show when** rule](database-fiel
 
 A hard copy form prints the family's current details on the left of each row and leaves an empty box on the right for corrections:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-01.png)
+![A printed family information form, with instructions at the top, the family and children named, and the First Parent fields showing current details on the left and empty boxes for corrections on the right](assets/screenshots/family-detail-updates/family-detail-updates-01.png)
 
 When forms come back, staff must re-key any corrections — an obvious overhead. Most schools therefore reserve the hard copy form for parents who cannot complete an online update, and use the online flow for everyone else.
 
@@ -22,13 +26,13 @@ When forms come back, staff must re-key any corrections — an obvious overhead.
 
 Navigate to **Families → Family Administration → Family Info** and open the **General Information** tab for the family. The action row offers a **print update form** link:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-02.png)
+![The overview of a family's Family Information page, with the print update form link circled in the action row beside edit information, require detail update and generate update link](assets/screenshots/family-detail-updates/family-detail-updates-02.png)
 
 The same row also offers **require detail update** and **generate update link**. Both of these belong to the online flow and are covered in [Flagging families for an update](#flagging-families-for-an-update).
 
 Alternatively, use **Families → Detail Updates → Details update forms** to search for a family by name and select the children to include on the printed form:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-03.png)
+![The Family Update Forms page for one family, with tick boxes for the family and each child and an arrow pointing to the Generate forms button](assets/screenshots/family-detail-updates/family-detail-updates-03.png)
 
 ### Producing forms for a whole class
 
@@ -61,7 +65,7 @@ Three further settings control how a profile takes part in the forced-update flo
 - **Default for Audience** — exactly one profile per audience can be marked as the default. The default is what self-service updates and unattended cron runs use when no specific profile is named.
 - **Update cadence** — pick how often ADAM should re-flag every family on this profile (the choices range from *Every 2 months* to *Every 24 months*). Select *No forced updates* to disable automatic re-flagging and rely on manual or self-service triggers only.
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-10.png)
+![The Edit Profile page for a family update profile, showing Profile Name, Entity set to Families, Primary Form, Companion Pupil Form, Audience set to External — Update, Default for Audience set to Yes and Update cadence set to No forced updates](assets/screenshots/family-detail-updates/family-detail-updates-10.png)
 
 ### Flagging families for an update
 
@@ -69,7 +73,7 @@ Three further settings control how a profile takes part in the forced-update flo
 
 Navigate to **Families → Detail Updates → Online detail updates**, pick a subject and then a class. ADAM lists the families with at least one child in that class:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-04.png)
+![The Online Family Update Forms page for a register class, showing the number of families found, the notification email address, a list of families with their children and tick boxes, and an arrow pointing to the Flag families for update button](assets/screenshots/family-detail-updates/family-detail-updates-04.png)
 
 The page now exposes two additional controls above the submit button:
 
@@ -93,7 +97,7 @@ A summary line confirms how many families were newly flagged, how many were re-r
 
 #### From a family profile
 
-On the **Family Info → General Information** page (illustrated above) the single-family equivalents are:
+On the **Family Info → General Information** page (illustrated in [Producing a form for a single family](#producing-a-form-for-a-single-family)) the single-family equivalents are:
 
 - **require detail update** — opens *Send a Single Online Update Link*. This flags the family for the chosen update profile and optionally queues a courtesy email, exactly like the class-level flow but for one family. The submit button reads **Flag family for update**.
 - **generate update link** — opens *Generate a Single Online Update Link*. Instead of flagging the family, this issues a fresh magic-link URL that you can copy or hand to the parent through some other channel. Generating a new link invalidates any link previously sent to the same family.
@@ -110,17 +114,17 @@ If a profile has a **Cadence (months)** value set, ADAM's overnight job re-flags
 
 When a default *External — Update* profile is configured, a new entry appears on the family portal menu at **Family → Update personal details and family information**. Selecting it raises a trigger for the family using the default profile and takes the parent straight into the update flow. The entry is hidden when no default profile exists for the school.
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-14.png)
+![The family portal home page, with an arrow pointing to the Family box and the Update personal details and family information link outlined in red](assets/screenshots/family-detail-updates/family-detail-updates-14.png)
 
 ### The parent experience
 
 The first time a flagged family logs in to the portal, the dashboard intercepts the session and redirects the parent into the update form. The flow is:
 
 1. The parent signs in normally.
-2. If the session is older than ten minutes since the last password or passkey challenge, ADAM presents a short re-authentication page (described below) before showing any data.
+2. If the session is older than ten minutes since the last password or passkey challenge, ADAM presents a short re-authentication page (described in [Re-authentication gate](#re-authentication-gate)) before showing any data.
 3. The first outstanding update form is displayed, pre-populated with the family's current information:
 
-    ![](assets/screenshots/family-detail-updates/family-detail-updates-06.png)
+    ![The Update Household Information form, showing the introductory note and the First Parent fields pre-filled with the family's current details, with required fields marked](assets/screenshots/family-detail-updates/family-detail-updates-06.png)
 
 4. On submission, the next outstanding form (if any) is displayed, already showing the values the parent just entered for any field that appears on both forms.
 5. Once the queue is empty the parent is released to the portal and a banner confirms that the submission is awaiting school approval.
@@ -131,7 +135,7 @@ The page heading is **Update Household Information** and the intro reads *"Kindl
 
 Because the update form discloses the family's existing personal information before they edit it, ADAM requires that the session is "fresh" — less than ten minutes since the last password or passkey challenge. A parent who has just signed in passes this automatically. A parent who left a tab open for several hours sees this page first:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-11.png)
+![The Confirm your identity page, showing the Password field, a Log in with a Passkey section with a Log in with a passkey button, and the Confirm button](assets/screenshots/family-detail-updates/family-detail-updates-11.png)
 
 The page is titled **Confirm your identity** and prompts: *"To protect your family's information, please re-enter your password before making any changes to your family's details."* If the logged-in parent has registered a passkey, the prompt reads *"…please re-enter your password or use your passkey before making any changes…"* instead, and the page adds a **Passkey** row with a **Confirm with a passkey** button. Pressing **Confirm** with the correct password, or completing the passkey check, marks the session fresh and forwards the browser to the update form. The passkey must be the parent's own: where both parents have portal logins, each parent's passkey only confirms their own session. Failed password attempts are rate-limited and recorded against the same pool as ordinary login failures.
 
@@ -146,9 +150,9 @@ The family portal shows a dismissible banner above every page when:
 - the family has a submission awaiting school review (heading: *Information update awaiting review*), or
 - a previous submission has just been reviewed by staff (heading: *Information update reviewed*).
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-12.png)
+![The family portal with a blue banner at the top headed Information update awaiting review, saying the update submitted on a given date is awaiting school approval](assets/screenshots/family-detail-updates/family-detail-updates-12.png)
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-13.png)
+![The family portal with a blue banner at the top headed Information update reviewed, giving the date the update was submitted and the date it was reviewed](assets/screenshots/family-detail-updates/family-detail-updates-13.png)
 
 Each banner is tied to the specific submission, so dismissing one will not suppress a later one.
 
@@ -156,7 +160,7 @@ Each banner is tied to the specific submission, so dismissing one will not suppr
 
 The courtesy magic-link email continues to work for families who do not log in to the portal. Parents receive an email similar to this:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-05.png)
+![An Online Details Update email from the school, with a unique update link that expires after seven days and a contact number for checking that the request is genuine](assets/screenshots/family-detail-updates/family-detail-updates-05.png)
 
 Clicking the link in the email takes the parent straight into the update form sequence without requiring a portal login. The link is now tied to the specific trigger row rather than to the family record, and is valid for seven days by default (configurable in the [Site Settings](changing-site-settings.md#changing-site-settings)). If the link has expired the parent is sent to the family login page; once they sign in, the forced-update interrupt picks up the same outstanding triggers and walks them through the forms.
 
@@ -164,11 +168,11 @@ Clicking the link in the email takes the parent straight into the update form se
 
 Submitted values are staged and held for staff approval. Navigate to **Families → Detail Updates → Review submitted changes**. The page lists every family with unreviewed submissions:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-07.png)
+![The Review Changed Families page, listing a family under Changes to Review with the date submitted and a review changes link](assets/screenshots/family-detail-updates/family-detail-updates-07.png)
 
 Click **review changes** to open a side-by-side comparison of the old and new values. Each row carries an **Approve Change** Yes/No toggle, and the *New Value* field can be edited inline before approval — useful for normalising spelling or formatting:
 
-![](assets/screenshots/family-detail-updates/family-detail-updates-08.png)
+![The review form for a family's submitted changes, with Field, Old Value and New Value columns under a First Parent heading and Yes and No options in the Approve Change column](assets/screenshots/family-detail-updates/family-detail-updates-08.png)
 
 The *Field* column names each changed field, prefixed with the section it belongs to — for example *First Parent: First Name* or *Second Parent: Cell Number*. Because the two parents (and the various groupings on a child's own details) often share identical field names, this prefix makes clear at a glance which parent or section a change applies to. Where a field belongs to no named section, the field name is shown on its own.
 

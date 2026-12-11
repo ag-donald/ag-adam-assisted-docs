@@ -1,8 +1,12 @@
+---
+description: Why deleting pupils, families and staff in ADAM is permanent, how to check what a deletion will remove, and how to delete duplicate records safely.
+---
+
 # Deleting Information
 
 **Deleting information is a dangerous thing.** Once information is deleted it generally cannot be recovered, without significant work to extract that data from backups that exist. If there are no backups, then deleted information is generally unrecoverable.
 
-There are some exceptions to this rule. In most places, where ADAM says “delete”, it really means “hide”. However, the following are very important exceptions to this rule.
+There are some exceptions to this rule. In most places, where ADAM says “delete”, it really means “hide”. However, the following are very important exceptions to this rule: [Deleting Pupils](#deleting-pupils), [Deleting Families](#deleting-families) and [Deleting Staff](#deleting-staff).
 
 ## Deleting Pupils
 
@@ -24,7 +28,7 @@ Search for the pupil’s name and click on **Next**.
 
 At this point, ADAM will search through the entire database to find references to the pupils that you searched for. ADAM shows a list that might look as follows:
 
-![](assets/screenshots/deleting-information/deleting-information-01.png)
+![The Delete a Pupil from the Database page, with the red warning THIS OPERATION CANNOT BE UNDONE. PROCEED WITH EXTREME CARE., the pupil's Database identifier, a list of tables and row counts that will be permanently deleted, and the Delete all data button](assets/screenshots/deleting-information/deleting-information-01.png)
 
 > [!CAUTION]
 > **Do you see the dire warning at the top? ADAM isn’t joking!**
@@ -79,7 +83,7 @@ You may want  to delete a staff member only if they have been added to your data
 
 From the **Staff** tab, under the **Staff Administration** heading, click on **Delete a staff member**.
 
-![](assets/screenshots/deleting-information/deleting-information-05.png)
+![The Delete a Staff Member from the Database page, with the warning THIS OPERATION CANNOT BE UNDONE. PROCEED WITH EXTREME CARE., the Staff Member drop-down list circled and an arrow pointing to the Next button](assets/screenshots/deleting-information/deleting-information-05.png)
 
 Please read the warning carefully. ADAM isn’t joking.
 
@@ -87,13 +91,13 @@ Choose the staff member to remove and click on the **Next** button.
 
 ADAM will then scour the database to see what impact this operation will have.
 
-![](assets/screenshots/deleting-information/deleting-information-06.png)
+![The list of data that deleting a staff member would permanently remove, including 96 rows from report_comments, 374 rows from report_assessment and 351 rows from report_outcomes, with an arrow pointing to the Delete all data button](assets/screenshots/deleting-information/deleting-information-06.png)
 
 Notice in this particular screen shot, amongst other things, there are 96 rows of “report comments” that will be removed. This is almost surely a mistake! **STOP!**
 
 For staff members that have been added and have NO information in the database, we would expect to see something more along these lines:
 
-![](assets/screenshots/deleting-information/deleting-information-07.png)
+![The list of data that deleting a staff member added in error would remove, showing only 1 row from staff and 1 row from staff_employment, and the Delete all data button](assets/screenshots/deleting-information/deleting-information-07.png)
 
 In this case, there is minimal linked information that will be lost and so it is *probably* safe to continue.
 

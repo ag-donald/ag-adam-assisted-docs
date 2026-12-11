@@ -1,3 +1,7 @@
+---
+description: How to set up Records and Points groups, categories, consequences and alerts in ADAM, and how staff add, edit and re-date records for pupils.
+---
+
 # Records and Points Administration
 
 ADAM offers a reasonably sophisticated means to deal with the disciplinary and award records that is compatible with many schools’ requirements. The following sections will explain the different features of the system.
@@ -25,17 +29,17 @@ The key distinguishing elements are:
 
 ## Managing Records and Points Category Groups
 
-Three default groups are provided: “Good”, “Neutral” and “Bad”. These groups are used only to sort the Records and Points categories and have no other meaning. Some combined primary and secondary schools choose to have groups such as “Junior Primary”, “Senior Primary” and “High School” to help separate out the categories. This also allows different consequences (see later!) for demerits in the prep school vs in the high school.
+Three default groups are provided: “Good”, “Neutral” and “Bad”. These groups are used only to sort the Records and Points categories and have no other meaning. Some combined primary and secondary schools choose to have groups such as “Junior Primary”, “Senior Primary” and “High School” to help separate out the categories. This also allows different consequences (see [Records and Points Consequences](#records-and-points-consequences)) for demerits in the prep school vs in the high school.
 
 On the **Administration** tab, look for the **Pastoral Administration** heading and click on the option to **Edit the Records and Points category groups**.
 
 On this screen, you can edit existing groups, add new ones and change the order of the groups.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-01.png)
+![The Manage Records and Points Category Groups page, listing the Good, Neutral and Bad groups with Running Total and Sensitive columns and edit, disable, up and down buttons, above an empty list of disabled groups](assets/screenshots/records-and-points-administration/records-and-points-administration-01.png)
 
 ### Adding a New Group
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-02.png)
+![The Add Records and Points Category Group form, showing the group name, Show Running Total, Sensitive and List Order fields and the Save this Records and Points Category Group button](assets/screenshots/records-and-points-administration/records-and-points-administration-02.png)
 
 ADAM also allows you to maintain a running total for each group if you would like an indication of a pupil’s records with a very high-level summary.
 
@@ -49,7 +53,7 @@ From the **Administration** tab, look under the **Pastoral Administration** head
 
 ### Adding a new Records and Points Category
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-03.png)
+![The Add Records and Points Category form, showing the Category Name, Category Group, Attendance Register, Points Type, Expiry settings, Expire after, Publish to parents and pupils, Show teacher name, Publish on supported report templates, Send email notification to pupils, Options, Allow additional notes and Set category as Read-Only fields](assets/screenshots/records-and-points-administration/records-and-points-administration-03.png)
 
 The screen, shown above, has a number of options, explained below:
 
@@ -95,7 +99,7 @@ Each record is saved in your name. If you also have the **Add Records and Points
 4.  Fill in the form. **Quantity** appears only for categories that record points. **Effective Date** is the day the incident happened, and starts on today’s date. Be sure to include a note explaining the reason for the record.
 5.  Click on **Save Records and Points**.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-11.png)
+![The Records and Points Record form for one pupil, showing the Recording, Quantity, Effective Date, Staff Member and Notes fields and the Save Records and Points button, above a table of the pupil's last 20 records with the running total](assets/screenshots/records-and-points-administration/records-and-points-administration-11.png)
 
 The new record appears in the table below the form, which shows the pupil’s 20 most recent records in that category.
 
@@ -112,7 +116,7 @@ You can also add a record from a pupil’s profile. Click on **Records and Point
 5.  Change the entry of any pupil whose details differ, and untick any pupil who should not get a record.
 6.  Click on **Save Records and Points**.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-12.png)
+![The Records and Points Record by Class page, with shared Quantity, Effective Date, Staff Member and Notes fields and the Copy to all pupils below button, above a list of ticked pupils, each with a Current total and their own fields](assets/screenshots/records-and-points-administration/records-and-points-administration-12.png)
 
 ADAM saves a record for each ticked pupil who has a note, an option chosen from the list, or a quantity above 0, and tells you how many records were saved. For categories that record points, the **Current** column shows each pupil’s running total in the category.
 
@@ -145,12 +149,12 @@ You need the **Edit any Records and Points** permission to use this option.
 1.  From the **Pupils** tab, under the **Records and Points Admin** heading, click on **Change effective dates in bulk**.
 2.  Choose one or more **Categories**, and set **From** and **To** to the range of effective dates that the records currently have. Both dates are included. If the records were all captured by one person, choose them under **Captured by** to narrow the list; otherwise leave it on **Anyone**. Click on **Find records**.
 
-    ![](assets/screenshots/records-and-points-administration/records-and-points-administration-09.png)
+    ![The Change effective dates in bulk filter form, showing the Categories, From, To and Captured by fields and the Find records button](assets/screenshots/records-and-points-administration/records-and-points-administration-09.png)
 
 3.  ADAM lists the matching records, showing the **Pupil**, **Category**, **Details**, **Amount**, **Effective date**, **Captured by** and **Captured on** for each one. Every record is ticked. Untick any record that should keep its current date.
 4.  Choose the **New effective date** and click on **Change dates**.
 
-    ![](assets/screenshots/records-and-points-administration/records-and-points-administration-10.png)
+    ![The list of matching records on the Change effective dates in bulk page, with Pupil, Category, Details, Amount, Effective date, Captured by and Captured on columns, most rows ticked and one unticked, and the New effective date field and Change dates button](assets/screenshots/records-and-points-administration/records-and-points-administration-10.png)
 
 Every ticked record is given the new date, and ADAM then tells you how many records were moved, how many already had that date, and how many were skipped and why. The changes are made together: if anything goes wrong while saving, none of the records is changed.
 
@@ -182,7 +186,7 @@ Consequences allow ADAM to automatically generate records when a pupil's running
 
 Navigate to **Administration → Pastoral Administration → Edit the Records and Points consequences**.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-04.png)
+![The Edit Records and Points Consequences page for a category with a zero-based expiry, with rows for totals 1 to 5 that each generate a Demerit with a quantity and a note, the Add consequence button and the Next button](assets/screenshots/records-and-points-administration/records-and-points-administration-04.png)
 
 Select the source category (e.g. "Demerits"), then configure one or more threshold rules:
 
@@ -207,11 +211,11 @@ Flagged consequences appear in two places:
 
 -   Inline on the pupil's Records and Points view within their profile — a warning icon appears next to the flagged record's notes. Hovering over the note explains that the source event has been deleted and thus this record may require attention.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-05.png)
+![A pupil's Recent Records table, with a warning icon next to the note of a Demerit recorded by Automatic Consequence](assets/screenshots/records-and-points-administration/records-and-points-administration-05.png)
 
 -   Central review queue — navigate to **Administration → Pastoral Administration → Review flagged consequences** to see all flagged records across all pupils:
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-06.png)
+![The Flagged Consequences for Review page, listing a flagged record with its Consequence Category, Date, Notes and the Deleted Record that triggered it, and keep, edit and delete buttons](assets/screenshots/records-and-points-administration/records-and-points-administration-06.png)
 
 For each flagged consequence, staff with the appropriate permissions can:
 
@@ -235,13 +239,13 @@ Click to select a time to send the alert. It is possible to send alerts multiple
 
 To create a new alert, navigate to **Administration → Pastoral Administration → Edit the Records and Points alerts**. You will be shown a list of existing alerts, if there are any on your server.
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-07.png)
+![The Modify the Disciplinary Alerts page, with the Click here to add a new alert link and a Current Alerts table showing each alert's Reason, Start, End, Period, Email recipients and disable and edit links](assets/screenshots/records-and-points-administration/records-and-points-administration-07.png)
 
 Any existing alerts can be edited or disabled from this screen by clicking on the **edit** or **disable** links to the right of each entry.
 
 To add a new alert, click on **Click here to add a new alert** at the top of the page. The following screen is shown:
 
-![](assets/screenshots/records-and-points-administration/records-and-points-administration-08.png)
+![The Add a new Records and Points alert form, showing the Records and Points reason, Starting threshold, Ending threshold, Alert period, Email staff and Email teachers of these subjects fields and the Save changes button](assets/screenshots/records-and-points-administration/records-and-points-administration-08.png)
 
 The **Records and Points reason** is the specific category that should generate an alert. If you wanted to be notified when a demerit was awarded to a pupil, you would select “Demerit” from this list.
 

@@ -1,4 +1,5 @@
 ---
+description: Miscellaneous ADAM API endpoints for external authentication, field definitions, approved leaves, medical sport restrictions and the changelog.
 api_prefixes:
   - admin
   - changelog

@@ -1,3 +1,7 @@
+---
+description: A guide for parents and pupils on finding sign-ups in the ADAM portal, booking appointments and activities, and cancelling a booking.
+---
+
 # Sign-ups: A Guide for Parents and Pupils
 
 **Your school may use ADAM to let you book appointments and sign up for activities, such as a meeting with a teacher at a parent-teacher evening, a sports team or an extra lesson. This guide explains how to find the sign-ups on the portal, how to book, and how to cancel.**
@@ -41,7 +45,7 @@ Each list is a table with three columns: **Appointment** (the date, time or name
 
 An event may be open only to families with a child in certain classes. If none of your children is in those classes, the event does not appear on your list.
 
-![](assets/screenshots/sign-up-module/sign-up-module-18.png)
+![The Family Sign-ups page, with a booking awaiting approval and a withdraw link under Your family’s sign-ups, and below it the open event bar under Sign Up for Other Events listing appointments with the spaces available](assets/screenshots/sign-up-module/sign-up-module-18.png)
 
 ### Booking an Appointment
 

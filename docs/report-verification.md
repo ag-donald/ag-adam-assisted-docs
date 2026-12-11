@@ -1,8 +1,12 @@
+---
+description: How universities and schools check an ADAM report at verify.adam.co.za, and how to add the verification page and issue verification codes.
+---
+
 # Report Verification
 
 A university or high school that receives one of your pupils’ reports can check that your school issued it and that it has not been changed. The check is made at **verify.adam.co.za**, which asks your school’s ADAM for the answer. ADAM can also add a verification page to the end of each report. The page carries a code that the person checking the report enters at verify.adam.co.za.
 
-Report verification works only once ADAM has connected your school to verify.adam.co.za. Until then, the **Verification Page** setting, the check counts and the **Issue a verification code** button described below do not appear. Ask the ADAM Helpdesk to connect your school.
+Report verification works only once ADAM has connected your school to verify.adam.co.za. Until then, the **Verification Page** setting, the check counts and the **Issue a verification code** button do not appear (see [Switching the Verification Page On](#switching-the-verification-page-on), [How Often a Report Has Been Checked](#how-often-a-report-has-been-checked) and [Issuing a Verification Code](#issuing-a-verification-code)). Ask the ADAM Helpdesk to connect your school.
 
 ## How a Report Is Checked
 
@@ -80,7 +84,7 @@ Under **Previous Reports**, each report shows how often people outside the schoo
 
 The **Check a Report** page runs the same check as verify.adam.co.za, for example to answer a telephone query. Enter the **Verification code**, or choose the **PDF file**, and click **Check**. A check made here is not counted as a check by an outside party.
 
-![](assets/screenshots/report-verification/report-verification-01.png)
+![The Check a Report page, with a Verification code field, a PDF file field with a Choose file button, and a Check button](assets/screenshots/report-verification/report-verification-01.png)
 
 ADAM shows the answer above the form. If you may see the pupil’s academic records, it also shows the school, pupil, grade, report and issue date, and a link to **Open the pupil’s current report**. Otherwise it shows the answer alone.
 

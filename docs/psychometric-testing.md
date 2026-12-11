@@ -1,3 +1,7 @@
+---
+description: How to set up psychometric test categories and assessments in ADAM, capture and edit results by pupil or class, and attach psychologists' reports.
+---
+
 # Psychometric Testing
 
 The results from Psychometric Testing are not academic results and so are poorly designed to fit in the mark book. The mark book provides some use for assessments within a term, but does not do well at providing a good long term analysis of the results because of the fact that the results are limited to a single term.
@@ -12,13 +16,13 @@ The categories are useful to provide some virtual containers in which to store y
 
 ADAM contains several default categories which you can either add to or even modify if you wish:
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-01.png)
+![The Manage Psychometric Assessment Categories page, with links to Manage Psychometric Assessments and Add new Psychometric Assessment Category, and a list of categories with edit, up and down actions](assets/screenshots/psychometric-testing/psychometric-testing-01.png)
 
 The option at the top of the page allows a short-cut to [manage the psychometric assessments](#managing-psychometric-tests).
 
 Click on the option **Add new Psychometric Assessment Category** to add a new one, or simply click on the **edit** option next to an existing one.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-02.png)
+![The Add Psychometric Assessment Category form, showing the Category Name field, the List Order setting under Sorting and the Save this Psychometric Assessment Category button](assets/screenshots/psychometric-testing/psychometric-testing-02.png)
 
 Very limited options are provided here: Enter a name and choose in which order this category should be displayed.
 
@@ -26,7 +30,7 @@ Very limited options are provided here: Enter a name and choose in which order t
 
 You can manage the assessments that are configured on the system by navigating to **Administration → Psychometric Testing → Manage Assessments**.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-03.png)
+![The Manage Psychometric Assessments page, with an Add new Psychometric Assessment link, assessments grouped by category with edit and disable actions, and an empty Disabled Psychometric Assessments table](assets/screenshots/psychometric-testing/psychometric-testing-03.png)
 
 If an assessment results in an array of results it may be useful to set up an assessment for each metric since ADAM can only store one value per metric.
 
@@ -34,7 +38,7 @@ If an assessment results in an array of results it may be useful to set up an as
 
 Click on the option to **Add a new Assessment**.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-04.png)
+![The Edit Psychometric Assessment form, showing Assessment Name, Description, Category, a Type choice between Numeric or Normalised Score and Age-based Score, List Order and the Save this Psychometric Assessment button](assets/screenshots/psychometric-testing/psychometric-testing-04.png)
 
 Type in an appropriate **name for the assessment**.
 
@@ -52,11 +56,11 @@ The process for capturing assessment results can be done per individual or per c
 
 Navigate to **Pupils → Psychometric Testing→ Record Assessment Results (by pupil)**. Enter the name of a pupil and click on the **Next** button.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-05.png)
+![The Record Psychometric Testing Results page for a chosen pupil, with the Psychometric Assessment Category and Assessment lists and the Next button](assets/screenshots/psychometric-testing/psychometric-testing-05.png)
 
 Choose the **Assessment Category** and then the correct **Assessment** from the list. Click on the **Next** button.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-06.png)
+![The results form for an age-based assessment for one pupil, showing Date of Assessment, Psychometrist, Session Notes with the pupil's name, and a Result in years and months](assets/screenshots/psychometric-testing/psychometric-testing-06.png)
 
 Enter the **date** on which the assessment was conducted as well as the name of the **Psychometrist**, if known.
 
@@ -70,19 +74,19 @@ Click on **Save** when you’re done.
 
 Navigate to **Pupils → Psychometric Testing → Record Assessment Results (by class)**.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-07.png)
+![The Record Psychometric Testing Results page for a class, with the Subject Category and Subject lists and the Next button](assets/screenshots/psychometric-testing/psychometric-testing-07.png)
 
 Choose a subject from the list. The actual subject and class that is chosen is irrelevant. All ADAM wants is a group of pupils against which to record results. The name of the class will be used in the assessment notes. It is probably most useful to use a registration class here.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-08.png)
+![The Record Psychometric Testing Results page, asking for a class to be chosen from the Class list, with the Next button](assets/screenshots/psychometric-testing/psychometric-testing-08.png)
 
 On the next screen, confirm the date of the assessment and the name of the psychometrist.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-09.png)
+![The session details screen for a class, showing Psychometric Assessment Category, Assessment, Date of Assessment, Psychometrist and Session Notes with the class name, and the Next button](assets/screenshots/psychometric-testing/psychometric-testing-09.png)
 
 You will notice that there is no place to record results on this screen. Click on **Next** to begin recording the results.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-10.png)
+![The class results screen for an age-based assessment, with years and months lists and a Mark as absent tick box beside each pupil](assets/screenshots/psychometric-testing/psychometric-testing-10.png)
 
 ADAM will automatically show the pupils’ current ages in the dropdown lists. Simply adjust these to the **assessed age**.
 
@@ -94,11 +98,11 @@ As well as recording the result, you can attach the psychologist’s report for 
 
 When capturing for an individual pupil, the **Report** field appears beneath the result:
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-12.png)
+![The Record Assessment Result form for one pupil, showing Date of Assessment, Psychometrist, Session Notes, Result and Comment, with the Report file field outlined in red](assets/screenshots/psychometric-testing/psychometric-testing-12.png)
 
 When capturing for a class, each pupil has a **Report** column:
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-13.png)
+![The Record Assessment Result screen for a class, with a column for the assessment result, a Mark as absent tick box and a Report column with a file field for each pupil](assets/screenshots/psychometric-testing/psychometric-testing-13.png)
 
 Reports are filed privately in the [document repository](document-repository.md#document-repository) under an internal **Psychometric Reports** category. This category is not shown on the Family or Pupil Portal, so these reports are never visible to parents or pupils. The **Report** field is only shown to staff who have permission to add documents to that category — if you do not see it, ask your administrator to grant you access to the **Psychometric Reports** category.
 
@@ -108,7 +112,7 @@ If your school keeps these reports in a different document repository category, 
 
 Navigate to **Pupils → Psychometric Testing → Edit Assessment Results**.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-11.png)
+![The Edit Evaluation Results page, with an Evaluation list of past sessions by date, psychometrist and class, and the Edit Results button](assets/screenshots/psychometric-testing/psychometric-testing-11.png)
 
 Select the assessment from the list. Please note that only assessments from the last 60 days can be edited. Click on the **Edit Results** button.
 
@@ -116,7 +120,7 @@ Change the results as you would if you were entering the results.
 
 The **Report** field on this screen also lets you manage an attached report. If a report is already attached, its name is shown as a link that opens the document in a new tab; you can choose a new file to replace it, or click **Remove** to detach and delete it (you will be asked to confirm). If no report is attached yet, you can add one here in the same way as on the capture screens.
 
-![](assets/screenshots/psychometric-testing/psychometric-testing-14.png)
+![The Results section of the edit screen, with a result, Mark as absent and Comment for each pupil, and a Report field outlined in red showing an attached report link, a file field and a Remove button](assets/screenshots/psychometric-testing/psychometric-testing-14.png)
 
 ## Viewing Psychometric Test Results
 

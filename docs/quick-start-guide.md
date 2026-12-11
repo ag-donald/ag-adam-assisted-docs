@@ -1,3 +1,7 @@
+---
+description: Quick links to the ADAM tasks administrators do most often, and how staff use the Search for anything box and its keyboard shortcuts.
+---
+
 # Quick Start Guide
 
 In this introductory section, we assume that the installation of ADAM is already up and running and needs no further configuration. This list serves as a reference to the tasks that need to be performed often by administrators on ADAM and thus deserve special attention. This list is not exhaustive – and other help is provided in this document – but is intended to serve as a quick reference.
@@ -26,7 +30,7 @@ In this introductory section, we assume that the installation of ADAM is already
 
 Staff have a “Search for anything...” box at the top right of every page, near the **log out** link. It finds pupils, staff, families and pages in ADAM. Parents and pupils do not have the box.
 
-![](assets/screenshots/quick-start-guide/quick-start-guide-01.png)
+![The Search for anything box at the top of the ADAM front page with mark typed in, listing matching pages, pupils, families and a staff member, each labelled menu, pupil, family or staff on the right](assets/screenshots/quick-start-guide/quick-start-guide-01.png)
 
 Type at least two letters of a name or a page title. After a short pause, ADAM lists up to 20 matches. The right-hand side of each match shows what it is:
 

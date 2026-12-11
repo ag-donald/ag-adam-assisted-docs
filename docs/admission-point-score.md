@@ -1,3 +1,7 @@
+---
+description: How to compute and compare Admission Point Scores (APS) in ADAM, manage APS scales and definitions, and show APS on pupil overviews and reports.
+---
+
 # Admission Point Score
 
 The Admission Point Score (APS) module works out university-style admission scores from a pupil’s academic results. It converts each subject mark into points using a configurable **scale**, then combines those points according to a **definition** that decides which subjects count, how many of them count and whether any subjects are weighted, capped or excluded.
@@ -30,13 +34,13 @@ Both permissions are found in the **Reporting** section of the staff permissions
 
 Navigate to **Reporting → Admission Point Score → Compute an AP Score**.
 
-![](assets/screenshots/admission-point-score/admission-point-score-01.png)
+![The AP Score Preview page, showing the Pupil, Reporting Period and Definition fields and the Compute button](assets/screenshots/admission-point-score/admission-point-score-01.png)
 
 Search for and select the **Pupil**, choose the **Reporting Period** you want to score (past and current periods are listed), and choose one of the available **Definition** entries (only enabled definitions are offered here). Click **Compute**.
 
 ADAM then shows the **AP Score Result**, starting with the definition name and the overall **Total**. If the pupil has fewer counting subjects than the definition requires, the total is marked *incomplete*.
 
-![](assets/screenshots/admission-point-score/admission-point-score-02.png)
+![The AP Score Result for a definition, showing the Total and a breakdown table with Subject, Mark, Raw pts, x, Points and Counted columns](assets/screenshots/admission-point-score/admission-point-score-02.png)
 
 Below the total is a breakdown with one row per subject, showing the **Subject**, the **Mark**, the **Raw pts** earned from the scale, the multiplier (**x**), the final **Points** (a subject whose points were limited by a cap is marked *capped*), and whether the subject was **Counted**. Where a subject was not counted, the reason is shown in place of “No” — for example, a subject that was excluded or dropped because only the best few subjects were kept.
 
@@ -51,11 +55,11 @@ Navigate to **Reporting → Admission Point Score → AP Score Grade List**. Cho
 
 ADAM then lists each pupil with their **Pupil** name and **Class**, followed by one column per active definition holding that pupil’s score. As with the preview, a score that draws on fewer counting subjects than the definition requires is marked with an asterisk (`*`) to show it is incomplete. Click any column heading to sort the list by that column — handy for finding the highest or lowest scorers on a particular definition.
 
-![](assets/screenshots/admission-point-score/admission-point-score-07.png)
+![The AP Score Grade List page, showing the Grade and Reporting Period drop-down lists and the Show button](assets/screenshots/admission-point-score/admission-point-score-07.png)
 
 Only enabled definitions appear as columns. If no definitions are enabled, ADAM tells you so and invites you to enable or create one first.
 
-![](assets/screenshots/admission-point-score/admission-point-score-08.png)
+![The AP Scores list for Grade 12, with an export to Excel link, a note that an asterisk marks an incomplete score, and Pupil and Class columns followed by one score column per definition](assets/screenshots/admission-point-score/admission-point-score-08.png)
 
 ### Exporting the Grade List to Excel
 
@@ -76,7 +80,7 @@ Navigate to **Administration → Admission Point Score → AP Score Scales**.
 
 The **AP Score Scales** page lists every scale with its **Scale** name and **Type**. Built-in scales are labelled **Built-in** in the **Actions** column and cannot be changed; your own scales show an **edit** option instead.
 
-![](assets/screenshots/admission-point-score/admission-point-score-03.png)
+![The AP Score Scales page, showing the new scale button and a list of scales with Scale, Type and Actions columns, where the two built-in scales are labelled Built-in](assets/screenshots/admission-point-score/admission-point-score-03.png)
 
 ### Adding a Scale
 
@@ -93,7 +97,7 @@ Open a scale you own with its **edit** option to reach the **Edit AP Score Scale
 
 For a band scale, a **Levels** table is shown beneath the form. Each level lists the **Mark ≥** threshold and the **Points** awarded at or above it. To add a level, enter a **Mark ≥** value and the **Points**, then click **Add level**. To remove a level, use its **delete** option; ADAM asks you to confirm before removing it.
 
-![](assets/screenshots/admission-point-score/admission-point-score-04.png)
+![The Edit AP Score Scale page for a band scale, showing the Scale name and Type fields, a Levels table of Mark ≥ thresholds and Points with delete buttons, and the fields and Add level button for a new level](assets/screenshots/admission-point-score/admission-point-score-04.png)
 
 > [!WARNING]
 > Built-in scales are read-only. There is no edit option beside them, and ADAM will turn you away if you try to reach one directly. To base your work on a built-in scale, create a new scale of your own instead.
@@ -104,7 +108,7 @@ Navigate to **Administration → Admission Point Score → AP Score Definitions*
 
 The **AP Score Definitions** page lists each definition with its **Definition** name and a **Selection** summary (either “Sum all”, or “Best” followed by the number of subjects kept). The **Actions** available depend on whether the definition is built-in or one of your own.
 
-![](assets/screenshots/admission-point-score/admission-point-score-05.png)
+![The AP Score Definitions page, listing definitions with their Selection, where a custom definition offers edit, clone and delete and built-in ones offer clone and disable, and a Disabled definitions list offering clone and enable](assets/screenshots/admission-point-score/admission-point-score-05.png)
 
 Any definitions that have been disabled are gathered into a separate **Disabled definitions** list lower down the page, introduced by the note *“These definitions are hidden from AP score calculations. Enable one to use it again.”*
 
@@ -126,7 +130,7 @@ Click **Save**. You are taken straight to the edit page, where you can add subje
 
 Open one of your own definitions with **edit** to reach the **Edit AP Score Definition** page. The same fields are available, and beneath them is the **Subject overrides** section.
 
-![](assets/screenshots/admission-point-score/admission-point-score-06.png)
+![The Subject overrides section of a definition, listing overrides by DBE subject and Rule, with the DBE subject, Scale, Multiplier, Cap (blank = none) and Exclude? fields and the Add override button](assets/screenshots/admission-point-score/admission-point-score-06.png)
 
 Each override lists the **DBE subject** it applies to and the **Rule** in force — either *Excluded*, or the multiplier (and cap, if one is set). To add an override, choose the **DBE subject**, then set:
 

@@ -1,3 +1,7 @@
+---
+description: How ADAM stores and checks passwords, how passkeys fit in, and why ADAM may warn you that your password has appeared in a data breach.
+---
+
 # Passwords and Security Information
 
 ## How does ADAM store passwords?
@@ -12,7 +16,7 @@ ADAM stores passwords in its database using a “one-way salted hash” algorith
 
 A passkey is an alternative to a password. Where a password is something you know (and that ADAM has to store, in hashed form, on its server), a passkey is something your device holds — ADAM only ever sees a public-key proof that the device gave consent. Because there is no shared secret to leak or to phish, passkeys are considered considerably safer than passwords.
 
-Enrolling a passkey does not change anything about your existing password — the password remains valid and is still stored, hashed, exactly as described above. The two methods sit alongside each other: you can log in with whichever is more convenient at the time, and remove the passkey later if you no longer want it. See [Passkey Authentication](passkey-authentication.md#passkey-authentication) for the full walkthrough.
+Enrolling a passkey does not change anything about your existing password — the password remains valid and is still stored, hashed, exactly as described in [How does ADAM store passwords?](#how-does-adam-store-passwords). The two methods sit alongside each other: you can log in with whichever is more convenient at the time, and remove the passkey later if you no longer want it. See [Passkey Authentication](passkey-authentication.md#passkey-authentication) for the full walkthrough.
 
 ## How can you tell if I give you the right password?
 
@@ -24,7 +28,7 @@ As an analogy: how could you tell if someone used the same ingredients to make t
 
 Never in anything that could be considered permanent storage.
 
-To be clear, when you type in your password, your computer encrypts the login request and sends that to the ADAM server which decrypts it into memory. The password is then checked against your account (see one-way hashing above) for validity and, if it hasn’t already been checked before, ADAM will check your password against the [haveibeenpwned.com](https://haveibeenpwned.com/Passwords) password service which checks passwords against a database of known breached passwords.
+To be clear, when you type in your password, your computer encrypts the login request and sends that to the ADAM server which decrypts it into memory. The password is then checked against your account (see one-way hashing in [How does ADAM store passwords?](#how-does-adam-store-passwords)) for validity and, if it hasn’t already been checked before, ADAM will check your password against the [haveibeenpwned.com](https://haveibeenpwned.com/Passwords) password service which checks passwords against a database of known breached passwords.
 
 If you are technically minded, you can read the [technical details](https://haveibeenpwned.com/API/v2#PwnedPasswords) of how we manage this [without compromising your password security](https://blog.cloudflare.com/validating-leaked-passwords-with-k-anonymity/).
 
@@ -37,7 +41,7 @@ When you log in to ADAM with a new password, ADAM will check your password again
 
 When you visit your landing page, if the password has been used before, ADAM will display a warning similar to this one:
 
-![](assets/screenshots/passwords-and-security-information/passwords-and-security-information-02.png)
+![A you are using a weak password card on the landing page, warning that the password appears in a list of vulnerable passwords, with a Change your password now button and a password check by haveibeenpwned.com](assets/screenshots/passwords-and-security-information/passwords-and-security-information-02.png)
 
 ### I login to ADAM with my network password. Must I still change it?
 

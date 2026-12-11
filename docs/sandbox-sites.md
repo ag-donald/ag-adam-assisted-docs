@@ -1,3 +1,7 @@
+---
+description: What an ADAM sandbox site is, how to get or refresh one, who can sign in, and what a sandbox does not send, connect to or back up.
+---
+
 # Sandbox Sites
 
 A **sandbox** is a practice copy of your school’s ADAM site. It has its own web address, and it holds a copy of all of your school’s real information. Staff can use it to try things that they would not risk on the live site, for example:

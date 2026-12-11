@@ -1,3 +1,7 @@
+---
+description: How to set up Academic Qualifications in ADAM, link them to levels and grades, and assign custom qualifications to pupils, subjects or learning outcomes.
+---
+
 # Academic Qualifications
 
 ADAM uses the idea of an Academic Qualification to determine the [levels and symbol set](level-descriptors.md#level-descriptors) that should be used and how the promotion results are calculated.
@@ -14,11 +18,11 @@ ADAM will show a list of qualifications and next to each the option to **edit** 
 
 A new qualification can be added by clicking on the option at the top of the screen. Any of the qualifications can be edited or disabled. Disabled qualifications are listed in the second table at the bottom of the screen. They will show the option to “enable” them.
 
-![](assets/screenshots/academic-qualifications/academic-qualifications-01.png)
+![The Manage Qualifications page, showing the Add new Qualification link, a table of qualifications with edit, disable and levels actions, and an empty Disabled Qualifications table](assets/screenshots/academic-qualifications/academic-qualifications-01.png)
 
 Clicking on **edit** next to one of the qualifications will show two very simple options:
 
-![](assets/screenshots/academic-qualifications/academic-qualifications-02.png)
+![The Edit Qualification form on the Manage Qualifications page, showing the Qualification Name and Result Description fields and the Save this Qualification button](assets/screenshots/academic-qualifications/academic-qualifications-02.png)
 
 The **Qualification Name** is a descriptor for internal reference and is very seldom used for publication. The **Description** is used to describe the summary pupil result. In most cases the word “Average” is required, but in some instances, one might prefer a word such as “Aggregate”. This word has very little meaning to ADAM and is intended to provide context to your users.
 
@@ -63,12 +67,12 @@ The same options are on the **Subjects** tab, under **Subject Administration** a
 
 On the page that opens, click **Add new Subject Qualification** or **Add new Learning Outcome Qualification** at the top. This is the subject page:
 
-![](assets/screenshots/academic-qualifications/academic-qualifications-03.png)
+![The Manage Subject Qualifications page, showing the Add new Subject Qualification button and a table of subjects with their grade, qualification and edit and delete actions](assets/screenshots/academic-qualifications/academic-qualifications-03.png)
 
 When adding a subject, choose the appropriate subject, grade and qualification and then click on **Save this Subject Qualification**:
 
-![](assets/screenshots/academic-qualifications/academic-qualifications-04.png)
+![The Add Subject Qualification form, showing the Subject, Grade and Qualification fields and the Save this Subject Qualification button](assets/screenshots/academic-qualifications/academic-qualifications-04.png)
 
 When adding a qualification to a Learning Outcome, choose the appropriate Learning Outcome from the list. Each learning outcome is listed under a subject / grade heading, since each one is specific to a grade. To find an outcome quickly, click the list and type the start of a word from its name, its subject or its grade. The list then shows only the outcomes that match. Choose the **Qualification**, then click on **Save this Learning Outcome Qualification** to save.
 
-![](assets/screenshots/academic-qualifications/academic-qualifications-05.png)
+![The Add Learning Outcome Qualification form, with the Learning Outcome list open, the word scissors typed in its search box and matching outcomes grouped under subject and grade headings](assets/screenshots/academic-qualifications/academic-qualifications-05.png)

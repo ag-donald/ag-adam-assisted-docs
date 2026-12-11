@@ -1,3 +1,7 @@
+---
+description: How staff, parents and pupils log on to ADAM with passwords or passkeys, the login settings administrators control, and how to troubleshoot login problems.
+---
+
 # Logging on to ADAM
 
 ## Passkeys

@@ -1,3 +1,7 @@
+---
+description: How to set up custom label sizes and create or edit label templates in ADAM for printing pupil, family and staff labels.
+---
+
 # Labels
 
 ## Creating a Custom Size Label
@@ -10,11 +14,11 @@ You can either edit existing labels by clicking on the “edit” option next to
 
 Note that existing labels that have been programmed with the label size in mind will still be available and will still print on that size.
 
-![](assets/screenshots/labels/labels-02.png)
+![The Edit Label Sizes page, with a link to add a new label and tables of Label Sizes and Disabled Label Sizes giving each label’s Width, Height, Labels Across, Labels Down and disable or enable and edit actions](assets/screenshots/labels/labels-02.png)
 
 Editing or adding a new label will take you to this interface:
 
-![](assets/screenshots/labels/labels-03.png)
+![The Edit Label Sizes form, with a diagram of the label sheet marked with margins, label size and pitch in millimetres, and fields from Description to Labels Down beside it with a Save button](assets/screenshots/labels/labels-03.png)
 
 As you change the measurements on the left of the diagram, so the measurements on the diagram will update themselves. Note that the diagram itself won’t change, so be aware of that!
 
@@ -32,25 +36,25 @@ You have the option to add a new label template or to edit an existing one. To a
 
 When creating a new label, you will be asked to say where it gets its data from. You cannot change this later and so if you choose the wrong source, you will have to start again with a new label. You can disable any labels that you no longer wish to use.
 
-![](assets/screenshots/labels/labels-05.png)
+![The Create a New Label Template page asking for a data source for the labels, with Current Pupils chosen and a Next button](assets/screenshots/labels/labels-05.png)
 
 The data source will affect which tab you need to click on to produce these labels. Family labels are only available from within the Family tab, and so on.
 
 On the following screen, if you chose to create labels for pupils, you will also be given the option of adjusting whether the label should apply to all pupils or just the Youngest/Eldest pupils (which option you see here depends on your Site Settings). Again, this setting cannot be changed later. If you do get it wrong, you can always start again.
 
-![](assets/screenshots/labels/labels-06.png)
+![The Create a New Label Template page, with a Template Name field and the Youngest Pupils option, set to All pupils, highlighted](assets/screenshots/labels/labels-06.png)
 
 The diagram above shows the option.
 
 If you do not choose a pupil label, you will not see this option.
 
-The rest of the instructions for creating the label are the same as the instructions below for editing an existing label.
+The rest of the instructions for creating the label are the same as the instructions in [Editing an Existing Label](#editing-an-existing-label).
 
 ### Editing an Existing Label
 
 The label is divided into 5 areas:
 
-![](assets/screenshots/labels/labels-07.png)
+![The five label areas, Top left, Top right, Main body, Bottom left and Bottom right, each with a text box and font, font style and size lists, and an alignment list under Main body](assets/screenshots/labels/labels-07.png)
 
 The top left and top right appear as such on the label, as to the bottom left and bottom right. The main body will appear vertically centred in the label, but the horizontal alignment can be specified.
 

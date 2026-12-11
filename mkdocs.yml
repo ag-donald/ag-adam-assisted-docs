@@ -21,6 +21,8 @@ hooks:
   # Registers the `> [!WARNING]` alert syntax as a markdown extension. Must be
   # a hook, not a `markdown_extensions` entry: see the file's own docstring.
   - hooks/github_callouts.py
+  # Writes /openapi.json from the docs/api-*.md pages: see the file's docstring.
+  - hooks/openapi_spec.py
 
 theme:
   name: null
@@ -170,6 +172,7 @@ nav:
   - Updating ADAM: updating-adam.md
   - Useful Links: useful-links.md
   - Year-end Functions: year-end-functions.md
+  - Glossary: glossary.md
   - "Appendix A: Import and Export Codes": appendix-a-import-and-export-codes.md
   - "Appendix B: Common Errors and their Meanings": appendix-b-common-errors-and-their-meanings.md
   - "Appendix C: API Access to ADAM":

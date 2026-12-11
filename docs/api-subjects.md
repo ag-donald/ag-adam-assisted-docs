@@ -1,4 +1,5 @@
 ---
+description: API endpoints for listing the ADAM subjects with active class registrations for one grade or for several grades.
 api_prefixes:
   - subjects
 ---

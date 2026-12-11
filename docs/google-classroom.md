@@ -1,3 +1,7 @@
+---
+description: How to connect ADAM to Google Workspace and keep Google Classroom in step with ADAM classes, for Google and ADAM administrators and for teachers.
+---
+
 # Google Classroom
 
 ADAM can connect to your school’s Google Workspace for Education domain and keep Google Classroom classes in step with ADAM’s classes. Each class in a subject that the school chooses gets a Google class with:
@@ -30,7 +34,7 @@ The teachers’ page is **Classes → Class Administration → My Google classes
 
 ## Setting up the connection
 
-ADAM connects to Google as a **service account** with **domain-wide delegation**. The service account acts on behalf of one of your Google Workspace administrators. Someone with administrator access to your Google Workspace domain must do the first two steps below.
+ADAM connects to Google as a **service account** with **domain-wide delegation**. The service account acts on behalf of one of your Google Workspace administrators. Someone with administrator access to your Google Workspace domain must do the first two steps: [In the Google Cloud console](#in-the-google-cloud-console) and [In the Google Admin console](#in-the-google-admin-console).
 
 ### In the Google Cloud console
 
@@ -39,7 +43,7 @@ ADAM connects to Google as a **service account** with **domain-wide delegation**
 3.  Create a service account in the project.
 4.  Create a key for the service account, and download it as a JSON file.
 
-Keep the key file safe. Anyone who has it can act in your Google Workspace domain with the access that you grant below.
+Keep the key file safe. Anyone who has it can act in your Google Workspace domain with the access that you grant in [the Google Admin console](#in-the-google-admin-console).
 
 ### In the Google Admin console
 
@@ -64,7 +68,7 @@ The three `readonly` Classroom scopes let ADAM check whether a teacher has poste
 
 Go to **Administration → Import & Export → Google Workspace** and click **Connection**.
 
-![](assets/screenshots/google-classroom/google-classroom-01.png)
+![The Google Workspace connection page, listing the OAuth scopes to grant, a message that ADAM is not connected to Google Workspace, the Key file and Administrator account fields and the Save button](assets/screenshots/google-classroom/google-classroom-01.png)
 
 1.  Under **Key file**, choose the JSON key file that you downloaded.
 2.  Under **Administrator account**, enter the email address of a Google Workspace administrator in your domain. ADAM acts as this account.
@@ -95,7 +99,7 @@ Click **Remove the connection** and confirm. ADAM stops keeping Google Classroom
 
 Go to **Administration → Import & Export → Google Workspace** and click **Google Classroom settings**.
 
-![](assets/screenshots/google-classroom/google-classroom-02.png)
+![The Google Classroom settings page, showing the Sync classes to Google Classroom tick box, the Subjects list, Where a Google address comes from, Google domain, Deadline for teachers to choose and Deadline date](assets/screenshots/google-classroom/google-classroom-02.png)
 
 -   **Sync classes to Google Classroom**: the switch for the whole sync. It is off at first. Nothing is sent to Google until you preview the sync and choose **Start syncing**. Switching it off pauses every Google class that ADAM looks after, at the next sync.
 -   **Subjects**: only classes in the chosen subjects sync. This list is separate from the subject setting **Add Classes to Third Party Platforms**, which Google Classroom does not use.
@@ -179,7 +183,7 @@ Year end does not cause held-back removals. When a class is deleted at year end,
 
 **Classes → Class Administration → My Google classes** lists each of your classes that ADAM syncs to Google Classroom. For each one, choose whether ADAM creates a new Google class or uses one that you already have.
 
-![](assets/screenshots/google-classroom/google-classroom-03.png)
+![The My Google classes page, listing a teacher's classes as Waiting for you, each with Create a new Google class and Use one of my Google classes buttons](assets/screenshots/google-classroom/google-classroom-03.png)
 
 The **Google class** column shows where each class stands:
 
@@ -238,7 +242,7 @@ On the **Google Workspace** page, click **Google classes**. The list shows every
 
 Click **All**, **Waiting**, **Managed** or **Paused** to show only the classes in that state.
 
-![](assets/screenshots/google-classroom/google-classroom-04.png)
+![The Google classes page, with All, Waiting, Managed and Paused filters, a Create all waiting classes button, and classes waiting for the teacher with Create now and Choose buttons](assets/screenshots/google-classroom/google-classroom-04.png)
 
 For a class that is waiting:
 

@@ -1,3 +1,7 @@
+---
+description: A guide for pupils on writing their reflections in ADAM, and for parents on reading their child's reflections once reports are published.
+---
+
 # Reflections: A Guide for Pupils and Parents
 
 **A reflection is a short piece of writing in which a pupil looks back on their learning. This guide explains how pupils write their reflections in ADAM, and how parents can read them.**

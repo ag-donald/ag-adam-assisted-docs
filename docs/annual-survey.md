@@ -1,3 +1,7 @@
+---
+description: How to export pupil data from ADAM to Excel and use a pivot table to calculate the totals needed for the annual school survey.
+---
+
 # Annual Survey
 
 ADAM provides access to the information, but because of changing needs of the report, and the introduction of LURITS, this process will not be further developed. It is hoped that LURITS will replace the need for this survey.
@@ -26,23 +30,23 @@ The data in the sheet should now be selected.
 
 In the top-left hand corner, you should see a reference to “A1”:
 
-![](assets/screenshots/annual-survey/annual-survey-01.png)
+![The Excel worksheet of exported pupil data, with the Name Box at the top left showing the cell reference A1](assets/screenshots/annual-survey/annual-survey-01.png)
 
 Click there and type “pivot” and press Enter. This just a name that we can use to easily refer to the range of cells that we selected.
 
-![](assets/screenshots/annual-survey/annual-survey-02.png)
+![The Excel Name Box at the top left of the worksheet, now showing the range name pivot](assets/screenshots/annual-survey/annual-survey-02.png)
 
 Now click on the “Insert” ribbon and choose to insert a “Pivot Table”:
 
-![](assets/screenshots/annual-survey/annual-survey-03.png)
+![The Insert ribbon in Excel, showing the PivotTable button in the Tables group](assets/screenshots/annual-survey/annual-survey-03.png)
 
 The following window will appear:
 
-![](assets/screenshots/annual-survey/annual-survey-04.png)
+![The Create PivotTable window in Excel, with pivot typed in the Table/Range field, Select a table or range chosen and New Worksheet selected](assets/screenshots/annual-survey/annual-survey-04.png)
 
 In the “Table/Range” field, type in the named range “pivot”. Leaving all other options as they are, click on “OK”. A new worksheet will be inserted into your spreadsheet with the pivot table controls:
 
-![](assets/screenshots/annual-survey/annual-survey-05.png)
+![A new Excel worksheet with an empty pivot table and the PivotTable Fields pane, listing fields such as Last Name, First Name, Gender and Grade above empty Filters, Columns, Rows and Values boxes](assets/screenshots/annual-survey/annual-survey-05.png)
 
 ## Using the Pivot Table
 
@@ -68,12 +72,12 @@ Pivot tables seem daunting to those that haven’t used them, but they are remar
 
 In this example, the row headings are “Grades” and the column headings are firstly “Gender” and then “Population Group”. We would drag the headings into the controls on the right. One last point to consider is that *we need a value to count*. Because all students will have a first or a last name, drag one of those fields into the “Values” block.
 
-![](assets/screenshots/annual-survey/annual-survey-06.png)
+![The PivotTable Fields pane with Gender and Population in the Columns box, Grade in the Rows box and Count of First Name in the Values box](assets/screenshots/annual-survey/annual-survey-06.png)
 
 If we wish to re-order, we can drag the fields as we need.
 
 On the left, you will notice that the pivot table has changed to resemble the table required.
 
-![](assets/screenshots/annual-survey/annual-survey-07.png)
+![The resulting pivot table, counting pupils by first name with grades as rows and gender and population group as columns](assets/screenshots/annual-survey/annual-survey-07.png)
 
 One point to note is that the headings are sorted into alphabetical order and so the columns and rows might not match the same ordering presented in the survey, but importantly the data that are required to complete the survey are present.

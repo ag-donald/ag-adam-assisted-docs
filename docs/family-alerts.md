@@ -1,3 +1,7 @@
+---
+description: How to set up Family Alerts in ADAM, the periodic email that tells parents and pupils about absentees, roll calls, records and points and assessment results.
+---
+
 # Family Alerts
 
 Family Alerts can be sent to parents and or pupils at regular intervals to send them information that they might otherwise miss if they don’t log into the Parent Portal. This information includes (optionally):
@@ -71,7 +75,7 @@ Use the **Save** button at the bottom to save any changes to this screen.
 
 ## Customising Alert Content
 
-The alert is assembled from records that already exist elsewhere in ADAM, so its content is customised where those records are set up rather than on the Family Alerts screen itself. Ticking a box on the configuration table above says *that this kind of alert may be sent*; the settings below decide *which individual records qualify*.
+The alert is assembled from records that already exist elsewhere in ADAM, so its content is customised where those records are set up rather than on the Family Alerts screen itself. Ticking a box on the configuration table in [Setting Alerts for Login Groups](#setting-alerts-for-login-groups) says *that this kind of alert may be sent*; the settings below decide *which individual records qualify*.
 
 ### Absentee Records
 
@@ -131,7 +135,7 @@ Assessment results are not filtered by a setting of their own — an assessment 
 
 ### What Cannot Be Changed
 
-The layout of the alert itself is fixed. The order of the sections, the wording of each entry, and the fact that the staff member’s name appears as a link are all built into ADAM and cannot be configured per school. What you can change is the covering email around them, described next.
+The layout of the alert itself is fixed. The order of the sections, the wording of each entry, and the fact that the staff member’s name appears as a link are all built into ADAM and cannot be configured per school. What you can change is the covering email around them, described in [Customising the Covering Email](#customising-the-covering-email).
 
 ## Customising the Covering Email
 

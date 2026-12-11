@@ -1,3 +1,7 @@
+---
+description: How to set up Document Repository categories and permissions in ADAM, collect and approve parent uploads, and upload or delete documents in bulk.
+---
+
 # Document Repository
 
 https://www.youtube.com/watch?v=v-7J2HtRrQY
@@ -44,19 +48,19 @@ Even if you do give access to categories, parents still won’t get access to th
 
 To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit family and pupil permissions**”.
 
-![](assets/screenshots/document-repository/document-repository-02.png)
+![The Document Category Privileges for Families table, listing family and pupil categories with their privilege groups and a change link, and the Reports category marked in red with a warning sign](assets/screenshots/document-repository/document-repository-02.png)
 
 Note, carefully, the warning messages that ADAM shows for certain categories (such as the “Reports” category in the image above). Some categories are used internally by ADAM and can store temporary documents. In the case of reports, for example, each time a report is generated, a copy is stored in the archive. This copy is continually updated until the report is published. If you allow parent access to this category, they will be able to see draft copies of the reports *before* the reports are published.
 
 Click on the “change” option to adjust the permissions for that group:
 
-![](assets/screenshots/document-repository/document-repository-03.png)
+![The Edit Category Permissions for Families page for the Timetable category, with Family and Pupil tick boxes for each privilege group and the Save permissions button](assets/screenshots/document-repository/document-repository-03.png)
 
 When done, click on the **Save permissions** button.
 
 Note that if you change the permissions for a restricted group, ADAM will show the following warning:
 
-![](assets/screenshots/document-repository/document-repository-04.png)
+![The Edit Category Privileges for Families page for the Reports category, with the warning Stop what you’re doing and read this carefully, advising against parent and pupil access](assets/screenshots/document-repository/document-repository-04.png)
 
 Unlike the [staff permissions](security-administration-for-staff.md#security-administration-for-staff), we now are simply controlling whether the groups can be seen by families or pupils. Parents and pupils can only ever get read-only access from this screen.
 
@@ -70,17 +74,17 @@ ADAM allows you to create a number of different upload spaces and, within each o
 
 Navigate to **Administration → Document Repository → Manage parent and pupil uploads**.
 
-![](assets/screenshots/document-repository/document-repository-05.png)
+![The Manage File Uploads page, with an arrow pointing to the Add a new upload link above a table of uploads showing each one’s Audience, number of Files and edit or delete actions](assets/screenshots/document-repository/document-repository-05.png)
 
 Click on “**add a new upload**” to begin. Consider the example here where a file upload slot is being created to gather documents for a “Sports Tour to Zimbabwe”. You might want to create an upload space for “Admissions Documents”. Note that we are not specifying yet which documents need to be uploaded. This comes next.
 
-![](assets/screenshots/document-repository/document-repository-06.png)
+![The Edit a File Upload form, with the Name, Description, Audience and Notify fields and a Files table of Name, Description, Max Size, Category, Required and Accepted Types, plus Add a new file and Save File Upload](assets/screenshots/document-repository/document-repository-06.png)
 
 Please take note: The “audience” allows us to focus these upload forms to families or pupils who are either applicants to the school or are current pupils.
 
 The audience selects **who** an upload is shown to, based on a person's admissions status: **Applicant** uploads are shown to applicants, and **Current** uploads to current pupils and families.
 
-**Applicant** uploads do double duty. They are presented to parents as a step within the [online application](online-applications.md#collecting-supporting-documents-during-the-application) itself; documents uploaded there are staged against the application and filed automatically into the document repository when it is approved, *without* passing through the approval step described below. The *same* upload definitions are also shown in the portal to anyone already in the database whose status is still at the applicant stage — for example, an applicant who has been approved but not yet enrolled — and documents that they upload through the portal **do** go through that approval step. Likewise, **Current** uploads are shown in the portal to current pupils and families.
+**Applicant** uploads do double duty. They are presented to parents as a step within the [online application](online-applications.md#collecting-supporting-documents-during-the-application) itself; documents uploaded there are staged against the application and filed automatically into the document repository when it is approved, *without* passing through the approval step described in [Approving Documents](#approving-documents). The *same* upload definitions are also shown in the portal to anyone already in the database whose status is still at the applicant stage — for example, an applicant who has been approved but not yet enrolled — and documents that they upload through the portal **do** go through that approval step. Likewise, **Current** uploads are shown in the portal to current pupils and families.
 
 In other words, only documents collected *during an online application* are filed automatically when the application is approved. Everything uploaded through the portal — whatever the audience — must be [approved by a staff member](#approving-documents) before it appears in the document repository.
 
@@ -115,7 +119,7 @@ Once you are done, click on the **Save File Upload** button.
 
 Look carefully at the example above. Within the one file upload section, we are asking for three documents. This allows parents to see the different upload sections and easily differentiate between them. These details, with some others already existing on the system, may look like this on the parent portal:
 
-![](assets/screenshots/document-repository/document-repository-07.png)
+![The Upload Documents page in the parent portal, showing two upload boxes, Doctor’s Note for Absentees and Sports Tour to Zimbabwe, each with a Choose file button per document and an Upload documents button](assets/screenshots/document-repository/document-repository-07.png)
 
 ### Instructions for Parents
 
@@ -133,7 +137,7 @@ To begin the approval process, navigate to **Administration → Document Reposit
 
 You may be asked to choose a particular section, particularly if there have been files from multiple sections being uploaded.
 
-![](assets/screenshots/document-repository/document-repository-13.png)
+![The Approve File Uploads page for the Sports Tour to Zimbabwe upload, with a virus warning and a table of Person, Document, File Name and Uploaded, and the reject and accept options circled](assets/screenshots/document-repository/document-repository-13.png)
 
 Click on a **File Name** to download it and view it.
 
@@ -173,7 +177,7 @@ This staff allow-list is separate from the per-slot accepted types you set for p
 ## API Token Permissions
 
 Another program can read, add, change and delete documents through ADAM’s API, using an API token. Which categories a token may use,
-and what it may do in each, is set separately from the staff permissions above. Staff with the **Assign API tokens** permission can set it:
+and what it may do in each, is set separately from the [staff permissions](#staff-permissions). Staff with the **Assign API tokens** permission can set it:
 navigate to **Administration → Document
 Repository → Edit API token permissions**. See [Document Category Permissions](api-access-to-adam.md#document-category-permissions).
 
@@ -200,7 +204,7 @@ Documents can only be uploaded for current staff and pupils.
 
 Navigate to **Pupils → Document Repository → Upload documents in bulk** or to **Staff → Document Repository → Upload documents in bulk**. Both options take you to the same screen with the same set of options.
 
-![](assets/screenshots/document-repository/document-repository-15.png)
+![The Upload Documents to the Document Repository page, listing the file-name matching rules and upload limits above the Document Repository Category, Description and Choose Documents fields](assets/screenshots/document-repository/document-repository-15.png)
 
 Take special note of the limitations with regards to uploading files. These are server specific and so yours may well be different to the limits shown in the diagram above. A ZIP file counts as one file against these limits.
 
@@ -218,7 +222,7 @@ After you confirm, ADAM saves the documents and shows a **Bulk Upload Results** 
 -   **Person** — the pupil or staff member the document was saved for. For a current pupil, the grade and class are shown in brackets. A dash (—) appears for a file you ignored.
 -   **Status** — the outcome for that file: **Uploaded**, **Ignored** or **Upload failed**. A failed file also shows the reason.
 
-![](assets/screenshots/document-repository/document-repository-16.png)
+![The Bulk Upload Results page, with the summary 7 uploaded, 1 ignored and a table of File, Person and Status, showing Uploaded or Ignored for each file and Upload more documents links](assets/screenshots/document-repository/document-repository-16.png)
 
 An **Upload more documents** link appears above and below the table so that you can start another upload straight away.
 
@@ -240,13 +244,13 @@ If ADAM finds nobody, or the wrong people, for many files, check these causes:
 
 Documents can either be removed individually or in bulk. To remove an individual document, navigate to the Document Repository of the person concerned and click on the **delete** option next to the file that you would like removed:
 
-![](assets/screenshots/document-repository/document-repository-17.png)
+![A category in a person’s Document Repository listing files with Filename, Info and Actions columns, with the delete option next to one file circled](assets/screenshots/document-repository/document-repository-17.png)
 
 ### Removing Documents in Bulk
 
 To remove many documents at once, ADAM provides a tool to do this. Navigate to **Administration → Document Repository → Delete documents from the Document Repository**.
 
-![](assets/screenshots/document-repository/document-repository-18.png)
+![The Delete Documents from the Document Repository page, with the Email Attachments category chosen, a Start Time and End Time, and the Next button](assets/screenshots/document-repository/document-repository-18.png)
 
 Choose the category to delete documents from (in the example above, we are deleting documents from the “Email Attachments” category - a category that ADAM uses to store files that are sent via the Messaging Centre).
 
@@ -270,7 +274,7 @@ Once the files are deleted, ADAM will confirm the number of files that were remo
 
 ADAM links every file in the document repository to either a pupil, a family or a staff member. Occasionally, if one of these data entries is deleted, it can result in there being “orphaned” files in the Document Repository. Navigate to **Administration → Document Repository → Delete unlinked documents for the Document Repository**.
 
-![](assets/screenshots/document-repository/document-repository-21.png)
+![The Clean Orphaned Documents page, showing how many unlinked documents were found, a Download these files link, a data-loss warning and the Remove these files button](assets/screenshots/document-repository/document-repository-21.png)
 
 ADAM will show you a list of these documents and invite you to download a ZIP copy of them for backup purposes. If you do not download them here, ADAM will delete them permanently and they will not be recoverable.
 
@@ -280,7 +284,7 @@ Click on the **Remove these files** to delete them.
 
 Some files are needed for sharing across the site. These can include graphics that are used for reporting templates. To upload a document to the Site Repository, navigate to **Administration → Document Repository → View the Site Document Repository**.
 
-![](assets/screenshots/document-repository/document-repository-22.png)
+![The Site Document Repository page, with the Site category open to show Choose Files and Upload files, and collapsed Certificates, Logos and Reporting categories](assets/screenshots/document-repository/document-repository-22.png)
 
 The category is important here:
 

@@ -1,3 +1,7 @@
+---
+description: How to create Aggregated Result Calculations in ADAM and use them for year-to-date and term marks, including for semesterised subjects.
+---
+
 # Aggregated Results
 
 ADAM has a feature called “Aggregated Results” which are used to create aggregated results reports for pupils. This feature has two purposes:
@@ -58,13 +62,13 @@ At the top of the screen, click on the option to **Add new aggregated result cal
 
 Specify which audience you’d like this calculation to be made available to:
 
-![](assets/screenshots/aggregated-results/aggregated-results-03.png)
+![The New Aggregated Results Calculation page, asking who the result should be available to, with the options a specific grade and subject, a whole grade and a subject, and a Next button](assets/screenshots/aggregated-results/aggregated-results-03.png)
 
 The most common choices are **a whole grade** or **a specific grade and subject**. If you wish to make an aggregated result calculation that is based on *individual assessment results*, then you must choose **a specific grade and subject**. ADAM cannot create a calculation based on individual assessments across subjects or across grades.
 
 Once you have selected the audience, click on **Next** and ADAM will ask for details of the calculation:
 
-![](assets/screenshots/aggregated-results/aggregated-results-04.png)
+![The calculation details form, showing the Description, Academic Year, Grade and Subject fields and the Calculate a result based on options Reporting Periods, Assessment Categories and Individual Assessments](assets/screenshots/aggregated-results/aggregated-results-04.png)
 
 The **Description** field should be something to identify the calculation, such as “year mark,” “portfolio result” or even “practical results”.
 
@@ -76,7 +80,7 @@ Finally, tell ADAM what results your **calculation will be based on**.
 
 Click on **Next** when you want to proceed.
 
-Depending on the type of calculation, you will see one of the following screens. Jump to the appropriate section below!
+Depending on the type of calculation, you will see one of the following screens. Jump to the appropriate section: [Reporting Periods](#creating-aggregated-result-calculations-reporting-periods), [Assessment Categories](#creating-aggregated-result-calculations-assessment-categories) or [Individual Assessments](#creating-aggregated-result-calculations-individual-assessments)!
 
 ### Reporting Periods {#creating-aggregated-result-calculations-reporting-periods}
 
@@ -84,7 +88,7 @@ A list of reporting periods from the chosen academic year is displayed, with a w
 
 Beside each field, ADAM shows that reporting period’s share of the total, as a percentage. Under the list, **Total weight** shows the sum of all the weightings. Both update as you type.
 
-![](assets/screenshots/aggregated-results/aggregated-results-05.png)
+![The Calculate using Reporting Periods form, listing each reporting period with a weighting field and its share of the total, where three College terms are weighted 1, 2 and 4 for a Total weight of 7](assets/screenshots/aggregated-results/aggregated-results-05.png)
 
 > [!NOTE]
 > The weightings are not percentages, and they do not need to add up to 100. ADAM uses each weighting as a fraction of the total. In the screenshot above, the weightings for the three College terms are 1, 2 and 4. The total is 7, so ADAM weights the first term as 1 out of 7 (14.3%), the second as 2 out of 7 (28.6%) and the third as 4 out of 7 (57.1%). These are the percentages shown beside each field.
@@ -95,7 +99,7 @@ Once happy with the weightings you’ve captured, click on **Save changes**.
 
 ADAM will show each reporting period of the chosen academic year, with a weighting field for each assessment category under it. A new calculation starts with every weighting set to 0. Type a weighting for each combination of reporting period and assessment category that should count towards the result. Leave the others at 0, for example the examinations of a term that has none.
 
-![](assets/screenshots/aggregated-results/aggregated-results-07.png)
+![The Assessment Categories form, showing Continuous Assessment and Examinations weightings for each reporting period with each one's share of the total, a Total weight of 8 and the Save changes button](assets/screenshots/aggregated-results/aggregated-results-07.png)
 
 ADAM works out one weighted average across the whole form. Beside each field, it shows that weighting’s share of the total of all the weightings on the form, across every reporting period. At the bottom, **Total weight** shows that total. Both update as you type.
 
@@ -106,13 +110,13 @@ Click on the **Save changes** button when you’re happy with your weightings.
 
 ### Individual Assessments {#creating-aggregated-result-calculations-individual-assessments}
 
-If you choose to create a calculation based on the results of individual assessments, ADAM shows a very different screen to the ones in the diagrams above:
+If you choose to create a calculation based on the results of individual assessments, ADAM shows a very different screen to the ones for [Reporting Periods](#creating-aggregated-result-calculations-reporting-periods) and [Assessment Categories](#creating-aggregated-result-calculations-assessment-categories):
 
-![](assets/screenshots/aggregated-results/aggregated-results-09.png)
+![The Calculate using individual assessments page, showing the Calculation Description field, empty Calculations and Assessments columns, and the Add a new line, Delete this calculation and Save buttons](assets/screenshots/aggregated-results/aggregated-results-09.png)
 
 Start by clicking on the button **Add a new line**. ADAM will show a list of assessments that have been written in the grade this year - from all of the classes:
 
-![](assets/screenshots/aggregated-results/aggregated-results-10.png)
+![A new calculation line with a description, the Average of calculation type and a Total weight drop-down list, beside a list of Term 1 assessments from several classes with some selected](assets/screenshots/aggregated-results/aggregated-results-10.png)
 
 On the left, write a description for the assessment. For example “Listening Comprehension”. Choose how you want ADAM to treat the result (more on this below) and the total weighting that should be applied to these results.
 
@@ -150,13 +154,13 @@ The second is to set the calculation in the [mark book](mark-book-administration
 
 At the bottom right of the mark book screen is a block that shows the currently applicable **Year-to-Date Mark Calculation**. If none has been set in the reporting period settings, then ADAM will simply be duplicating the Term result as a year-to-date result. If one has been set in the reporting period settings, then ADAM will use that one to calculate the results.
 
-![](assets/screenshots/aggregated-results/aggregated-results-13.png)
+![The Term Mark Calculation and Year-to-date Mark Calculation blocks in the mark book, where the year-to-date block says no calculation has been set for the class and the grade's default calculation will be used](assets/screenshots/aggregated-results/aggregated-results-13.png)
 
 Note in the diagram above, the calculation is being pulled from the **grade’s default calculation** which is set in the reporting period settings.
 
 Click on the button to **Change YTD mark calculation**. A list of available calculations will be shown in the dropdown list. Choose the appropriate one and click on **Save calculation**.
 
-![](assets/screenshots/aggregated-results/aggregated-results-14.png)
+![The Year-to-date Mark Calculation page for a class, showing the Reporting Period, Class and Calculation drop-down list and the Save calculation button](assets/screenshots/aggregated-results/aggregated-results-14.png)
 
 ### Year-to-Date Results throughout the year
 
@@ -185,16 +189,16 @@ The **three** calculations would be set out as follows:
 
 ## Using an Aggregated Result Calculation to calculate Term Results
 
-While an aggregated result can be used to calculate a Year-to-Date result, as shown above, it is also useful to use such calculations to calculate a term mark. This is particularly the case when a mark is to be calculated using a “best-of” functionality for the assessments.
+While an aggregated result can be used to calculate a Year-to-Date result, as shown in [Using an Aggregated Result Calculation as a Year-To-Date Result](#using-an-aggregated-result-calculation-as-a-year-to-date-result), it is also useful to use such calculations to calculate a term mark. This is particularly the case when a mark is to be calculated using a “best-of” functionality for the assessments.
 
-Use the instructions above to create an Aggregated Result based on subject and grade and then individual assessments.
+Use the instructions in [Creating Aggregated Result Calculations](#creating-aggregated-result-calculations) to create an Aggregated Result based on subject and grade and then individual assessments.
 
 > [!WARNING]
 > It is not possible to have a term mark based on overall marks from other terms. It is, however, possible, to use assessments from previous terms.
 
 On the **Manage assessments and weightings** screen, the **Term Mark Calculation** block sits at the bottom of the page, next to the **Year-to-date Mark Calculation** block:
 
-![](assets/screenshots/aggregated-results/aggregated-results-16.png)
+![The Term Mark Calculation block with the Change term mark calculation button, next to the Year-to-date Mark Calculation block with the Change YTD mark calculation button](assets/screenshots/aggregated-results/aggregated-results-16.png)
 
 Click on the button **Change term mark calculation** and then choose the Aggregate Result Calculation that you created above.
 
@@ -218,11 +222,11 @@ The problem is that these first semester subjects never get their results update
 
 To force ADAM to calculate a YTD result, you can visit **Reporting → Promotion Results → Recalculate Marks and Symbols**.
 
-![](assets/screenshots/aggregated-results/aggregated-results-17.png)
+![The Recalculate Report Marks and Symbols page, showing the Reporting Period drop-down list and the Next button](assets/screenshots/aggregated-results/aggregated-results-17.png)
 
 Choose the appropriate reporting period and click on the **Next** button.
 
-![](assets/screenshots/aggregated-results/aggregated-results-18.png)
+![The Recalculate Report Marks and Symbols page for a chosen reporting period, showing the Grade drop-down list and the Next button](assets/screenshots/aggregated-results/aggregated-results-18.png)
 
 Then choose the appropriate grade. ADAM will now recalculate all the marks for the classes in that grade. This will include those with no marks, but who may get a YTD result.
 
@@ -253,5 +257,5 @@ Therefore, many schools will set up separate calculations for the semesterised s
     -   40% Term 3
     -   60% Term 4
 
-These calculations can now be assigned to the different terms, [as described above](#method-2-markbook-calculation).
+These calculations can now be assigned to the different terms, as described in [Method 2: Markbook Calculation](#method-2-markbook-calculation).
  

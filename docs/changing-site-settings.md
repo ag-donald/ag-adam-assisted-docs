@@ -1,3 +1,7 @@
+---
+description: Where to find and edit the site settings in ADAM, how to save changes, and who is emailed when a setting changes.
+---
+
 # Changing Site Settings
 
 https://www.youtube.com/watch?v=lnAzBE0iblg

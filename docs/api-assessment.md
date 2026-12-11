@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for retrieving a pupil's recent assessment results and a question-by-question breakdown of those results.
 api_prefixes:
   - assessment
   - questions

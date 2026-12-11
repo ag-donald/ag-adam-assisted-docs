@@ -1,3 +1,7 @@
+---
+description: How the ADAM cron service runs background tasks, how to set it up on a Linux server, and how to fix cron status and Ping errors.
+---
+
 # Cron Service
 
 The Cron service runs every 5 minutes to ensure that background process happen in ADAM. Such processes include:
@@ -8,7 +12,7 @@ The Cron service runs every 5 minutes to ensure that background process happen i
 
 It is important that the cron service runs regularly. ADAM will notify system administrators by way of an error message on the login page if the cron process has not run for at least 10 minutes:
 
-![](assets/screenshots/cron-service/cron-service-01.png)
+![The cron status warning on the login page, reading: It appears that the cron service has not run since 2019-05-30 09:29:51 - 4 hours ago.](assets/screenshots/cron-service/cron-service-01.png)
 
 ## Setting up the Cron Service
 
@@ -45,7 +49,7 @@ Mostly, there is nothing to do - the Ping process does not normally require any 
 
 However, if you see any errors on the login landing page relating to the ping service, administrator intervention may be necessary.
 
-![](assets/screenshots/cron-service/cron-service-05.png)
+![The ping error on the login page, reading: ADAM has not been able to contact the Ping server for at least 4 hours. This could mean that ADAM does not have the required internet access.](assets/screenshots/cron-service/cron-service-05.png)
 
 This error will show if ADAM is not able to contact the Ping server for at least 4 hours.
 
@@ -61,7 +65,7 @@ ADAM cannot validate the licence at least once in the preceding 7 day window, AD
 
 If the cron process is not running, then the Ping process cannot run. Check for any “cron status” errors on the login landing page.
 
-![](assets/screenshots/cron-service/cron-service-06.png)
+![The cron status warning on the login page, saying that the cron service has not run since a given date and time, 4 hours ago](assets/screenshots/cron-service/cron-service-06.png)
 
 #### The ADAM Server is not able to query DNS
 

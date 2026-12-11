@@ -1,3 +1,7 @@
+---
+description: How to add a pupil to ADAM, fill in the key pupil information fields, link pupils to families, edit a pupil or change their grade, and add a name pronunciation.
+---
+
 # Pupil Information
 
 ## Adding a New Pupil
@@ -8,7 +12,7 @@ Some helpful things to remember:
 
 -   Whenever you add a pupil to the database, they will always be added as an “Admissions” pupil. You need to [enrol them into the school](enrolment-process.md#processing-enrolments-of-pupils) separately. The enrolment process for a group of new pupils typically happens after the year-end rollover has been completed. Exceptions would be for pupils who begin their enrolment during the course of the school year.
 -   Pupils can be linked to many families or households. Ideally, if parents are separated, they should be treated as separate families, regardless of their official marital status.
--   Pupils can be entered in right at their first enquiry. We will deal with how to manage your admissions process later.
+-   Pupils can be entered in right at their first enquiry. We will deal with how to manage your admissions process in [Enrolment Process](enrolment-process.md#enrolment-process).
 -   Each pupil should only be entered once. If you do enter a pupil more than once, you can delete the extraneous one. See our section on [deleting information](deleting-information.md#deleting-pupils).
 
 To begin the process of adding a new pupil to the database, click on the “**Pupils**” tab, look under the “**Pupil Administration**” heading and then click on “**Add a new pupil to the database**”.
@@ -31,7 +35,7 @@ o    Expected Grade 12 Year (current grade)
 
 The only reason that we require last names and first names is to be able to find the pupil again. ADAM does a lot by simply searching for a pupil’s name. If there is no name, it is difficult for the pupil to be found!
 
-All the other information can be easily changed, but the enrolment information can’t be changed directly from the editing screen. It must be changed from the pupil’s “Registration Information” screen. More on this later, when we discuss “Managing Admissions”.
+All the other information can be easily changed, but the enrolment information can’t be changed directly from the editing screen. It must be changed from the pupil’s “Registration Information” screen. More on this in [Enrolment Process](enrolment-process.md#enrolment-process).
 
 Most other fields are self-explanatory. However, some are useful to add a bit more information about.
 
@@ -47,7 +51,7 @@ ID numbers that were saved with spaces before ADAM started removing them have be
 -   Registered Qualification: Unless you have good reason to do so, please leave this set to “Default”. Schools with a good reason to change this will know who they are!
 -   Contact Information: Please enter the pupil’s information here. Even if, on a detail update form the parents provide their own details (please check!) there is no need to duplicate their information in the pupil’s profile.
 -   ADAM Access: Some schools allow their pupils access to ADAM’s Pupil Portal and, in order to allow this, the pupils need a username and password. If you are capturing this information years in advance, you may not be able to tell the user information. Don’t worry to fill this in now; it can be updated by your network administrator later, once the pupil is confirmed as enrolled.
--   Family Information: You may notice, when entering family information for a new pupil that you see, next to “Term Residence” and “Fee Paying Family” that there are “No options available.” This is because the pupil has not yet been linked to parents. We cover this [later on in this manual](#linking-a-pupil-to-a-family).
+-   Family Information: You may notice, when entering family information for a new pupil that you see, next to “Term Residence” and “Fee Paying Family” that there are “No options available.” This is because the pupil has not yet been linked to parents. We cover this in [Linking a Pupil to a Family](#linking-a-pupil-to-a-family).
 
 -   Previous Schooling & Nationality and Permit Information: This information is required for government statistics and is submitted as part of a school’s LURITS submission for enrolled pupils.
 
@@ -75,9 +79,9 @@ Once a new pupil has been added to the database, they will automatically be assi
 
 ### A Note about Shortcuts
 
-When adding a pupil, we mentioned some short-cuts that appeared at the end of the process. If you followed the shortcut, ADAM will already have linked the pupil to the family, and will have asked about the pupil’s relationship to the two members of the household. These options appear as follows:
+When adding a pupil, we mentioned in [Some Help with the Pupil Information Fields](#some-help-with-the-pupil-information-fields) some short-cuts that appeared at the end of the process. If you followed the shortcut, ADAM will already have linked the pupil to the family, and will have asked about the pupil’s relationship to the two members of the household. These options appear as follows:
 
-![](assets/screenshots/pupil-information/pupil-information-01.png)
+![The Add a Family form reached from the new pupil shortcut, with arrows pointing to the First Parent's and Second Parent's Relationship lists under Family Relationships, both set to Biological Parent](assets/screenshots/pupil-information/pupil-information-01.png)
 
 The rest of the family adding screen looks the same. Once the family is added, the pupil will automatically be linked.
 
@@ -91,17 +95,17 @@ If there is a **second household**, this will need to be added separately and it
 
 2.  ADAM will then show a list of pupils currently linked to the family (with their relationships for each parent shown) and below that, ADAM will show a list of all the pupils in the database that have the same surname. This is the list of most likely candidates to link to the family.
 
-![](assets/screenshots/pupil-information/pupil-information-02.png)
+![The Add Children to the Family page, with arrows pointing to the pupils already linked to the family with a relationship list for each parent, the list of pupils who match the family surname, and the Search for pupils box](assets/screenshots/pupil-information/pupil-information-02.png)
 
 3.  If the pupil you are looking for does not have the same surname as the parents, you can type in their name in the “Search for pupils” box, and then press the “Search” button.
 
 4.  From either the surname match list, or the list of pupils that match the searched name, tick the ones that you would like to add to the family.
 
-![](assets/screenshots/pupil-information/pupil-information-03.png)
+![The list of pupils who match the family surname, with two pupils ticked to be added to the family](assets/screenshots/pupil-information/pupil-information-03.png)
 
 5.  Click on the **Add pupils to the family** button. These pupils will now be displayed at the top of the page:
 
-![](assets/screenshots/pupil-information/pupil-information-04.png)
+![The Pupils associated with this family table after adding pupils, with the two newly added pupils circled and a relationship list for each parent](assets/screenshots/pupil-information/pupil-information-04.png)
 
 6.  Once you have updated their relationship with each parent, you can click on the **Finish editing…** button.ADAM then confirms the actions it is about to take. If you are happy with them, click on the **Save Changes** button.
 
@@ -109,7 +113,7 @@ If there is a **second household**, this will need to be added separately and it
 
 In order to edit a pupil’s information, navigate to **Pupils → Pupil Administration → Edit a Pupil’s Information**. Enter the name of the pupil.
 
-A description of the fields that are displayed is [discussed above](#some-help-with-the-pupil-information-fields).
+A description of the fields that are displayed is in [Some Help with the Pupil Information Fields](#some-help-with-the-pupil-information-fields).
 
 Ensure that you click on the **Save** button at the bottom of the page.
 
@@ -117,7 +121,7 @@ Ensure that you click on the **Save** button at the bottom of the page.
 
 This is a very uncommon task, but one which does happen, certainly if the promotion decisions are changed after the year-end roll-over is completed.
 
-To change a pupil’s grade, all one needs to do is edit the pupil’s information (see above) and change their **Expected Grade 12 Year**.
+To change a pupil’s grade, all one needs to do is edit the pupil’s information (see [Editing a Pupil](#editing-a-pupil)) and change their **Expected Grade 12 Year**.
 
 Note that this will not change any classes and so you may find, after editing a pupil in this manner, that they still belong to the classes in the wrong grades. You will need to manually remove and assign the pupil to appropriate classes according to their new grade.
 
@@ -128,13 +132,13 @@ Note that this will not change any classes and so you may find, after editing a 
 
 ADAM can hold a short recording of how a pupil’s name is said. Once one exists, a media control appears on the name card in their profile and users can click it to listen to the name.
 
-![](assets/screenshots/pupil-information/pupil-information-06.png)
+![The name card at the top of a pupil's Pupil Information page, with an arrow pointing to the play button of the name pronunciation media control](assets/screenshots/pupil-information/pupil-information-06.png)
 
 There are two ways to provide one. A teacher can **record the name in the browser**, with the class in front of them, and parents and pupils can record from the portal — see [Name Pronunciations](name-pronunciations.md#name-pronunciations) for the whole feature, including the permissions it needs and how recordings from parents are approved.
 
 Alternatively, within the pupil’s Document Repository, upload an audio file into the “Name Pronunciation” category:
 
-![](assets/screenshots/pupil-information/pupil-information-07.png)
+![A pupil's document repository, with the document repository tab circled and the Name Pronunciation category open, showing the Choose Files and Upload files buttons](assets/screenshots/pupil-information/pupil-information-07.png)
 
 If multiple files are uploaded, only the most recent file is played when the button is clicked.
 

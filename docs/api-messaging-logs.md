@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for reading the messages, including attachments, that ADAM has delivered to a family or pupil.
 api_prefixes:
   - messaginglogs
 ---

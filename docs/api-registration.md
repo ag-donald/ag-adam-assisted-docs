@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for listing and changing pupils' registration statuses, and for enrolling, moving and removing pupils in classes.
 api_prefixes:
   - registration
   - registrations
@@ -220,7 +221,7 @@ GET /api/registrations/pupil/1183
 
 The data attribute contains one registration object for each class the pupil is in today, ordered by subject. `datestart` and `dateend` are in `YYYY-MM-DD` format. `dateend` is `null` for a registration with no end date. A pupil who is in no class returns an empty list.
 
-The endpoints below return a registration in the same form.
+The `Registrations/class` endpoints (see [Changing a Pupil’s Classes](#changing-a-pupils-classes)) return a registration in the same form.
 
 - Code 200: The pupil exists; `data` contains the (possibly empty) list of registrations
 - Code 404: No such pupil

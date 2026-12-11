@@ -1,4 +1,5 @@
 ---
+description: ADAM API endpoints for listing classes and their pupils, finding a pupil's classes, and creating, changing or deleting classes from another system.
 api_prefixes:
   - classes
 ---

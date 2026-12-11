@@ -1,3 +1,7 @@
+---
+description: How to add, number, enable and disable Learning Outcomes and Assessment Standards for a subject and grade in ADAM for reporting.
+---
+
 # Learning Outcomes and Assessment Standards
 
 In the Outcomes Based Education policy of the National Senior Certificate, introduced into South African schools shortly after 2007, subject content was broken down into several Learning Outcomes. These LOs were further broken down into Assessment Standards which described the criteria for achieving each Learning Outcomes.
@@ -20,7 +24,7 @@ Learning Outcomes are specific to grades in a specific subject. The LOs for Grad
 
 To begin, choose a subject
 
-![](assets/screenshots/learning-outcomes-and-assessment-standards/learning-outcomes-and-assessment-standards-02.png)
+![The Learning Outcomes entry screen for Grade 10 Visual Arts, with Enabled, Number, Name and Description columns, four existing LOs with the first, Management and Presentation, not enabled, and blank rows below](assets/screenshots/learning-outcomes-and-assessment-standards/learning-outcomes-and-assessment-standards-02.png)
 
 In the LO entry screen, any existing LOs should appear at the top. A series of blank entries should appear below. You can add any new LOs at the bottom. If you run out of blank LOs, simply click on the **Edit Learning Outcomes** button at the bottom of the screen.
 
@@ -33,7 +37,7 @@ The information required:
 
 Once you save the Learning Outcomes, you can continue editing the LOs for that grade and subject, choose a new grade, or even choose a new subject.
 
-ADAM will also give you the opportunity to edit the assessment standards for that Learning Outcome. This is a shortcut into the next section.
+ADAM will also give you the opportunity to edit the assessment standards for that Learning Outcome. This is a shortcut into [Managing Assessment Standards](#managing-assessment-standards).
 
 ## Managing Assessment Standards
 
@@ -43,11 +47,11 @@ Click on the option **Edit or add an assessment standard (AS)**.
 
 ADAM will ask you to choose a subject and then a grade.
 
-![](assets/screenshots/learning-outcomes-and-assessment-standards/learning-outcomes-and-assessment-standards-03.png)
+![The Assessment Standards entry screen for Grade 10 Visual Arts, listing each LO with blank new AS rows, and a red warning beside Management and Presentation that the learning outcome has been disabled and these ASs will not show for report entry](assets/screenshots/learning-outcomes-and-assessment-standards/learning-outcomes-and-assessment-standards-03.png)
 
 Each of the Learning Outcomes is listed with any associated Assessment Standards. ADAM will always provide five blank spaces for new ASs. If you require more, save the ASs first and revisit this page: five more blank spaces will be added for you.
 
-In the screenshot above, take special note that the first LO (“Management and Presentation”) has a red warning next to it. This Learning Outcome has been disabled in the LO section (see the screenshot on the previous page where we [discussed Learning Outcomes](#managing-learning-outcomes)). You will see that the first LO is not enabled. That means that none of these ASs, whether enabled or not, will be available for reporting. This might well be intentional. However, it can cause some anxiety if ASs aren’t showing - checking in Learning Outcomes is not immediately obvious and hence we display this warning here.
+In the screenshot above, take special note that the first LO (“Management and Presentation”) has a red warning next to it. This Learning Outcome has been disabled in the LO section (see the screenshot in [Managing Learning Outcomes](#managing-learning-outcomes)). You will see that the first LO is not enabled. That means that none of these ASs, whether enabled or not, will be available for reporting. This might well be intentional. However, it can cause some anxiety if ASs aren’t showing - checking in Learning Outcomes is not immediately obvious and hence we display this warning here.
 
 For each assessment standard, you will need to enter the following:
 

@@ -1,3 +1,7 @@
+---
+description: How to use Maintenance Mode in ADAM, the requirements for a self-hosted ADAM server, and how to edit its configuration file.
+---
+
 # Server Setup and Configuration
 
 If you host your ADAM server on our cloud platform, you probably won’t need to worry about this section. However, if you’re hosting ADAM locally on your own server, it may be necessary to change some of the settings.
@@ -10,7 +14,7 @@ ADAM has a “Maintenance Mode” which will prevent most users from logging int
 
 Navigate to the Site Settings (**Administration → Site Administration → Edit site settings**). On the **General** tab, scroll down to find the **Maintenance Mode** heading.
 
-![](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-01.png)
+![The Maintenance Mode section of the General tab in Site Settings, with Maintenance mode set to Yes and a Maintenance mode message field](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-01.png)
 
 Enable or disable Maintenance Mode by changing the setting to “Yes” to enable Maintenance Mode, or “No” to disable Maintenance Mode.
 
@@ -20,7 +24,7 @@ Once done, click on the **Save Settings** button that appears at the bottom of t
 
 When Maintenance Mode is enabled, a banner will appear across the top of the screen:
 
-![](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-02.png)
+![The ADAM front page with a banner across the top reading This site is currently in maintenance mode, followed by the maintenance mode message](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-02.png)
 
 > [!WARNING]
 > Note that Maintenance Mode will only prevent new users logging in, but will not automatically log out old users.
@@ -31,7 +35,7 @@ The list of logged in users can be obtained from **Administration → Login Reco
 
 This will show a list of all staff, families and pupils who are currently logged into ADAM. Next to each, appears an **activity** icon which allows you to get an approximate idea of what they are busy with.
 
-![](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-04.png)
+![The Current Login Records page, with tables of Active Staff Logins, Active Parent Logins and Active Pupil Logins, and an activity button next to the logged-in staff member](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-04.png)
 
 ### Allowing Certain Users Access While in Maintenance Mode
 
@@ -117,7 +121,7 @@ Any of the site settings can be overridden in the configuration file. This preve
 
 To override a setting, you will need to know its setting code. This can be found with some HTML DOM inspection in your favourite web browser. In popular browsers such as Chrome and Firefox, this can be done by pressing “Ctrl + Shift + C” on your keyboard. This will open the Developer Tools panel. Move your mouse over, and click on, the field where the value is:
 
-![](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-05.png)
+![The Change Site Settings page in a browser with the developer tools open, the Academic Subject Category drop-down selected, and the HTML panel at the bottom highlighting its select element, whose name attribute is setting followed by academics](assets/screenshots/server-setup-and-configuration/server-setup-and-configuration-05.png)
 
 In the example above, the “Academic Subject Category” control has been selected. Note in the white panel at the bottom, the highlighted line which contains the text:
 

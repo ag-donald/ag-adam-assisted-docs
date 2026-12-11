@@ -1,3 +1,7 @@
+---
+description: How to set up Admissions Points criteria in ADAM and produce a ranked points list of applicants for admission.
+---
+
 # Admissions Points
 
 ADAM is capable of creating a list of applicants that can be assigned points based on their profile properties. In so doing, it is possible to favour entry to pupils of staff children, alumni and so on.
@@ -15,7 +19,7 @@ The next screen will show a list of admissions points, if any, that are currentl
 
 The option to **Add a New Criterion** can be found at the top of the page.
 
-![](assets/screenshots/admissions-points/admissions-points-01.png)
+![The blank admissions points criterion form, showing the Description, Field, Condition, Value and Points fields with a Save criterion button](assets/screenshots/admissions-points/admissions-points-01.png)
 
 The **Description** allows a short description of the reason that points are being awarded. A typical admissions system would allow for many different criteria based on a number of different fields.
 
@@ -25,7 +29,7 @@ A school might decide to award *Alumni Points*: 50 points if the pupil has a cur
 
 In this instance, three criteria would need to be added (we can ignore the “no points” option). Each should be labelled with the description of “Alumni Points”. The other values would be set to look at the custom field and check for the respective values of “Parent”, “Sibling”, “Both” and assign the appropriate number of points.
 
-![](assets/screenshots/admissions-points/admissions-points-02.png)
+![An admissions points criterion with Description Alumni Points, Field Alumni Link, Condition is equal to, Value Sibling and Points set to 50 points](assets/screenshots/admissions-points/admissions-points-02.png)
 
 The **Field** tells ADAM where it should look. These fields contain the output that might be seen on a scratch list. That is often an excellent place to start looking if your criteria are not awarding points and you feel that they should be.
 
@@ -39,13 +43,13 @@ On the **Admissions** tab, click on the entry **View the Admissions Points** whi
 
 You will need to select which pupils you want to rank by choosing one or more years of admission, one of more grades of entry and one or more admission statuses:
 
-![](assets/screenshots/admissions-points/admissions-points-03.png)
+![The selection lists for the admissions points list: Year of Admission, Grade of Entry and Admissions Status, with 2018, Grade 8 and PRE: Applicant selected](assets/screenshots/admissions-points/admissions-points-03.png)
 
 You also have the option of including any of the scratch list fields in the displayed list - sometimes it is useful to include the fields that ADAM uses to produce the list so that you can verify that the points have been assigned correctly.
 
 These show up as follows in the admissions points list:
 
-![](assets/screenshots/admissions-points/admissions-points-04.png)
+![An admissions points list with Last Name, Preferred Name, Alumni Points and Admissions Points columns, sorted from the highest points total down, with surnames blurred](assets/screenshots/admissions-points/admissions-points-04.png)
 
 Pupils are automatically sorted into descending rank order. Where pupils have the same number of points, they are sorted alphabetically.
 

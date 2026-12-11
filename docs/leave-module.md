@@ -1,3 +1,7 @@
+---
+description: How to set up leave types, questions and leave limits in ADAM's Leave Module, submit leave requests for pupils and run the leave reports.
+---
+
 # Leave Module
 
 A leave module allows schools, particularly those with boarders, to keep track of pupils and their leaves.
@@ -19,13 +23,13 @@ A list of existing leave types will be shown.
 
 Click on the button **Add new Leave Type**.
 
-![](assets/screenshots/leave-module/leave-module-01.png)
+![The Add Leave Type form, showing the Description, Overnight, Limit Leaves, Approval Type, Send Notification, Subject for Approval, Submission Permissions, Off Campus, Use Scheduler and Leave Options fields and the Save this Leave Type button](assets/screenshots/leave-module/leave-module-01.png)
 
 The fields are defined as follows:
 
 -   **Description** is a description of the leave type that will be used whenever this leave type needs to be shown. Keep the description short, clear and unique from the other Leave Types.
 -   **Overnight** indicates to ADAM whether this leave type results in a pupil being away from school overnight.
--   **Limit Leaves** is a setting which will allow ADAM to prevent the issuing of leaves to pupils once their allocations have been depleted. Note that the limits can be set per leave type per pupil and are set [elsewhere](#managing-leave-limits) in ADAM.
+-   **Limit Leaves** is a setting which will allow ADAM to prevent the issuing of leaves to pupils once their allocations have been depleted. Note that the limits can be set per leave type per pupil and are set elsewhere in ADAM (see [Managing Leave Limits](#managing-leave-limits)).
 -   **Approval Type** indicates to ADAM what approvals are required and in what order the approvals should be requested. Options are:
 
 -   No approval required: ADAM will allow the leave with no other approval.
@@ -39,13 +43,13 @@ The fields are defined as follows:
 -   **Submission Permissions** tells ADAM who may submit these leave requests. Options including all combinations of Pupils, Staff and Families.
 -   **Off Campus** tells ADAM whether this leave counts as the pupil being away from school. For example, a pupil who has signed out of the boarding house for the evening might be in the school library - out of their boarding house, but still on campus. This impacts catering and roll-call lists.
 -   **Use Scheduler** — if set to “Yes”, users can only select dates and times from the leave scheduler for this leave type.
--   **Leave Options** are the questions asked when someone requests this leave, such as whether the pupil needs Saturday lunch. They are described [below](#questions-asked-with-a-leave-request).
+-   **Leave Options** are the questions asked when someone requests this leave, such as whether the pupil needs Saturday lunch. They are described in [Questions asked with a leave request](#questions-asked-with-a-leave-request).
 
 ### Questions asked with a leave request
 
 The **Leave Options** field holds the questions that appear on the leave request form once this leave type is chosen. Leave it empty if the leave type needs no questions.
 
-![](assets/screenshots/leave-module/leave-module-07.png)
+![The Leave Options field with two questions: Saturday Lunch, a Choices question with the choices Yes and No, and Driver's name, a Text answer question ticked as Must be answered, with the + Add question button](assets/screenshots/leave-module/leave-module-07.png)
 
 To add a question:
 
@@ -79,7 +83,7 @@ To count or list the answers across many requests, use the [Leave Reports](#leav
 
 ### Editing a Leave Type
 
-From the list of Leave Types, click on the **edit** option next to the leave type that you’d like to change. The editing screen will be displayed. A description of each of the fields can be [found above](#adding-a-new-leave-type).
+From the list of Leave Types, click on the **edit** option next to the leave type that you’d like to change. The editing screen will be displayed. A description of each of the fields can be found in [Adding a new Leave Type](#adding-a-new-leave-type).
 
 ## Managing Leave Limits
 
@@ -102,7 +106,7 @@ Choose the class and the leave type.
 > [!NOTE]
 > The classes shown are those from the subject specified in the Site Settings as the **General / Default Class subject for Leaves**. This might need to be set correctly the first time if you do not see any classes listed here. This setting should be set to align to your boarding houses.
 
-![](assets/screenshots/leave-module/leave-module-03.png)
+![The leave limits screen for the Weekend Leave type, listing pupils with Select, Last Reset, Used Leaves, Upcoming Approved Leaves, Current Balance, New Balance and Notes columns, with some rows selected and new balances entered](assets/screenshots/leave-module/leave-module-03.png)
 
 This screen shows the pupils’ current leave counts for the selected Leave Type.
 
@@ -115,7 +119,7 @@ Once done, click on the **Save Limits** button at the bottom of the screen.
 
 ADAM will confirm how many leave limits were saved:
 
-![](assets/screenshots/leave-module/leave-module-04.png)
+![The Manage Leave Limits confirmation message, 4 new limits have been saved!](assets/screenshots/leave-module/leave-module-04.png)
 
 When setting limits, please note that any *future-dated* leaves will be deducted from the new balance.
 
@@ -134,7 +138,7 @@ Navigate to **Pupils → Leave Management → Submit a Leave Request for a Pupil
 ADAM offers reports for reviewing the leaves that pupils have requested. They are found under the **Leave Management** heading on the **Pupils** tab, and require the **View Leave Reports Globally** permission.
 
 - **Leave Option Responses** shows, for a chosen leave type and date range, *how many* pupils selected each option — for example, how many requested Saturday lunch.
-- **Leave Option Lists** lists the *named pupils* who selected particular options. This is described below.
+- **Leave Option Lists** lists the *named pupils* who selected particular options. This is described in [Leave Option Lists](#leave-option-lists).
 
 Both reports filter and count only **Choices** questions. A **Text answer** question has no fixed answers to count or tick, so it does not appear in **Leave Option Responses** or in the filter of **Leave Option Lists**. See [Questions asked with a leave request](#questions-asked-with-a-leave-request).
 
@@ -151,12 +155,12 @@ To open it, navigate to **Pupils → Leave Management → Leave Option Lists** a
     - tick values across *different* options to match only pupils who chose **all** of them — for example, *Saturday Lunch = yes* **and** *Transport Back = yes*.
 - **From Date** and **To Date** — the period to cover. **From Date** defaults to a week ago and **To Date** to now.
 
-![](assets/screenshots/leave-module/leave-module-05.png)
+![The Leave Options Lists filter form for the Weekend Leave type, showing Yes and No tick boxes for the Saturday Lunch, Transport Back and Sunday Chapel options, the From Date and To Date fields and the Generate Report button](assets/screenshots/leave-module/leave-module-05.png)
 
 Click **Generate Report**. The report opens in a new window.
 
 Only **approved** leave requests are included. The report lists each matching pupil with their **Name**, **Grade** and **Class**, a column for each of the leave type’s questions showing that pupil’s answer (typed answers included), and the **Leaving** and **Returning** dates and times. The headings confirm the leave type, the date range and the options you filtered on.
 
-![](assets/screenshots/leave-module/leave-module-06.png)
+![A Leave Option List report for Weekend Leave with no filter applied, listing pupils with their Grade and Class, their answers for Saturday Lunch, Transport Back and Sunday Chapel, and Leaving and Returning times, with a Download as Excel link](assets/screenshots/leave-module/leave-module-06.png)
 
 To save or print the list, click the **Download as Excel** button at the top of the report to download it as a spreadsheet.

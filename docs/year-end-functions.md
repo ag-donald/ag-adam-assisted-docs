@@ -1,3 +1,7 @@
+---
+description: 'How to run the ADAM year-end roll-over: deregister leavers, finalise promotions, choose an action for each class, enrol new admissions and prepare the new year.'
+---
+
 # Year-end Functions
 
 The following video provides a walk through of the process. Each step is also described below.
@@ -10,7 +14,7 @@ Please ensure that your ADAM installation meets the following requirements:
 
 -   **Ensure that there are no open [reporting periods](reporting-period-administration.md#reporting-period-administration).** ADAM will warn you during the upgrade if there are any open. In particular, check that the reporting **period end-date** has passed and that the reporting period is **published**.
 -   **Download a copy of your [SA-SAMS database](roll-calls.md#roll-calls)** before you proceed with the roll-over. Most provinces require a submission of the SA-SAMS database at year-end. Now is a good time to download it before you change any pupil registrations.
--   **The roll-over process will affect your class lists.** Until you have an opportunity to add in your classes for the following year, we suggest that you temporarily [remove the permission which allows pupils and families to see a list of teachers](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) in the pupil and parent portal. This will, of course, depend on how you perform the roll-over and which options you choose when processing your classes below.
+-   **The roll-over process will affect your class lists.** Until you have an opportunity to add in your classes for the following year, we suggest that you temporarily [remove the permission which allows pupils and families to see a list of teachers](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) in the pupil and parent portal. This will, of course, depend on how you perform the roll-over and which options you choose when processing your classes in [Step 3: The Roll-Over](#step-3-the-roll-over).
 -   **Check your graduating grades.** ADAM allows for a school to have multiple exit points. These are defined by the [graduating grades](grade-settings.md#grade-settings). During the roll-over, any pupil in a graduating grade is moved to the alumni status.
 
 ## Step 1: Process any Transferring Students
@@ -23,12 +27,12 @@ If you **don’t know** which pupils might be transferring, don’t worry: dereg
 -   Once their profile is loaded, click on the **Admissions Record** section within their profile.
 -   Under **Registration Options**, click on the option to deregister the pupil. It names the pupil, for example **Deregister current pupil, Kuhle Young, now**.
 
-![](assets/screenshots/year-end-functions/year-end-functions-02.png)
+![A pupil’s Admissions Record, with the Registration Options Deregister current pupil, Change entry date, Update the current registration status and Print a transfer card, beside the pupil’s registration record](assets/screenshots/year-end-functions/year-end-functions-02.png)
 
 -   Choose a reason for their exit and enter a note if you’d like to record more detail about why they have left.
 -   **Please ensure that you do not choose the last day of term as date of deregistration.** If you do, ADAM will consider the pupil as not reaching the last day of term. The date of their deregistration should be their first day NOT at the school!
 
-![](assets/screenshots/year-end-functions/year-end-functions-03.png)
+![The Deregister a pupil page, with the New Registration Status set to Transferred/Leaver, the Exit Date and Notes fields, and the Deregister button](assets/screenshots/year-end-functions/year-end-functions-03.png)
 
 Repeat these steps for each transferring pupil.
 
@@ -45,16 +49,16 @@ Additionally, if a decision regarding a pupil’s promotion is made only after t
 -   On the **Administration** tab, click on **Finalise promotion results** under the **Year-end Functions** heading.
 -   Choose the **Academic Year** to process and click on **Next**. ADAM allows you to choose a previous year, but this *should only be used in special circumstances and under guidance from support staff!* For a standard end-of-year procedure, you will always choose the year of the academic cycle just past.
 
-![](assets/screenshots/year-end-functions/year-end-functions-04.png)
+![The Finalise Promotion Results page, asking for the Academic Year, with a Next button](assets/screenshots/year-end-functions/year-end-functions-04.png)
 
 -   ADAM lists the pupils who were in the school at the end of the year’s last reporting period and are still in the school on 31 December, with a tab for each grade, starting with the highest grade. A pupil you have already deregistered from a date before 31 December is not listed and is not affected by these decisions. A pupil who joined after the last reporting period is not listed either, and is promoted with their grade. Each tab shows how many of its pupils are ticked: “Grade 12 (140/141)” means that 140 of the 141 pupils in Grade 12 will be promoted. Untick each pupil who is being held back a year. **Select All**, at the top of each tab, ticks or unticks every pupil in that grade.
 
-![](assets/screenshots/year-end-functions/year-end-functions-05.png)
+![The Promotion Results page, with a tab for each grade showing how many of its pupils are ticked, such as Grade 12 (140/141), a Select All tick box and a ticked list of the grade’s pupils with one pupil unticked](assets/screenshots/year-end-functions/year-end-functions-05.png)
 
 -   Click on the **Save Promotion Decisions** button, at the bottom of the page, to record these changes. It is possible to come back and change these promotion decisions, but all changes must be completed before moving to Step 3, below.
 -   ADAM shows the page again, with a list of the pupils who are NOT progressing to a higher grade above the tabs. Double check this list and, if necessary, change the ticks and save again to ensure that the correct pupils are promoted.
 
-![](assets/screenshots/year-end-functions/year-end-functions-06.png)
+![The Promotion Results page after saving, listing under The following pupils have not been promoted the one pupil held back in Grade 12](assets/screenshots/year-end-functions/year-end-functions-06.png)
 
 ## Step 3: The Roll-Over
 
@@ -122,17 +126,17 @@ If, however, ADAM gives you the option of entering in a random string of capital
 
 -   Type the random characters into the **Confirmation** box and click on the “**Go!**” button.
 
-![](assets/screenshots/year-end-functions/year-end-functions-08.png)
+![The Year-end Procedure confirmation page for the roll-over, warning that it cannot easily be reversed and listing what it will do, with the Random Text, the Confirmation box and the Go! button](assets/screenshots/year-end-functions/year-end-functions-08.png)
 
 -   ADAM now lists the classes that do not have an action yet, under **Classes without an action**, grouped by subject. To begin with, this is every class in the school: ADAM gives no class an action until you choose one.
 
-![](assets/screenshots/year-end-functions/year-end-functions-09.png)
+![The Classes without an action list, showing 1305 of 1305 classes still need an action, filtered by grade 9 perspectives with Tick all shown ticked, and the Move up with pupils, Move up, empty, Keep, empty and Delete buttons each showing 7](assets/screenshots/year-end-functions/year-end-functions-09.png)
 
 -   To give classes an action, tick them and click on the button for the action, next to **Give the ticked classes this action:**. Each button shows how many classes are ticked. You can also drag a class, or a group of ticked classes, onto one of the four boxes below the list.
 -   To deal with many classes at once, type in the filter box. ADAM then shows only the classes whose names contain every word that you have typed, for example **grade 12** or **grade 9 perspectives**. Tick **Tick all shown** to tick every class in the filtered list, and click on the action. Each word must match the start of a word in the class’s name (its subject, grade, description or teacher), and a number must match the whole number, so **grade 1** shows the Grade 1 classes but not Grade 10, and **grade 12** still shows a class named “Grade 12A”. A class whose subject name itself contains a number, such as “Mathematics - Paper 1”, can still appear. Add more words to narrow the list.
 -   Once a class has an action, it leaves the list and appears in the box for that action, so filtering and ticking again cannot change it by accident. Each box explains its action, and each class in a box shows what will happen to it, for example “Moves up to Grade 11. 24 pupils move with it.” A class that will be treated differently from the box’s name is marked with a ⚠, such as “⚠ Deleted: Grade 12 is a leaving grade.”, and the box’s heading counts how many of its classes are marked.
 
-![](assets/screenshots/year-end-functions/year-end-functions-12.png)
+![The four action boxes, Move up with pupils, Move up, empty, Keep, empty and Delete, each explaining its action and listing its classes with what will happen to each, and two classes marked with a warning sign as handled differently](assets/screenshots/year-end-functions/year-end-functions-12.png)
 
 -   To change your mind about a class, click on the **×** next to it, or on **Return all** at the bottom of its box to return every class in that box. The classes go back to the list, where you can choose again.
 -   ADAM remembers your choices in this browser, so you can reload the page or come back to it later. When it restores earlier choices, it says so at the top of the page and offers a **Start again** button, which clears every action.
@@ -140,7 +144,7 @@ If, however, ADAM gives you the option of entering in a random string of capital
 
 -   At this point, **ADAM creates a backup of the database** and, once done, performs the required operations on the classes and processes the promotions and graduations. A progress page shows how far it has got. The backup can take as long as 10 minutes, during which it is normal for the progress bar to remain at 5%. Please be patient! If you end up waiting for much longer than this, please contact us!
 
-![](assets/screenshots/year-end-functions/year-end-functions-10.png)
+![The Queue Monitor page for the Year-end Roll-over, with the progress bar at 5% and the job result saying the database backup can take as long as 10 minutes](assets/screenshots/year-end-functions/year-end-functions-10.png)
 
 -   When the roll-over is finished, ADAM reports “Congratulations! Your roll-over is complete.”
 
@@ -155,7 +159,7 @@ ADAM does not start the roll-over, and explains why, if:
 
 Once ADAM has completed the roll-over, you will notice that as you work your way back to the menu and into other functions in ADAM, ADAM will report that it is in “**Roll-over mode**”. This happens only if the roll-over was completed before the end of the calendar year. If the roll-over is performed at the start of the next calendar year (in January), then ADAM will not enter the roll-over mode. “Roll-over mode” stops automatically on 1 January when normal operation can resume.
 
-![](assets/screenshots/year-end-functions/year-end-functions-11.png)
+![The banner saying ADAM is currently running in roll-over mode and is ready for the new year](assets/screenshots/year-end-functions/year-end-functions-11.png)
 
 In roll-over mode, ADAM will assume that the date for a number of operations is 1 January of the following year. This allows you to start working on your classes.
 

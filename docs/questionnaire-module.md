@@ -1,3 +1,7 @@
+---
+description: How to create questionnaires in ADAM, assign them to pupils so that teachers rate them, and view the results on a pupil's profile.
+---
+
 # Questionnaire Module
 
 ADAM includes the ability to poll teachers about pupils using standardised questionnaires. This can be used to get quick feedback on a pupil’s behaviour in class, comments about their academic performance and more.
@@ -77,4 +81,4 @@ They do not have to fill them all in. ADAM will resume from where they left off 
 
 ## Viewing the Results
 
-If teachers have the necessary permissions (see the permissions section above), they will be able to see the results of the questionnaires. To see the results of the questionnaires for a particular pupil, teachers can go to the “Pupil Info” page for a pupil and click on the “Questionnaires” header to get to that section. A list of the completed questionnaires will be shown. If a teacher did not complete a questionnaire for a pupil, their subject will not be listed.
+If teachers have the necessary permissions (see [System Administrator’s Note: Permissions](#system-administrators-note-permissions)), they will be able to see the results of the questionnaires. To see the results of the questionnaires for a particular pupil, teachers can go to the “Pupil Info” page for a pupil and click on the “Questionnaires” header to get to that section. A list of the completed questionnaires will be shown. If a teacher did not complete a questionnaire for a pupil, their subject will not be listed.

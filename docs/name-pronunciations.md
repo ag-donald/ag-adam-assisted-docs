@@ -1,3 +1,7 @@
+---
+description: How staff, parents and pupils record how a name is said in ADAM, how staff approve portal recordings, and how to upload or remove a recording.
+---
+
 # Name Pronunciations
 
 A name pronunciation is a short recording of how somebody’s name is said. Once one exists, a small media control appears on that pupil’s or staff member’s name card, and anybody who can see the profile can play it.
@@ -14,7 +18,7 @@ Recordings made from the portal are not audible to anybody until a staff member 
 
 ## Switching the feature on
 
-Nothing described on this page is visible until you grant the permissions below. Both start switched off, for every school, so a school switches this on deliberately.
+Nothing described on this page is visible until you grant the permissions described in [The staff permission](#the-staff-permission) and [The parent and pupil permission](#the-parent-and-pupil-permission). Both start switched off, for every school, so a school switches this on deliberately.
 
 ### The staff permission
 
@@ -88,13 +92,13 @@ A recording made by a member of staff is audible immediately: somebody who can b
 
 When anything is waiting, a panel appears on the ADAM front page for everybody holding **Manage Name Pronunciations**, reading *“3 name recordings are waiting for approval”*. It disappears when the queue is empty.
 
-![](assets/screenshots/name-pronunciations/name-pronunciations-05.png)
+![The name pronunciations panel on the ADAM front page, with a link reading 3 name recordings are waiting for approval](assets/screenshots/name-pronunciations/name-pronunciations-05.png)
 
 You can also reach the queue at any time from **Pupils → Names and Faces → Approve Name Recordings**.
 
 The queue is school-wide, oldest first, and lists the **Pupil**, their **Class**, a media control under **Clip**, who made the recording under **Recorded by**, and its **Length**.
 
-![](assets/screenshots/name-pronunciations/name-pronunciations-04.png)
+![The Name recordings waiting for approval page, with a Work through them one at a time link and a table of Pupil, Class, Clip, Recorded by and Length, with Approve and Reject buttons for each recording](assets/screenshots/name-pronunciations/name-pronunciations-04.png)
 
 Listen to it and choose:
 
@@ -116,9 +120,9 @@ The page lists each child the login covers, with one of three status lines:
 -   *Waiting for the school to approve your recording.*
 -   *Approved.*
 
-Underneath each child is the same recorder described above. Children with no recording are listed first.
+Underneath each child is the same recorder described in [How the recorder works](#how-the-recorder-works). Children with no recording are listed first.
 
-![](assets/screenshots/name-pronunciations/name-pronunciations-06.png)
+![The How we say your child's name page in the family portal, showing each child's status, such as Nothing recorded yet or Waiting for the school to approve your recording, with a Record button for each](assets/screenshots/name-pronunciations/name-pronunciations-06.png)
 
 Recording again simply replaces whatever was there. A parent who is unhappy with the recording they submitted yesterday can record a new one today without asking anybody; the new one waits for approval in place of the old one.
 
@@ -128,7 +132,7 @@ Navigate to **Administration → Site Administration → Edit site settings**, c
 
 **Nag parents and pupils to record a name pronunciation:** set this to **Yes** to show a short prompt on the portal front page — *“We don’t have a recording of how to say Connor’s name yet.”* — with a **Record now** link straight to the recording page. It starts as **No**.
 
-![](assets/screenshots/name-pronunciations/name-pronunciations-07.png)
+![The how we say a name prompt on the portal front page, saying the school does not have a recording of how to say a child's name yet, with a Record now link](assets/screenshots/name-pronunciations/name-pronunciations-07.png)
 
 The prompt only appears for a child with no recording at all. A recording that is waiting for approval silences it, so a parent who has done what was asked is not nagged again while they wait.
 
@@ -138,7 +142,7 @@ A staff member’s profile has a **Name Pronunciations** tab. Every staff member
 
 The tab plays the current recording, if there is one, and offers the recorder. A staff member recording their own name needs no approval — there is nobody else to approve it for them — so it becomes audible as soon as it is saved.
 
-![](assets/screenshots/name-pronunciations/name-pronunciations-08.png)
+![The name pronunciations tab of a staff member's profile, with a player for the current recording and the recorder with its Record button](assets/screenshots/name-pronunciations/name-pronunciations-08.png)
 
 ## Uploading a file instead of recording
 

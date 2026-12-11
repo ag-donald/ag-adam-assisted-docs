@@ -1,3 +1,7 @@
+---
+description: How ADAM calculates term and year-to-date aggregates, the built-in calculation methods, and how to build a custom aggregate calculation from blocks.
+---
+
 # Aggregate Calculations
 
 Aggregates are the overall average across subjects for either a single reporting period or multiple reporting periods in the case of a year-to-date aggregate.
@@ -10,7 +14,7 @@ This means that ADAM does *not* calculate the year-to-date aggregate in the same
 
 ### Example Calculation
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-01.png)
+![A table of one pupil's eight subject results for Terms 1 to 4, weighted 10, 30, 10 and 50, and the Year Mark, with the lowest result in each column unshaded and aggregates of 72.29, 76.14, 76.57, 78.00 and 76.23](assets/screenshots/aggregate-calculations/aggregate-calculations-01.png)
 
 In the example above, the pupil takes 8 subjects, and only the top 3 electives are considered. In each column, you can see that the lowest result in each term is omitted - these omitted results have not been shaded.
 
@@ -20,9 +24,9 @@ The final year aggregate is based on the year marks of each subject. Thus, the r
 
 ### Possible discrepancies in calculation methods
 
-Normally, the final year aggregate will match the result if you were to weight the aggregates for each term (in the example above 72.29, 76.14, 76.57 and 78.00). However, because the final year aggregate does not include Physical Science when Term 3 and Term 4 results do, and the final year aggregate includes Life Sciences when Term 3’s aggregate does not, and the final year aggregate includes Geography when Term 4’s aggregate does not, the weighted averages are not equivalent.
+Normally, the final year aggregate will match the result if you were to weight the aggregates for each term (in the [Example Calculation](#example-calculation) 72.29, 76.14, 76.57 and 78.00). However, because the final year aggregate does not include Physical Science when Term 3 and Term 4 results do, and the final year aggregate includes Life Sciences when Term 3’s aggregate does not, and the final year aggregate includes Geography when Term 4’s aggregate does not, the weighted averages are not equivalent.
 
-The weighted average of the Terms in the above example (10% of 72.29 + 30% of 76.14 + 10% of 76.57 + 50% of 78.00) yield a result of 76.73, which is different to the calculated final year aggregate.
+The weighted average of the Terms in the [Example Calculation](#example-calculation) (10% of 72.29 + 30% of 76.14 + 10% of 76.57 + 50% of 78.00) yield a result of 76.73, which is different to the calculated final year aggregate.
 
 ### Why this method?
 
@@ -38,21 +42,21 @@ ADAM calculates the weighted average using the subject’s weighting as a propor
 
 ### Top 7 Subjects
 
-ADAM will only consider the top 7 subjects in an aggregate calculation and, using those top 7 results, will calculate a weighted average as discussed above.
+ADAM will only consider the top 7 subjects in an aggregate calculation and, using those top 7 results, will calculate a weighted average as discussed in [Weighted Average](#weighted-average).
 
 ### Top 7 Subjects (including compulsory)
 
-If a pupil offers any subjects that are marked as “compulsory” subjects, within the [subject settings](subjects.md#editing-a-subject), that subject will be used as part of the calculation. Once ADAM has considered all the compulsory subjects offered by a pupil, the remaining subjects are ranked and used to fill the remaining spots to reach 7 subjects in total. A weighted average, as discussed above, is then calculated.
+If a pupil offers any subjects that are marked as “compulsory” subjects, within the [subject settings](subjects.md#editing-a-subject), that subject will be used as part of the calculation. Once ADAM has considered all the compulsory subjects offered by a pupil, the remaining subjects are ranked and used to fill the remaining spots to reach 7 subjects in total. A weighted average, as discussed in [Weighted Average](#weighted-average), is then calculated.
 
 ### Top 7 Subjects (including compulsory, Maths/Lit combo
 
-This operates similarly to the calculation above, except it takes into account the directive from the IEB on how Maths is accounted for when a pupil offers both Mathematics and Mathematical Literacy.
+This operates similarly to the [Top 7 Subjects (including compulsory)](#top-7-subjects-including-compulsory) calculation, except it takes into account the directive from the IEB on how Maths is accounted for when a pupil offers both Mathematics and Mathematical Literacy.
 
 If Mathematics is above 50%, its result is used in the calculation. If it is below 50% and the pupil does Mathematical Literacy, then the Mathematical Literacy result is used instead. If the pupil does not offer Mathematical Literacy, then the Mathematics result, no matter how low, is used.
 
 ### Custom Aggregate Calculation
 
-ADAM can use a custom aggregate calculation where schools have more complex requirements. You build it from blocks, as [described below](#custom-aggregate-calculations).
+ADAM can use a custom aggregate calculation where schools have more complex requirements. You build it from blocks, as described in [Custom Aggregate Calculations](#custom-aggregate-calculations).
 
 ## Custom Aggregate Calculations
 
@@ -60,7 +64,7 @@ When [editing a reporting period’s settings](reporting-period-administration.m
 
 A calculation is one block at the top, usually a **Weighted average of** the subjects and groups that make up the aggregate. Groups can hold other groups. For example, “the average of Mathematics, English and the best two of the sciences” is a **Weighted average of** two **Subject** blocks and a **Best 2 of** group that holds the sciences.
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-02.png)
+![The custom aggregate editor with Aggregate Calculation set to Other: a Weighted average of subject blocks, a Preferred subject block for Mathematics or Mathematical Literacy and a Best 3 of Electives group, each with its mark, an Aggregate of 78.96 and a warning that a subject is not in the grade's aggregate subjects](assets/screenshots/aggregate-calculations/aggregate-calculations-02.png)
 
 Each grade on the page has its own calculation. The editor is part of the reporting period’s settings, so only staff with the **Manage Reporting Periods** permission see it. Parents and pupils see only the aggregates it gives.
 
@@ -91,7 +95,7 @@ A custom calculation does not use the subjects’ **Aggregate Weighting** or **C
 
 The buttons above the calculation add blocks: **+ Weighted average**, **+ Best of**, **+ First of**, **+ Subject** and **+ Preferred subject**. A calculation with no blocks shows “Add a block to start”, and the first block you add becomes the top block.
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-03.png)
+![The custom aggregate editor with the Best 2 of Electives group selected, the line New blocks go into Best 2 of Electives under the block buttons, and a new Subject block showing the error Choose a subject](assets/screenshots/aggregate-calculations/aggregate-calculations-03.png)
 
 New blocks go into the top group. To add blocks to another group, click the group’s title bar to select it. The line below the buttons says where new blocks go, for example “New blocks go into Best 2 of "Electives".” Click the title bar again to go back to the top group. If the top block is a subject and you add another block, ADAM puts both inside a new **Weighted average of** group.
 
@@ -116,7 +120,7 @@ If the list of subjects is empty, the editor shows “No subjects found for this
 
 Click **Try it**, below the calculation, to see what the calculation gives before you save it. Nothing is saved.
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-04.png)
+![The Try it panel of the custom aggregate editor, with marks typed in beside the subjects, each block showing its mark, a struck-through lowest mark in the Best 2 of Electives group, a subject marked not taken and Aggregate: 72](assets/screenshots/aggregate-calculations/aggregate-calculations-04.png)
 
 -   To use a pupil’s marks, type the pupil’s name in **Pupil** and choose the pupil. In **Marks from**, choose **Term** for the pupil’s marks for this reporting period, or **Year to date** for the year-to-date marks. You can choose only a pupil in the grade who has a report for this reporting period and whose academic records you may see.
 -   To use marks of your own, leave **Pupil** empty and type marks from 0 to 100 beside the subjects under “Or type marks, when no pupil is chosen”.
@@ -127,7 +131,7 @@ ADAM shows the aggregate below the calculation, for example “Aggregate: 67.25�
 
 ADAM checks the calculation as you build it. A problem is shown on the block that has it, and listed below the calculation with the block’s name.
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-05.png)
+![The custom aggregate editor with errors and warnings on the blocks, listed under This calculation cannot be saved until these are put right and Check that these are what you meant](assets/screenshots/aggregate-calculations/aggregate-calculations-05.png)
 
 Errors are listed under “This calculation cannot be saved until these are put right:”. They are:
 
@@ -149,7 +153,7 @@ You cannot save the page while a grade that uses **Other** has an error in its c
 
 To start from another grade’s calculation, choose the grade in the list that reads **Copy from another grade…**, beside **Undo** and **Redo**, then click **Copy**. ADAM replaces this grade’s calculation with a copy of the other grade’s calculation as it stands on the page, saved or not. Choosing a grade in the list does nothing until you click **Copy**. Use **Undo** to bring back the calculation you replaced.
 
-![](assets/screenshots/aggregate-calculations/aggregate-calculations-06.png)
+![The custom aggregate editor for a grade with no blocks yet, showing Add a block to start, with Grade 10 chosen in the copy list and the Copy button beside Undo and Redo](assets/screenshots/aggregate-calculations/aggregate-calculations-06.png)
 
 The list holds every other grade on the page whose calculation has blocks, whatever that grade’s **Aggregate Calculation** choice. A copied subject that is not in this grade’s aggregate subjects is shown with a warning.
 
