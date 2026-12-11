@@ -35,7 +35,7 @@ Parents visit the online application form and submit their ID or passport number
 
 After submitting their details, the parent receives an email containing a link that is valid for 24 hours. Clicking it shows them their details to check, and nothing is created until they click **Start Application**. ADAM then creates the application, emails them a second link to the application form itself, and takes them straight to it. If the school has set up [online agreements](online-agreements.md#online-agreements) for the **Applicants** audience, applicants are first asked to read and respond to each outstanding agreement before the application form is shown. The parent will be asked to complete the application form with both their and the applicant child’s information.
 
-Some parents never click the link. The school can still see these parents in the [**Unconfirmed Applications**](#unconfirmed-applications) table, and the [status email](#online-application-status-email) lists those who have waited more than a day.
+Some parents never click the link. The school can still see these parents on the [**Unconfirmed**](#unconfirmed-applications) tab of the **Manage Online Applications** page, and the [status email](#online-application-status-email) lists those who have waited more than a day.
 
 If the family already exists in ADAM, only the child’s information is requested. No password is asked for at any point during an application. Parents who already use the portal can log in first instead and start the application from there, without waiting for an email.
 
@@ -82,7 +82,7 @@ There are a few things that need to be checked first. In the [Site Settings](cha
 
     -   **Online Applications Recipients:** Enter an email address or a comma-separated list of email addresses of people who will be notified when an online application has been received by the school. The same people receive the [status email](#online-application-status-email) each weekday morning.
     -   **Enable online applications:** Ensure that this is set to “Yes” to allow parents access to the application form.
-    -   **Expire applications (days):** This setting will automatically expire and eventually remove incomplete applications. These are applications that were started, but never submitted to the school for consideration. The default setting is 7 days, but some schools have it as low as 2 or 3. Ask yourself how long it should take a person to complete this information. ADAM also keeps the details of parents who never clicked the emailed link for this many days, so that they appear in the [**Unconfirmed Applications**](#unconfirmed-applications) table.
+    -   **Expire applications (days):** This setting will automatically expire and eventually remove incomplete applications. These are applications that were started, but never submitted to the school for consideration. The default setting is 7 days, but some schools have it as low as 2 or 3. Ask yourself how long it should take a person to complete this information. ADAM also keeps the details of parents who never clicked the emailed link for this many days, so that they appear on the [**Unconfirmed**](#unconfirmed-applications) tab.
 
 -   **General / Site Settings:**
 
@@ -406,7 +406,7 @@ The email opens with three numbers:
 
 Below the numbers are two lists. A list that has nobody in it is left out of the email.
 
-**Link not clicked after 24 hours** lists the parents counted as not confirmed, newest first. It shows each parent’s **Email**, **Phone**, the number of **Children** and how long ago their details were **Submitted**. These are the same parents shown in the [**Unconfirmed Applications**](#unconfirmed-applications) table. Their link has expired, so a parent who still wants to apply must start again on the application form.
+**Link not clicked after 24 hours** lists the parents counted as not confirmed, newest first. It shows each parent’s **Email**, **Phone**, the number of **Children** and how long ago their details were **Submitted**. These are the same parents shown on the [**Unconfirmed**](#unconfirmed-applications) tab. Their link has expired, so a parent who still wants to apply must start again on the application form.
 
 **Expiring within 3 days** lists the applications counted as expiring, with the soonest expiry first. It shows:
 
@@ -492,7 +492,7 @@ One of these is the reason:
 -   A parent who gave their details longer ago than **Expire applications (days)** has been removed.
 -   Each list shows at most 15 parents; the rest are counted in the “… and 4 more” line.
 
-The [**Unconfirmed Applications**](#unconfirmed-applications) table explains who it leaves out, and the email follows the same rules.
+[Unconfirmed Applications](#unconfirmed-applications) explains which parents the **Unconfirmed** tab leaves out, and the email follows the same rules.
 
 ## The Application Process: Procedure for Parents
 
@@ -607,11 +607,24 @@ When a parent submits an application, a notification is sent to the system admin
 
 The content of this email can be [changed in the email templates](email-message-templates.md#email-message-templates). This template is called “Notify School of Completed Application”.
 
-The staff member can now visit **Admissions → Online Applications → Manage online applications** within ADAM. Here they will see a list of all the applications and their statuses. This list will include any applications that might be incomplete, might have expired (not completed within the number of days set in **Expire applications (days)**) or which were rejected. Parents who have not yet clicked the link ADAM emailed them have no application yet. They are shown separately, in the [**Unconfirmed Applications**](#unconfirmed-applications) table near the top of the page.
+### Managing Applications
 
-![The Manage Online Applications page, with tables for Currently Waiting Approval, Incomplete Applications, Expired Applications, and the last 25 approved and rejected applications, each with a view action](assets/screenshots/online-applications/online-applications-13.png)
+The staff member can now visit **Admissions → Online Applications → Manage online applications** within ADAM. The **Manage Online Applications** page has a tab for each list. The number beside each tab’s name is how many applications it holds.
 
-Note that applications can be revived from any status here by clicking on the “view” button. However, if an expired application is not viewed and approved within 3 weeks of it being requested by the parents, it will be deleted. Note that this expiry and deletion only happens if the application was never submitted to the school in the final step. However, it is possible for you to pick up an application that has expired (before it is deleted) and perform the enrolment from there.
+-   **Waiting approval:** applications that parents have submitted, and that nobody has approved or rejected yet.
+-   **Unconfirmed:** parents who gave their details but have not clicked the link ADAM emailed them. They have no application yet. See [Unconfirmed Applications](#unconfirmed-applications).
+-   **Incomplete:** applications that have been started but not yet submitted.
+-   **Expired:** applications that were not submitted within the number of days set in **Expire applications (days)**.
+-   **Approved:** applications that have been approved.
+-   **Rejected:** applications that have been rejected.
+
+![The Manage Online Applications page with six tabs: Waiting approval (46), Unconfirmed (4), Incomplete (5), Expired (13), Approved (2337) and Rejected (37). The Waiting approval tab is open, showing each application’s children, phone number, family, whether the family is new, when it was submitted and a view button](assets/screenshots/online-applications/online-applications-13.png)
+
+**Approved** and **Rejected** show 25 applications at a time, the most recently approved or rejected first. Use the page links below the table to see older ones: **next** and **previous** move one page at a time, a number goes to that page, and the links beside them jump 10 or more pages. The same tab stays open when you move to another page. These two tables cannot be sorted by clicking a column heading, because a sort would reorder only the 25 applications on screen. The tables on the other four tabs can be sorted.
+
+![The foot of the Approved tab: the last three approved applications on the first page, and below them the page links 1 to 5, next, 10 and 94](assets/screenshots/online-applications/online-applications-22.png)
+
+Applications on the **Waiting approval**, **Incomplete**, **Expired** and **Rejected** tabs have a **view** button, and an application can be picked up and approved from any of these tabs. The **Approved** tab has no **view** button, because those pupils and families are already in ADAM. An expired application is deleted once three times the number of days in **Expire applications (days)** has passed since it was requested (21 days with the default of 7), unless it is approved first. Note that this expiry and deletion only happens if the application was never submitted to the school in the final step. It is possible to pick up an application that has expired (before it is deleted) and perform the enrolment from there.
 
 Click on **view** next to the application you’d like to see. ADAM brings up the parents’ answers as a single form, with the family and every child on one page. Required fields must be filled in before the application can be approved.
 
@@ -630,18 +643,18 @@ At the bottom of this form are two options:
 
 To leave an application on the list without approving or rejecting it, simply leave the page.
 
-Applications in the **Incomplete Applications** list also have these options:
+Applications on the **Incomplete** tab also have these options:
 
 -   **resend link** emails the parent a new link to the application form, using the **New Application** template. It goes to the email address shown in the **Email** column. ADAM asks *Are you sure?* before sending. Use it when a parent has lost the email or their link has stopped working. It does not give the parent more time: the application still expires the number of days set in **Expire applications (days)** after it was started.
 -   **edit** opens **Edit Application Request**, where the ID number, contact number, email address and number of applicants given when the application was started can be corrected and saved. It does not change the parents’ answers on the form. Correct the email address here first if the new link must go to a different address.
--   **expire** opens **Expire an application**. Clicking **Expire the application** moves the application to **Expired Applications** straight away. Use it when the application is definitely not going to be completed.
+-   **expire** opens **Expire an application**. Clicking **Expire the application** moves the application to the **Expired** tab straight away. Use it when the application is definitely not going to be completed.
 
 > [!WARNING]
 > “Accepting” and “Rejecting” applications refers specifically to the **application form**. This will add these details into your database as an Applicant profile. **No decisions about enrolment into the school have been made** at this point. Enrolment (or not!) will only happen at the very end of the application process.
 
 ### Unconfirmed Applications
 
-The **Unconfirmed Applications** table is on the **Manage Online Applications** page, between **Currently Waiting Approval** and **Incomplete Applications**. It lists the parents who gave their details on the application form but have not clicked the link that ADAM emailed to them. The newest are shown first. The table shows:
+The **Unconfirmed** tab of the **Manage Online Applications** page lists the parents who gave their details on the application form but have not clicked the link that ADAM emailed to them. The newest are shown first. The table shows:
 
 -   **Email:** the address the parent typed. Click on it to write to them.
 -   **Phone:** the contact telephone number the parent typed.
@@ -649,16 +662,16 @@ The **Unconfirmed Applications** table is on the **Manage Online Applications** 
 -   **Submitted:** the date and time the parent gave their details.
 -   **Link:** “valid until” and a time while the emailed link can still be used, or “expired” once it cannot. The link stops working 24 hours after the time in **Submitted**, so the time shown is usually tomorrow’s.
 
-![The Unconfirmed Applications table with five parents: two whose link is still valid and three whose link has expired](assets/screenshots/online-applications/online-applications-20.png)
+![The Unconfirmed tab open on the Manage Online Applications page, with its explanation above a table of four parents, each showing an email address, phone number, number of children, the time they gave their details and a link that is valid until the same time tomorrow](assets/screenshots/online-applications/online-applications-20.png)
 
 These parents do not have an application yet, so there is nothing to view or edit, and the table has no actions. You can email or phone them. The emailed link is valid for 24 hours. After that, a parent who still wants to apply must start again on the [application form](#finding-the-address-of-your-application-form); ADAM cannot send them a new link from this page.
 
-A parent leaves this table when they click the link and then **Start Application**. Their application then appears under **Incomplete Applications**. Otherwise, ADAM removes the parent from the table once the number of days in **Expire applications (days)** has passed since they gave their details. The ID or passport number that the parent typed is deleted after 24 hours, when the link expires; ADAM keeps only the email address, telephone number and number of children until then.
+A parent leaves this table when they click the link and then **Start Application**. Their application then appears on the **Incomplete** tab. Otherwise, ADAM removes the parent from the table once the number of days in **Expire applications (days)** has passed since they gave their details. The ID or passport number that the parent typed is deleted after 24 hours, when the link expires; ADAM keeps only the email address, telephone number and number of children until then.
 
 A few parents are not listed here:
 
 -   A parent who asked for a link more than once is listed once, with their most recent request.
--   A parent who already has an application that has not been submitted is not listed. That application is shown under **Incomplete Applications** instead.
+-   A parent who already has an application that has not been submitted is not listed. That application is shown on the **Incomplete** tab instead.
 -   A parent whose ID or passport number ADAM already knows is never listed. Their link went to the email address the school already holds for them, and ADAM does not keep the details typed on the form.
 
 The parents in this table who have waited longer than the hours set in **Status email: hours before "not confirmed"** (24 by default) also appear in the [status email](#online-application-status-email).
