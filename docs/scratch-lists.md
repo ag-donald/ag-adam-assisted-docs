@@ -6,6 +6,8 @@ description: How to produce pupil, staff and family scratch lists in ADAM, choos
 
 A “scratch list” is often referred to as simply a class list. However, they go beyond just class lists in that you can produce a scratch list for a grade or even using a filter. You can choose a number of different field and output mechanisms when producing a scratch list.
 
+https://www.youtube.com/watch?v=s_dxbzwuAww
+
 ## Choosing Your Data
 
 There are a number of different ways to start off producing a scratch list, depending on what information you want and how you want the lists grouped.
@@ -109,7 +111,7 @@ Below the button which would otherwise produce and display the scratch lists to 
 
 ### Output:
 
-https://www.youtube.com/watch?v=hAgtGSKDo4I
+https://www.youtube.com/watch?v=-GuB4h5FtZY
 
 ADAM allows you 5 different ways to display your data. These are:
 

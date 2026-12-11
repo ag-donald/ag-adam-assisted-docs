@@ -73,6 +73,8 @@ To change the default absentee reason to “Unknown”, navigate to **Administra
 
 ## Absentee Records
 
+https://www.youtube.com/watch?v=KGG3IgbgVDQ
+
 There are a number of ways in which absentees can be recorded, depending on how your school works.
 
 ### Adding Absentees Individually

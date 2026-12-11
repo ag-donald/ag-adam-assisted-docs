@@ -22,7 +22,7 @@ On the **Classes** tab, under the **Registration Administration** heading, click
 > [!WARNING]
 > If the class does not exist, you will need to create the class first (see “**[Creating a new class](class-management.md#creating-a-new-class)**”).
 
-https://www.youtube.com/watch?v=CN8B3F93-_M
+https://www.youtube.com/watch?v=gQMr6nsfMb8
 
 Once you have chosen a class, you will be presented with two lists – the left showing pupils currently in the class, and the right showing pupils who are not registered for any classes in the subject.
 

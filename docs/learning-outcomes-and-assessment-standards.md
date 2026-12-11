@@ -12,9 +12,9 @@ Foundation Phase grades (Grades R - 3) make use of ASs to report on the pupilsâ€
 
 One final point is that LOs and ASs should be considered as objective measures of academic performance. Recording of behavioural and attitudinal measures, the subjective measures, should rather be done by means of Behavioural Indicators.
 
-https://www.youtube.com/watch?v=sqvVM-0Fa04
-
 ## Managing Learning Outcomes
+
+https://www.youtube.com/watch?v=9Bhrk_oAtnE
 
 The option to manage Learning Outcomes can be found on the **Subjects** tab, under the heading **LO and AS administration**.
 
@@ -40,6 +40,8 @@ Once you save the Learning Outcomes, you can continue editing the LOs for that g
 ADAM will also give you the opportunity to edit the assessment standards for that Learning Outcome. This is a shortcut into [Managing Assessment Standards](#managing-assessment-standards).
 
 ## Managing Assessment Standards
+
+https://www.youtube.com/watch?v=ZkYI7Mup8Ho
 
 The option to manage Assessment Standards can be found on the **Subjects** tab, under the heading **LO and AS administration**.
 
