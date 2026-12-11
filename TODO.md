@@ -883,3 +883,21 @@ heading, the paragraph under it, and the first decision with its result, grades 
 Check that the rule lines name the same subjects as the decision’s rule editor. Place it in
 `docs/promotion-requirements.md` under **The requirements in force at the end of a reporting
 period**, after the numbered steps.
+
+---
+
+## Promotion Requirements defaults — two Technical Occupational subjects count as other subjects (for development)
+
+This is an ADAM code issue, found on 2026-12-11 while documenting phinor/adam#727 (`development`
+commit 1ba50cbc3c). The “Other subjects” rule in ADAM’s default **Promoted (Senior Phase)** and
+**Promoted (Intermediate Phase)** decisions (`resources/promotion_defaults/senior-phase.json` and
+`intermediate-phase.json`) is meant to leave out every Technical Occupational subject. Its
+**Except** list holds every DBE subject whose name starts “TO:” except two: 156
+**TO: Plumbing** and 175 **TO: Maintenance**. A pupil’s mark in either of them therefore counts as
+one of the other subjects.
+
+`docs/promotion-requirements.md` (The requirements for Grade R to Grade 9) says that a Technical
+Occupational subject never counts as one of the other subjects, as the defaults intend. Once ADAM
+adds the two subjects to the list (with a new `version` for each default), nothing in the manual
+needs to change. Schools set up before the fix keep the old list until they add the two subjects
+themselves.
