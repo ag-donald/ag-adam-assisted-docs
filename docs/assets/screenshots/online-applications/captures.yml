@@ -118,25 +118,33 @@
   revert: none
 
 - image: online-applications-20.png
-  captured: 2026-10-30
+  captured: 2026-12-11
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; emailfromaddress testing+defaultfrom@adam.co.za)
   as: staff (dev login, staff_id 1)
-  path: Admissions tab → Online Applications → Manage online applications
+  path: Admissions tab → Online Applications → Manage online applications → Unconfirmed tab
   frame:
     mode: span
     selectors: >
-      From the "Unconfirmed Applications" h2 down to the bottom of the
-      "Incomplete Applications" h2, viewport 900 wide.
+      .tabset > label (the six tab names) down to the bottom of
+      table#unconfirmed, with the Unconfirmed tab clicked; viewport 900 wide,
+      pointer moved to the corner so no link shows a hover underline.
     padding: 8
   setup: >
-    Captured against a private copy (adam_agent_appstatus_shots) of the
-    randomised demonstration database adam_agent_shots, served from a
-    worktree of ADAM branch feature/online-applications-daily-status, not
-    against a school's data. Five unconfirmed 'new' start requests were
-    inserted directly with made-up example.com addresses and 555 numbers,
-    2, 5, 30, 52 and 99 hours old, so that two rows read "valid until" and
-    three "expired". The /apply form was not used because dev mail cannot be
-    read in that setup and the rows must be more than 24 hours old.
-  revert: the private database was dropped after capture.
+    The screenshot database had no start requests, so four were made through
+    the real /apply form, not logged in, with made-up ID numbers unknown to
+    the school (8504125032081, 7909280187085, 8811065211089, 9102230876084),
+    addresses testing+docs-unconfirmed-1@adam.co.za to -4, 555 phone numbers
+    and 2, 1, 3 and 1 children. The site's own queue worker processed them
+    as new families; the start emails went to the Mailtrap sandbox. All four
+    were seconds old, so every row reads "valid until"; an "expired" row
+    needs a request more than 24 hours old, which the interface cannot make.
+  revert: >
+    None. ADAM removes the four requests itself after Expire applications
+    (days), 7 days.
+  note: >
+    Recaptured for the tabbed Manage Online Applications page (phinor/adam
+    PR #726). The previous image was the old Unconfirmed Applications table,
+    captured 2026-10-30 against a private copy of the demonstration database.
 
 - image: online-applications-21.png
   captured: 2026-10-30
@@ -162,3 +170,39 @@
     subject and "to" lines are drawn by the capture page, not by an email
     client. Rendered with Arial as the sans-serif font, as on Windows.
   revert: the private database was dropped after capture.
+
+- image: online-applications-13.png
+  captured: 2026-12-11
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; emailfromaddress testing+defaultfrom@adam.co.za)
+  as: staff (dev login, staff_id 1)
+  path: Admissions tab → Online Applications → Manage online applications (opens on the Waiting approval tab)
+  frame:
+    mode: span
+    selectors: >
+      The "Manage Online Applications" h1 down to the sixth row of
+      table#submitted (#submitted tbody tr:nth-child(-n+6)); viewport 900
+      wide.
+    padding: 8
+  setup: >
+    None beyond the four unconfirmed requests made for
+    online-applications-20.png, which give the Unconfirmed tab its count of 4.
+  revert: none
+  note: >
+    Recaptured for the tabbed page (phinor/adam PR #726). The previous image
+    dated from 2018 and showed the old single page of tables.
+
+- image: online-applications-22.png
+  captured: 2026-12-11
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; emailfromaddress testing+defaultfrom@adam.co.za)
+  as: staff (dev login, staff_id 1)
+  path: Admissions tab → Online Applications → Manage online applications → Approved tab, first page
+  frame:
+    mode: span
+    selectors: >
+      The last three rows of table#approved
+      (#approved tbody tr:nth-last-child(-n+3)) down to the page links
+      (#applications-approved > p), with the Approved tab clicked; viewport
+      900 wide, pointer moved to the corner.
+    padding: 8
+  setup: None. The randomised school has 2337 approved applications, 94 pages.
+  revert: none
