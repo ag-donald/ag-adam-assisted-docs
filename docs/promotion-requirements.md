@@ -1,5 +1,5 @@
 ---
-description: How ADAM's promotion requirements decide each pupil's promotion result, and how to write, test, order, override and track promotion decisions.
+description: How ADAM's promotion requirements decide each pupil's promotion result, which requirements a new school starts with, and how to write, test, order, override and track promotion decisions.
 ---
 
 # Promotion Requirements
@@ -96,6 +96,8 @@ To change the order of the promotion decisions, use the **up** and **down** opti
 
 Some decisions show notes under their description. A note explains something ADAM found in the decision’s rules, such as a line it has never checked, or a reason the decision’s results may change. Read each note and check the decision’s rules.
 
+A decision that has no rules shows “This decision has no rules saved, so ADAM never applies it automatically.”, unless **Ignore all rules and apply to every pupil** is ticked. A school set up before ADAM had [default promotion requirements](#adams-default-promotion-requirements) started with eight decisions like this, such as “Promoted (Grade 8)” and “Promoted (Grades 10 - 12) BD”. If your school still has them, [add rules](#writing-promotion-rules) to each one or disable it.
+
 Saving the decision removes its notes. A decision that still holds an [unreadable line](#unreadable-lines) then shows “This decision has a line ADAM cannot read.” until you replace or remove the line.
 
 ### The final promotion decision
@@ -123,17 +125,52 @@ Changing the result does not change the decisions pupils already have. Pupils ke
 
 The same two values are listed in [Site Settings](changing-site-settings.md), in the **Promotion** part of the **Academics** section, as **Description of the final promotion decision** and **Result of the final promotion decision**.
 
-## National Senior Certificate Promotion Criteria
+## ADAM’s default promotion requirements
 
-ADAM comes with default National Senior Certificate promotion decisions already added to the system but which are initially disabled. If you want to make use of these decisions, you can, but you must enable them first and ensure that they are displayed in the correct order. Make sure also, that they are set to look at the correct grades and qualifications, based on your school’s needs.
+A school that is newly set up on ADAM starts with ADAM’s default promotion requirements for the grades it teaches. They are based on the Department of Basic Education’s national policy on promotion requirements. A school set up before ADAM had these defaults keeps the decisions it already has. ADAM does not add the defaults to a school that is in use, and an update to ADAM does not replace a school’s decisions with them.
 
-The default decisions use DBE subject codes. Open one of them to see how its rules are built: they are complete examples of [promotion rules](#writing-promotion-rules).
+A new school’s list starts with these decisions, in this order:
 
-While you are able to change these particular decisions, please be advised that we may well override them in future updates. If you want to modify them, we strongly suggest that you add your own decisions with the same rules, so that your changes are not unwittingly overwritten without your knowledge.
+| Description | Result | Grades | Qualifications | At the start |
+|---|---|---|---|---|
+| Promoted (Bachelor - DBE Codes) | Promoted (BD) | Grades 10 to 12 | National Senior Certificate | Enabled |
+| Promoted (Diploma - DBE Codes) | Promoted (D) | Grades 10 to 12 | National Senior Certificate | Enabled |
+| Promoted (Higher Certificate - DBE Codes) | Promoted (HC) | Grades 10 to 12 | National Senior Certificate | Enabled |
+| Promoted (NSC - DBE Codes) | Promoted | Grades 10 to 12 | National Senior Certificate | Enabled |
+| Promoted - Language Exemption (Bachelor) | Promoted (BD) | Grades 10 to 12 | (Period settings) | Disabled |
+| Promoted - Language Exemption (Diploma) | Promoted (D) | Grades 10 to 12 | (Period settings) | Disabled |
+| Promoted - Language Exemption (Higher Certificate) | Promoted (HC) | Grades 10 to 12 | (Period settings) | Disabled |
+| Promoted - Language Exemption (NSC) | Promoted | Grades 10 to 12 | (Period settings) | Disabled |
+| Promoted (Senior Phase) | Promoted | Grades 7 to 9 | (Period settings) | Enabled |
+| Promoted (Intermediate Phase) | Promoted | Grades 4 to 6 | (Period settings) | Enabled |
+| Promoted (Foundation Phase) | Promoted | Grades 1 to 3 | (Period settings) | Enabled |
+| Promoted (Grade R) | Promoted | Grade R | (Period settings) | Enabled |
+
+The [final promotion decision](#the-final-promotion-decision), “Failure”, comes after them at the bottom of the list.
+
+A school gets only the decisions for the grades it teaches, with only those grades selected. For example:
+
+- A high school that starts at Grade 8 gets “Promoted (Senior Phase)” for Grades 8 and 9 only, and the decisions for Grades 10 to 12.
+- A primary school that ends at Grade 7 gets “Promoted (Senior Phase)” for Grade 7 only, and none of the decisions for Grades 10 to 12.
+- Grades before Grade R get no decision.
+
+The rules of the decisions for Grade R to Grade 9 are set out in [The requirements for Grade R to Grade 9](#the-requirements-for-grade-r-to-grade-9). The decisions for Grades 10 to 12 are described below.
+
+Every default decision uses DBE subject codes. A rule counts one of your school’s subjects only once that subject is linked to its DBE subject in the [subject settings](subjects.md#editing-a-subject). Link every academic subject to its DBE subject before you rely on the promotion decisions ADAM calculates. See [Internal and DBE subject codes](#internal-and-dbe-subject-codes).
+
+The defaults are a starting point. Edit, disable or reorder any of them to suit your school, as you would a decision you added yourself.
+
+### National Senior Certificate Promotion Criteria
+
+The four National Senior Certificate decisions apply to pupils in Grades 10 to 12 on the **National Senior Certificate** qualification. Each one checks that the pupil offers the subjects the National Senior Certificate needs, and then the requirements of one pass: the Bachelor’s pass, the Diploma pass, the Higher Certificate pass and the NSC pass. Open one of them to see how its rules are built: they are complete examples of [promotion rules](#writing-promotion-rules).
+
+A new school has these decisions enabled. A school set up before ADAM had default requirements has them, but disabled. To use them there, click on **enable** next to each one, move them to the right place in the order, and check that their grades and qualifications suit your school.
 
 ## Promotions for Pupils with Immigrant Status
 
 ADAM allows for multiple different promotion criteria to be used, even within a single grade. This includes pupils who have immigrant status and are permitted to offer an additional subject in the place of a First Additional Language.
+
+These pupils need a qualification of their own, so that ADAM checks them against their own promotion decisions and checks every other pupil against the usual ones.
 
 ### Creating a Qualification
 
@@ -147,7 +184,17 @@ However, it is possible to tell ADAM that for specific pupils, a different quali
 
 ### Creating the Promotion Criteria
 
-The last step is the most complicated. For each result these pupils can achieve, [add a promotion decision](#adding-or-editing-a-promotion-decision) that names the new qualification in **Qualifications**. Build its rules to match the decision you already have for that result, and change the language rules to take the additional subject into account.
+A school that started with [ADAM’s default promotion requirements](#adams-default-promotion-requirements) already has four decisions for these pupils: “Promoted - Language Exemption (Bachelor)”, “Promoted - Language Exemption (Diploma)”, “Promoted - Language Exemption (Higher Certificate)” and “Promoted - Language Exemption (NSC)”. Each one matches the National Senior Certificate decision with the same result, but asks for four elective subjects in place of a second official language. They start disabled and with no qualification selected. To use them:
+
+1. Click on **edit** next to each of the four decisions.
+2. In **Qualifications**, select the qualification you created for these pupils, and click on **Save this promotion result**.
+3. Click on **enable** next to each of the four decisions.
+
+Select the qualification before you enable them. A decision with no qualification selected applies to every pupil on the qualification set for their grade. Enabled without the new qualification, these decisions could award a pass to a pupil who has not offered a second official language.
+
+A school that did not start with ADAM’s default requirements adds these decisions itself. For each result these pupils can achieve, [add a promotion decision](#adding-or-editing-a-promotion-decision) that names the new qualification in **Qualifications**. Build its rules to match the decision you already have for that result, and change the language rules to take the additional subject into account.
+
+To apply the decisions to pupils’ results, [recalculate the promotion decisions](#recalculating-promotion-decisions) for Grades 10 to 12.
 
 ## Adding or editing a promotion decision
 
@@ -305,7 +352,7 @@ A test can also fail with a message:
 
 ## Viewing the history of the promotion requirements
 
-ADAM records every change to the promotion requirements: a decision added, edited, enabled, disabled, moved up or down, deleted or restored. The record starts on the day your school received this feature. On that day ADAM recorded the requirements as they stood, as the starting point. It cannot show anything older.
+ADAM records every change to the promotion requirements: a decision added, edited, enabled, disabled, moved up or down, deleted or restored. The record starts on the day your school received this feature. On that day ADAM recorded the requirements as they stood, as the starting point. It cannot show anything older. For a school set up after that day, the record starts when the school was set up, with [ADAM’s default promotion requirements](#adams-default-promotion-requirements) as the starting point.
 
 This is a history of the requirements themselves. It does not show pupils’ promotion results.
 
@@ -381,23 +428,56 @@ Schools that offer customised and foreign curriculums are not always able to ass
 
 The following examples are based on [official guidelines](https://www.education.gov.za/Portals/0/Documents/Policies/PolicyProgPromReqNCS.pdf?ver=2015-02-03-154857-397). For Grades 10 to 12, use ADAM’s default [National Senior Certificate decisions](#national-senior-certificate-promotion-criteria).
 
-### Promoted (General Education and Training Phase)
+### The requirements for Grade R to Grade 9
+
+These are ADAM’s default decisions for Grade R to Grade 9. A school newly set up on ADAM already has them for the grades it teaches: see [ADAM’s default promotion requirements](#adams-default-promotion-requirements). A school set up earlier can add them. For each one, [add a promotion decision](#adding-or-editing-a-promotion-decision) with the description, result and grades given, set **Subject Codes** to **Department of Basic Education**, and build the rules in its table.
+
+In these decisions:
+
+- **The Home Language subjects** are the eleven official languages at Home Language level.
+- **Two official languages** asks for one official language at 50% and a further one at 40%. The second language can be a First Additional Language or another Home Language.
+- **Other subjects** uses **All subjects** in **From**, and leaves out the official languages at Home Language and First Additional Language level, Mathematics, and the Technical Occupational subjects. A Second Additional Language counts as one of the other subjects. A Technical Occupational subject never does.
+
+#### Promoted (Senior Phase)
+
+Result “Promoted”, for Grades 7, 8 and 9: a Home Language at 50%, a second official language at 40%, Mathematics at 40%, and five other subjects: three at 40% and two at 30%.
 
 | Rule | Tiers | From |
 |---|---|---|
-| Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
-| First Additional Language at 40% | At least 1 subject at 40% or more | The First Additional Language subjects |
+| A Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| Two official languages | At least 1 subject at 50% or more, and a further 1 subject at 40% or more | The Home Language and First Additional Language subjects |
 | Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
-| Other subjects | At least 3 subjects at 40% or more, and a further 2 subjects at 30% or more | The remaining subjects |
+| Other subjects | At least 3 subjects at 40% or more, and a further 2 subjects at 30% or more | All subjects, except the Home Language and First Additional Language subjects, Mathematics and the Technical Occupational subjects |
 
-### Promoted (Intermediate Phase)
+#### Promoted (Intermediate Phase)
+
+Result “Promoted”, for Grades 4, 5 and 6: a Home Language at 50%, a second official language at 40%, Mathematics at 40%, and two other subjects at 40%.
 
 | Rule | Tiers | From |
 |---|---|---|
-| Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
-| First Additional Language at 40% | At least 1 subject at 40% or more | The First Additional Language subjects |
+| A Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| Two official languages | At least 1 subject at 50% or more, and a further 1 subject at 40% or more | The Home Language and First Additional Language subjects |
 | Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
-| Two subjects at 40% | At least 2 subjects at 40% or more | The remaining subjects |
+| Other subjects | At least 2 subjects at 40% or more | All subjects, except the Home Language and First Additional Language subjects, Mathematics and the Technical Occupational subjects |
+
+#### Promoted (Foundation Phase)
+
+Result “Promoted”, for Grades 1, 2 and 3: a Home Language at 50%, a second official language at 40% and Mathematics at 40%.
+
+| Rule | Tiers | From |
+|---|---|---|
+| A Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| Two official languages | At least 1 subject at 50% or more, and a further 1 subject at 40% or more | The Home Language and First Additional Language subjects |
+| Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
+
+#### Promoted (Grade R)
+
+Result “Promoted”, for Grade R: a Home Language at 50% and Mathematics at 40%.
+
+| Rule | Tiers | From |
+|---|---|---|
+| A Home Language at 50% | At least 1 subject at 50% or more | The Home Language subjects |
+| Mathematics at 40% | At least 1 subject at 40% or more | Mathematics |
 
 ### Promoting every pupil without any checks
 
