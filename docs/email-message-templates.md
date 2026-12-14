@@ -46,7 +46,6 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Applications | Online Application Status (to Staff) | The weekday [status email](online-applications.md#online-application-status-email) to the school’s online application recipients: new applications, parents who have not clicked their link, and applications close to expiry. The merge codes are listed on that page. |
 | Applications | Reminder: Application Not Started | Reminds a parent who has been invited to apply but has not yet begun. |
 | Applications | Reminder: Application Incomplete | Reminds a parent who has started an application but not yet submitted it. |
-| Attendance Alerts | Attendance Register Alert | Notifies staff that an attendance register has not been completed as expected. |
 | Families | Detail Update - Family Request | Sent to a family inviting them to review and update their details online. See [Family Detail Updates](family-detail-updates.md#family-detail-updates). |
 | Families | Detail Update - School Notifications | Notifies the school when a family submits changes to their details. |
 | Families | Password Creation Email | Sent to a parent so they can create a password for the [parent portal](configuring-logins.md#configuring-logins). |

@@ -8,9 +8,9 @@ ADAM allows for roll calls to be taken at school events. Roll calls can be sched
 scheduler (for other non-academic purposes), or on an ad-hoc basis (e.g. sports practices).
 
 > [!WARNING]
-> Please note that the Roll Call module is intended to replace the 
-> **[Attendance Registers](attendance-registers.md#attendance-registers)** module in ADAM. The Attendance Registers module
-> will be removed at the end of 2026.
+> The Roll Call module replaces the
+> **[Attendance Registers](attendance-registers.md#attendance-registers)** module in ADAM. Attendance registers can no
+> longer be created or recorded; those taken before remain as a record.
 
 ## Choosing A Roll Call
 
@@ -446,7 +446,7 @@ is and which roll call they were absent from. You can combine any number of rule
 |-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 |Notify pupil's Register teacher| Notifies the teacher of the pupil's class for the school's default subject (Register, Form Period, Home Room or whatever your school calls it). The label in the form reflects your school's defaultsubject setting, so it might read "Notify pupil's Form Period teacher". |
 |Notify the staff member who took the roll call|Notifies the marker — the person who saved the absent mark. Most useful when alerts are forwarded to other staff (e.g.heads of year) so the marker remembers who they raised it with.|
-|Notify all roll-call series members|Notifies every staff member listed as a collaborator on the series. Only applies to on-demand (Free) roll calls, since they are the only type that can have a series with collaborators.|
+|Notify all roll-call series members|Notifies every staff member listed as a collaborator on the series. Only applies to free-attendance roll calls, since they are the only type that can have a series with collaborators.|
 |Notify the subject teacher|Notifies the teacher of the class being taught. Only applies to Timetable roll calls.|
 
 #### Explicit Staff Recipients
