@@ -11,8 +11,8 @@ Five uploads work this way:
 | Upload | Where to find it | Matched against |
 |---|---|---|
 | Document Repository bulk upload | **Pupils → Document Repository → Upload documents in bulk**, or **Staff → Document Repository → Upload documents in bulk** | Current pupils for a pupil category, current staff for a staff category |
-| Pupil photographs | **Pupils → Names and Faces → Upload new pupil photographs** | The pupils in the **Choose Pupil Dataset** option you choose |
-| Staff photographs | **Staff → Names and Faces → Upload new staff photographs** | Current staff |
+| Pupil photographs | **Pupils → Photos and Name Recordings → Upload new pupil photographs** | The pupils in the **Choose Pupil Dataset** option you choose |
+| Staff photographs | **Staff → Photos and Name Recordings → Upload new staff photographs** | Current staff |
 | Assessment results | **Assessment → Assessment Administration → Import assessment results** | The pupils enrolled during the import’s reporting period |
 | Email personal documents | **Pupils → Messaging and Communications → Email personal documents** (also on the **Staff** and **Families** tabs), then **Upload documents** | The group chosen in **Who the documents are for**: current pupils, applicants, alumni and leavers, or current staff |
 
@@ -135,7 +135,7 @@ If a remembered match is wrong, change the person on the review page, then remov
 
 ### Your Remembered Name Matches
 
-To see the matches ADAM remembers for you, go to **Staff → General → Your remembered name matches**, or click **See or remove your remembered name matches** on a review page. Every staff member who can log in can open this page. No permission is needed.
+To see the matches ADAM remembers for you, go to **Staff → My Account → Your remembered name matches**, or click **See or remove your remembered name matches** on a review page. Every staff member who can log in can open this page. No permission is needed.
 
 The page lists your remembered matches, newest first, in these columns:
 

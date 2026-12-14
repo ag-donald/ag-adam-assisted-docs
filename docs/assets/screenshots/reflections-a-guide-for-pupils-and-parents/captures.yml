@@ -1,0 +1,33 @@
+- image: reflections-a-guide-for-pupils-and-parents-01.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: pupil (angelo5219, pupil 5219)
+  path: Pupil portal → Academic → My reflections (/portal/pupil/5219/mod/reflections/list)
+  frame:
+    mode: span
+    selectors: every child of main (the Reflections heading to the last reflection)
+    padding: 8
+  setup: >
+    See pupil-reflections/captures.yml, pupil-reflections-01.png. Captured
+    after the pupil saved the form shown in -02, with Mathematics left empty.
+  revert: none
+  note: >
+    The page names the period by its internal name (College Michaelmas Term
+    2026), not its portal name (T3 - 2026), because ReflectionPortalPage uses
+    Period::getInternalReportingPeriodName (). Reported as a fault in ADAM;
+    recapture if that changes.
+
+- image: reflections-a-guide-for-pupils-and-parents-02.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: pupil (angelo5219, pupil 5219)
+  path: Pupil portal → My reflections → edit (/portal/pupil/5219/mod/reflections/edit?period=52)
+  frame:
+    mode: span
+    selectors: The first two rows of the form's table, Leadership reflection and English Home Language.
+    padding: 8
+  setup: >
+    Text typed into the Leadership box (59 words) and the English box
+    (22 words) before the form was first saved, so that the word counts show.
+  revert: none
+  note: The same internal period name fault as -01 applies to the heading above the frame, which is not in the picture.

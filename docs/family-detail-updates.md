@@ -59,7 +59,7 @@ Submitted values are staged — never written straight to live records — and a
 
 ### Configuring an update profile
 
-An update profile decides which forms a flagged family is asked to complete. Profiles are managed at **Families → Detail Update Forms → Manage Detail Update profiles** (also reachable from **Administration → Database Administration → Manage Detail Update profiles**).
+An update profile decides which forms a flagged family is asked to complete. Profiles are managed at **Families → Detail Updates → Manage Detail Update profiles** (also reachable from **Administration → Detail Updates → Manage Detail Update profiles**).
 
 The screen serves both families and staff, and **Entity** is what separates them: a profile created for *Families* is offered to families, and one created for *Staff* is offered to staff. The staff side is described under [Online Staff Update Forms](staff-information.md#online-staff-update-forms).
 
@@ -170,7 +170,7 @@ Clicking the link in the email takes the parent straight into the update form se
 
 ### Reviewing submitted changes
 
-Submitted values are staged and held for staff approval. Navigate to **Families → Detail Updates → Review submitted changes**. The page lists every family with unreviewed submissions:
+Submitted values are staged and held for staff approval. Navigate to **Families → Detail Updates → Review submitted family changes**. The page lists every family with unreviewed submissions:
 
 ![The Review Changed Families page, listing a family under Changes to Review with the date submitted and a review changes link](assets/screenshots/family-detail-updates/family-detail-updates-07.png)
 
@@ -181,7 +181,7 @@ Click **review changes** to open a side-by-side comparison of the old and new va
 The *Field* column names each changed field, prefixed with the section it belongs to — for example *First Parent: First Name* or *Second Parent: Cell Number*. Because the two parents (and the various groupings on a child's own details) often share identical field names, this prefix makes clear at a glance which parent or section a change applies to. Where a field belongs to no named section, the field name is shown on its own.
 
 > [!NOTE]
-> The same section prefix appears on the equivalent staff detail-review screen, reached from **Staff → Staff Administration → Review submitted changes**. Staff have an update flow of their own, described under [Online Staff Update Forms](staff-information.md#online-staff-update-forms).
+> The same section prefix appears on the equivalent staff detail-review screen, reached from **Staff → Detail Updates → Review submitted staff changes**. Staff have an update flow of their own, described under [Online Staff Update Forms](staff-information.md#online-staff-update-forms).
 
 Click **Save Changes** at the bottom to commit the approvals. The family's portal banner updates to *Information update reviewed* the next time they sign in.
 

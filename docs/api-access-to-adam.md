@@ -37,7 +37,7 @@ and its API resource assignments will take place immediately.
 
 ## Managing API Tokens in ADAM
 
-In ADAM: Navigate to **Administration → Security Administration → Manage API Tokens**.
+In ADAM: Navigate to **Administration → Security → Manage API Tokens**.
 
 A list of existing API tokens will be shown. Click on **Add new API Token** to begin the process of creating a new
 Token.
@@ -142,7 +142,7 @@ endpoints that attach documents to an [online application](api-applications.md#a
 [`Documents/categories:get`](api-documents.md#documentscategoriesget) is the exception: it needs no permission of its
 own, and lists the categories on which the token may call at least one endpoint.
 
-In ADAM: Navigate to **Administration → Security Administration → Document Repository API Permissions**, or to
+In ADAM: Navigate to **Administration → Document Repository → Edit API token permissions**, or to
 **Administration → Document Repository → Edit API token permissions**. Both open the same page, and both need the
 **Assign API tokens** permission, the same one that **Manage API Tokens** needs.
 

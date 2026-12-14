@@ -55,7 +55,7 @@ Does your school use Google? Choose **Google Authenticator**. Does your school u
 
 1. Sign in to ADAM on your computer.
 2. Click on the **Staff tab**.
-3. Under the **Security Administration** heading, click on **Manage your Two-Factor Authentication**.
+3. Under the **My Account** heading, click on **Manage your Two-Factor Authentication**.
 
 If ADAM needs you to set up two-factor authentication, it opens this page for you when you sign in.
 
@@ -147,7 +147,7 @@ Cross that code off your list. It will not work again.
 Get new codes if you have used most of them. Get new codes if someone else may have seen them.
 
 1. Click on the **Staff tab**.
-2. Under the **Security Administration** heading, click on **Manage your Two-Factor Authentication**.
+2. Under the **My Account** heading, click on **Manage your Two-Factor Authentication**.
 3. Find the **Recovery codes** box. It shows how many codes you have left.
 4. Click on **Generate a new set**.
 5. ADAM may ask for your password and your six-digit code. If you have a passkey, you can click on **Confirm with a passkey** instead. This checks that it really is you.
@@ -187,7 +187,7 @@ Your new phone needs to be set up again. Do this while you still have your old p
 ## Removing two-factor authentication
 
 1. Click on the **Staff tab**.
-2. Under the **Security Administration** heading, click on **Manage your Two-Factor Authentication**.
+2. Under the **My Account** heading, click on **Manage your Two-Factor Authentication**.
 3. At the bottom, click on **Remove two-factor authentication**.
 4. Type your ADAM password.
 5. Click on **Remove two-factor authentication**.

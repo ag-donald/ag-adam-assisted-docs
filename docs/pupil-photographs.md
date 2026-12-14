@@ -26,7 +26,7 @@ The surname and first initial also work, separated by a space, such as `Alcock K
 
 https://www.youtube.com/watch?v=6gwXtLJcP3A
 
-Photographs can be uploaded for Pupils by visiting **Pupils → Names and Faces → Upload new pupil photographs**. The same page is on the Admissions tab, as **Admissions → Pupil Administration → Upload pupil photos (in a batch)**.
+Photographs can be uploaded for Pupils by visiting **Pupils → Photos and Name Recordings → Upload new pupil photographs**. The same page is on the Admissions tab, as **Admissions → Photos and Name Recordings → Upload new pupil photographs**.
 
 ![The Upload Pictures page for pupils, listing the file naming rules and the upload limits, with Choose Pupil Dataset set to Current Pupils, a Choose files button and an Upload pictures button](assets/screenshots/pupil-photographs/pupil-photographs-01.png)
 
@@ -59,7 +59,7 @@ Now, when searching for a pupil or viewing their profile, their picture will be 
 
 ## Exporting Pupil Photographs
 
-ADAM can hand back the photographs it holds, as a single ZIP file. This is useful when a photographer, a yearbook designer or another system needs the current pictures. Visit **Pupils → Names and Faces → Export pupil photographs**.
+ADAM can hand back the photographs it holds, as a single ZIP file. This is useful when a photographer, a yearbook designer or another system needs the current pictures. Visit **Pupils → Photos and Name Recordings → Export pupil photographs**.
 
 ![The Export Pupil Photographs page, with two grades chosen in the Grades list, File names set to Last Name, First Name, and an Export photographs button](assets/screenshots/pupil-photographs/pupil-photographs-10.png)
 
@@ -109,7 +109,7 @@ So you only need the step under [Changing Which Photograph ADAM Displays](#chang
 
 ### Changing Which Photograph ADAM Displays
 
-Navigate to **Pupils → Names and Faces → Switch pupil photograph**. Type in the name of the pupil whose photograph you’d like to change.
+Navigate to **Pupils → Photos and Name Recordings → Switch pupil photograph**. Type in the name of the pupil whose photograph you’d like to change.
 
 > [!WARNING]
 > To use this function you must be able to **read** documents from the **Photographs** category in the pupils’ Document Repository. If you lack this permission, ADAM explains what is required and, if you hold the necessary administrative rights, offers a link to adjust the category permissions. Otherwise, please ask your ADAM Administrator for assistance.

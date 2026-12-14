@@ -58,7 +58,7 @@ The copy of a pupil's report that ADAM keeps in the [Document Repository](#docum
 
 ### Attendance register
 
-An older module for recording attendance at things other than the school day, such as rehearsals or practices. It has been replaced by [roll calls](#roll-call) and is due to be removed at the end of 2026. Separately, a [Records and Points](#records-and-points) category can be set to have an attendance register, which makes it an [event](#event) category. See [Attendance Registers](attendance-registers.md#deprecation-notice).
+An older module for recording attendance at things other than the school day, such as rehearsals or practices. It has been replaced by [roll calls](#roll-call): registers can no longer be created or recorded, but those taken before stay as a record and can still be reported on. Separately, a [Records and Points](#records-and-points) category can be set to have an attendance register, which makes it an [event](#event) category. See [Attendance Registers](attendance-registers.md#registers-are-now-read-only).
 
 ## B
 

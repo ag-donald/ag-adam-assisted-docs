@@ -186,7 +186,7 @@ Consequences allow ADAM to automatically generate records when a pupil's running
 
 ### Setting Up Consequences
 
-Navigate to **Administration → Pastoral Administration → Edit the Records and Points consequences**.
+Navigate to **Administration → Records and Points → Edit the Records and Points consequences**.
 
 ![The Edit Records and Points Consequences page for a category with a zero-based expiry, with rows for totals 1 to 5 that each generate a Demerit with a quantity and a note, the Add consequence button and the Next button](assets/screenshots/records-and-points-administration/records-and-points-administration-04.png)
 
@@ -215,7 +215,7 @@ Flagged consequences appear in two places:
 
 ![A pupil's Recent Records table, with a warning icon next to the note of a Demerit recorded by Automatic Consequence](assets/screenshots/records-and-points-administration/records-and-points-administration-05.png)
 
--   Central review queue — navigate to **Administration → Pastoral Administration → Review flagged consequences** to see all flagged records across all pupils:
+-   Central review queue — navigate to **Administration → Records and Points → Review flagged consequences** to see all flagged records across all pupils:
 
 ![The Flagged Consequences for Review page, listing a flagged record with its Consequence Category, Date, Notes and the Deleted Record that triggered it, and keep, edit and delete buttons](assets/screenshots/records-and-points-administration/records-and-points-administration-06.png)
 
@@ -239,7 +239,7 @@ Click to select a time to send the alert. It is possible to send alerts multiple
 
 ### Creating Alerts
 
-To create a new alert, navigate to **Administration → Pastoral Administration → Edit the Records and Points alerts**. You will be shown a list of existing alerts, if there are any on your server.
+To create a new alert, navigate to **Administration → Records and Points → Edit the Records and Points alerts**. You will be shown a list of existing alerts, if there are any on your server.
 
 ![The Modify the Disciplinary Alerts page, with the Click here to add a new alert link and a Current Alerts table showing each alert's Reason, Start, End, Period, Email recipients and disable and edit links](assets/screenshots/records-and-points-administration/records-and-points-administration-07.png)
 

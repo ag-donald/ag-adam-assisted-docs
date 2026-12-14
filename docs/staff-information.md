@@ -81,7 +81,7 @@ This section, at the bottom of the form, controls how the staff member logs in t
 -   **Initial Internal Password** is a first password. Fill it in only if the staff member will use **Internal Password**. They must change it the first time they log in. This field appears only when you add a staff member: to change the password of an existing staff member, see [Resetting a staff member’s password](staff-passwords.md#resetting-a-staff-members-password).
 -   **Authentication Method** tells ADAM how to check the staff member’s password. Different staff can use different methods.
 
-To find or change these later, use **Edit a staff member’s information**. [Staff Logins and Passwords](staff-passwords.md#staff-passwords) explains each field, the authentication methods, and what to check when a staff member cannot log in.
+To find or change these later, use **Edit a staff member’s details**. [Staff Logins and Passwords](staff-passwords.md#staff-passwords) explains each field, the authentication methods, and what to check when a staff member cannot log in.
 
 ### Custom Fields
 
@@ -299,7 +299,7 @@ The site administrator’s address is always included as well, so this setting a
 
 If you do nothing here, ADAM uses its standard staff update form and everything below works as described. Read this section only if you want staff to be asked for a particular set of fields, or if you want ADAM to re-ask them at regular intervals without anybody remembering to.
 
-Which fields appear on the form is decided by an **update profile**. Profiles are managed at **Administration → Database Administration → Manage Detail Update profiles**, and the screen is described in full under [Configuring an update profile](family-detail-updates.md#configuring-an-update-profile). Three of its settings matter for staff:
+Which fields appear on the form is decided by an **update profile**. Profiles are managed at **Administration → Detail Updates → Manage Detail Update profiles**, and the screen is described in full under [Configuring an update profile](family-detail-updates.md#configuring-an-update-profile). Three of its settings matter for staff:
 
 -   **Entity** must be set to **Staff**. A profile created for **Families** is never offered to staff. The entity is chosen when the profile is created and cannot be changed afterwards.
 -   **Primary Form** is the form staff will see.

@@ -41,11 +41,15 @@ ADAM opens the **Reflections** page. The page lists your reporting periods, with
 
 While the window is open, a message at the top of the page starts “Reflections for …”. It tells you the reporting period, the closing date and time, and how long you have left. That reporting period also has an **edit** link below its name.
 
+![The Reflections page of the pupil portal, with the message saying when reflections must be written by, the edit link below the reporting period and two reflections already written](assets/screenshots/reflections-a-guide-for-pupils-and-parents/reflections-a-guide-for-pupils-and-parents-01.png)
+
 ### Writing Your Reflections
 
 1.  On the **Reflections** page, click **edit** below the reporting period. ADAM opens a form with every reflection you are asked to write for that reporting period.
 2.  For each reflection, read the instructions above the box, and type your reflection in the box. The form shows any general reflections, such as a “Leadership reflection”, first. Then it shows one box for each of your subjects that your school has chosen.
 3.  Click **Save**. ADAM saves your reflections and takes you back to the **Reflections** page.
+
+![The reflections form with a Leadership reflection and an English Home Language reflection, each with its instructions above the box and its word count below, and Maximum 200 words. beside the Leadership reflection](assets/screenshots/reflections-a-guide-for-pupils-and-parents/reflections-a-guide-for-pupils-and-parents-02.png)
 
 You do not have to write every reflection at once. You can save what you have written and come back later, while the window is open.
 

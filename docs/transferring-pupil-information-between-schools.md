@@ -37,7 +37,7 @@ The receiving school should nominate one or more people to be notified of incomi
 
 All data transfers are initiated by the school with the information who wish to transfer it to a school without the information.
 
-Click on **Admissions → Pupil Administration → Pupil transfers out**.
+Click on **Admissions → Enrolment Administration → Pupil transfers out**.
 
 ![The Pupil Transfers Out page, with a Pupil field and a Next button](assets/screenshots/transferring-pupil-information-between-schools/transferring-pupil-information-between-schools-01.png)
 
@@ -53,7 +53,7 @@ ADAM now begins the process of transferring information from your ADAM server to
 
 ## Transfer In
 
-When a pupil’s information is transferred to your server, you will be notified by email (see [Initial Setup](#initial-setup)). You can also navigate to **Admissions → Pupil Administration → Pupil Transfers In**.
+When a pupil’s information is transferred to your server, you will be notified by email (see [Initial Setup](#initial-setup)). You can also navigate to **Admissions → Enrolment Administration → Pupil transfers in**.
 
 Clicking on this list will show you a list of pupils waiting for processing:
 

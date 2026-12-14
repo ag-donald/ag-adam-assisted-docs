@@ -8,7 +8,7 @@ ADAM allows for the recording of categorised incident comments on a pupil’s pr
 
 ## Comment Categories
 
-The categories into which the comments are placed can be managed by visiting **Administration → Pastoral Administration → Edit the comment categories**.
+The categories into which the comments are placed can be managed by visiting **Administration → Personal Comments → Edit the comment categories**.
 
 ![The Manage Comment Categories page, with the Add new Comment Category button and tables of Comment Categories and Disabled Comment Categories showing whether each is Mailed To Parents, with edit and disable actions](assets/screenshots/pupil-comments/pupil-comments-01.png)
 
@@ -33,7 +33,7 @@ The option to **Email comments to parents** can be set to one of four options, t
 
 Considering that the main aim of this feature is to provide a space for confidential comments, the generally accepted practice is that such categories should either be set to “Never” or, at its most generous, “Discouraged”. This will prevent comments that are mistakenly placed in incorrect categories from being emailed to parents.
 
-Note also that under the pending POPI legislation, parents do have the right to request all information stored about them. These comments would form part of such a POPI request and, as such, should be treated as if they are publicly visible.
+Note also that under the POPI Act, parents do have the right to request all information stored about them. These comments would form part of such a POPI request and, as such, should be treated as if they are publicly visible.
 
 In the bottom, add in any **template text** that you would like prepopulated into the comment box on the entry screen. In the image above, an outline for the minutes of a meeting with parents is shown. This could allow you to create quite specific lists and forms to complete.
 
@@ -41,7 +41,7 @@ Once complete, remember to **Save the comment category**.
 
 ## Entering Pupil Comments
 
-Pupil comments can either be captured by using the option from the menu (**Pupils → Pupil Administration → Pupil’s personal comments**), from the home page (in the **Your Classes** block, click on **Pupils** next to one of your classes, and then below the pupil’s image and name, click on the **Comment** option), or from the **Pupil’s Info** page, as shown below, by clicking on the **Add a new comment** option:
+Pupil comments can either be captured by using the option from the menu (**Pupils → Personal Comments → Pupil’s personal comments**), from the home page (in the **Your Classes** block, click on **Pupils** next to one of your classes, and then below the pupil’s image and name, click on the **Comment** option), or from the **Pupil’s Info** page, as shown below, by clicking on the **Add a new comment** option:
 
 ![The comments tab circled on a pupil’s information page, with the Student Comments heading and the Add a new comment option below it](assets/screenshots/pupil-comments/pupil-comments-03.png)
 

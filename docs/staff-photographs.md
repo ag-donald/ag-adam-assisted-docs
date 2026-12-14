@@ -19,7 +19,7 @@ The surname and first initial also work, separated by a space, such as `Clark B.
 
 ## Uploading Staff Photographs
 
-Photographs can be uploaded for staff members by visiting **Staff → Names and Faces → Upload new staff photographs**. ADAM matches the pictures against current staff.
+Photographs can be uploaded for staff members by visiting **Staff → Photos and Name Recordings → Upload new staff photographs**. ADAM matches the pictures against current staff.
 
 ![The Upload Pictures page for staff, listing the file naming rules and the upload limits, with a Choose files button next to Pictures and an Upload pictures button](assets/screenshots/staff-photographs/staff-photographs-01.png)
 
@@ -69,7 +69,7 @@ Simply uploading a photograph to the document repository will *not* automaticall
 
 ### Changing Which Photograph ADAM Displays
 
-Navigate to **Staff → Names and Faces → Switch staff photograph**. Type in the name of the pupil whose photograph you’d like to change.
+Navigate to **Staff → Photos and Name Recordings → Switch staff photograph**. Type in the name of the pupil whose photograph you’d like to change.
 
 ![The Change Pupil Picture page, with the Current Photograph at the top and Other Photographs to choose from below it, including the generic image](assets/screenshots/staff-photographs/staff-photographs-09.png)
 

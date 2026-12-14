@@ -41,7 +41,7 @@ Whenever you sign in **without** using a passkey — for example with your usern
 To register additional pass keys you can:
 
 1.  Log in to ADAM as normal, using your username and password.
-2.  Click the **Set up a passkey** link that appears on your dashboard. If you do not see that link, go to **Staff → Security Administration → Manage your passkeys**.
+2.  Click the **Set up a passkey** link that appears on your dashboard. If you do not see that link, go to **Staff → My Account → Manage your passkeys**.
 3.  Click **Register a new passkey**.
 4.  Your device will prompt you to confirm - for example, by using your fingerprint, face, or PIN.
 5.  ADAM does not ask you for a name. It names the new passkey after the device or service that stores it (for example, "Windows Hello"). If ADAM does not recognise it, the passkey is named "Passkey registered on" followed by the date.
@@ -64,7 +64,7 @@ There is no username or password to type in. On a phone, the whole process usual
 
 ## Managing your passkeys
 
-You can view, rename, and remove your passkeys at any time from the **Passkeys** page (**Staff → Security Administration → Manage your passkeys**). Each passkey is shown with its name, the date it was created, and the date it was last used.
+You can view, rename, and remove your passkeys at any time from the **Passkeys** page (**Staff → My Account → Manage your passkeys**). Each passkey is shown with its name, the date it was created, and the date it was last used.
 
 -   **Rename** a passkey if you change the device it is on or want a clearer label.
 -   **Remove** a passkey that is no longer needed - for example, if you have sold or lost the phone it was on, or left a workstation.
@@ -131,6 +131,6 @@ No. A passkey belongs to one web address, so a passkey made on your school’s l
 
 No server-side setup is required to enable passkeys. Passkey login is available to all users out of the box.
 
-ADAM Super-Administrators can view and revoke any staff member’s passkeys via the **Manage Staff Passkeys** page (**Staff → Security Administration → Manage another staff member’s passkeys**). The page lists only those staff who have at least one passkey enrolled. Selecting a staff member shows their passkeys with the date each was enrolled and last used; clicking remove revokes the passkey immediately.
+ADAM Super-Administrators can view and revoke any staff member’s passkeys via the **Manage Staff Passkeys** page (**Staff → Security → Manage another staff member’s passkeys**). The page lists only those staff who have at least one passkey enrolled. Selecting a staff member shows their passkeys with the date each was enrolled and last used; clicking remove revokes the passkey immediately.
 
 Removing a passkey does not prevent the staff member from continuing to log in with their password.

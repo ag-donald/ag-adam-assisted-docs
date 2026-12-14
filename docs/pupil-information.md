@@ -44,7 +44,7 @@ All the other information can be easily changed, but the enrolment information c
 Most other fields are self-explanatory. However, some are useful to add a bit more information about.
 
 -   Full First Names vs First Name: In this field, the intention of the “First Name” is actually to be a “Preferred” name. However, the title “preferred” often implies a nickname. The intention is that the “First Name” is a formal name, but the name by which they are addressed most often. For example, a child called “Albert Joseph Soap” might go by the abbreviated name “Joe”. In this case, you would enter his “Full First Names” as “Albert Joseph” and enter his “First Name” as “Joseph”. Perhaps it is useful to think of it as such: the “Full First Names” are what appear on the birth certificate, whereas the “First Name” might be how the pupil is referred to in a formal report comment.
--   ID or Passport Number: Type a South African ID number with or without spaces. ADAM checks that the number is valid, and removes the spaces when it saves the record, so “800101 5009 08 7” is saved as “8001015009087”. **Pupils → Messaging and Communications → Search for ID numbers** finds the pupil whether or not you type the spaces. A passport number is saved as typed.
+-   ID or Passport Number: Type a South African ID number with or without spaces. ADAM checks that the number is valid, and removes the spaces when it saves the record, so “800101 5009 08 7” is saved as “8001015009087”. **Pupils → Searches → Search for ID numbers** finds the pupil whether or not you type the spaces. A passport number is saved as typed.
 
 If you type in a passport number, ADAM will show the warning “This is not a South African ID number; interpreting as a passport number.” You can safely ignore this warning – because you are, no doubt, well aware of that fact! If the number contains spaces and is not a valid ID number, the warning is “Please do not include spaces in a South African ID Number” instead. Check the number for a typing mistake. If it is a passport number, you can ignore the warning, but the spaces will be saved with it.
 
@@ -115,7 +115,7 @@ If there is a **second household**, this will need to be added separately and it
 
 ## Editing a Pupil
 
-In order to edit a pupil’s information, navigate to **Pupils → Pupil Administration → Edit a Pupil’s Information**. Enter the name of the pupil.
+In order to edit a pupil’s information, navigate to **Pupils → Pupil Administration → Edit a pupil’s details**. Enter the name of the pupil.
 
 A description of the fields that are displayed is in [Some Help with the Pupil Information Fields](#some-help-with-the-pupil-information-fields).
 

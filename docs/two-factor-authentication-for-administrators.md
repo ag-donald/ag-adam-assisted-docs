@@ -71,7 +71,7 @@ If your staff sign in with Google or Microsoft, and your Google Workspace or Mic
 
 ## The coverage screen
 
-Click on the **Administration tab**, then under the **Security Administration** heading click on **Manage Two-Factor Authentication for staff**.
+Click on the **Administration tab**, then under the **Security** heading click on **Manage Two-Factor Authentication for staff**.
 
 ![The Two-factor authentication coverage screen, with the headline 4 of 331 staff are set up, the count of each table, a sentence saying when two-factor authentication becomes required, and the Not set up table](assets/screenshots/two-factor-authentication-for-administrators/two-factor-authentication-for-administrators-01.png)
 

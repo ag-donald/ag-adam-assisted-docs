@@ -8,7 +8,7 @@ ADAM allows administrators to set up a trust relationship between two or more se
 
 ## Setting up a pair of Trusted Servers
 
-Navigate to **Administration → Security administration → Manage cross-site login trusted servers**.
+Navigate to **Administration → Security → Manage cross-site login trusted servers**.
 
 To begin the process of setting up a new trusted server, click on the “**Add a new trusted server**” link:
 

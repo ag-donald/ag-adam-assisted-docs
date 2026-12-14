@@ -34,7 +34,7 @@ As with most of these permissions there are separate tick boxes for **Pupils** a
 
 ## Recording a pupil’s name with the class
 
-Navigate to **Pupils → Names and Faces → Record Name Pronunciations by Class** and choose a class. Any class with recordings waiting for approval is listed with a count beside it.
+Navigate to **Pupils → Photos and Name Recordings → Record Name Pronunciations by Class** and choose a class. Any class with recordings waiting for approval is listed with a count beside it.
 
 The class list shows every pupil in the class with four columns — **Pupil**, **Clip**, **Status** and **Actions**. The **Clip** column holds a media control for any recording that pupil already has, so you can listen before deciding what to do. **Status** is one of *Nothing recorded.*, *Pending approval* or *Approved*.
 
@@ -94,7 +94,7 @@ When anything is waiting, a panel appears on the ADAM front page for everybody h
 
 ![The name pronunciations panel on the ADAM front page, with a link reading 3 name recordings are waiting for approval](assets/screenshots/name-pronunciations/name-pronunciations-05.png)
 
-You can also reach the queue at any time from **Pupils → Names and Faces → Approve Name Recordings**.
+You can also reach the queue at any time from **Pupils → Photos and Name Recordings → Approve Name Recordings**.
 
 The queue is school-wide, oldest first, and lists the **Pupil**, their **Class**, a media control under **Clip**, who made the recording under **Recorded by**, and its **Length**.
 

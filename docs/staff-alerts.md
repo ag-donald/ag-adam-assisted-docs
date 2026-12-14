@@ -181,7 +181,7 @@ To give each coach a list of only the pupils they coach, tick **Subject teachers
 
 Each copy sends its own email. A coach who is a recipient of two off-sport copies receives two emails, one for each reason.
 
-Off-sport alerts are managed with the **Edit Off Sport Alerts** permission, or **Manage all staff alerts**. **Administration → Medical Administration → Manage Off Sport Alerts** now opens the Staff Alerts page.
+Off-sport alerts are managed with the **Edit Off Sport Alerts** permission, or **Manage all staff alerts**.
 
 ## Medical Examination Alerts
 
@@ -225,7 +225,7 @@ Every copy of an alert uses the same template. Two merge codes tell the copies a
 
 ## My Alerts
 
-Every staff member can see the staff alerts they receive. Navigate to **Staff → General → My Alerts**. No permission is needed.
+Every staff member can see the staff alerts they receive. Navigate to **Staff → My Account → My Alerts**. No permission is needed.
 
 The page lists each switched-on copy that the staff member receives, with the description of the alert and the reasons they receive it, such as “The pupil’s Form Class teacher” or the name of a staff group. If they receive no staff alerts, the page says so.
 
@@ -237,7 +237,7 @@ A staff member who is not listed as a recipient of an alert cannot add themselve
 
 Some alerts can be stopped by the staff member who receives them. Of the three alerts on this page, only the [birthday alert](#birthday-alerts) can be stopped.
 
-1.  Navigate to **Staff → General → My Alerts**.
+1.  Navigate to **Staff → My Account → My Alerts**.
 2.  Under the alert, set **Receive this alert** to **No**.
 3.  Click **Save**.
 

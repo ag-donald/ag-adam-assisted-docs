@@ -37,7 +37,7 @@ The authentication method for each staff member is set in their staff informatio
 Each staff member has their own authentication method: **Internal Password**, **Active Directory Server**, **LDAP Server** or **Suspended**.
 
 > [!WARNING]
-> To change a staff member’s authentication method, click on the **Staff** tab and, under the **Staff Administration** heading, click on **Edit a staff member’s information**. Choose the staff member. The **Authentication Method** is in the **ADAM Access** section, near the bottom of the page:
+> To change a staff member’s authentication method, click on the **Staff** tab and, under the **Staff Administration** heading, click on **Edit a staff member’s details**. Choose the staff member. The **Authentication Method** is in the **ADAM Access** section, near the bottom of the page:
 
 ![The ADAM Access section of the Edit Staff Member page, showing the User Name field and the Authentication Method options](assets/screenshots/staff-passwords/staff-passwords-01.png)
 
@@ -79,7 +79,7 @@ To restore someone's access, change their **Authentication Method** to **Interna
 
 Sometimes, especially for temporary staff members, it is easier to create an internal password within ADAM. If your school has an Active Directory server, it is usually better to use [Active Directory authentication](#configuring-active-directory-authentication): staff then have one password to remember, and your network’s own password rules apply to it.
 
-An internal password can be set when the staff member is created. Alternatively, a password can be set and changed using the “**Change another staff member’s password**” option on the “**Staff**” tab, under the “**Security Administration**” heading. See [Resetting a staff member’s password](staff-passwords.md#resetting-a-staff-members-password).
+An internal password can be set when the staff member is created. Alternatively, a password can be set and changed using the “**Change another staff member’s password**” option on the “**Staff**” tab, under the “**Security**” heading. See [Resetting a staff member’s password](staff-passwords.md#resetting-a-staff-members-password).
 
 > [!WARNING]
 > Note that ADAM irreversibly encrypts the passwords that it stores according to currently recommended guidelines. To this end, we encrypt the passwords and store them as “salted hashes”. This dramatically increases the difficulty of brute-force cracking the passwords. This does mean that it is essentially impossible to tell what the password is. More information here: [Security Administration](security-administration-for-staff.md#security-administration-for-staff) and here [https://en.wikipedia.org/wiki/Salt\_(cryptography)](https://en.wikipedia.org/wiki/Salt_\(cryptography\))
@@ -88,7 +88,7 @@ An internal password can be set when the staff member is created. Alternatively,
 
 If staff use internal passwords, administrators should ensure that they belong to a permission group that gives them the ability to change their passwords (this is not needed with other login mechanisms, since ADAM never stores those passwords and thus cannot change them). For more information on changing permissions, see the section “[Security Administration](security-administration-for-staff.md#security-administration-for-staff)”.
 
-Staff can change their passwords by clicking on the “**Staff**” tab and then looking under the “**Security Administration**” heading. An option should appear there to “**Change your password**”.
+Staff can change their passwords by clicking on the “**Staff**” tab and then looking under the “**My Account**” heading. An option should appear there to “**Change your password**”.
 
 In the window that appears, the user will have to type in their existing password, and their new password *twice* for confirmation:
 

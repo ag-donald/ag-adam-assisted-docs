@@ -10,7 +10,7 @@ This page covers the stock ledger, the chargeable entities that medicines can be
 
 ## Managing Stock Items
 
-Navigate to **Administration → Medical Administration → Manage Medical Stock**.
+Navigate to **Administration → Medical → Manage Medical Stock**.
 
 The table lists every stock item with its **Description**, **Schedule**, **San Code**, **Unit of Measurement**, **Quantity** and whether stock control is enabled. Items are grouped by their **Group**, so all the pharmacy items appear together, all the chargeable items together, and so on.
 
@@ -72,7 +72,7 @@ Medication dispensed during a consultation is recorded as an **Issue** rather th
 
 A chargeable entity is anybody who can be billed for medication who is neither a pupil nor a member of staff — a visiting team, a hostel, a holiday club, or the school’s own first-aid boxes.
 
-Navigate to **Administration → Medical Administration → Manage Chargeable Entities**. Each entity records an **Entity Name**, an **Entity Account Code** and an **Entity Description**. The account code is what appears in the **Account No** column of the transaction reports, so it should match whatever the school’s accounting system expects.
+Navigate to **Administration → Medical → Manage Chargeable Entities**. Each entity records an **Entity Name**, an **Entity Account Code** and an **Entity Description**. The account code is what appears in the **Account No** column of the transaction reports, so it should match whatever the school’s accounting system expects.
 
 ![The chargeable entities table, listing each entity’s Entity Name, Entity Account Code and Entity Description, with edit and disable actions](assets/screenshots/medical-stock/medical-stock-05.png)
 
@@ -82,7 +82,7 @@ Consultations can be recorded against a chargeable entity in the same way as for
 
 ## The Stock Transaction Reports
 
-Three reports read the same ledger and present it three different ways. All three are on the **Administration** tab under the **Medical Administration** heading.
+Three reports read the same ledger and present it three different ways. All three are on the **Administration** tab under the **Medical** heading.
 
 Each report is split into a section per charge type, so the pupil transactions, the staff transactions and the chargeable entity transactions appear under separate headings and can be handed to different people.
 

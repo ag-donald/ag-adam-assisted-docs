@@ -10,7 +10,7 @@ The Document Repository is an online file storage utility that can store files a
 
 ## Document Repository Location
 
-To begin with, ADAM needs a location in which to save files on the actual server. A folder needs to be created on the server and configured in the site settings (see page ).
+To begin with, ADAM needs a location in which to save files on the actual server. A folder needs to be created on the server and configured in the [site settings](changing-site-settings.md#changing-site-settings).
 
 > [!WARNING]
 > Please ensure that this folder is not a sub-folder of the web-root. If it is, then files can be accessed without necessarily following the correct permissions.
@@ -70,7 +70,7 @@ ADAM can allow parents, and potentially pupils, to upload documents to ADAM for 
 
 ### Creating Upload Spaces
 
-ADAM allows you to create a number of different upload spaces and, within each of these, specify a number of files, with descriptions, for parents to upload. All uploads are optional and cannot be forced.
+ADAM allows you to create a number of different upload spaces and, within each of these, specify a number of files, with descriptions, for parents to upload. Uploads on the family and pupil portal are optional and cannot be forced. In an online application, a document can be made **Requested** or **Mandatory** instead, as described below.
 
 Navigate to **Administration → Document Repository → Manage parent and pupil uploads**.
 
@@ -248,7 +248,7 @@ Documents can either be removed individually or in bulk. To remove an individual
 
 ### Removing Documents in Bulk
 
-To remove many documents at once, ADAM provides a tool to do this. Navigate to **Administration → Document Repository → Delete documents from the Document Repository**.
+To remove many documents at once, ADAM provides a tool to do this. Navigate to **Administration → Document Repository → Delete documents in bulk**.
 
 ![The Delete Documents from the Document Repository page, with the Email Attachments category chosen, a Start Time and End Time, and the Next button](assets/screenshots/document-repository/document-repository-18.png)
 
@@ -272,7 +272,7 @@ Once the files are deleted, ADAM will confirm the number of files that were remo
 
 ### Deleting Unlinked Files
 
-ADAM links every file in the document repository to either a pupil, a family or a staff member. Occasionally, if one of these data entries is deleted, it can result in there being “orphaned” files in the Document Repository. Navigate to **Administration → Document Repository → Delete unlinked documents for the Document Repository**.
+ADAM links every file in the document repository to either a pupil, a family or a staff member. Occasionally, if one of these data entries is deleted, it can result in there being “orphaned” files in the Document Repository. Navigate to **Administration → Document Repository → Delete unlinked documents**.
 
 ![The Clean Orphaned Documents page, showing how many unlinked documents were found, a Download these files link, a data-loss warning and the Remove these files button](assets/screenshots/document-repository/document-repository-21.png)
 

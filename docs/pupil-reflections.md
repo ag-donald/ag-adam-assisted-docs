@@ -35,6 +35,8 @@ The form has these fields:
 -   **Reader subject**: every teacher of the pupil’s class in this subject reads the pupil’s reflection. Teaching assistants of that class read it too. For example, choose your Sports House subject to make the house teacher the reader. Choose **(none)** if no subject teacher should read this type.
 -   **Named readers**: staff who read the reflections of every pupil, for example a school counsellor.
 
+![The Edit pupil reflection type form for a Leadership reflection, showing the Name, Key, Instructions, Word limit of 200, Reader subject set to House, the empty Named readers field and the Save button](assets/screenshots/pupil-reflections/pupil-reflections-01.png)
+
 Click **Save** to keep the type.
 
 > [!WARNING]
@@ -96,6 +98,8 @@ Go to **Reporting → Reporting Administration → Edit reporting period** and c
 -   **Overall reflections**: a tick box for each reflection type. Each ticked type is asked for once per report. If no types exist yet, ADAM says “No reflection types have been created.” instead.
 -   **Subject reflections**: a tick box for each subject in the grade. The pupil writes one reflection for each ticked subject that they take in this reporting period. Click **Tick every academic subject** to tick all the academic subjects at once.
 
+![The Pupil Reflections settings on a grade’s tab of the Edit a Reporting Period page, with Leadership reflection ticked under Overall reflections and the start of the Subject reflections list, where English Home Language and Mathematics are ticked](assets/screenshots/pupil-reflections/pupil-reflections-02.png)
+
 Click **Save** at the bottom of the page. See [Pupil Reflections](reporting-period-administration.md#pupil-reflections) in the Reporting Period Administration page for where these settings sit among the others.
 
 If nothing is ticked for a grade, the pupils in that grade are not asked for any reflections in that reporting period.
@@ -126,17 +130,23 @@ ADAM shows the reflection type and the reporting period, and a count such as “
 
 The list includes every pupil in the grades asked for this type, and any other pupil who has written one.
 
+![The Read pupil reflections page for the Leadership reflection, showing the count of pupils who have not written it and a house class table with written reflections in text boxes and rows reading Not written yet.](assets/screenshots/pupil-reflections/pupil-reflections-03.png)
+
 This page shows overall reflections only. If you read subject reflections only, ADAM tells you that they are shown on the report entry screen and on each pupil’s profile.
 
 ### Reading Subject Reflections
 
 Subject reflections are shown on the report entry screen. If the pupil has written a reflection on the subject, it appears above the teacher’s comment for that subject, under the heading **Pupil reflection**. See [Report Comments](report-comments.md#basic-principles-of-the-reporting-screen).
 
+![The report entry screen for one pupil, showing the pupil’s reflection under the Pupil reflection heading above the empty comment box for the subject](assets/screenshots/pupil-reflections/pupil-reflections-04.png)
+
 ### The Pupil Profile
 
 The pupil profile has a **Pupil Reflections** tab when the pupil has written a reflection that you read. The tab lists the pupil’s reflections by reporting period, with the newest period first. Below each reflection, ADAM shows who last changed it and when.
 
 If the reflection has been changed, a table lists each earlier version, with the columns **Earlier text**, **Written by** and **When**. The pupil’s original words can always be found here. A reflection that has been cleared shows “This reflection was cleared.”, with its earlier versions below.
+
+![The Pupil Reflections tab of a pupil profile, showing a subject reflection and a Leadership reflection corrected by a teacher, with the Earlier text, Written by and When table holding the pupil’s original words](assets/screenshots/pupil-reflections/pupil-reflections-05.png)
 
 ### Who Wrote It
 
