@@ -86,7 +86,7 @@ Overriding a promotion decision does not decide whether the pupil moves up a gra
 
 The promotion requirements can be found on **Administration → Academic Administration → Edit promotion requirements**.
 
-![The Promotions page, with the Add new promotion decision and History of changes buttons and the Current Promotion Criteria table, where notes appear under some descriptions and each decision has edit, history, disable, up and down buttons](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
+![The Promotions page, with the Add new promotion decision and History of changes links and the Current Promotion Criteria table, where notes appear under some descriptions and each decision has edit, history, disable, up and down buttons](assets/screenshots/promotion-requirements/promotion-requirements-03.png)
 
 You can add a new promotion decision with **Add new promotion decision** at the top. **History of changes**, beside it, lists every change made to the promotion requirements: see [Viewing the history of the promotion requirements](#viewing-the-history-of-the-promotion-requirements).
 
