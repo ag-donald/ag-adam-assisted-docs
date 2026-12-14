@@ -152,12 +152,12 @@ It may be easier to deal with this report in a spreadsheet. You can copy and pas
 
 ### Auditing Group Permissions in bulk
 
-To view all the permissions that are assigned to all the groups in a table, navigate to **Administration → Security Administration → View group permission matrix**.
+To view all the permissions that are assigned to all the groups in a table, navigate to **Administration → Staff Groups → View group permission matrix**.
 
 It may be easier to deal with this report in a spreadsheet. You can copy and paste it there.
 
 ### A Summary view of membership and permissions
 
-For an easier-to-read report, although perhaps more difficult to cross-check, can be found at **Administration → Security Administration → View group permission report**. This report shows all the members of each group and all the permissions assigned to each.
+For an easier-to-read report, although perhaps more difficult to cross-check, can be found at **Administration → Staff Groups → View group permission report**. This report shows all the members of each group and all the permissions assigned to each.
 
 ![The Staff Group Membership and Privilege Report, listing the members of a group and the privileges assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)

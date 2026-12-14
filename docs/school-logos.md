@@ -23,7 +23,7 @@ We recommend PNG format for onscreen and print logos. PNG format also allows for
 
 ## Choose the Correct Logo to be Displayed
 
-Once uploaded, navigate to the Site Settings: **Administration → Site Administration → Edit the Site Settings**. On the **General** tab, scroll down to the **Logos** section. Using the drop-downs, choose the logo that you would like to use for each one.
+Once uploaded, navigate to the Site Settings: **Administration → Site Administration → Edit site settings**. On the **General** tab, scroll down to the **Logos** section. Using the drop-downs, choose the logo that you would like to use for each one.
 
 If you would rather not have a logo, leave the selection as “(none selected)”.
 

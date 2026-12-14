@@ -10,7 +10,7 @@ A school might use it for a temperature check at the gate, a screening before a 
 
 ## Using the Health Monitoring feature
 
-Navigate to **Pupils → Medical Records → Health Monitoring**.
+Navigate to **Pupils → Medical → Health Monitoring**.
 
 Under **Medical Exam**, choose the [Medical Examination](medical-module.md#medical-examinations) that will be conducted. Any examination type can be used, and each one asks for its own readings. Every server has a **Covid-19** examination type and a **Temperature** reading, both added during the pandemic. You can rename that type, or [add your own](medical-module.md#managing-the-medical-examinations) with the readings your check needs.
 
@@ -48,7 +48,7 @@ For more information on following-up on pupils who have not been recorded as pre
 
 ## Medical Examinations Report
 
-A medical examinations report can be printed off for each grade by navigating to **Pupils → Medical Records → Medical Examinations Report**.
+A medical examinations report can be printed off for each grade by navigating to **Pupils → Medical → Medical Examinations Report**.
 
 ![The Medical Examination Report page, showing the Medical Examination Type list, the Grade, From Date and To Date fields and the Generate Report button](assets/screenshots/health-monitoring/health-monitoring-03.png)
 

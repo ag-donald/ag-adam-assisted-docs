@@ -15,7 +15,7 @@ Before parents, staff or students can request leaves the following steps must be
 
 ## Managing Leave Types
 
-Before any leaves can be issued on ADAM, the leave types need to be defined. This can be done via **Administration → Pastoral Administration → Manage Leave Types**.
+Before any leaves can be issued on ADAM, the leave types need to be defined. This can be done via **Administration → Leave Management → Manage the Leave Types**.
 
 A list of existing leave types will be shown.
 

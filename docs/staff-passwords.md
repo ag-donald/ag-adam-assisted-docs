@@ -23,7 +23,7 @@ The **User Name** and **Authentication Method** are in the **ADAM Access** secti
 
 To see or change a staff member’s login name:
 
-1.  Click on the **Staff** tab and, under the **Staff Administration** heading, click on **Edit a staff member’s information**.
+1.  Click on the **Staff** tab and, under the **Staff Administration** heading, click on **Edit a staff member’s details**.
 2.  Choose the staff member and click on **Next**.
 3.  Scroll down to the **ADAM Access** section, near the bottom of the page. The login name is in the **User Name** field.
 
@@ -31,7 +31,7 @@ To see or change a staff member’s login name:
 
 You can also reach the same page from the staff member’s profile. Click on the **Staff** tab and, under the **Staff Administration** heading, click on **Staff Info**. Find the staff member, and then click on **edit staff information** at the top of their **Overview**.
 
-You need the **Edit staff member** permission to open this page. If you do not see **Edit a staff member’s information** on the menu, ask your ADAM Administrator to give you this permission. See [Security Administration for Staff](security-administration-for-staff.md#security-administration-for-staff).
+You need the **Edit staff member** permission to open this page. If you do not see **Edit a staff member’s details** on the menu, ask your ADAM Administrator to give you this permission. See [Security Administration for Staff](security-administration-for-staff.md#security-administration-for-staff).
 
 > [!NOTE]
 > Your school can rename the fields and sections on this form, or remove them, at **Administration → Database Administration → Manage Input Forms**. If you cannot find the **ADAM Access** section, open the **Edit a Staff Member** form there and check that the **User Name** and **Authentication Method** fields are still on it. See [Managing Data Input Forms](database-field-management.md#managing-data-input-forms).
@@ -93,7 +93,7 @@ Staff who [sign in with Google or Microsoft](configuring-logins.md#google-sign-i
 
 If a staff member forgets their password, nobody can look it up: ADAM does not store passwords in a form that can be read back. You can, however, give them a new password. This applies only to staff who use **Internal Password**.
 
-1.  Click on the **Staff** tab and, under the **Security Administration** heading, click on **Change another staff member’s password**.
+1.  Click on the **Staff** tab and, under the **Security** heading, click on **Change another staff member’s password**.
 2.  Choose the **Staff member**.
 3.  Enter the new password in **New password** and again in **Confirm password**.
 4.  Choose whether to **Require immediate password change**. We recommend **Yes**: the staff member then has to choose their own password the next time they log in.
@@ -107,7 +107,7 @@ You need the **Change staff password** permission to use this page. You cannot c
 
 ## Changing your own password
 
-To change your own password, click on the **Staff** tab and, under the **Security Administration** heading, click on **Change your password**.
+To change your own password, click on the **Staff** tab and, under the **My Account** heading, click on **Change your password**.
 
 ![The Change Your Password page](assets/screenshots/staff-passwords/staff-passwords-03.png)
 

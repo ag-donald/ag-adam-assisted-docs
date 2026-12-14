@@ -6,7 +6,7 @@ description: How to edit a family's details in ADAM, link children to a family, 
 
 ## Editing a Family’s Details
 
-To edit or update a family’s details, navigate to **Families → Family Administration → Edit a family**. Here, type in part of either the primary or secondary parent’s names and choose the family that you’d like to edit from the list.
+To edit or update a family’s details, navigate to **Families → Family Administration → Edit a family’s details**. Here, type in part of either the primary or secondary parent’s names and choose the family that you’d like to edit from the list.
 
 After making the necessary changes to the family information, please remember to save your changes using the button at the bottom.
 
@@ -70,7 +70,7 @@ https://www.youtube.com/watch?v=USPb4bBfNpw
 
 From time to time, it may be necessary to separate the parents of a family, each into their own families. This might be necessary after a divorce, for example.
 
-Navigate to **Families → Family Administration → Split a family in two**.
+Navigate to **Families → Family Administration → Split a family into two**.
 
 Type in the name of the family that needs to be split.
 

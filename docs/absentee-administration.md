@@ -25,7 +25,7 @@ Absentee Reasons allow us to categorise the pupil’s absence from school. While
 
 ### Editing the Absentee Reasons
 
-To manage the list of absentee reasons, click on the **Administration** tab and then, under the **Absentee Administration** heading, click on the option **Edit the absentee reasons**.
+To manage the list of absentee reasons, click on the **Administration** tab and then, under the **Absentees** heading, click on the option **Edit the absentee reasons**.
 
 ![The Manage Absentee Reasons page, showing the Add new Absentee Reason button and a list of reasons with their Counts as Absent value and edit and disable links](assets/screenshots/absentee-administration/absentee-administration-01.png)
 
@@ -153,7 +153,7 @@ In addition, the Absentee Alerts can be used to alert pastoral care staff to the
 
 ### Creating an Absentee Alert
 
-Navigate to **Administration → Absentee Administration → Edit absentee alerts**.
+Navigate to **Administration → Absentees → Edit absentee alerts**.
 
 Click on “Add a new absentee alert”:
 
@@ -246,7 +246,7 @@ ADAM allows a user with the appropriate permissions to send SMS notifications to
 > [!WARNING]
 > Note that sending SMSs is not free and this can be an expensive undertaking! It is partly for this reason, and to ensure no false positives are triggered, that absentee SMS alerts *cannot* be set up to be processed automatically.
 
-Navigate to **Pupils → Absentee Administration → Send absentee SMSs**.
+Navigate to **Pupils → Absentees → Send absentee SMSs**.
 
 ![The Send Absentee SMS Messages page, showing the Absentee Reasons and Grades lists, the Include Unaccounted For Pupils tick box, the Date, and message templates for Parents, Pupils and Staff Members. The template codes are ^N = Name, ^D = Date, ^A = Absent pupil(s), ^has = has / have, and ^P = School phone number](assets/screenshots/absentee-administration/absentee-administration-15.png)
 
@@ -288,7 +288,7 @@ Pupils will need the ability to log into the Portal as well as be assigned permi
 
 ### Accessing the Absentee Kiosk
 
-Navigate to **Pupils → Absentee Administration → Absentee Kiosk**. Once here, ADAM will attempt to activate the web camera attached to the computer. The first time this happens, the web browser will require permission to be granted.
+Navigate to **Pupils → Absentees → Absentee Kiosk**. Once here, ADAM will attempt to activate the web camera attached to the computer. The first time this happens, the web browser will require permission to be granted.
 
 Once permission has been granted, the web camera’s view will be shown on the browser screen. A pupil QR Code can now be held up to the scanner, and the absentee record will be captured. A confirmation message will be shown below:
 

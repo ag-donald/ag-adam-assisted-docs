@@ -21,9 +21,8 @@ This module provides tools for adding and editing pupil records, generating repo
 The Learning Support features appear in several locations depending on your permissions:
 
 -   Pupils tab → "Learning Support and Accommodations" section
--   Classes tab → "Lists and Labels" section
--   Grades tab → "Lists and Labels" section
--   Subjects tab → "Lists and Reports" section
+-   Classes, Grades and Subjects tabs → "Learning Support and Accommodations" section
+-   Administration tab → "Learning Support and Accommodations" section (the categories and types)
 
 ## Managing Learning Support Records
 
@@ -42,7 +41,7 @@ The system comes pre-configured with these categories (in order of intensity):
 
 ### Adding a Learning Support Record to a Pupil’s Profile
 
-1.  Navigate to **Pupils → Learner Support and Accommodations → Add or edit a pupil's learning support records**
+1.  Navigate to **Pupils → Learning Support and Accommodations → Add or edit a pupil's learning support records**
 2.  Search for and select the **pupil**
 3.  Click on **learning support** to view the pupil's current status and historical records
 4.  Select a **support category** from the dropdown
@@ -91,7 +90,7 @@ Interventions keep a record of the interventions that have been put into place t
 
 ### Managing Intervention Types
 
-Navigate to **Administration → Academic Administration → Manage intervention types**. From here, click on **Add new Intervention Type**  to add a new Intervention Type:
+Navigate to **Administration → Learning Support and Accommodations → Manage intervention types**. From here, click on **Add new Intervention Type**  to add a new Intervention Type:
 
 ![The Add Intervention Type form on Manage Intervention Types, with Type Name, Type Description and List Order fields and a Save this Intervention Type button](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-02.png)
 
@@ -133,7 +132,7 @@ Available report types:
 
 To generate a report:
 
-1.  Navigate to the appropriate report (e.g., **Classes → Lists and Labels → Accommodations lists by class**)
+1.  Navigate to the appropriate report (e.g., **Classes → Learning Support and Accommodations → Accommodations Lists by Class**)
 2.  Select the classes, grades, or subjects to include
 3.  Filter by **accommodation category** (Internal/External) if needed
 4.  Filter by specific **accommodation types** if needed
@@ -223,7 +222,7 @@ To add these to a scratch list, select them from the available fields when confi
 
 ### Managing Learning Support Categories
 
-1.  Navigate to **Administration → Academic Administration → Manage learning support categories**
+1.  Navigate to **Administration → Learning Support and Accommodations → Manage learning support categories**
 2.  Add, edit, or disable categories
 3.  Set the sort order to control how categories appear in dropdowns
 
@@ -237,7 +236,7 @@ Custom accommodations categories can be added.
 
 ### Managing Accommodation Types
 
-1.  Navigate to **Administration → Academic Administration → Manage accommodation types**
+1.  Navigate to **Administration → Learning Support and Accommodations → Manage accommodation types**
 2.  Add, edit, or disable accommodation types
 3.  Each type is assigned to a category
 4.  Include a description to help users understand what the accommodation provides
