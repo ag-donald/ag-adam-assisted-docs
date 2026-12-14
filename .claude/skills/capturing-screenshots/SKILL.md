@@ -278,7 +278,18 @@ taken.
 11. Write the Markdown reference where the brief says.
 12. Append to `captures.yml`; revert any setup that should be reverted.
 13. Remove the entry from `TODO.md` — that file's own standing rule.
-14. Run `docker run --rm --user "$(id -u):$(id -g)" -v "$(pwd):/docs" -w /docs squidfunk/mkdocs-material:latest build --strict --site-dir /docs/.build-verify` and confirm it exits 0, then `rm -rf .build-verify`.
+14. Run the strict build and confirm it exits 0, then `rm -rf .build-verify`:
+
+    ```bash
+    R="$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")"
+    docker run --rm --user "$(id -u):$(id -g)" -v "$R:$R" -v "$(pwd):$(pwd)" -w "$(pwd)" \
+      squidfunk/mkdocs-material:latest build --strict --site-dir "$(pwd)/.build-verify"
+    ```
+
+    The build reads git history for page dates. In a git worktree, `.git` is a file that points into
+    the main checkout's `.git` folder, so the command mounts the main checkout at its own path as
+    well. Mount only the worktree and git fails inside the container; the build then stops on the
+    `sitemap_lastmod: git unavailable` warning, because `--strict` treats every warning as an error.
 15. Commit.
 
 Step 3 keeps real people out of the manual, and step 10 is the one that matters most for quality. You can see what you captured — a wrong crop caught there costs

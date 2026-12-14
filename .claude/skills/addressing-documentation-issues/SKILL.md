@@ -125,11 +125,13 @@ need recapturing.
 ## 6. Verify
 
 ```bash
-docker run --rm --user "$(id -u):$(id -g)" -v "$(pwd):/docs" -w /docs \
-  squidfunk/mkdocs-material:latest build --strict --site-dir /docs/.build-verify
+R="$(dirname "$(git rev-parse --path-format=absolute --git-common-dir)")"
+docker run --rm --user "$(id -u):$(id -g)" -v "$R:$R" -v "$(pwd):$(pwd)" -w "$(pwd)" \
+  squidfunk/mkdocs-material:latest build --strict --site-dir "$(pwd)/.build-verify"
 ```
 
-It must exit 0. For every page and anchor in **Help link wanted**, and every new heading another
+It must exit 0. The second mount lets git work in a worktree, whose `.git` points into the main
+checkout; without it the build stops on a `sitemap_lastmod: git unavailable` warning. For every page and anchor in **Help link wanted**, and every new heading another
 page links to, confirm the anchor exists in the built HTML. Do not guess the slug from the heading.
 
 ```bash
