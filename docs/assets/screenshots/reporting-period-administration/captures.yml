@@ -72,3 +72,49 @@
     ~/dev/adam at capture). reporting-period-administration-09.png was not
     retaken: its period (Term 2, 2026) has editing time frames, so that
     screen is unchanged and the image still shows all four sections.
+
+- image: reporting-period-administration-08.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Reporting → Reporting Administration → Edit reporting period → College Michaelmas Term 2026 (/admin/reporting/period/edit/52) → Grade 9 tab, Show/hide advanced settings clicked
+  frame:
+    mode: span
+    selectors: >
+      The "Other Settings" heading row of the Grade 9 settings table through
+      its last row ("When calculating term marks, require results from every
+      category").
+    padding: 8
+  setup: See pupil-reflections/captures.yml, pupil-reflections-01.png.
+  revert: none
+  note: >
+    Re-capture for the Pupil Reflections heading, which now sits between
+    Enable Pupil Goals and Advanced Settings. The image is much taller than
+    the one it replaces because the Subject reflections list holds every
+    subject. The floating "Save reporting period" bar was hidden for the
+    shot. The advanced settings have also changed since the earlier image
+    (Enable the mark book for Grade 9, Show averages on the parent portal
+    when); the prose does not list them.
+
+- image: reporting-period-administration-09.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Reporting → Reporting Administration → Edit reporting period time frames → College Michaelmas Term 2026 (/admin/reporting/timeframes/52), editing time frames shown
+  frame:
+    mode: span
+    selectors: >
+      main h1 ("Manage the reporting time frames") through the time frames
+      table, to the Capture Goals (for pupils) row.
+    padding: 8
+  setup: >
+    See pupil-reflections/captures.yml, pupil-reflections-01.png. The Pupil
+    Reflections (for pupils) and Reflection Editing windows were added, and
+    the publish date moved to 1 Feb 2027. The existing Markbook Entry window
+    runs to 31 Jan 2027, so with the old publish date of 2 Dec 2026 the page
+    warned that deadlines close after publishing.
+  revert: none
+  note: >
+    Re-capture for the new Pupil Reflections (for pupils) and Reflection
+    Editing rows. Taken on period 52, the period set up for the reflection
+    captures, instead of the earlier image's Term 2, 2026.

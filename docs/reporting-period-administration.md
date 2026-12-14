@@ -123,7 +123,7 @@ The next set of options is titled **Calculation Information** and allows you to 
 
 At the bottom, a section on **Other Settings** exists. Here you can toggle the Pupil Goals for the reporting cycle, choose the [pupil reflections](#pupil-reflections) that the grade writes, and show the advanced settings (which are shown below):
 
-![The Other Settings section for a grade with the advanced settings shown, including Enable Pupil Goals, Mark Review Template, Enforce a Comment Limit, Comment Limit, Learning Outcome displays, Limit Symbols to Qualification Levels, LOs based on, Non-academic Behavioural Indicators and the portal and term mark options](assets/screenshots/reporting-period-administration/reporting-period-administration-08.png)
+![The Other Settings section for a grade with Enable Pupil Goals, the Pupil Reflections heading with one overall reflection and two subjects ticked, and the advanced settings shown, from Mark Review Template to the portal and term mark options](assets/screenshots/reporting-period-administration/reporting-period-administration-08.png)
 
 -   If you want to enable the [pupil goals](goal-setting.md#goal-setting) module of ADAM, you can set that option to “Yes”.
 -   The **Mark Review Template** field can be ignored for most circumstances. *Since the early days of ADAM, the default mark review template is able to be adapted to meet most schools’ needs and thus this setting is generally redundant. Leave it set on “(No Report)”.*
@@ -151,7 +151,7 @@ https://www.youtube.com/watch?v=-pTw7K_SBUI
 
 Each time, after you add or edit a reporting period’s information, or click on the **Edit reporting period time frames** from the main menu (**Reporting → Reporting Administration → Edit reporting period time frames**), you can edit the deadlines associated with each reporting period.
 
-![The Manage the reporting time frames page for a term, with the Reporting Period Dates, Entry Time Frames, Editing Time Frames and Other Time Frames sections, add and clear buttons on each line, and start times in green and end times in red](assets/screenshots/reporting-period-administration/reporting-period-administration-09.png)
+![The Manage the reporting time frames page for a term, with the Reporting Period Dates, Entry Time Frames, Editing Time Frames and Other Time Frames sections, windows set for Pupil Reflections (for pupils) and Reflection Editing, and start times in green and end times in red](assets/screenshots/reporting-period-administration/reporting-period-administration-09.png)
 
 > [!WARNING]
 > The deadlines listed under **Editing Time Frames** apply only to staff who hold the matching *editing* permission. Each editing action has its own permission, named under that action in [Reporting Period Actions](#reporting-period-actions) below. The permissions are granted by [changing the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
