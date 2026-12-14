@@ -1,0 +1,31 @@
+- image: email-personal-documents-01.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Pupils → Messaging and Communications → Email personal documents → Upload documents (/admin/messaging/documents/upload)
+  frame:
+    mode: span
+    selectors: main h1 (Upload Documents to Email) through main form.formtable, to the Upload Documents button
+    padding: 8
+  setup: None. Who the documents are for is Current pupils by default.
+  revert: none
+
+- image: email-personal-documents-02.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Email personal documents → set 3 → Email these documents (/admin/messaging/documents/3/send)
+  frame:
+    mode: span
+    selectors: The "To:" row through the "Description:" row of the email form.
+    padding: 8
+  setup: >
+    Uploaded five one-page PDFs named by admin number (89470, 81845, 70328,
+    55482, 13812: Grade 9 pupils 5219, 7439, 7864, 9442, 10156) for Current
+    pupils. All five were certain matches. Clicked Confirm, which made set 3.
+    On the email form, chose the category Pupils (Top Level) > Reports and
+    typed the subject "Term 3 achievement certificate", which the Description
+    copied. The form was not submitted: nothing was sent.
+  revert: >
+    None. Set 3 stays unsent, and ADAM deletes it on 13 January 2027. It can
+    be used for email-personal-documents-03.png once a send is agreed.
