@@ -232,3 +232,45 @@
     Nothing changed and nothing saved. Focus removed from the Description
     field, which takes it when the page opens.
   revert: none
+- image: promotion-requirements-12.png
+  captured: 2026-12-14
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4ad089dce1, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (Promoted (Grade 8), promotion 3) → Test against a pupil
+  frame:
+    mode: element
+    selectors: "#promotion-rules-test"
+    padding: 0
+  setup: >
+    Pupil Bailey, Kabir (8045), Reporting period College Michaelmas Term 2026,
+    Test clicked. The rules are the saved ones; the test writes nothing.
+    Focus removed; the sticky save bar was set to position: static.
+  revert: none
+  note: >
+    Recaptured 2026-12-14, same frame and setup: the Pupil drop-down is now
+    a Tom Select widget (phinor/adam a1e7e2e5) rather than Chosen. The test
+    result is unchanged. Driven by a Playwright script with the same Chromium,
+    viewport, en_ZA environment and allowed-origins rule as .mcp.json.
+- image: promotion-requirements-10.png
+  captured: 2026-12-14
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 4ad089dce1, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: Edit promotion requirements → edit (promotion 8) → new rule card → + Choose subjects
+  frame:
+    mode: span
+    selectors: >
+      The top of the new .promotion-rules-card to the bottom of
+      .promotion-rules-picker, viewport 900×594, clipped to x 229–871 (the
+      card's width plus 8px) to drop the empty label column.
+    padding: 8
+  setup: >
+    Same as the 2026-12-07 capture: unsaved + Rule, description "Four
+    subjects at 50% and two more at 30%", tiers 4 at 50 and 2 at 30, From not
+    yet chosen; "home" typed in the search box, which keeps focus. The sticky
+    save bar was set to position: static.
+  revert: none (never saved)
+  note: >
+    Recaptured 2026-12-14: the picker now reads "30 matches", "0 of 30
+    matches chosen" and "Add all 30 matches", where the 2026-12-07 capture
+    read "matchs". The tick boxes did not change size after phinor/adam
+    530c7be6.
