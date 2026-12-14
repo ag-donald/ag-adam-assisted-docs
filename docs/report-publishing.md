@@ -208,7 +208,7 @@ To make your changes appear, you need to tell ADAM to refresh the archived repor
 
 ### Update the reports for a whole class / other group of pupils
 
-Continue as if you were going to print reports for a class or grade: **Reporting → Report Publishing → Print a Class’s/Grades reports**.
+Continue as if you were going to print reports for a class or grade: **Reporting → Report Publishing → Print a class’s reports** (or **Print a grade’s reports**).
 
 On the report generation screen, click on the option which says “**Refresh archive copy**”. This is useful if you need to change a whole lot of reports at once. You can, of course, just select the single pupil whose report needs updating.
 
@@ -289,7 +289,7 @@ Such reports might be drawn up in Microsoft Word or Canva as possible examples. 
 
 Upload the report into the pupil’s **Reports** category within the [Document Repository](document-repository.md#document-repository).
 
-Navigate to **Reporting → Report Publishing → Link Custom Reports to Report Periods**.
+Navigate to **Reporting → Reporting Administration → Link Custom Reports to Reporting Periods**.
 
 Now choose the **grade of the pupil** and the **reporting period** this report  is for.
 
@@ -349,7 +349,7 @@ Here’s two reasons why ADAM might do this:
 
 #### Reason 1: The reports are already published
 
-Typically, this happens when the change has been made after the reporting period’s [publishing date](reporting-period-administration.md#reporting-period-time-frames) has been reached. Once the publish date is reached, ADAM “locks” the report that it produces to prevent any changes that might be made in error from conflicting with the published version.
+Typically, this happens when the change has been made after the reporting period’s [publishing date](reporting-period-administration.md#adding-a-new-reporting-period) has been reached. Once the publish date is reached, ADAM “locks” the report that it produces to prevent any changes that might be made in error from conflicting with the published version.
 
 You can check whether a report is published (and thus archived) by looking at the pupil’s report list in their profile:
 

@@ -569,24 +569,9 @@ change it with the picture.
 
 Found while writing the glossary and fixing “see above” references. Check each against ADAM first.
 
-- **LURITS:** `lurits.md` says ADAM no longer submits to LURITS, but `school-information.md` and
-  `sa-sams-export.md` still refer to “the LURITS export”.
 - **Grades:** `grade-settings.md` says -3 to 12; `api-reporting.md` says -3 to 13 (Post Matric).
-- **Roll calls:** the Role Rules table in `roll-calls.md` says “on-demand (Free) roll calls”, as if
-  the two types were one.
-- **Attendance registers:** `attendance-registers.md` says adding registers ends with 2026;
-  `roll-calls.md` says the whole module goes.
-- **Academic Points:** “one of three things”, followed by four.
-- **Document Repository:** “All uploads are optional and cannot be forced”, then a **Mandatory**
-  setting. Line 9 has a broken “(see page )”.
-- **POPI Act:** called pending in `database-field-management.md` and `pupil-comments.md`, in force
-  in `api-access-to-adam.md`.
-- **Wrong links:** “SA-SAMS exports” in `staff-absentees.md` and `year-end-functions.md` goes to
-  `roll-calls.md`; “publishing date” in `report-publishing.md` goes to time frames, not *Adding a new
-  Reporting Period*.
-- **Cron Service:** says every 5 minutes; the crontab line `* * * * *` runs every minute.
-- **Communication Policies:** gives the ECT Act as 2005; it is believed to be 2002.
-- **CSV:** expanded as “Comma Separated Variable” in two places.
+  Checked 2026-12-14: the **Starting Grade** and **Finishing Grade** settings offer -5 to 25, and
+  ADAM's code names no grade 13. Ask development what the range and grade 13 should be.
 - **References with no target**, left as they were: “the Active Directory/LDAP authentication
   mentioned above” (`moodle-integration.md`), “the actions in the Active section”
   (`family-detail-updates.md`), “categories (see above)” (`database-field-management.md`), “the same
@@ -651,10 +636,6 @@ these:
   way to reach **Book a family**. So staff cannot make the first booking for a family appointment,
   and the page now says a parent must make it in the portal. Decide with development whether the
   link should always show for family events. If it changes, update both sections.
-- `docs/security-administration-for-families-and-pupils.md`, *Managing Login Groups*: the group list
-  now has a **Pupils** column and a **pupils** action, which lists the pupils in the group and moves
-  them to another group. **disable** shows only for a group with no pupils. The page mentions
-  neither.
 
 ---
 

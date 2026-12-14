@@ -24,7 +24,7 @@ ADAM does export absentee information for Staff and Pupils, although if you do n
 
 ## Getting Started
 
-In order to get started, you will need to [verify your School Information](school-information.md#school-information) stored in ADAM. There are some significant changes to what is required for LURITS reporting and so your are encouraged to go through this information carefully if this is your first SA-SAMS submission. Once entered, it is not likely that you will need to revisit this information on a regular basis.
+In order to get started, you will need to [verify your School Information](school-information.md#school-information) stored in ADAM. The SA-SAMS export relies on it, so you are encouraged to go through this information carefully if this is your first SA-SAMS submission. Once entered, it is not likely that you will need to revisit this information on a regular basis.
 
 Check the school’s information by visiting **Administration → Site Administration → Edit school information**. Pay special attention to the fact that there are three tabs of information and there is information on all of those tabs that needs to be completed.
 
@@ -113,7 +113,7 @@ The chosen principal must be employed on the export date and must have the **Pos
 
 If no principal has been chosen, or the chosen person is no longer on the staff, ADAM guesses. For the School Information page, it takes a current staff member with the **Post Level** Principal, or failing that a current administrator. For any other profile, it takes the principal of the School Information page. The verification report names the person ADAM has guessed. Choose the principal to stop the guessing.
 
-The LURITS export, the KZN EMIS export and the Clever sync also take the principal’s name from the person chosen on the School Information page.
+The KZN EMIS export and the Clever sync also take the principal’s name from the person chosen on the School Information page.
 
 ### Recording a new principal
 
@@ -121,7 +121,7 @@ When the school appoints a new principal, update both people’s staff records.
 
 For the **new principal**:
 
-1.  Click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Edit a staff member’s information**”. Choose the new principal.
+1.  Click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Edit a staff member’s details**”. Choose the new principal.
 2.  Under **Employment Information**, set **Post Level** to **Principal**.
 3.  Set **Personnel Category** to the category your school uses for the principal. That category’s SA-SAMS equivalent must be “Principal”.
 4.  Check that **Nature of Appointment** is not **Not Employed**. ADAM leaves anybody marked **Not Employed** out of the SA-SAMS export.
@@ -174,7 +174,7 @@ ADAM also checks:
 -   **School Info**: the details of the school being exported, such as its school name, telephone number and EMIS number. Each error links to the page where the value is corrected: the School Information page for the default profile, or the profile’s own page.
 -   **School Profiles**: that no other profile has the same EMIS number.
 -   **Principal**: that a principal has been chosen and is still on the staff. If not, the report names the person ADAM has guessed. The report also shows an error when the principal is not employed on the export date, has a **Nature of Appointment** of Not Employed, or does not have the **Post Level** Principal. See [The School Principal](#the-school-principal).
--   **Pupil LURITS Numbers**: pupils whose LURITS number contains anything other than digits, such as a date typed into the field by mistake. The report shows the value that is stored. SA-SAMS stores the LURITS number as a number, so ADAM sends such a pupil to SA-SAMS without one, as 999999999, the number SA-SAMS uses for a learner with no LURITS number. The pupil and their absences and subjects are still exported. Correct the **LURITS Number** on the pupil’s record (**Pupils → Pupil Administration → Edit a pupil’s information**), or clear it if the pupil has none. A pupil with no LURITS number is not listed.
+-   **Pupil LURITS Numbers**: pupils whose LURITS number contains anything other than digits, such as a date typed into the field by mistake. The report shows the value that is stored. SA-SAMS stores the LURITS number as a number, so ADAM sends such a pupil to SA-SAMS without one, as 999999999, the number SA-SAMS uses for a learner with no LURITS number. The pupil and their absences and subjects are still exported. Correct the **LURITS Number** on the pupil’s record (**Pupils → Pupil Administration → Edit a pupil’s details**), or clear it if the pupil has none. A pupil with no LURITS number is not listed.
 
 ![The Pupil LURITS Numbers check in the verification report, listing a pupil whose LURITS number is a date, with the note that the export sends 999999999 in its place](assets/screenshots/sa-sams-export/sa-sams-export-10.png)
 
