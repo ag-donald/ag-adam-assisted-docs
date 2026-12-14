@@ -310,7 +310,7 @@ Please see [SMS Service](sms-services.md#sms-services) elsewhere in this manual.
 
 ## Messaging a Pupil’s Teachers
 
-It is very useful to be able to message the teachers of a single pupil. To do this, navigate to **Pupils → Messaging and Communications → Send email to a pupil’s teachers**.
+It is very useful to be able to message the teachers of a single pupil. To do this, navigate to **Pupils → Messaging and Communications → Email pupils’ teachers**.
 
 Type in the name of a pupil and click on the **Next** button:
 

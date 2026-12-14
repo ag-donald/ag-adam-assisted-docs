@@ -4,7 +4,7 @@ description: How to export ADAM data to CSV, edit it safely in Excel and import 
 
 # Importing and Exporting Data
 
-ADAM can import and export data directly from a number of tables in the database using CSV (Comma Separated Variable) files. These files are easily edited and manipulated in Excel which can then be imported into ADAM.
+ADAM can import and export data directly from a number of tables in the database using CSV (Comma Separated Values) files. These files are easily edited and manipulated in Excel which can then be imported into ADAM.
 
 ## CSV Export
 
@@ -86,7 +86,7 @@ You can sort your file and move columns around - ADAM will use the column header
 
 ### An Important Note About Working With CSV Files in Microsoft Excel and other Spreadsheets
 
-“CSV” means “Comma Separated Variable”. These files are structured as very simple files that have each value separated by a comma (sometimes a semi-colon). In fact, a CSV file can be opened and edited in a simple text editor, such as Notepad. These files are purposefully simple to allow for maximum compatibility between different editors.
+“CSV” means “Comma Separated Values”. These files are structured as very simple files that have each value separated by a comma (sometimes a semi-colon). In fact, a CSV file can be opened and edited in a simple text editor, such as Notepad. These files are purposefully simple to allow for maximum compatibility between different editors.
 
 #### The problem:
 
@@ -291,7 +291,7 @@ The following is an example of a file used for import:
 
 ### Finding the reason\_id values
 
-Navigate to **Administration → Absentee Administration → Edit the absentee reasons**. Click on the **edit** option next to each and notice the address bar end with the text &id=.... The digits that are shown there represent the id number of the reason. This is illustrated below, where the reason\_id value is set to 1.
+Navigate to **Administration → Absentees → Edit the absentee reasons**. Click on the **edit** option next to each and notice the address bar end with the text &id=.... The digits that are shown there represent the id number of the reason. This is illustrated below, where the reason\_id value is set to 1.
 
 ![The Edit Absentee Reason page, with the end of the browser address bar, &id=1, circled to show the reason's id number](assets/screenshots/importing-and-exporting-data/importing-and-exporting-data-21.png)
 

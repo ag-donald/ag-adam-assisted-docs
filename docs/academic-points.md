@@ -8,7 +8,7 @@ Academic Points are an extension of the [Record and Points](records-and-points-a
 
 ## An Overview of Academic Points
 
-Academic Points are awarded for one of three things:
+Academic Points are awarded for one of four things:
 
 1.  Subject Results (marks-based)
 2.  Aggregate Results (marks-based)
@@ -23,7 +23,7 @@ Academic Points can be displayed on a report, or they can be saved to the Record
 
 ## Maintaining the Rule Sets
 
-Navigate to **Reporting → Academic Points → Maintain rule sets**.
+Navigate to **Reporting → Academic Points → Maintain Academic Points rule sets**.
 
 Here you will be shown a list of existing rule sets, if there are any.
 
@@ -62,7 +62,7 @@ Here is an example of a completed rule set:
 
 ### Maintaining Rules
 
-Navigate to **Reporting → Academic Points → Maintain rule sets**.
+Navigate to **Reporting → Academic Points → Maintain Academic Points rule sets**.
 
 Here you will be shown a list of existing rule sets, if there are any.
 

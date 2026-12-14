@@ -16,7 +16,14 @@ Navigate to the **Pupils** tab, and under the **Security** heading is an option 
 
 ![The Manage Pupil Permission Groups page, with the Add new Pupil Permission Group link and tables of active and disabled groups showing the number of Pupils and the edit, disable or enable, permissions and pupils actions](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-01.png)
 
-Next to each group is an option to **edit**, **disable** or manage the **permissions** of the specific groups. At the top of the table is an option to add a new login group.
+The **Pupils** column shows how many pupils are in each group. Next to each group is an option to **edit** it, manage its **permissions**, or list its **pupils**. At the top of the table is an option to add a new login group.
+
+**disable** appears only for a group that has no pupils in it. To disable a group that is in use, first move its pupils to another group:
+
+1.  Click on **pupils** next to the group. ADAM lists every pupil in the group, with their **Current Group** and a **New Group** drop-down.
+2.  Choose a new group for each pupil, or choose one group in **New permission group** at the top to set it for every pupil at once.
+3.  Optionally, add **Notes** to explain the change. They are kept in the pupil’s permission group history.
+4.  Click on **Save changes**.
 
 If a pupil is a member of a disabled group, even though their login will be successful, they will not see anything when they login to ADAM.
 

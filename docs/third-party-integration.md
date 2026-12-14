@@ -173,7 +173,7 @@ Before you can configure Papyrus, please make sure you have completed the steps 
 
 ### Create an API Key for Wonde
 
-Navigate to **Administration → Security Administration → Manage API Tokens**. Click on the option to **Add new API Token**:
+Navigate to **Administration → Security → Manage API Tokens**. Click on the option to **Add new API Token**:
 
 ![The Manage API Tokens page with no tokens yet, and an arrow pointing to the Add new API Token button](assets/screenshots/third-party-integration/third-party-integration-08.png)
 
@@ -207,7 +207,7 @@ Three Data Query Secrets need to be created:
 
 Each secret allows access to specific fields from the ADAM database. Each secret is associated with a unique set of fields that you will need to configure.
 
-Navigate to **Administration → Security Administration → Manage Data Query API Fields**.
+Navigate to **Administration → Security → Manage Data Query API Fields**.
 
 ![The Manage Data Query API Fields page, with a warning about the Protection of Personal Information Act, the Add a new set of fields link and an empty table](assets/screenshots/third-party-integration/third-party-integration-11.png)
 

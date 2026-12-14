@@ -269,21 +269,13 @@ needs a person.
 
 ---
 
-## Email Personal Documents — pictures (`docs/email-personal-documents.md`)
+## Email Personal Documents — picture of a sent set (`docs/email-personal-documents.md`)
 
-The page was written from ADAM PR #643 (`feature/document-emailer`) before it reached the branch the
-screenshot site serves, so it has no pictures. Capture these once the feature is on that branch.
-Emailing a set from the screenshot site queues real mail batches, so ask the user before any send.
+Images 01 and 02 were captured on 2026-12-14 on the development screenshot site
+(`docs.localhost:8125`). Set 3 there (five Grade 9 pupils' documents, not yet sent) is ready for
+this one.
 
-1. `email-personal-documents-01.png`: **Pupils → Messaging and Communications → Email personal
-   documents → Upload documents**. Frame from the **Upload Documents to Email** heading to the
-   **Upload Documents** button, with **Who the documents are for** on **Current pupils**. Place it
-   after the numbered steps under "Uploading the Documents".
-2. `email-personal-documents-02.png`: the email form of a set of about five current pupils' documents,
-   before its first send. Frame from **To** down to **Description**, so that **Audience**,
-   **Document Repository Category** and **Description** show. Place it after the list of
-   differences under "Emailing a Set".
-3. `email-personal-documents-03.png`: the set's page of the same set after one send to
+1. `email-personal-documents-03.png`: the set's page of the same set after one send to
    **Families**, showing at least one **Queued** row and one **Not sent** row with its reason. Place
    it after the list of outcomes under "The Set's Page". This needs a real send, so it waits until
    the user agrees to one on the screenshot site.
@@ -350,42 +342,6 @@ whose report has been checked at least once: the row with “Checked N times, la
 **Issue a verification code** button. Place it under **Issuing a Verification Code**, before the
 steps.
 
-## Pupil Reflections — pictures (`docs/pupil-reflections.md`,
-`docs/reflections-a-guide-for-pupils-and-parents.md`)
-
-Both pages were written from ADAM PR #618 (`feature/pupil-reflections`) before it reached the branch
-the screenshot site serves, so they have no pictures. Capture these once the feature is on that
-branch. First create a “Leadership reflection” type (key `leadership`, word limit 200, reader subject
-the Sports House subject), tick it and two academic subjects for one grade in the current period,
-open **Pupil Reflections (for pupils)**, and write a few reflections as pupils of that grade.
-
-1. `pupil-reflections-01.png`: **Administration → Pupil Reflections → Pupil reflection types →
-   edit** for the Leadership reflection. Frame the whole form, **Name** to **Save**. Place it after
-   the list of fields under “Managing Reflection Types”.
-2. `pupil-reflections-02.png`: **Reporting → Reporting Administration → Edit reporting period**, the
-   grade’s tab, from the **Pupil Reflections** heading to **Subject reflections**, with one type and
-   two subjects ticked. Place it after the list under “Choosing What Each Grade Writes”.
-3. `pupil-reflections-03.png`: **Reporting → Pupil Reflections → Read pupil reflections**, the list
-   for the Leadership reflection as a house teacher: the count line and one class table with a
-   written reflection and a “Not written yet.” row. Place it after the second paragraph under
-   “Reading Overall Reflections”.
-4. `pupil-reflections-04.png`: the report entry screen for one pupil in a ticked subject, framed
-   on the **Pupil reflection** block and the comment box below it. Place it under “Reading Subject
-   Reflections”.
-5. `pupil-reflections-05.png`: the pupil profile, **Pupil Reflections** tab, for a reflection that a
-   reader has corrected, so that the **Earlier text** table shows. This needs the **Reflection
-   Editing** time frame open. Place it after the second paragraph under “The Pupil Profile”.
-6. `reflections-a-guide-for-pupils-and-parents-01.png`: the pupil portal **Reflections** page with
-   the “Reflections for … must be written before …” message and the **edit** link. Place it after
-   the paragraphs under “Finding Your Reflections”.
-7. `reflections-a-guide-for-pupils-and-parents-02.png`: the edit form with the Leadership
-   reflection and one subject, showing the instructions, the word count and “Maximum 200 words.”.
-   Place it after the steps under “Writing Your Reflections”.
-
-The feature also changes two existing pictures in `docs/reporting-period-administration.md`:
-`reporting-period-administration-08.png` (**Other Settings** now has the **Pupil Reflections**
-heading) and `reporting-period-administration-09.png` (the time frames list gains **Pupil
-Reflections (for pupils)**). Recapture both at the same time.
 ## Google Classroom — pictures of the connected screens (`docs/google-classroom.md`)
 
 These screens show what ADAM read from, or changed in, Google Classroom, so they appear only when
@@ -569,24 +525,9 @@ change it with the picture.
 
 Found while writing the glossary and fixing “see above” references. Check each against ADAM first.
 
-- **LURITS:** `lurits.md` says ADAM no longer submits to LURITS, but `school-information.md` and
-  `sa-sams-export.md` still refer to “the LURITS export”.
 - **Grades:** `grade-settings.md` says -3 to 12; `api-reporting.md` says -3 to 13 (Post Matric).
-- **Roll calls:** the Role Rules table in `roll-calls.md` says “on-demand (Free) roll calls”, as if
-  the two types were one.
-- **Attendance registers:** `attendance-registers.md` says adding registers ends with 2026;
-  `roll-calls.md` says the whole module goes.
-- **Academic Points:** “one of three things”, followed by four.
-- **Document Repository:** “All uploads are optional and cannot be forced”, then a **Mandatory**
-  setting. Line 9 has a broken “(see page )”.
-- **POPI Act:** called pending in `database-field-management.md` and `pupil-comments.md`, in force
-  in `api-access-to-adam.md`.
-- **Wrong links:** “SA-SAMS exports” in `staff-absentees.md` and `year-end-functions.md` goes to
-  `roll-calls.md`; “publishing date” in `report-publishing.md` goes to time frames, not *Adding a new
-  Reporting Period*.
-- **Cron Service:** says every 5 minutes; the crontab line `* * * * *` runs every minute.
-- **Communication Policies:** gives the ECT Act as 2005; it is believed to be 2002.
-- **CSV:** expanded as “Comma Separated Variable” in two places.
+  Checked 2026-12-14: the **Starting Grade** and **Finishing Grade** settings offer -5 to 25, and
+  ADAM's code names no grade 13. Ask development what the range and grade 13 should be.
 - **References with no target**, left as they were: “the Active Directory/LDAP authentication
   mentioned above” (`moodle-integration.md`), “the actions in the Active section”
   (`family-detail-updates.md`), “categories (see above)” (`database-field-management.md`), “the same
@@ -651,10 +592,6 @@ these:
   way to reach **Book a family**. So staff cannot make the first booking for a family appointment,
   and the page now says a parent must make it in the portal. Decide with development whether the
   link should always show for family events. If it changes, update both sections.
-- `docs/security-administration-for-families-and-pupils.md`, *Managing Login Groups*: the group list
-  now has a **Pupils** column and a **pupils** action, which lists the pupils in the group and moves
-  them to another group. **disable** shows only for a group with no pupils. The page mentions
-  neither.
 
 ---
 
@@ -836,6 +773,17 @@ photograph uploaded as a JPEG is therefore sent as PNG data with `Content-Type: 
 
 `docs/api-pupils.md` already warns readers to treat the data as PNG and not to trust the header.
 Once ADAM sends `image/png`, remove that warning.
+
+## Pupil Reflections — the portal shows the internal period name (for development)
+
+Found while capturing on 2026-12-14 (ADAM `origin/development` 4ad089dce1). The pupil portal's
+**Reflections** page and edit form name the reporting period by its internal name, which staff
+see, instead of the name shown on the portals: period 52 reads “College Michaelmas Term 2026”, not
+“T3 - 2026”. `ReflectionPortalPage::periodName ()` calls `Period::getInternalReportingPeriodName ()`.
+The closing message “Reflections for … must be written before …” and the “Reflections for … have
+closed” message use the same name. `reflections-a-guide-for-pupils-and-parents-01.png` shows the
+internal name; recapture it once the portal uses the public name.
+The fix is phinor/adam#738; recapture once it is merged into `development`.
 
 ## Result and Aggregate Audit — faults found while capturing (for development)
 

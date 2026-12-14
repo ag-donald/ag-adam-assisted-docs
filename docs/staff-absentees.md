@@ -4,7 +4,7 @@ description: How to record staff absences in ADAM, which are sent with SA-SAMS e
 
 # Staff Absentees
 
-ADAM is able to record staff absentee information for staff. This information is largely collected in order to submit it with [SA-SAMS exports](roll-calls.md#roll-calls).
+ADAM is able to record staff absentee information for staff. This information is largely collected in order to submit it with [SA-SAMS exports](sa-sams-export.md#sa-sams-export).
 
 While leave can be recorded on ADAM, it is important to realise that ADAM is not an HR package and thus cannot manage the leave owing to a staff member.
 

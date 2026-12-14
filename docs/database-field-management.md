@@ -8,7 +8,7 @@ While the fields in ADAM are reasonably standard, there might be reason for a sc
 
 ## Sensitive Information
 
-With the arrival of the Protection of Personal Information (POPI) Act in the near future, schools must be able to take responsible care of the data that they are entrusted with.
+Under the Protection of Personal Information (POPI) Act, schools must be able to take responsible care of the data that they are entrusted with.
 
 To manage sensitive information fields, please visit **Administration → Database Administration → Manage personal information fields**.
 

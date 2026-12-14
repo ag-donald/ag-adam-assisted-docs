@@ -16,13 +16,13 @@ Administrators should be careful to follow the [Quick Start Guide](quick-start-g
 
 Depending on the phase you teach and the reporting comments you are writing, it might be useful to write your report comments in different views. For example:
 
-A Foundation Phase teacher might want to write the comments and enter data for each pupil across multiple different areas of assessment (these would be captured on ADAM as different classes). As such, this FP teacher could report via **Reporting → Report Comments → Report comments (by pupil)**.
+A Foundation Phase teacher might want to write the comments and enter data for each pupil across multiple different areas of assessment (these would be captured on ADAM as different classes). As such, this FP teacher could report via **Reporting → Reporting → Report comments (by pupil)**.
 
 Notice, in the image below, that we are looking at a report belonging to Alessandro Kannemeyer. At the top we have his set of English report results (his teacher in Mr Dicey). Below this, we have his Business Studies report (his teacher is Mr Nkosi):
 
 ![The report comments (by pupil) screen for one pupil, with a block for each subject showing the outcome levels, the Term, Year-to-Date and Level marks, the comment box, a Last edited line and a Save button](assets/screenshots/report-comments/report-comments-01.png)
 
-A Senior or FET Phase teacher might find it better to write the report comments of a single class at once and could report via **Reporting → Report Comments → Report comments (by class)**.
+A Senior or FET Phase teacher might find it better to write the report comments of a single class at once and could report via **Reporting → Reporting → Report comments (by class)**.
 
 Look at the diagram below. Here we are looking at Mr Dicey’s English class. Notice that we start with Alessandro Kannemeyer and that the information is the same as in the previous illustration:
 
@@ -183,7 +183,7 @@ Note that these corrections are case-sensitive, so writing “^heshe” would pr
 
 ### Customising the Autocorrection List
 
-ADAM Administrators can navigate to **Reporting → Report Comments → Manage autocorrection list**.
+ADAM Administrators can navigate to **Reporting → Reporting Administration → Manage autocorrection list**.
 
 Two lists are shown - one with enabled and another with disabled autocorrections. These can be moved between lists by using the “enable / disable” options that appear to the right of each autocorrection.
 

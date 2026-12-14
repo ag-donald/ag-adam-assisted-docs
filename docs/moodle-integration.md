@@ -54,7 +54,7 @@ The ADAM authentication plugin needs to be installed. This plugin is not publicl
 
 ### Configuring ADAM to allow Authentication
 
-While logged on to ADAM with a site administrator account, navigate to **Administration → Security Administration → Manage API Tokens**.
+While logged on to ADAM with a site administrator account, navigate to **Administration → Security → Manage API Tokens**.
 
 Click on the option to **Add a new API Token**.
 

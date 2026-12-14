@@ -85,7 +85,7 @@ While similar to the permissions described for [commenting](#commenting-on-pupil
 
 ### Choosing Which Grades Should Set Goals
 
-In the reporting period settings, **Reporting → Reporting Period Administration → Edit reporting period**, each grade has a new setting at the bottom determining which grades should set their goals or not:
+In the reporting period settings, **Reporting → Reporting Administration → Edit reporting period**, each grade has a new setting at the bottom determining which grades should set their goals or not:
 
 ![The bottom of a grade's reporting period settings, with an arrow pointing to the Enable Goals setting set to Yes, above the Save reporting period button](assets/screenshots/goal-setting/goal-setting-03.png)
 
@@ -94,7 +94,7 @@ In the reporting period settings, **Reporting → Reporting Period Administratio
 
 ### Creating a Time Frame
 
-Once pupils have the correct permissions to capture their Goals, they will need a reporting timeframe opened that gives them a window of time in which to do this. The reporting timeframe, like all others, can be set via **Reporting → Reporting Period Administration → Edit reporting period timeframes**.
+Once pupils have the correct permissions to capture their Goals, they will need a reporting timeframe opened that gives them a window of time in which to do this. The reporting timeframe, like all others, can be set via **Reporting → Reporting Administration → Edit reporting period time frames**.
 
 At the bottom of the list of time frames available is **Capture Goals (for pupils)**:
 

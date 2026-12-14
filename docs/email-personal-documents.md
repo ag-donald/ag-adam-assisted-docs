@@ -54,6 +54,8 @@ On the **Email Personal Documents** page, click **Upload documents**. The page *
 2.  In **Choose documents**, select the files, or a ZIP file of them. Name each file so that ADAM can find its person, as described in [Naming of Documents](document-repository.md#naming-of-documents). The page lists the same rules, and the limits on the number and size of files your server accepts.
 3.  Click **Upload Documents**.
 
+![The Upload Documents to Email page, with the rules for naming files, the upload limits, Who the documents are for set to Current pupils, the Choose documents field and the Upload Documents button](assets/screenshots/email-personal-documents/email-personal-documents-01.png)
+
 ADAM leaves out any file it does not accept, cannot read, or that is larger than the email size limit. A warning names those files. If none of the files can be used, ADAM returns you to the form.
 
 ## Checking the Matches
@@ -97,6 +99,8 @@ On the set’s page, click **Email these documents**. The form is the Messaging 
 -   **Document Repository Category** and **Description** appear on the first email of a set, and both are required. ADAM files each document in this category, linked to its pupil or staff member, when the set is first emailed. The description starts as a copy of the **Message Subject** and follows it until you type your own. On later emails the form shows the category the documents are filed in instead.
 -   **Attachments** says that each person’s own document from the set is attached. You may add common attachments as well. They go to everybody. A common attachment can be removed with its **Remove** link, and the maximum total size applies to them, as described under **Attachments** in [Choosing an audience](messaging-centre.md#choosing-an-audience).
 -   The merge codes are the pupil codes for a set of pupils’ documents, and the staff codes for a set of staff documents.
+
+![The top of the email form for a set of five pupils’ documents, showing To, Send email message on behalf of, the Audience options, the Document Repository Category and the Description](assets/screenshots/email-personal-documents/email-personal-documents-02.png)
 
 If the set was emailed before, a warning above the form says so, for example “This set was already emailed to families on 12 March 2027.”
 

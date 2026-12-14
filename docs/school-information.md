@@ -1,10 +1,10 @@
 ---
-description: How to check the school information used for LURITS and SA-SAMS reports, and how to set the school's principal in ADAM.
+description: How to check the school information used for SA-SAMS and EMIS exports, and how to set the school's principal in ADAM.
 ---
 
 # School Information
 
-This section controls the information used in administrative reports for systems such as LURITS and SA-SAMS.
+This section controls the information used in administrative reports for systems such as SA-SAMS and EMIS.
 
 Check the school’s information by visiting **Administration → Site Administration → Edit school information**. Pay special attention to the fact that there are three tabs of information and there is information on all of those tabs that needs to be completed.
 
@@ -16,4 +16,4 @@ If your school is registered with the Department of Basic Education as more than
 
 The **School Info** tab has a **Principal Details** heading, with one field: **Principal**. Choose the staff member who is the school’s principal from the list of current staff. Change it whenever the school has a new principal.
 
-The SA-SAMS export, the LURITS export, the KZN EMIS export and the Clever sync take the principal’s name from this person’s staff record. In the SA-SAMS export, every other educator with the post level Principal is sent as a Deputy Principal. See [The School Principal](sa-sams-export.md#the-school-principal) on the SA-SAMS Export page.
+The SA-SAMS export, the KZN EMIS export and the Clever sync take the principal’s name from this person’s staff record. In the SA-SAMS export, every other educator with the post level Principal is sent as a Deputy Principal. See [The School Principal](sa-sams-export.md#the-school-principal) on the SA-SAMS Export page.

@@ -40,7 +40,7 @@ It is possible to choose which permission groups are sent alerts. For example, y
 
 ## Setting Alerts for Login Groups
 
-Navigate to **Families → Security → Manage Family Alerts**.
+Navigate to **Families → Messaging Administration → Manage Family Alerts**.
 
 ![The Family Alert Configuration table, with one row per pupil login permission group and a tick box for each kind of alert.](assets/screenshots/family-alerts/family-alerts-02.png)
 
@@ -79,7 +79,7 @@ The alert is assembled from records that already exist elsewhere in ADAM, so its
 
 ### Absentee Records
 
-Only absentee reasons that are marked for alerting are ever reported to parents. Navigate to **Administration → Absentee Administration → Edit the absentee reasons**. The **Family Alerts** column shows, at a glance, which reasons currently qualify.
+Only absentee reasons that are marked for alerting are ever reported to parents. Navigate to **Administration → Absentees → Edit the absentee reasons**. The **Family Alerts** column shows, at a glance, which reasons currently qualify.
 
 ![The list of absentee reasons, with a Family Alerts column showing Yes or No against each reason.](assets/screenshots/family-alerts/family-alerts-04.png)
 
@@ -103,7 +103,7 @@ Two things about roll call are worth knowing:
 
 ### Records and Points
 
-Records and points follow the same setting that decides whether a category is shown on the Parent Portal. Navigate to **Administration → Pastoral Administration → Edit the Records and Points categories**, click **edit** next to a category, and look at **Publish to parents and pupils**.
+Records and points follow the same setting that decides whether a category is shown on the Parent Portal. Navigate to **Administration → Records and Points → Edit the Records and Points categories**, click **edit** next to a category, and look at **Publish to parents and pupils**.
 
 ![The Publish to parents and pupils and Show teacher name to parents and pupils settings on a Records and Points category.](assets/screenshots/family-alerts/family-alerts-06.png)
 
@@ -115,7 +115,7 @@ There are three options, and each behaves differently in the alert:
 
 Three more things shape what the parent sees:
 
--   Categories in a group marked **Sensitive** are never included in an alert, whatever their publishing setting. Groups are managed under **Administration → Pastoral Administration → Edit the Records and Points category groups**. See [Managing Records and Points Category Groups](records-and-points-administration.md#managing-records-and-points-category-groups).
+-   Categories in a group marked **Sensitive** are never included in an alert, whatever their publishing setting. Groups are managed under **Administration → Records and Points → Edit the Records and Points category groups**. See [Managing Records and Points Category Groups](records-and-points-administration.md#managing-records-and-points-category-groups).
 -   For a points category, the entry is prefixed with the number of points awarded, so a parent sees “3 x Merit” rather than just “Merit”.
 -   **Show teacher name to parents and pupils**, on the same screen, decides whether the alert names the teacher who added the record. Set to **No**, the alert leaves the teacher out, as the portal does.
 

@@ -45,7 +45,7 @@ The stages work in sequence, as follows:
 
 Notice, that on re-registration, all pupils become applicants once again.
 
-It is possible, in the case of Applicants and Alumni to move between active and inactive statuses using feature provided on the “**Admissions**” tab under the “**Enrolment Administration**” heading: “**Manage admissions**”. On this page are two options: one is to manage the registration statuses of admissions pupils and the other is to manage the registration statuses of alumni. It is possible, here, to simply change the statuses as one chooses.
+It is possible, in the case of Applicants and Alumni, to move between active and inactive statuses. For applicants, use **Admissions → Enrolment Administration → Edit admissions pupils’ registration records**. For alumni, use **Alumni → Registration Statuses → Manage active alumni statuses**, or **Manage inactive pupils’ statuses** for pupils who have left. It is possible, here, to simply change the statuses as one chooses.
 
 > [!WARNING]
 > Current pupils cannot simply change from an inactive to an active status and must be re-registered and enrolled as normal. Please see [Re-registering a Pupil](#re-registering-a-pupil).
@@ -172,7 +172,7 @@ Occasionally it is necessary to change a pupil’s date of entry. This can be do
 
 It is possible to change the proposed date of entry for any pupils who are not offered places at your school and so keep them on the waitlist for the following year.
 
-Navigate to **Admissions → Enrolment Administration → Manage admissions**. On this page, select the option to **Roll over entry years**.
+Navigate to **Admissions → Enrolment Administration → Roll over admissions entry years**.
 
 ![The Roll-over entry years page, with the Applicant and Waitlist statuses selected but not CONFIRMED ADMISSION, Current year of entry 2018, Roll-over to year 2019, Old pupils to register as Withdrawn Applicant, and the Confirm roll-over button](assets/screenshots/enrolment-process/enrolment-process-13.png)
 
@@ -225,13 +225,13 @@ Pupils can be deregistered from their information page, in the **Admissions Reco
 
 Once selected, you will be given an opportunity to choose the reason for the deregistration, give a date and make any notes that you may require.
 
-The same effect can be achieved by navigating to **Admissions → Enrolment Administration → Deregister a pupil**. You will be asked to first search for a pupil. In the subsequent screen, provide the new registration status, the date of exit and any notes surrounding the change in registration.
+The same effect can be achieved by navigating to **Admissions → Pupil Administration → Deregister a pupil**. You will be asked to first search for a pupil. In the subsequent screen, provide the new registration status, the date of exit and any notes surrounding the change in registration.
 
 ![The Deregister a pupil page, showing the New Registration Status, Exit Date and Notes fields and the Deregister button](assets/screenshots/enrolment-process/enrolment-process-17.png)
 
 ### Deregistering pupils in bulk
 
-Navigate to **Admissions → Enrolment Administration → Deregister pupils in bulk**.
+Navigate to **Admissions → Pupil Administration → Deregister pupils in bulk**.
 
 ![The Deregister Pupils in Bulk page, showing the Registration Status drop-down list and the Next button](assets/screenshots/enrolment-process/enrolment-process-18.png)
 

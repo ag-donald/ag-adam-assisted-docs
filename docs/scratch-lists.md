@@ -20,38 +20,38 @@ To generate these lists, navigate to the appropriate sections:
 
 -   Class lists:
 
--   The class lists of a single teacher: **Classes → Scratch Lists → A teacher’s class lists**
--   The class lists of the different classes in a subject (e.g. all the English classes): **Classes → Scratch Lists → A subject’s class lists** or **Subjects → Scratch Lists → A subject’s class lists**. It is also possible to produce *all* the academic (or “Sport”, or “General” -- any subject category) class lists by using the option on **Subjects → Scratch Lists → A subject category’s class lists**
--   The eldest children (in the school) by class: **Classes → Scratch Lists → Eldest children by class**
--   Historical class lists (only by subject): **Classes → Scratch Lists → Historical class lists**
+-   The class lists of a single teacher: **Classes → Lists and Labels → A teacher’s class lists**
+-   The class lists of the different classes in a subject (e.g. all the English classes): **Classes → Lists and Labels → A subject’s class lists** or **Subjects → Lists and Labels → A subject’s class lists**. It is also possible to produce *all* the academic (or “Sport”, or “General” -- any subject category) class lists by using the option on **Subjects → Lists and Labels → A subject category’s class lists**
+-   The eldest children (in the school) by class: **Classes → Lists and Labels → Eldest children by class**
+-   Historical class lists (only by subject): **Classes → Lists and Labels → Historical class lists**
 
 -   Subject Lists:
 
--   All the class lists of a single subject (e.g. all the English classes): **Classes → Scratch Lists → A subject’s class lists** or **Subjects → Scratch Lists → A subject’s class lists**
--   All the pupils registered for a subject in a grade (e.g. All of the Grade 11 Mathematics pupils): **Subjects → Scratch Lists → A subject’s list by grade.**
+-   All the class lists of a single subject (e.g. all the English classes): **Classes → Lists and Labels → A subject’s class lists** or **Subjects → Lists and Labels → A subject’s class lists**
+-   All the pupils registered for a subject in a grade (e.g. All of the Grade 11 Mathematics pupils): **Subjects → Lists and Labels → A subject’s list by grade.**
 
 -   Grade lists:
 
--   The pupils in one (or more) grades: **Grades → Scratch Lists → Grade List**
+-   The pupils in one (or more) grades: **Grades → Lists and Labels → Grade list**
 
 -   Whole school lists:
 
 -   A whole school list: **Pupils → Lists and Labels → Scratch list (whole school)**
 -   An historic school list: **Pupils → Lists and Labels → Scratch list (whole school, historic)**
 -   A list using filters: **Pupils → Lists and Labels → Scratch list using filters**
--   A list of birthdays in the school (grouped by month): **Pupils → Lists and Labels → Birthday scratch list**
+-   A list of birthdays in the school (grouped by month): **Pupils → Lists and Labels → Birthday List (whole school)**
 
 -   Age Group Lists:
 
--   **Pupils → Scratch Lists → Age Group List** *or* **Grades → Scratch Lists → Age group lists**
+-   **Pupils → Lists and Labels → Age group lists** *or* **Grades → Lists and Labels → Age group lists**
 
 -   Random Lists (e.g. for prizes, or random testing):
 
--   **Pupils → Scratch Lists → Generate random names list** (this is the first step, once generated, you can view the list of names using the option **View previously generated random names list**).
+-   **Pupils → Lists and Labels → Generate random names list** (this is the first step, once generated, you can view the list of names using the option **View previously generated random names list**).
 
 -   Admissions Lists:
 
--   View a list of pupils by registration status: **Pupils → Scratch Lists → View Registration Status scratch List**
+-   View a list of pupils by registration status: **Pupils → Lists and Labels → View Registration Status scratch list**
 -   View Admissions pupils for a particular year, and grade:  **Admissions → Lists and Labels → Admissions scratch lists**
 -   List applicants matching a set of filters: **Admissions → Lists and Labels → Admissions scratch list using filters**
 
@@ -155,13 +155,13 @@ Other common uses are to see which second languages a pupil is registered for. W
 
 Where a pupil is registered for one of the subjects (say “Afrikaans”) their class details (we’ve chosen “Class Description” above) will appear in the “Afrikaans” column. The Zulu column for that pupil would be empty. The opposite would be true for pupils who take Zulu and not Afrikaans.
 
-This is often used when printing lists for Cycle tests where these tests are written in a registration class venue. The testing teacher would produce scratch lists for each Register Teacher (using the option “**Classes → Scratch Lists → A subject’s scratch lists**” and choose “General / Registration Class” as the subject. In the scratch list options, they would choose to show the registration details of **their** specific subjects. This allows the registration class teacher to see which pupils should be writing that cycle test.
+This is often used when printing lists for Cycle tests where these tests are written in a registration class venue. The testing teacher would produce scratch lists for each Register Teacher (using the option “**Classes → Lists and Labels → A subject’s class lists**” and choose “General / Registration Class” as the subject. In the scratch list options, they would choose to show the registration details of **their** specific subjects. This allows the registration class teacher to see which pupils should be writing that cycle test.
 
 ## Pivot Tables
 
 In order to work through the pivot tables, we will make use of an example to illustrate the functionality. We need to know the number of learners in each grade, broken up be age and gender.
 
--   Because we are looking to summarise information across the whole school, let’s start with a Whole School Scratch List: **Pupils → Scratch Lists → Whole School Scratch List**.
+-   Because we are looking to summarise information across the whole school, let’s start with a Whole School Scratch List: **Pupils → Lists and Labels → Scratch list (whole school)**.
 -   Choose the **Output** for the scratch list to be **Pivot Table**.
 -   In the field options, choose the fields that we want to summarise by: tick the boxes for Age Group, Gender and Grade Text (there are other fields that show similar information - we would not choose “Age” for example, because that includes the pupils’ age in years and days which is too details for our analysis).
 -   Click on the **Show List** button.

@@ -10,7 +10,7 @@ Because this is some of the most sensitive information a school holds, almost ev
 
 ## A Pupil’s Medical Records
 
-Navigate to **Pupils → Medical Records → Pupil Medical Records** and search for the pupil, or open any pupil’s profile and click on **medical records**.
+Navigate to **Pupils → Medical → Pupil Medical Records** and search for the pupil, or open any pupil’s profile and click on **medical records**.
 
 The top of the page shows a summary, drawn from the pupil’s own record:
 
@@ -49,7 +49,7 @@ A consultation is a single visit to the sick bay. It records who was seen, when,
 
 ### Recording a Consultation for a Pupil
 
-Navigate to **Pupils → Medical Records → Add a Medical Consultation for a Pupil** and search for the pupil, or click **Add a new Consultation** on the **Consultations** tab of the pupil’s medical records.
+Navigate to **Pupils → Medical → Add a Medical Consultation for a Pupil** and search for the pupil, or click **Add a new Consultation** on the **Consultations** tab of the pupil’s medical records.
 
 ADAM shows the pupil’s photograph and, alongside the form, a panel of their **Allergies and Chronics** and **Chronic Medication**, so that whoever is treating the pupil can see the standing conditions before deciding what to give them.
 
@@ -86,7 +86,7 @@ ADAM confirms with “The medical consultation was added successfully.” and of
 
 ### Consultations for Staff
 
-Navigate to **Staff → Medical Records → Add a Medical Consultation for a Staff Member**. The form is the same one, minus the allergies panel.
+Navigate to **Staff → Medical → Add a Medical Consultation for a Staff Member**. The form is the same one, minus the allergies panel.
 
 Staff consultations are visible on the staff member’s own profile — see [Medical Records for Staff](#medical-records-for-staff).
 
@@ -94,7 +94,7 @@ Staff consultations are visible on the staff member’s own profile — see [Med
 
 A consultation can also be recorded against a [chargeable entity](medical-stock.md#chargeable-entities) — a visiting team, a hostel or anybody else who is neither a pupil nor a member of staff.
 
-Navigate to **Administration → Medical Administration → Add Consultation for Chargeable Entity**. To see what has already been recorded, use **View All Consultations for Chargeable Entities** on the same menu.
+Navigate to **Administration → Medical → Add Consultation for Chargeable Entity**. To see what has already been recorded, use **View All Consultations for Chargeable Entities** on the same menu.
 
 ### Editing and Deleting a Consultation
 
@@ -102,7 +102,7 @@ Staff who hold **Edit and Delete Medical Consultations** see an **edit** option 
 
 ### The Consultation Report
 
-Navigate to **Pupils → Medical Records → Consultation Report**. Choose a **Start Date** and **End** — which default to the current month — together with the **Consultation Type** and **Charge Type** you want included, then click **View Report**.
+Navigate to **Pupils → Medical → Consultation Report**. Choose a **Start Date** and **End** — which default to the current month — together with the **Consultation Type** and **Charge Type** you want included, then click **View Report**.
 
 The report lists every matching consultation for the period, which is how a school answers questions such as how many pupils were treated for a particular condition during a term.
 
@@ -120,7 +120,7 @@ The tab lists each record with its **Description**, **Group**, **Category** and 
 
 ### Managing the List of Ailments
 
-Navigate to **Administration → Medical Administration → Manage Medical Ailments**.
+Navigate to **Administration → Medical → Manage Medical Ailments**.
 
 Each ailment has a **Description**, a **Category** and a **Group**, and a **Report on this Ailment** setting. The category and group are how a long list stays usable — both the pupil’s ailment list and the consultation **Diagnosis** list are organised by them.
 
@@ -139,7 +139,7 @@ The tab lists each record with its **Description**, **Category** and **Effective
 
 ### Managing the List of Chronic Medications
 
-Navigate to **Administration → Medical Administration → Manage Chronic Medication**. Each entry has a **Description** and a **Category**. An entry can only be deleted while no pupil has been given it; after that it must be kept so that the pupils’ records still make sense.
+Navigate to **Administration → Medical → Manage Chronic Medication**. Each entry has a **Description** and a **Category**. An entry can only be deleted while no pupil has been given it; after that it must be kept so that the pupils’ records still make sense.
 
 ## Operations and Vaccinations
 
@@ -153,7 +153,7 @@ On the **Operations and Vaccinations** tab of the pupil’s medical records, cli
 
 ### Managing the List of Operations and Vaccinations
 
-Navigate to **Administration → Medical Administration → Manage Medical Operations and Vaccinations**.
+Navigate to **Administration → Medical → Manage Medical Operations and Vaccinations**.
 
 Each entry has a **Category**, a **Description** and a **Step**. The category is chosen from those already in use.
 
@@ -166,7 +166,7 @@ The **Step** is for a procedure given in stages — enter the number or name of 
 
 An attendant is whoever conducts a consultation or an examination: the school nurse, a visiting doctor, a physiotherapist.
 
-Navigate to **Administration → Medical Administration → Manage Medical Attendants**. Each attendant has a **Title**, **First Name**, **Last Name** and **Phone Number**, and an **External** setting that marks somebody who is not employed by the school.
+Navigate to **Administration → Medical → Manage Medical Attendants**. Each attendant has a **Title**, **First Name**, **Last Name** and **Phone Number**, and an **External** setting that marks somebody who is not employed by the school.
 
 Attendants can be disabled rather than deleted, which keeps them on historical records while taking them out of the list offered on new consultations. Do this when a nurse leaves rather than removing them.
 
@@ -174,7 +174,7 @@ Attendants can be disabled rather than deleted, which keeps them on historical r
 
 A cause records *how* something happened, as against the diagnosis, which records *what* it is: a fall in the playground, a rugby tackle, a reaction to food. Recording it separately is what lets a school notice that a particular fixture or a particular piece of equipment keeps producing injuries.
 
-Navigate to **Administration → Medical Administration → Manage Medical Causes** to maintain the list. Causes appear in the **Cause** field on every consultation.
+Navigate to **Administration → Medical → Manage Medical Causes** to maintain the list. Causes appear in the **Cause** field on every consultation.
 
 ## Medical Examinations
 
@@ -188,7 +188,7 @@ To view a history of a pupil’s medical examinations, visit the pupil’s profi
 
 ### Managing the Medical Examinations
 
-To add, or remove Medical Examinations, navigate to **Administration → Medical Administration → Manage Medical Examination Types**.
+To add, or remove Medical Examinations, navigate to **Administration → Medical → Manage Medical Examination Types**.
 
 ![The Manage Medical Examination Types page, with an Add new Medical Examination Type button and a list of types showing Parent/Pupil Completion and Parent/Pupil Summary, each with edit, disable and metrics buttons](assets/screenshots/medical-module/medical-module-02.png)
 
@@ -242,7 +242,7 @@ To add or remove metrics, please see [Managing the Metrics](#managing-the-metric
 
 ### Managing the Metrics
 
-Navigate to **Administration → Medical Administration → Manage Medical Examination Measurements**.
+Navigate to **Administration → Medical → Manage Medical Examination Metrics**.
 
 ![The Manage Medical Examination Metrics list, with an Add new Medical Examination Metric button and metrics such as BMI, Height, Temperature and Weight with their units and edit buttons](assets/screenshots/medical-module/medical-module-06.png)
 
@@ -306,7 +306,7 @@ The off sport list records pupils who have been excused from sport, for how long
 
 ### Viewing the Off Sport List
 
-Navigate to **Pupils → Medical Records → View the Off Sport List**.
+Navigate to **Pupils → Medical → View the Off Sport List**.
 
 The list shows current and forthcoming entries — anything that has already ended drops off it — with the pupil’s **Surname**, **Firstname**, **Class** and **Grade**, the **Start** and **End** dates, the **Location**, **Type**, and the **Absent**, **Concussion** and **Antibiotics** flags, together with any **Comments**.
 
@@ -316,7 +316,7 @@ Above the table are dropdown filters for **Class**, **Grade**, **Location**, **T
 
 ### Adding a Pupil to the Off Sport List
 
-Navigate to **Pupils → Medical Records → Add a Pupil to the Off Sport List**, click **Add a new off-sport entry** on the **Off Sport** tab of a pupil’s medical records, or follow the link offered after saving a consultation.
+Navigate to **Pupils → Medical → Add a Pupil to the Off Sport List**, click **Add a new off-sport entry** on the **Off Sport** tab of a pupil’s medical records, or follow the link offered after saving a consultation.
 
 Record:
 
@@ -345,13 +345,13 @@ See [Roll Calls](roll-calls.md#roll-calls) for how planned absences behave.
 
 ### Managing Off Sport Types and Locations
 
-Navigate to **Administration → Medical Administration → Manage Off Sport Types** to maintain the reasons. Each type’s **Default 'Absent' for new records** is the value the off sport form puts into **Counts as Absent for Roll Call** when that type is chosen. **Manage Off Sport Locations**, in the same menu, maintains the places a pupil can be sent.
+Navigate to **Administration → Medical → Manage Off Sport Types** to maintain the reasons. Each type’s **Default 'Absent' for new records** is the value the off sport form puts into **Counts as Absent for Roll Call** when that type is chosen. **Manage Off Sport Locations**, in the same menu, maintains the places a pupil can be sent.
 
 ### Off Sport Alerts
 
 An off sport alert emails staff a list of the pupils who are off sport today, with their **Name**, **Class**, **From** and **To** dates and any **Notes**. Each alert watches one off sport type, so a school can treat concussion differently from a sprained ankle.
 
-Off sport alerts are set up on the **Staff Alerts** page, with the school’s other staff alerts. Navigate to **Administration → Messaging Administration → Staff Alerts**. **Administration → Medical Administration → Manage Off Sport Alerts** opens the same page. Under **Off-sport alerts**, add one copy for each off sport type that staff need to be told about, and choose for each copy its days and times, its recipients and how it is sent.
+Off sport alerts are set up on the **Staff Alerts** page, with the school’s other staff alerts. Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Off-sport alerts**, add one copy for each off sport type that staff need to be told about, and choose for each copy its days and times, its recipients and how it is sent.
 
 To give each coach a list of only the pupils they coach, choose **Subject teachers** as the recipients and limit them to the sport subjects. A coach also needs the **Receive off-sport alerts**, **View Off Sport** or **View medical information** permission, or ADAM does not send them the alert.
 
@@ -361,7 +361,7 @@ Everything about these alerts is described in [Off-sport Alerts](staff-alerts.md
 
 The medical report is a printable summary of a pupil’s medical information, with their photograph — the thing a teacher takes on tour, to a match or on a camp.
 
-Navigate to **Pupils → Lists and Labels → Medical report**. Choose a subject and then the classes you want, or reach the report with a pupil already chosen by clicking **Medical Report** on their medical records page.
+Navigate to **Pupils → Medical → Medical report**. Choose a subject and then the classes you want, or reach the report with a pupil already chosen by clicking **Medical Report** on their medical records page.
 
 Before generating it you can:
 

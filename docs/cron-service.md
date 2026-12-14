@@ -4,7 +4,7 @@ description: How the ADAM cron service runs background tasks, how to set it up o
 
 # Cron Service
 
-The Cron service runs every 5 minutes to ensure that background process happen in ADAM. Such processes include:
+The Cron service runs every minute to ensure that background process happen in ADAM. Such processes include:
 
 1.  Regular database snapshots
 2.  Processing the messaging queue
@@ -23,7 +23,7 @@ The following commands should be run to set up the crontab server by an authoris
 ```bash
 sudo crontab -l -u www-data > ~/tempcron
 sudo sed -i "/adam\\/cron\\.php/d" ~/tempcron
-echo "\* \* \* \* \* php /var/www/adam/cron.php > /dev/null" >> ~/tempcron
+echo "* * * * * php /var/www/adam/cron.php > /dev/null" >> ~/tempcron
 sudo crontab -u www-data ~/tempcron
 rm ~/tempcron
 ```
@@ -32,7 +32,7 @@ In order, these commands will:
 
 1.  Get a list of all existing crontab services for the user www-data, stored in a temporary file called “tempcron”.
 2.  Remove any lines with “adam/cron.php” in them.
-3.  Add in the command to run ADAM’s cron task evert 5 minutes. Note that this command assumes that there is only a single school running on the server who’s configuration is located in the “config.ini” file. If this is not the case, please contact us for more information!
+3.  Add in the command to run ADAM’s cron task every minute. Note that this command assumes that there is only a single school running on the server who’s configuration is located in the “config.ini” file. If this is not the case, please contact us for more information!
 4.  Load the modified cron services.
 5.  Remove the temporary file.
 

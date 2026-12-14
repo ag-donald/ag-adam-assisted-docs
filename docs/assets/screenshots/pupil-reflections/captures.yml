@@ -1,0 +1,106 @@
+- image: pupil-reflections-01.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Administration → Pupil Reflections → Pupil reflection types → edit (Leadership reflection, /mod/reflections/types/2/edit)
+  frame:
+    mode: element
+    selectors: main form.formtable (Name to the Save button)
+    padding: 8
+  setup: >
+    Made through ADAM on adam_agent_docs before these captures, as the staff
+    login (Wade Beckley, staff 1) unless stated. Created the "Leadership
+    reflection" type (id 2, key leadership, word limit 200, reader subject
+    House, id 152). On College Michaelmas Term 2026 (period 52), moved the end
+    date from 10 Dec to 18 Dec 2026 and the publish date from 2 Dec 2026 to
+    1 Feb 2027, so that the period is current and unpublished, and ticked
+    Leadership reflection, English Home Language (College) and Mathematics
+    (College) on the Grade 9 tab. Added Pupil Reflections (for pupils) and
+    Reflection Editing windows, Mon 14 Dec 07:00 to Thu 17 Dec 16:00. Gave
+    the Full Access pupil login group Write reflections (pupils) and View
+    reflections (families), and moved five Grade 9 pupils of house class LM7
+    (pupils 5219, 9442, 7864, 7439, 10156) into that group. Pupils 9442, 7864
+    and 7439, then 5219, wrote reflections on the portal. The house teacher
+    (teacher2, staff 476) corrected one word of pupil 7864's Leadership
+    reflection ("swop" to "swap") on the Read pupil reflections page.
+  revert: none
+  note: >
+    Focus and selection cleared before shooting: the Name field is
+    autofocused with its text selected on load.
+
+- image: pupil-reflections-02.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Reporting → Reporting Administration → Edit reporting period → College Michaelmas Term 2026 (/admin/reporting/period/edit/52) → Grade 9 tab
+  frame:
+    mode: span
+    selectors: >
+      The "Pupil Reflections" heading row of the Grade 9 settings table
+      through the "Subject reflections" row (the whole subject list).
+    padding: 8
+  setup: See pupil-reflections-01.png.
+  revert: none
+  note: >
+    The floating "Save reporting period" bar (div.control.is-floating) was
+    hidden with visibility: hidden for the shot, because it sticks over the
+    content. The subject list is long because every grade tab lists all of
+    the school's subjects.
+
+- image: pupil-reflections-03.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff (teacher2, house teacher of LM7)
+  path: Reporting → Pupil Reflections → Read pupil reflections → College Michaelmas Term 2026, Leadership reflection (/mod/reflections/read/52/2)
+  frame:
+    mode: span
+    selectors: >
+      main h1 (Leadership reflection) through the third "Not written yet."
+      row of the LM7 table. The remaining 15 rows are left out.
+    padding: 8
+  setup: >
+    See pupil-reflections-01.png. Captured before the correction, with four
+    of the 22 Grade 9 pupils in LM7 having written. The Reflection Editing
+    window is open, so the reflections show in text boxes.
+  revert: none
+
+- image: pupil-reflections-04.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Reporting → Report comments (by class) → College Michaelmas Term 2026, English Home Language Grade 9 NJ1 (/admin/report-comments/class/52/4689), first pupil (pupil 9442)
+  frame:
+    mode: element
+    selectors: >
+      The first pupil's .report-reflection and .report-comment, clipped at
+      x 454, y 565, 426 × 275, so that the result boxes above and the comment
+      tools below stay out.
+    padding: 8
+  setup: See pupil-reflections-01.png.
+  revert: none
+
+- image: pupil-reflections-05.png
+  captured: 2026-12-14
+  host: docs.localhost:8125 (ADAM origin/development 4ad089dce1, adam_agent_docs, randomised)
+  as: staff
+  path: Pupils → pupil profile of pupil 7864 → pupil reflections (/admin/pupil/profile/7864/reflections)
+  frame:
+    mode: span
+    selectors: The "College Michaelmas Term 2026" h2 through the Earlier text table.
+    padding: 8
+  setup: >
+    See pupil-reflections-01.png. The Leadership reflection was corrected by
+    the house teacher, so it has one earlier version.
+  revert: none
+- image: pupil-reflections-02.png
+  captured: 2026-12-14
+  as: staff
+  path: As the earlier entry for this image.
+  frame:
+    mode: crop
+    selectors: The earlier capture, cut to 303px after the Academic Literacy row.
+  setup: none
+  revert: none
+  note: >
+    Cropped at Philip's request on 2026-12-14: the full list of about 47
+    subjects made the image 1,238px tall.
