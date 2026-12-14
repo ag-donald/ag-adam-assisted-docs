@@ -783,6 +783,7 @@ see, instead of the name shown on the portals: period 52 reads “College Michae
 The closing message “Reflections for … must be written before …” and the “Reflections for … have
 closed” message use the same name. `reflections-a-guide-for-pupils-and-parents-01.png` shows the
 internal name; recapture it once the portal uses the public name.
+The fix is phinor/adam#738; recapture once it is merged into `development`.
 
 ## Result and Aggregate Audit — faults found while capturing (for development)
 

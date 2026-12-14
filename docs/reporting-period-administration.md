@@ -121,9 +121,13 @@ The next set of options is titled **Calculation Information** and allows you to 
 
 ### Other Settings and Advanced Options
 
-At the bottom, a section on **Other Settings** exists. Here you can toggle the Pupil Goals for the reporting cycle, choose the [pupil reflections](#pupil-reflections) that the grade writes, and show the advanced settings (which are shown below):
+At the bottom, a section on **Other Settings** exists. Here you can toggle the Pupil Goals for the reporting cycle, choose the [pupil reflections](#pupil-reflections) that the grade writes, and show the advanced settings:
 
-![The Other Settings section for a grade with Enable Pupil Goals, the Pupil Reflections heading with one overall reflection and two subjects ticked, and the advanced settings shown, from Mark Review Template to the portal and term mark options](assets/screenshots/reporting-period-administration/reporting-period-administration-08.png)
+![The Other Settings section for a grade with Enable Pupil Goals, and the Pupil Reflections heading with one overall reflection ticked and the first subjects of the list, two of them ticked](assets/screenshots/reporting-period-administration/reporting-period-administration-08.png)
+
+Below the list of subjects, **Show/hide advanced settings…** shows the rest of the grade’s settings:
+
+![The advanced settings of a grade, from Mark Review Template, the comment limit and Learning Outcome options to the mark book, portal and term mark options](assets/screenshots/reporting-period-administration/reporting-period-administration-20.png)
 
 -   If you want to enable the [pupil goals](goal-setting.md#goal-setting) module of ADAM, you can set that option to “Yes”.
 -   The **Mark Review Template** field can be ignored for most circumstances. *Since the early days of ADAM, the default mark review template is able to be adapted to meet most schools’ needs and thus this setting is generally redundant. Leave it set on “(No Report)”.*

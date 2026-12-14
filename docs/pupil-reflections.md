@@ -98,7 +98,7 @@ Go to **Reporting → Reporting Administration → Edit reporting period** and c
 -   **Overall reflections**: a tick box for each reflection type. Each ticked type is asked for once per report. If no types exist yet, ADAM says “No reflection types have been created.” instead.
 -   **Subject reflections**: a tick box for each subject in the grade. The pupil writes one reflection for each ticked subject that they take in this reporting period. Click **Tick every academic subject** to tick all the academic subjects at once.
 
-![The Pupil Reflections settings on a grade’s tab of the Edit a Reporting Period page, with Leadership reflection ticked under Overall reflections and English Home Language and Mathematics ticked under Subject reflections](assets/screenshots/pupil-reflections/pupil-reflections-02.png)
+![The Pupil Reflections settings on a grade’s tab of the Edit a Reporting Period page, with Leadership reflection ticked under Overall reflections and the start of the Subject reflections list, where English Home Language and Mathematics are ticked](assets/screenshots/pupil-reflections/pupil-reflections-02.png)
 
 Click **Save** at the bottom of the page. See [Pupil Reflections](reporting-period-administration.md#pupil-reflections) in the Reporting Period Administration page for where these settings sit among the others.
 

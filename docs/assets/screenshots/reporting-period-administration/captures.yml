@@ -118,3 +118,19 @@
     Re-capture for the new Pupil Reflections (for pupils) and Reflection
     Editing rows. Taken on period 52, the period set up for the reflection
     captures, instead of the earlier image's Term 2, 2026.
+- image: reporting-period-administration-20.png
+  captured: 2026-12-14
+  as: staff
+  path: The same capture as reporting-period-administration-08.png.
+  frame:
+    mode: crop
+    selectors: >
+      Cut from the 2,067px capture of -08: from 8px above the Advanced
+      Settings row to the end of the grade's settings table.
+  setup: See reporting-period-administration-08.png.
+  revert: none
+  note: >
+    -08 was 2,067px tall because the Subject reflections list holds every
+    subject (about 47). Philip asked on 2026-12-14 for it to be cropped, so
+    -08 now ends after the sixth subject (Academic Literacy) and the advanced
+    settings are this separate image.

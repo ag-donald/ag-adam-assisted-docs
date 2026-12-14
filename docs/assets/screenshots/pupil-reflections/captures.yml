@@ -92,3 +92,15 @@
     See pupil-reflections-01.png. The Leadership reflection was corrected by
     the house teacher, so it has one earlier version.
   revert: none
+- image: pupil-reflections-02.png
+  captured: 2026-12-14
+  as: staff
+  path: As the earlier entry for this image.
+  frame:
+    mode: crop
+    selectors: The earlier capture, cut to 303px after the Academic Literacy row.
+  setup: none
+  revert: none
+  note: >
+    Cropped at Philip's request on 2026-12-14: the full list of about 47
+    subjects made the image 1,238px tall.
