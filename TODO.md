@@ -774,17 +774,6 @@ photograph uploaded as a JPEG is therefore sent as PNG data with `Content-Type: 
 `docs/api-pupils.md` already warns readers to treat the data as PNG and not to trust the header.
 Once ADAM sends `image/png`, remove that warning.
 
-## Pupil Reflections — the portal shows the internal period name (for development)
-
-Found while capturing on 2026-12-14 (ADAM `origin/development` 4ad089dce1). The pupil portal's
-**Reflections** page and edit form name the reporting period by its internal name, which staff
-see, instead of the name shown on the portals: period 52 reads “College Michaelmas Term 2026”, not
-“T3 - 2026”. `ReflectionPortalPage::periodName ()` calls `Period::getInternalReportingPeriodName ()`.
-The closing message “Reflections for … must be written before …” and the “Reflections for … have
-closed” message use the same name. `reflections-a-guide-for-pupils-and-parents-01.png` shows the
-internal name; recapture it once the portal uses the public name.
-The fix is phinor/adam#738; recapture once it is merged into `development`.
-
 ## Result and Aggregate Audit — faults found while capturing (for development)
 
 These are ADAM issues found on the screenshot site while writing
