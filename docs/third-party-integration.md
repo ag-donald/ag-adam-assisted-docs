@@ -111,6 +111,8 @@ ADAM stores all changes to pupil and staff information in the change log. By con
 
 ADAM can keep Google Classroom classes in step with its own classes. Please see the separate section on [Google Classroom](google-classroom.md#google-classroom).
 
+ADAM can also keep mailing lists in Google Groups for classes, subjects, grades, teachers, staff and tags. Please see [Google Workspace mailing lists](google-workspace-mailing-lists.md#google-workspace-mailing-lists).
+
 ## Moodle Integration with ADAM
 
 Please see the separate section on [Moodle Integration](moodle-integration.md#moodle-integration).
