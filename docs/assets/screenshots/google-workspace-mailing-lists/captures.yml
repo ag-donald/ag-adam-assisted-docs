@@ -1,0 +1,57 @@
+- image: google-workspace-mailing-lists-01.png
+  captured: 2026-12-17
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f67ade3298, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: Administration → Import & Export → Google Workspace → Mailing list settings
+  frame:
+    mode: span
+    selectors: >
+      From the "Mailing list settings" h1 down to the bottom of the first
+      subject row (Academic Literacy) in #google-list-settings, cut short
+      there: the subject list runs to over 200 rows. Taken with Playwright's
+      page.screenshot clip on a 900×3000 viewport, so that the form's sticky
+      Save bar sat below the clip.
+    padding: 8
+  setup: >
+    Through ADAM's pages: Google domain set to example.com on Google
+    Classroom settings (the mailing list settings refuse to save without
+    it); on Mailing list settings, Keep mailing lists in Google Groups
+    ticked, and On ticked for the class, subject-in-grade pupils, all staff
+    and subject staff lists. Three subjects were ticked, with "maths" as
+    one short name, but they are below the crop. Patterns and who may post
+    left at ADAM's suggestions. The appearance notice's Switch to light was
+    clicked, and focus blurred.
+  revert: >
+    Done after capturing: every tick and the short name cleared and saved,
+    Google domain emptied.
+  note: >
+    Taken with a Playwright script run from node, not the Playwright MCP
+    server: every request to a host other than docs.localhost was aborted,
+    Chromium was launched with LANG, LANGUAGE and LC_ALL set to en_ZA
+    (navigator.languages was en-GB), and the data, Open Sans and light-mode
+    checks passed (emailfromaddress testing+defaultfrom@adam.co.za).
+
+- image: google-workspace-mailing-lists-02.png
+  captured: 2026-12-17
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development f67ade3298, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: Administration → Import & Export → Google Workspace
+  frame:
+    mode: span
+    selectors: >
+      The "Mailing lists" h2 in main and every element after it in main, to
+      the "Nothing yet." under Latest preview of the mailing lists.
+    padding: 8
+  setup: >
+    As for 01 (domain, lists switched on), plus a connection saved on the
+    Connection page from a made-up service account key file
+    (adam-sync@example-project.iam.gserviceaccount.com, a throwaway RSA key
+    made for the purpose and deleted after) acting as admin@example.com.
+    The status page shows its Mailing lists section only with a
+    connection. No test, preview or sync was run, so nothing reached
+    Google.
+  revert: >
+    Done after capturing: the connection removed through Remove the
+    connection, and the settings put back as for 01.
+  note: >
+    Same capture method and checks as 01.

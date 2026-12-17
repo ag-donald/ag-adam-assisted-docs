@@ -53,7 +53,7 @@ When you test the connection with mailing lists switched on, ADAM also reads you
 
 Go to **Administration → Import & Export → Google Workspace** and click **Mailing list settings**.
 
-<!-- screenshot: google-workspace-mailing-lists-01.png -->
+![The Mailing list settings page, with Keep mailing lists in Google Groups ticked, each kind of list with its On tick box, address pattern, who may post and an example address, and the first subject’s Lists for this subject row](assets/screenshots/google-workspace-mailing-lists/google-workspace-mailing-lists-01.png)
 
 1.  Tick **Keep mailing lists in Google Groups**. Nothing is sent to Google yet.
 2.  Tick **On** next to each kind of list that you want.
@@ -151,7 +151,7 @@ ADAM warns: “ADAM will create, change and delete Google groups as the preview 
 
 If you also use Google Classroom, each part starts separately. Starting the mailing lists does not start Google Classroom, and the other way round.
 
-<!-- screenshot: google-workspace-mailing-lists-02.png -->
+![The Mailing lists section of the Google Workspace page, saying that ADAM is not changing the mailing lists yet, with the Lists ADAM manages, Last sync of the mailing lists and Latest preview of the mailing lists headings](assets/screenshots/google-workspace-mailing-lists/google-workspace-mailing-lists-02.png)
 
 ## The Mailing lists section
 
