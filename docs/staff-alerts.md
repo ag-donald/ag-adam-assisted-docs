@@ -57,7 +57,7 @@ Click **Add a copy** under an alert, or click the name of an existing copy. Both
 
 If something on the form is wrong, ADAM shows the form again with your changes and the reasons, and saves nothing until you correct it. ADAM refuses to save a copy that could never match anything, for example one whose off-sport reason has been deleted.
 
-![The top of the form for the Off-sport: Injury copy: its name, Switched on ticked, sent at 13:30 Monday to Friday, Only within term dates ticked, sent by email and to the dashboard inbox, and the Off-sport reason Injury.](assets/screenshots/staff-alerts/staff-alerts-02.png)
+![The top of the form for the Off-sport: Injury copy: its name, Switched on ticked, 13:30 chosen for each day from Monday to Friday, Only within term dates ticked, sent by email and to the dashboard inbox, and the Off-sport reason Injury.](assets/screenshots/staff-alerts/staff-alerts-02.png)
 
 ### Name and Switched On
 
@@ -73,10 +73,14 @@ Under **When it is sent**, choose how the copy is sent in **Send**. Each alert o
 
 | Choice | What happens | Offered by |
 | --- | --- | --- |
-| **At set times on each day of the week** | The copy is sent at the times you give for each day. Give the times as HH:MM, separated by commas, for example `07:30, 13:00`. Leave a day empty to send nothing that day. **Copy Monday to all weekdays** copies Monday’s times to Tuesday to Friday. | Birthday alerts, off-sport alerts |
+| **At set times on each day of the week** | The copy is sent at the times you choose for each day. Click a day’s box and choose one or more times from the list, which offers every quarter of an hour. Type to narrow the list: `13` lists the times from 13:00 to 13:45. Remove a time with the **×** beside it. Leave a day empty to send nothing that day. **Copy Monday to all weekdays** copies Monday’s times to Tuesday to Friday. | Birthday alerts, off-sport alerts |
 | **As soon as each item is raised** | The alert is sent as soon as ADAM has something to send. | Medical examination alerts |
 | **A set number of minutes after the first item** | ADAM waits for the number of **Minutes to wait** after the first item, then sends it. Items that arrive while it waits are sent with it. | Medical examination alerts |
 | **Every set number of minutes** | The copy is sent every **Minutes between sends**. | None of the three alerts on this page |
+
+A send time given before the list was offered, such as 07:20, is kept. It appears in that day’s list beside the quarter hours, already chosen.
+
+![The When it is sent section of the Off-sport: Injury copy: 13:30 is chosen for Monday to Friday, and after typing 13 in Monday’s box the list offers 13:00, 13:15 and 13:45.](assets/screenshots/staff-alerts/staff-alerts-07.png)
 
 ![The When it is sent section of a medical examination alert copy: Send set to A set number of minutes after the first item, Minutes to wait 30, and Only within term dates not ticked.](assets/screenshots/staff-alerts/staff-alerts-05.png)
 
