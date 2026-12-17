@@ -150,7 +150,7 @@ If, however, ADAM gives you the option of entering in a random string of capital
     -   any classes that will be treated differently from their action’s name, such as a Grade 12 class given “Move up with pupils”, which is deleted because Grade 12 is a leaving grade;
     -   every class under its action, with what will happen to it. Click on an action, such as **Delete: 12 classes**, to open its list.
 
-![The roll-over summary, saying nothing has changed yet, listing what the roll-over will do, counting the classes and pupils for each action, and ending with the Go back and Roll over now buttons](assets/screenshots/year-end-functions/year-end-functions-13.png)
+![The roll-over summary, saying nothing has changed yet, listing what the roll-over will do, counting the classes and pupils for each action, and warning about classes in a leaving grade that are deleted although their action moves them up](assets/screenshots/year-end-functions/year-end-functions-13.png)
 
 -   To change what happens to a class, click on **Go back**. ADAM returns to the classes with your choices as you left them.
 -   When you are sure, click on **Roll over now**. This is the step that starts the roll-over, and it cannot easily be undone.
