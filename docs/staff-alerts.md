@@ -57,7 +57,7 @@ Click **Add a copy** under an alert, or click the name of an existing copy. Both
 
 If something on the form is wrong, ADAM shows the form again with your changes and the reasons, and saves nothing until you correct it. ADAM refuses to save a copy that could never match anything, for example one whose off-sport reason has been deleted.
 
-![The top of the form for the Off-sport: Injury copy: its name, Switched on ticked, sent at 13:30 Monday to Friday, Only within term dates ticked, sent by email and to the dashboard inbox, and the Off-sport reason Injury.](assets/screenshots/staff-alerts/staff-alerts-02.png)
+![The top of the form for the Off-sport: Injury copy: its name, Switched on ticked, 13:30 chosen for each day from Monday to Friday, Only within term dates ticked, sent by email and to the dashboard inbox, and the Off-sport reason Injury.](assets/screenshots/staff-alerts/staff-alerts-02.png)
 
 ### Name and Switched On
 
@@ -79,6 +79,8 @@ Under **When it is sent**, choose how the copy is sent in **Send**. Each alert o
 | **Every set number of minutes** | The copy is sent every **Minutes between sends**. | None of the three alerts on this page |
 
 A send time given before the list was offered, such as 07:20, is kept. It appears in that day’s list beside the quarter hours, already chosen.
+
+![The When it is sent section of the Off-sport: Injury copy: 13:30 is chosen for Monday to Friday, and after typing 13 in Monday’s box the list offers 13:00, 13:15 and 13:45.](assets/screenshots/staff-alerts/staff-alerts-07.png)
 
 ![The When it is sent section of a medical examination alert copy: Send set to A set number of minutes after the first item, Minutes to wait 30, and Only within term dates not ticked.](assets/screenshots/staff-alerts/staff-alerts-05.png)
 
