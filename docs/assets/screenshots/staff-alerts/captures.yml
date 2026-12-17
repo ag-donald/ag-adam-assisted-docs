@@ -104,7 +104,7 @@
   revert: the copy was switched off and the role removed after capture; nothing was saved as Hugo Barrett
 - image: staff-alerts-02.png
   captured: 2026-12-17
-  host: docs.localhost:8126 (php -S serving the ADAM worktree .worktrees/alert-times, branch claude/project-thread-fql3aa cb45a51e88)
+  host: docs.localhost:8126 (php -S serving the ADAM worktree .worktrees/alert-times, branch claude/project-thread-fql3aa 92e1825891)
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
   path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
@@ -119,10 +119,12 @@
     Through the page: added an Off-sport alerts copy "Off-sport: Injury" (reason Injury, 13:30
     chosen for Monday, then Copy Monday to all weekdays, term dates only, email and dashboard
     inbox, staff group Medical, switched on). No cron runs against this site, so nothing was sent.
-  revert: the copy (copy_id 4) was deleted from the Staff Alerts page after capture
+  revert: the copy (copy_id 5) was deleted from the Staff Alerts page after capture
   note: >
     Re-captured because the send times became a multiple select of quarter hours: each weekday
-    now shows 13:30 as a chosen item instead of a text box.
+    now shows 13:30 as a chosen item instead of a text box. Taken twice on 2026-12-17; this is the
+    second take, after the chosen items were restyled to look like action links (light fill, thin
+    border). The first take (copy_id 4, also deleted) showed solid blue items.
 - image: staff-alerts-07.png
   captured: 2026-12-17
   host: docs.localhost:8126 (as staff-alerts-02.png, same session)
