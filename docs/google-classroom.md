@@ -24,11 +24,12 @@ Pupils and parents see nothing of this in ADAM. Pupils see their classes in Goog
 
 ## Who can use it
 
-The administrators’ pages are on **Administration → Import & Export → Google Workspace**. They need the **Manage Google Workspace sync** permission, which is on the **Administration** tab under the **Google Workspace** heading when [changing the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group). The **Google Workspace** page links to three more pages:
+The administrators’ pages are on **Administration → Import & Export → Google Workspace**. They need the **Manage Google Workspace sync** permission, which is on the **Administration** tab under the **Google Workspace** heading when [changing the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group). The **Google Workspace** page links to four more pages:
 
 -   **Connection**: the link to your Google Workspace domain.
 -   **Google Classroom settings**: the switch, the subjects, where Google addresses come from, and the deadline for teachers.
 -   **Google classes**: every class that syncs to Google Classroom.
+-   **Mailing list settings**: the mailing lists that ADAM keeps in Google Groups. See [Google Workspace mailing lists](google-workspace-mailing-lists.md#google-workspace-mailing-lists).
 
 The teachers’ page is **Classes → Class Administration → My Google classes**. Every member of staff can open it, and it shows only the classes of which they are the teacher. Teaching assistants do not see the classes that they assist in. The menu option appears only while **Sync classes to Google Classroom** is on. A user with **Manage Google Workspace sync** can choose for any class, from [the Google classes list](#the-google-classes-list).
 
@@ -42,6 +43,8 @@ ADAM connects to Google as a **service account** with **domain-wide delegation**
 2.  Turn on the **Google Classroom API** and the **Admin SDK API** for the project.
 3.  Create a service account in the project.
 4.  Create a key for the service account, and download it as a JSON file.
+
+If you also use [mailing lists](google-workspace-mailing-lists.md#setting-up-the-connection), turn on the **Groups Settings API** as well.
 
 Keep the key file safe. Anyone who has it can act in your Google Workspace domain with the access that you grant in [the Google Admin console](#in-the-google-admin-console).
 
@@ -63,6 +66,8 @@ https://www.googleapis.com/auth/admin.directory.user.readonly
 ```
 
 The three `readonly` Classroom scopes let ADAM check whether a teacher has posted in a Google class before it deletes one (see [When ADAM has already created the class](#when-adam-has-already-created-the-class)). The directory scope lets ADAM read your domain’s accounts and their alternative addresses, so that it recognises a person whichever of their addresses ADAM holds. ADAM changes nothing in the directory.
+
+Mailing lists need two more scopes. See [Setting up the connection](google-workspace-mailing-lists.md#setting-up-the-connection) on the mailing lists page.
 
 ### In ADAM
 

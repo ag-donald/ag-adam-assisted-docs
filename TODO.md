@@ -368,6 +368,22 @@ least one ticked student, **Keep**, **Teachers** with “The class teacher stays
 **Link** button. Do not click **Link**. Place it at the comment under **Using one of your own Google
 classes**, after the steps.
 
+## Google Workspace mailing lists — the extra members page (`docs/google-workspace-mailing-lists.md`)
+
+The page opens from a list under **Lists ADAM manages**, and ADAM has a list there only after a
+sync has created or taken over a group in Google. The screenshot site is not connected to Google.
+Capture this once a demonstration site is connected to a test Google Workspace domain and has
+synced mailing lists, and replace the `<!-- screenshot: … -->` comment with the image.
+
+### 1. `google-workspace-mailing-lists-03.png` — a list’s extra members
+
+**Administration → Import & Export → Google Workspace**, then click a list’s address under **Lists
+ADAM manages**. Add one member of staff as an extra member first, through **Add a member of staff**,
+so that the table is not empty. Frame from the heading (the list’s address) down to the end of the
+**Members ADAM put on the list** table, cut short after a few rows: **Extra members** with its text,
+the **Add a member of staff** and **Add a pupil** buttons, the Name / Role / Remove table, and the
+first rows of **Members ADAM put on the list**. Place it at the comment under **Extra members**.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
