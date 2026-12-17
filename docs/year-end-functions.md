@@ -122,6 +122,8 @@ The following examples might provide some context for when to use the different 
 
 3.  Having already performed the roll-over for the year.
 
+4.  Having no academic data for the year: ADAM does not roll over a year that has no reporting periods. This also stops a second roll-over by mistake straight after the first, because the next year has no reporting periods yet.
+
 If, however, ADAM gives you the option of entering in a random string of capital letters to proceed with the roll-over, then your system has met all the requirements.
 
 -   Type the random characters into the **Confirmation** box and click on the “**Go!**” button.
@@ -140,7 +142,18 @@ If, however, ADAM gives you the option of entering in a random string of capital
 
 -   To change your mind about a class, click on the **×** next to it, or on **Return all** at the bottom of its box to return every class in that box. The classes go back to the list, where you can choose again.
 -   ADAM remembers your choices in this browser, so you can reload the page or come back to it later. When it restores earlier choices, it says so at the top of the page and offers a **Start again** button, which clears every action.
--   The bar at the top of the page counts the classes that still need an action, and the **Next** button is not available until every class has one. Once the bar reads “Every class has an action. You can continue.”, you are ready for the final step in this process. Click on the “**Next**” button.
+-   The bar at the top of the page counts the classes that still need an action, and the **Next** button is not available until every class has one. Once the bar reads “Every class has an action. You can continue.”, click on the “**Next**” button.
+
+-   Nothing has changed yet. ADAM now shows a summary of the roll-over to check before it starts:
+    -   what the roll-over will do, such as deregistering the pupils in your final grade;
+    -   a table with the number of classes and pupils for each action;
+    -   any classes that will be treated differently from their action’s name, such as a Grade 12 class given “Move up with pupils”, which is deleted because Grade 12 is a leaving grade;
+    -   every class under its action, with what will happen to it. Click on an action, such as **Delete: 12 classes**, to open its list.
+
+![The roll-over summary, saying nothing has changed yet, listing what the roll-over will do, counting the classes and pupils for each action, and warning about classes in a leaving grade that are deleted although their action moves them up](assets/screenshots/year-end-functions/year-end-functions-13.png)
+
+-   To change what happens to a class, click on **Go back**. ADAM returns to the classes with your choices as you left them.
+-   When you are sure, click on **Roll over now**. This is the step that starts the roll-over, and it cannot easily be undone.
 
 -   At this point, **ADAM creates a backup of the database** and, once done, performs the required operations on the classes and processes the promotions and graduations. A progress page shows how far it has got. The backup can take as long as 10 minutes, during which it is normal for the progress bar to remain at 5%. Please be patient! If you end up waiting for much longer than this, please contact us!
 
@@ -151,7 +164,7 @@ If, however, ADAM gives you the option of entering in a random string of capital
 ADAM does not start the roll-over, and explains why, if:
 
 -   a roll-over is already in progress, for example because **Back** was clicked during the backup. ADAM offers a link to the roll-over’s progress instead;
--   the roll-over for that year has already been completed;
+-   the roll-over for that year has already been completed, or the year has no reporting periods;
 -   the classes have changed since the page was loaded, for example because someone else added a class. Start the year-end procedure again;
 -   a backup of the database could not be made.
 

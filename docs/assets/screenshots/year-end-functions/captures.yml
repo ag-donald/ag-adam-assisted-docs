@@ -40,8 +40,8 @@
     visibility:hidden, because its shadow showed along the bottom edge.
   revert: Site reset with reset.sh after the run.
 - image: year-end-functions-08.png
-  captured: 2026-11-24
-  host: yearend.theta.adam.co.za (database adam_agent_yearend_demo, a copy of the randomised adam_agent_screenshot; ADAM PR #635 branch)
+  captured: 2026-12-17
+  host: localhost:8126 (php -S serving ADAM worktree .worktrees/yearend-confirm, database adam_agent_yeconfirm_shots, a copy of the randomised adam_agent_screenshot; ADAM branch claude/project-thread-1ww0no)
   as: staff
   path: Administration tab → Year-end Functions → Perform year-end functions
   frame:
@@ -49,11 +49,14 @@
     selectors: main
     padding: 0
   setup: >
-    Promotion decisions saved (from 06). The red "It appears to be the middle
-    of the academic year!" warning was hidden with display:none: it shows only
-    from March to November, and schools do the roll-over in December. Focus
-    was taken off the Confirmation box so its text is not shown selected.
+    Promotion decisions already saved for 2026. Captured in December, so the
+    red "middle of the academic year" warning does not show. Focus was taken
+    off the Confirmation box so its text is not shown selected.
   revert: none
+  note: >
+    Re-captured for the new wording: the page now says that the next step
+    chooses what happens to each class and that nothing changes until the
+    summary has been checked and Roll over now chosen.
 - image: year-end-functions-09.png
   captured: 2026-11-24
   host: yearend.theta.adam.co.za (database adam_agent_yearend_demo, a copy of the randomised adam_agent_screenshot; ADAM PR #635 branch)
@@ -131,4 +134,21 @@
     padding: 8
   setup: >
     Typed "Moving to another school" in Notes. The form was not submitted.
+  revert: none
+- image: year-end-functions-13.png
+  captured: 2026-12-17
+  host: localhost:8126 (php -S serving ADAM worktree .worktrees/yearend-confirm, database adam_agent_yeconfirm_shots, a copy of the randomised adam_agent_screenshot; ADAM branch claude/project-thread-1ww0no)
+  as: staff
+  path: Perform year-end functions → Go! → give every class an action → Next
+  frame:
+    mode: span
+    selectors: >
+      main, from the page's h1 to the end of the third class in the list that
+      follows the "Check these classes" warning (the list has 130 classes).
+    padding: 0
+  setup: >
+    Every class given an action through the browser's saved decisions
+    (localStorage adam-yearend-2026): most Move up with pupils, some Move up,
+    empty, Keep, empty and Delete, giving 1145, 143, 58 and 34 classes.
+    Roll over now was not pressed.
   revert: none
