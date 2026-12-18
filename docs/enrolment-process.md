@@ -185,7 +185,7 @@ The **Current year of entry** is the year that the pupils currently have set as 
 
 The **Roll-over to year** is the year that they should be changed to. Note that their dates of entry will be changed to January 1st of that year. This is typically set as the current year or next calendar year.
 
-**Old pupils to register as** indicates how ADAM should treat pupils who are too old to be registered in your school. For example, if a pupil is waitlisted and in Grade 12, they would be finished school in the following calendar year, and thus it makes no sense to keep them on the waitlist. Such pupils are moved into the selected status - in this case, a **Withdrawn applicant**.
+**Old pupils to register as** indicates how ADAM should treat pupils who are too old to be registered in your school. For example, if a pupil is waitlisted and in Grade 12, they would be finished school in the following calendar year, and thus it makes no sense to keep them on the waitlist. Such pupils are moved into the selected status - in this case, a **Withdrawn Applicant**.
 
 When you’re ready to proceed, click on the button.
 
