@@ -26,7 +26,7 @@ Clicking on **edit** next to one of the qualifications will show two very simple
 
 ![The Edit Qualification form on the Manage Qualifications page, showing the Qualification Name and Result Description fields and the Save this Qualification button](assets/screenshots/academic-qualifications/academic-qualifications-02.png)
 
-The **Qualification Name** is a descriptor for internal reference and is very seldom used for publication. The **Description** is used to describe the summary pupil result. In most cases the word “Average” is required, but in some instances, one might prefer a word such as “Aggregate”. This word has very little meaning to ADAM and is intended to provide context to your users.
+The **Qualification Name** is a descriptor for internal reference and is very seldom used for publication. The **Result Description** is used to describe the summary pupil result. In most cases the word “Average” is required, but in some instances, one might prefer a word such as “Aggregate”. This word has very little meaning to ADAM and is intended to provide context to your users.
 
 Once these details are confirmed, click on **Save this Qualification**.
 

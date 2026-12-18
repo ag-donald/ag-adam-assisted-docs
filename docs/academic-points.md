@@ -29,7 +29,7 @@ Here you will be shown a list of existing rule sets, if there are any.
 
 ### Adding a New Rule Set
 
-Click on the button at the top to **Add a new rule set**.
+Click the **Add new rule set** link at the top of the page.
 
 ![The Add a New Academic Points Rule Set form, showing the Rule Set Name, Grade, Type, Calculation, Records and Points Category and Subjects fields with a Save button](assets/screenshots/academic-points/academic-points-01.png)
 
