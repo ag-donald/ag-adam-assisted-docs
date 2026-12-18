@@ -140,3 +140,21 @@
     padding: 8
   setup: the Off-sport: Injury copy described under the 2026-12-17 staff-alerts-02.png entry
   revert: the copy was deleted after capture; the typed 13 was never saved
+- image: staff-alerts-08.png
+  captured: 2026-12-18
+  host: docs.localhost:8126 (php -S, a detached worktree of phinor/adam claude/project-thread-fql3aa at 2df864db56, PR #766)
+  database: adam_agent_docs, with PR #766's migration 2026_12_18_062951 applied
+  as: staff (staff_id 1, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Absentee alerts → Frequent absences
+  frame:
+    mode: span
+    selectors: >
+      The "What it looks for" heading row down to the Heading row (option_absentee_heading).
+      Viewport as tall as the page, so that the sticky Save bar sits below the form, then clipped.
+      Cropped horizontally to the page column (x 20 to 880), as staff-alerts-02.png and 07.png are.
+    padding: 8
+  setup: >
+    Through the page: added an Absentee alerts copy "Frequent absences" (reason Absent, from 3 to
+    5 days, This month, Grades 8 and 9, heading Frequent absences, 10:00 on Monday to Friday,
+    switched off, no recipients). No cron runs against this site, so nothing was sent.
+  revert: the copy (copy_id 6) was deleted from the Staff Alerts page after capture
