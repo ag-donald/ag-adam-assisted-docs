@@ -225,9 +225,9 @@ Pupils can be deregistered from their information page, in the **Admissions Reco
 
 Once selected, you will be given an opportunity to choose the reason for the deregistration, give a date and make any notes that you may require.
 
-The same effect can be achieved by navigating to **Admissions → Pupil Administration → Deregister a pupil**. You will be asked to first search for a pupil. In the subsequent screen, provide the new registration status, the date of exit and any notes surrounding the change in registration.
+The same effect can be achieved by navigating to **Admissions → Pupil Administration → Deregister a pupil**. You will be asked to first search for a pupil. In the subsequent screen, provide the new registration status, the first day the pupil is no longer at the school and any notes surrounding the change in registration. Enter the day *after* the pupil's last day: their status and classes change on that date, so a pupil deregistered on the last day of a reporting period would drop off that period's class lists and reports.
 
-![The Deregister a pupil page, showing the New Registration Status, Exit Date and Notes fields and the Deregister button](assets/screenshots/enrolment-process/enrolment-process-17.png)
+![The Deregister a pupil page, showing the New Registration Status, First day no longer at the school and Notes fields and the Deregister button](assets/screenshots/enrolment-process/enrolment-process-17.png)
 
 ### Deregistering pupils in bulk
 
@@ -235,9 +235,9 @@ Navigate to **Admissions → Pupil Administration → Deregister pupils in bulk*
 
 ![The Deregister Pupils in Bulk page, showing the Registration Status drop-down list and the Next button](assets/screenshots/enrolment-process/enrolment-process-18.png)
 
-At the top of the screen you can set a deregistration date and add a note. These details will apply to all pupils you select below.
+At the top of the screen, set the **First day no longer at the school** (the day after the pupils' last day) and add a note. These details will apply to all pupils you select below.
 
-![The Deregister Pupils in Bulk list, with the Date of Deregistration and Deregistration Note fields at the top and an Action drop-down list for each pupil, one set to Transferred and the rest to (no change)](assets/screenshots/enrolment-process/enrolment-process-19.png)
+![The Deregister Pupils in Bulk list, with the First day no longer at the school and Deregistration Note fields at the top and an Action drop-down list for each pupil, one set to Transferred and the rest to (no change)](assets/screenshots/enrolment-process/enrolment-process-19.png)
 
 Next to the pupils you’d like to deregister, change their status to an appropriate one. Those that are not to be deregistered should be set to “(no change)”. At the bottom of the page, click on the button to **Deregister Selected Pupils**.
 

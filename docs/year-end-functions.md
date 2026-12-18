@@ -30,9 +30,9 @@ If you **don’t know** which pupils might be transferring, don’t worry: dereg
 ![A pupil’s Admissions Record, with the Registration Options Deregister current pupil, Change entry date, Update the current registration status and Print a transfer card, beside the pupil’s registration record](assets/screenshots/year-end-functions/year-end-functions-02.png)
 
 -   Choose a reason for their exit and enter a note if you’d like to record more detail about why they have left.
--   **Please ensure that you do not choose the last day of term as date of deregistration.** If you do, ADAM will consider the pupil as not reaching the last day of term. The date of their deregistration should be their first day NOT at the school!
+-   In **First day no longer at the school**, enter the day *after* the pupil's last day. **Do not enter the last day of term.** The pupil's status and classes change on the date you enter, so a pupil deregistered on the last day of a reporting period drops off that period's class lists, grade lists and reports.
 
-![The Deregister a pupil page, with the New Registration Status set to Transferred/Leaver, the Exit Date and Notes fields, and the Deregister button](assets/screenshots/year-end-functions/year-end-functions-03.png)
+![The Deregister a pupil page, with the New Registration Status set to Transferred/Leaver, the First day no longer at the school and Notes fields, and the Deregister button](assets/screenshots/year-end-functions/year-end-functions-03.png)
 
 Repeat these steps for each transferring pupil.
 
