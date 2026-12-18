@@ -188,6 +188,8 @@ Under **What it looks for**:
 -   **Grades:** only pupils in these grades are listed. Leave it empty to list pupils in every grade.
 -   **Heading:** a heading above the list, such as “Frequent absences”. Leave it empty and ADAM describes the alert instead.
 
+![The What it looks for section of an absentee alert copy: Absentee reason Absent, from 3 to 5 days, counted This month, Grades 8 and 9 chosen, and the heading Frequent absences.](assets/screenshots/staff-alerts/staff-alerts-08.png)
+
 Absentee alerts are sent at set times on the days you choose, but only on a school day: ADAM waits until enough pupils have an attendance record that day (the **School Day Threshold** site setting on the **Attendance** tab). Until then it checks again each minute, until the end of the day. Choose a time after the register is normally complete. Each sending lists every pupil who matches that day, so a pupil absent for several days is listed again each day while their count is within the range.
 
 To give each teacher only the pupils they teach, tick **Subject teachers** and choose subjects in **Subject teachers: subjects**, for example every academic subject and the register class. Choose named staff, such as the deputy in charge of pastoral care, only for those who need the whole list.
