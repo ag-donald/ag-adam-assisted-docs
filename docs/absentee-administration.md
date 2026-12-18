@@ -147,67 +147,7 @@ The content of the email that is sent to staff can be customised by editing the 
 
 ## Absentee Alerts
 
-Absentee alerts are a great way to alert staff about which pupils they teach are absent for the day. Using this feature, ADAM can email each staff member and tell them which pupils - of the ones that they teach - will be absent today. If there are no pupils absent for a particular teacher, then no email will be sent to that teacher.
-
-In addition, the Absentee Alerts can be used to alert pastoral care staff to the sudden and frequent absence of a pupil allowing them to follow up with parents.
-
-### Creating an Absentee Alert
-
-Navigate to **Administration → Absentees → Edit absentee alerts**.
-
-Click on “Add a new absentee alert”:
-
-![The Modify the Absentee Alerts page, with the Add a new absentee alert link circled above the Current Alerts table](assets/screenshots/absentee-administration/absentee-administration-10.png)
-
-The following screen will appear:
-
-![The Add a new absentee alert form, showing the Absentee alert name, Absentee reason, Starting threshold, Ending threshold, Alert period, Email staff and Email teachers of these subjects fields](assets/screenshots/absentee-administration/absentee-administration-11.png)
-
-The **Absentee alert name** is used as a heading within the mail to indicate which type of alert this is. Examples might be:
-
--   Daily absenteeism
--   Frequent late arrivals
--   Frequent absenteeism
-
-Choose an **Absentee reason** that ADAM should monitor for this alert. If you were monitoring late arrivals, you would choose “Late” from the list, for example. While you can have multiple alerts set up, each monitoring a different reason, a single alert cannot monitor more than one reason.
-
-The **Start** and **End threshold** are used to determine between which two counts the alerts should be sent. For example:
-
--   Daily absentee alerts would have a start threshold at 1 and an end threshold at 365. Alerts would then be sent each time they were absent.
--   To alert a pastoral care member of staff if the pupil has been absent exactly 5 times, the start and end threshold would both be set to 5. In this case, an alert would be sent on the occasion of their fifth absence, but not their fourth or sixth.
--   The **Alert period** determines the time frame over which to monitor. This allows for monitoring of absences over a specific time frame. For example, three or more absences in a week could indicate health issues which the school should follow up on. Options are:
-
--   “Total” counts a pupil’s absentee records over their entire career at the school.
--   “Year” counts all absentee records for the current calendar year.
--   “Period” which will use the current reporting period to work out which absences are valid. Note that schools that use concurrent reporting periods *may* find unexpected results when using “Period”.
--   “Month” counts all absentee records in the preceding 30 days.
--   “2 Weeks” counts all absentee records from the last two weeks
--   “Week” counts all absentee records from the last 7 days.
-
--   ADAM allows specific staff to be emailed for a particular alert. Enter their names in the **Email staff** field. Such staff would typically be a deputy head in charge of pastoral care, the absentee administrator or so on. If a staff member’s name is entered here, they will receive a list of *all* absentees and not simply the pupils that they teach. As a general rule of thumb, names should be entered here as an exception rather than a rule.
--   In contrast with the setting above, one can choose to simply **Email teachers of these subjects**. Entering in subjects here will email those teachers of pupils who are registered for a class in that subject. Often, all academic subjects will be chosen as well as a Register Class and Grade Head subjects. This ensures that a register teacher will receive confirmation of their absences and a grade head will have a comprehensive view of their grade’s absences for that day.
-
-Once you’ve set up these options, click on **Save Changes**. Your alert is now saved.
-
-### Managing Existing Alerts
-
-Next to each Absentee Alert is the option to **edit** or **disable** it:
-
-![The Current Alerts table on the Modify the Absentee Alerts page, with the disable and edit links in the Actions column circled](assets/screenshots/absentee-administration/absentee-administration-12.png)
-
-### Customising when the alerts are sent
-
-For absentee alerts to work properly, daily absentees must be completed by a certain time. Most schools will have their absentees captured by 9am. ADAM is then set to automatically send the alerts at this time. The automated sending is necessary to ensure that the alerts are sent.
-
-To change the time, navigate to **Administration → Site Administration → Edit site settings**. On the **Attendance** tab under the **Absentee Alerts** heading within the settings, look for the **Absentee alert times** option and select the time of day to send the alerts.
-
-It is possible for more than a single time to be chosen and in this instance, ADAM will send out a complete, albeit revised if applicable, list at each time selected.
-
-### Directing responses to Absentee Alerts to the Absentee Administrator
-
-ADAM sends out the Absentee Alerts from the configured default “From” address (see [Communication Settings](communication-settings-in-adam.md#communication-settings-in-adam)). However, it is often useful for the person in charge of absentees to get responses from teachers who may wish to report errors or changes to the absentees (i.e. a pupil arrives late, yet was marked as absent).
-
-To set a specific reply address, navigate to **Administration → Site Administration → Edit site settings** and look on the **Attendance** tab under the **Absentee Alerts** heading for the **Absentee Alert Reply Address**. Add in the email address of the person who should receive replies to the alerts.
+Absentee alerts tell staff which pupils are absent today, or alert pastoral care staff when a pupil is absent often. They are set up on the **Staff Alerts** page, with the school’s other alerts to staff. See [Absentee Alerts](staff-alerts.md#absentee-alerts) in Staff Alerts.
 
 ## Absentee Recording Report
 
