@@ -11,6 +11,7 @@ There are several sections on this page. The following links will jump you to th
 1.  [Appearance](#appearance)
 2.  [Why is ADAM dark?](#why-is-adam-dark)
 3.  [Language](#language)
+4.  [The school’s default language](#the-schools-default-language)
 
 Both choices belong to the browser you make them in, not to your ADAM account. If you use ADAM on a phone and on a computer, make the choice on each of them. Anyone else who uses ADAM in the same browser sees your choice. If you clear your browser’s cookies, ADAM forgets both choices.
 
@@ -63,3 +64,19 @@ The page reloads in that language, and you stay on the page you were on. A tick 
 ![The Language menu open above the language button in the page footer, listing English, ticked, and Afrikaans, with an About translations link at the bottom](assets/screenshots/appearance-and-language/appearance-and-language-03.png)
 
 The translation is not complete, so some parts of ADAM stay in English. **About translations**, at the bottom of the menu, opens a page about ADAM’s translations. It says how to report a translation error, and how to offer help with translating ADAM into other languages.
+
+Until you choose a language, ADAM shows each page in your school’s default language, which is English unless your school has chosen otherwise. Your own choice from the menu always wins.
+
+### The School’s Default Language
+
+A school chooses the language ADAM shows to anyone who has not yet picked one from the **Language** menu. This matters most for people who visit ADAM for the first time, such as a family opening the [online application](online-applications.md#online-applications). Choose the language most of your families read, so that ADAM’s own text matches the messages your school writes itself.
+
+To choose it:
+
+1.  Open the [Site Settings](changing-site-settings.md#changing-site-settings).
+2.  In the **General** category, under the **Language** heading, choose the language you want for **Default language**. The options are the languages ADAM offers, English and Afrikaans.
+3.  Click **Save Settings**.
+
+![The Language heading of the General site settings, with the Default language option set to English and the setting’s help text](assets/screenshots/appearance-and-language/appearance-and-language-04.png)
+
+The setting changes only what someone sees before they choose: anyone can still pick another language from the menu at the bottom of the page. Text your school has written itself, such as a rewritten online application message, is shown as you wrote it, whatever the language. Emails use your school’s own templates, and are not translated.
