@@ -152,3 +152,21 @@
     empty, Keep, empty and Delete, giving 1145, 143, 58 and 34 classes.
     Roll over now was not pressed.
   revert: none
+- image: year-end-functions-03.png
+  captured: 2026-12-18
+  host: docs.localhost:8125 (php -S serving ADAM worktree .claude/worktrees/docs-screens at origin/development bb4c3e4f09, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: /admin/pupils/deregister/5530 (Deregister a pupil, Kuhle Young)
+  frame:
+    mode: span
+    selectors: main > h1 to main > form.formtable (the Deregister button)
+    padding: 8
+  setup: >
+    New Registration Status set to Transferred/Leaver, First day no longer
+    at the school set to 01/12/2026, "Moving to another school" typed in
+    Notes, focus removed before capturing. Deregister was not pressed.
+  revert: none
+  note: >
+    Re-captured after ADAM PR 777 relabelled the date. Byte-identical to
+    enrolment-process-17.png, as the previous captures were. Same method as
+    that entry in enrolment-process/captures.yml.
