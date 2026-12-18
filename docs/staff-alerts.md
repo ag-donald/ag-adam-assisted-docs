@@ -16,7 +16,7 @@ Three alerts are set up on this page:
 
 When your school was upgraded, ADAM moved the old settings onto this page for you. See [What Changed When the Alerts Moved](#what-changed-when-the-alerts-moved).
 
-Other alerts to staff are still set up where they always were: [roll call absence alerts](roll-calls.md#roll-call-absence-alerts) and the [Records and Points alerts](records-and-points-administration.md#records-and-points-administration).
+Roll call absence alerts are still set up where they always were: see [roll call absence alerts](roll-calls.md#roll-call-absence-alerts).
 
 For any staff alert to be sent, the [cron service](cron-service.md#cron-service) must be running.
 
@@ -99,7 +99,7 @@ A staff member who has no email address receives the alert only if **Dashboard i
 
 ### What It Looks For
 
-The fields under **What it looks for** depend on the alert. They are described with each alert below: [birthday alerts](#birthday-alerts), [absentee alerts](#absentee-alerts), [off-sport alerts](#off-sport-alerts) and [medical examination alerts](#medical-examination-alerts).
+The fields under **What it looks for** depend on the alert. They are described with each alert below: [birthday alerts](#birthday-alerts), [absentee alerts](#absentee-alerts), [Records and Points alerts](#records-and-points-alerts), [off-sport alerts](#off-sport-alerts) and [medical examination alerts](#medical-examination-alerts).
 
 ### Who Receives It
 
@@ -129,12 +129,13 @@ Some alerts hold information that only some staff may see. A staff member chosen
 | --- | --- |
 | Birthday alerts | Nothing: every recipient receives it. |
 | Absentee alerts | **Receive absentee alerts** or **List absentees** |
+| Records and Points alerts | **Receive Records and Points alerts** or **View Records and Points** |
 | Off-sport alerts | **Receive off-sport alerts**, **View Off Sport** or **View medical information** |
 | Medical examination alerts | **Receive medical examination alerts** or **View medical information** |
 
 **Receive off-sport alerts** and **Receive medical examination alerts** let a staff member receive the alert without seeing anything else in the Medical module. Give one of them to a coach who should be told who is off sport, but who should not read pupils’ medical records. Both are under **Wellbeing → Medical Administration** when you [change the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
 
-**Receive absentee alerts** does the same for absentee alerts: a subject teacher or counsellor can be told who is absent without seeing the rest of the attendance records. It is under **Attendance → Absentees**.
+**Receive absentee alerts** does the same for absentee alerts: a subject teacher or counsellor can be told who is absent without seeing the rest of the attendance records. It is under **Attendance → Absentees**. **Receive Records and Points alerts**, under **Records and Points**, does the same for Records and Points alerts.
 
 Email addresses and the site administrator are not checked against these permissions.
 
@@ -195,6 +196,26 @@ Absentee alerts are sent at set times on the days you choose, but only on a scho
 To give each teacher only the pupils they teach, tick **Subject teachers** and choose subjects in **Subject teachers: subjects**, for example every academic subject and the register class. Choose named staff, such as the deputy in charge of pastoral care, only for those who need the whole list.
 
 Absentee alerts are managed with the **Modify absentee alerts** permission, or **Manage all staff alerts**.
+
+## Records and Points Alerts
+
+A Records and Points alert lists the current pupils who were given a record in one category since the alert last ran, and who now have a set number of records in that category. For each pupil it shows their **Name**, **Class**, the number of **Records** counted, and the **New records**: the notes of each record given since the last alert, with the initial and surname of the staff member who added it, or “Automatically generated” for a record made by a [consequence](records-and-points-administration.md#records-and-points-consequences). See [Records and Points Administration](records-and-points-administration.md#records-and-points-administration) for setting up the categories.
+
+Under **What it looks for**:
+
+-   **Records and Points category:** the category the copy watches, such as “Demerit” or “Detention”. One copy watches one category, so add a copy for each category staff need to be told about. Categories in sensitive groups are not offered, because their records are kept from most staff.
+-   **From this many records** and **To this many records:** the range of records a pupil must have in the category to be listed. To hear about every record, choose 1 and 1000. To hear only about the fifth, choose 5 for both. To hear about every fifth record, add a copy for the fifth, another for the tenth, and so on.
+-   **Count the records:** the window the records are counted in, by the date of each record: **In total**, **This calendar year**, **This reporting period**, **In the last month** or **In the last week**. The last month and the last week end on the day the alert is sent.
+
+![The What it looks for section of a Records and Points alert copy: the category Demerit, from 5 to 5 records, counted This reporting period.](assets/screenshots/staff-alerts/staff-alerts-09.png)
+
+Records and Points alerts are sent as a digest at set times on the days you choose. Each sending lists only the pupils given a new record in the category since the copy last ran, so a pupil is listed once for each new record that brings their count into the range. If ADAM was unable to send for a while, it looks back at most five days. A staff member who has nobody to be told about receives nothing, and if no pupil matches, nothing is sent.
+
+To give each teacher only the pupils they teach, tick **Subject teachers** and choose subjects in **Subject teachers: subjects**, for example the register class or a boarding house. Choose named staff, such as the head of discipline, only for those who need the whole list.
+
+Each copy sends its own email. A staff member who is a recipient of two Records and Points copies receives two emails, one for each copy.
+
+Records and Points alerts are managed with the **Add or edit Records and Points alerts** permission, or **Manage all staff alerts**.
 
 ## Off-sport Alerts
 
@@ -280,13 +301,15 @@ Stopping an alert affects only you. The administrator sees on the Staff Alerts p
 | --- | --- | --- |
 | **Manage all staff alerts** (`staff-alerts:manage-all`) | **Site Admin → Staff Alerts** | Manage every alert on the Staff Alerts page, including the birthday alert. |
 | **Modify absentee alerts** (`absenteealert_edit`) | **Attendance → Absentees** | Manage the absentee alerts only. |
+| **Add or edit Records and Points alerts** (`disciplinaryalert_edit`) | **Records and Points** | Manage the Records and Points alerts only. |
 | **Edit Off Sport Alerts** (`offsportalert_edit`) | **Wellbeing → Medical Administration** | Manage the off-sport alerts only. |
 | **Manage Medical Examination Details** (`medical_exam_manage`) | **Wellbeing → Medical Administration** | Manage the medical examination alerts only, as well as the examination types. |
 | **Receive absentee alerts** (`absentees:receive-alerts`) | **Attendance → Absentees** | Receive the absentee alerts the staff member is a recipient of, without other access to attendance records. |
+| **Receive Records and Points alerts** (`recordsandpoints:receive-alerts`) | **Records and Points** | Receive the Records and Points alerts the staff member is a recipient of, without other access to Records and Points. |
 | **Receive off-sport alerts** (`medical:receive-offsport-alerts`) | **Wellbeing → Medical Administration** | Receive the off-sport alerts the staff member is a recipient of, without other access to medical records. |
 | **Receive medical examination alerts** (`medical:receive-exam-alerts`) | **Wellbeing → Medical Administration** | Receive the medical examination alerts the staff member is a recipient of, without other access to medical records. |
 
-A staff member with only **Modify absentee alerts**, **Edit Off Sport Alerts** or **Manage Medical Examination Details** sees only that alert on the Staff Alerts page. **Staff Alerts** appears on the **Administration** menu for anyone who holds one of the first four permissions.
+A staff member with only **Modify absentee alerts**, **Add or edit Records and Points alerts**, **Edit Off Sport Alerts** or **Manage Medical Examination Details** sees only that alert on the Staff Alerts page. **Staff Alerts** appears on the **Administration** menu for anyone who holds one of the first five permissions.
 
 The **My Alerts** page needs no permission.
 
@@ -297,13 +320,15 @@ When your school was upgraded, ADAM moved the old settings onto the Staff Alerts
 -   **Birthday alerts.** The birthday settings in the site settings became the one **Birthday alerts** copy, with the same days, times, look-ahead and kinds of birthday. It is sent to the staff who hold **Receive birthday alert messages**. It was switched on only if it had send times and at least one kind of birthday.
 -   **Off-sport alerts.** Each alert on the old **Manage Off Sport Alerts** screen became one copy, named after its reason, such as “Off-sport: Injury”. Each copy kept the alert’s named staff. Its subjects became the **Subject teachers** and **Subject teaching assistants** roles, limited to those subjects. Every copy took the school’s old off-sport days and times, and the **Absentee Alert Reply Address** as its reply-to address. The **Off Sport Alerts** and **Off Sport Alert Days** site settings were removed.
 -   **Absentee alerts.** Each alert on the old **Modify the Absentee Alerts** screen, including the disabled ones, became one copy, named after the alert, or “Absentees:” and its reason when it had no name. Each copy kept the alert’s reason, days, period, grades, named staff and heading. Its subjects became the **Subject teachers** and **Subject teaching assistants** roles, limited to those subjects. Every copy took the school’s **Absentee alert times** on every day of the week and the **Absentee Alert Reply Address** as its reply-to address. An old alert with no grades chosen only ever reported Grade R pupils, so its copy kept Grade R rather than starting to report every grade. The **Absentee alert times** and **Absentee Alert Reply Address** site settings and the **Edit absentee alerts** menu option were removed.
+-   **Records and Points alerts.** Each alert on the old **Edit the Records and Points alerts** screen, including the disabled ones, became one copy, named “Records and Points:” and its category. Each copy kept the alert’s category, thresholds, period and named staff. Its subjects became the **Subject teachers** and **Subject teaching assistants** roles, limited to those subjects. Every copy took the school’s **Records and Points alerts times** on every day of the week, or 16:00 if the school never changed that setting. A copy was left switched off if its category had been deleted or is in a sensitive group. The **Records and Points alerts times** site setting and the **Edit the Records and Points alerts** menu option were removed.
 -   **Medical examination notifications.** Each examination type with staff in **Automatically notify staff** became one **Medical examination alerts** copy for that type, sent by email as soon as an examination is saved, to the same staff. The field was removed from the examination type.
 
 A converted copy was switched on only if the old setting was in use and the copy could reach somebody. None of them sent anything at the upgrade: each sends first at its next send time.
 
 Some things now work differently:
 
--   **Absentee, off-sport and medical examination alerts check a permission.** The old alerts were sent to whoever was chosen. Now a recipient needs one of the permissions under [The Permission a Recipient Needs](#the-permission-a-recipient-needs). ADAM emailed the administrator the names of any staff who stopped receiving a copy for this reason.
--   **One email per off-sport copy.** A staff member in two off-sport alerts used to receive one combined email. Now they receive one email for each copy.
+-   **Absentee, Records and Points, off-sport and medical examination alerts check a permission.** The old alerts were sent to whoever was chosen. Now a recipient needs one of the permissions under [The Permission a Recipient Needs](#the-permission-a-recipient-needs). ADAM emailed the administrator the names of any staff who stopped receiving a copy for this reason.
+-   **One email per off-sport or Records and Points copy.** A staff member in two off-sport alerts, or two Records and Points alerts, used to receive one combined email. Now they receive one email for each copy.
+-   **Records and Points alerts list current pupils only.** The old alert could list a pupil who had left.
 -   **Medical examination alerts from Health Monitoring.** These are now sent for examinations recorded through Health Monitoring too, one message per pupil checked.
 -   **A birthday alert with nobody to send to** now produces a [notice to the administrator](#notices-to-the-administrator), where before nothing happened.
