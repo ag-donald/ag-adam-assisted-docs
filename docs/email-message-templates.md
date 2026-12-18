@@ -4,7 +4,7 @@ description: How to edit, restore and customise the wording and HTML of the auto
 
 # Email Message Templates
 
-Many of the automated emails sent to parents and staff can be customised to meet your language requirements. To find the templates, navigate to **Administration → Site Administration → Manage Email Messages**.
+Many of the automated emails sent to parents and staff can be customised to meet your language requirements. To find the templates, navigate to **Administration → Site Administration → Manage email messages**.
 
 Click on **edit** next to the template you wish to edit.
 
@@ -107,7 +107,7 @@ Where schools have demanding CI requirements, ADAM allows for the customisation 
 > [!WARNING]
 > Kindly note that we do not provide any support for the modification or formatting of email messages. This feature is provided for your use entirely at your risk. In the event that your email template is changed in any way, our only offer of support is the default message template. You can put it back yourself with **Restore default**, as described in [Restoring the Default Wording](#restoring-the-default-wording).
 
-Navigate to **Administration → Site Administration → Manage Email Messages**. Click on **edit** next to the **All Email** template, listed under the **General** heading.
+Navigate to **Administration → Site Administration → Manage email messages**. Click on **edit** next to the **All Email** template, listed under the **General** heading.
 
 ![The General heading on the Manage Email Messages page, listing the All Email template with an edit button](assets/screenshots/email-message-templates/email-message-templates-02.png)
 
