@@ -158,3 +158,23 @@
     5 days, This month, Grades 8 and 9, heading Frequent absences, 10:00 on Monday to Friday,
     switched off, no recipients). No cron runs against this site, so nothing was sent.
   revert: the copy (copy_id 6) was deleted from the Staff Alerts page after capture
+- image: staff-alerts-09.png
+  captured: 2026-12-18
+  host: docs.localhost:8126 (php -S, a detached worktree of phinor/adam claude/project-thread-fql3aa at 4d4a734bbc, PR #769)
+  database: adam_agent_docs, with PR #769's migration 2026_12_18_070515 applied
+  as: staff (staff_id 1, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Records and Points alerts → Behaviour Card
+  frame:
+    mode: span
+    selectors: >
+      The "What it looks for" heading row down to the Count the records row
+      (option_recordsandpoints_period). Viewport as tall as the page, so that the sticky Save bar
+      sits below the form, then clipped. Cropped horizontally to the page column (x 20 to 880), as
+      staff-alerts-08.png is.
+    padding: 8
+  setup: >
+    Through the page: added a Records and Points alerts copy "Behaviour Card" (category Behaviour
+    Card, from 5 to 5 records, This reporting period, 10:00 on Monday to Friday, switched off, no
+    recipients). The demonstration database has no Demerit category; Behaviour Card is the closest
+    non-sensitive one. No cron runs against this site, so nothing was sent.
+  revert: the copy (copy_id 8) was deleted from adam_agent_docs after capture

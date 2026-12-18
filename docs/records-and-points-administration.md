@@ -229,41 +229,7 @@ If a flagged consequence is deleted and it had *itself* triggered further conseq
 
 ## Records and Points Alerts
 
-Using Records and Points Alerts, ADAM is able to send emails to staff on a regular basis to alert them to records and points that have been added to a pupil’s profile. Alerts are sent at a regular time interval each day to staff members. The exact staff members that are alerted can be configured per alert.
-
-### Timing of the Alerts
-
-To configure the time at which ADAM sends Records and Points alerts, navigate to **Administration → Site Administration → Edit site settings**. On the Site Settings page navigate to the **Notifications & Scheduling** tab and scroll down to the **Records and Points Alerts** section. Within that is a time selector for  **Records and Points alerts times**.
-
-Click to select a time to send the alert. It is possible to send alerts multiple times each day. Alerts will only be sent for items that were added since the last time the assessments were run.
-
-### Creating Alerts
-
-To create a new alert, navigate to **Administration → Records and Points → Edit the Records and Points alerts**. You will be shown a list of existing alerts, if there are any on your server.
-
-![The Modify the Disciplinary Alerts page, with the Click here to add a new alert link and a Current Alerts table showing each alert's Reason, Start, End, Period, Email recipients and disable and edit links](assets/screenshots/records-and-points-administration/records-and-points-administration-07.png)
-
-Any existing alerts can be edited or disabled from this screen by clicking on the **edit** or **disable** links to the right of each entry.
-
-To add a new alert, click on **Click here to add a new alert** at the top of the page. The following screen is shown:
-
-![The Add a new Records and Points alert form, showing the Records and Points reason, Starting threshold, Ending threshold, Alert period, Email staff and Email teachers of these subjects fields and the Save changes button](assets/screenshots/records-and-points-administration/records-and-points-administration-08.png)
-
-The **Records and Points reason** is the specific category that should generate an alert. If you wanted to be notified when a demerit was awarded to a pupil, you would select “Demerit” from this list.
-
-The **Starting threshold** and **Ending threshold** are the totals that a pupil must reach before the alert is triggered. If you want to alert a teacher to every incident, set your Starting threshold to 1 and your Ending threshold to the highest value possible (ADAM only lists numbers to 1000 - if you think pupils might get more than that, please contact the developers). If you only want staff members to be notified on the 5th occurrence, then choose “5” for both your Starting and Ending thresholds.
-
-If you want to be alerted to every 5th occurrence, you will have to add in additional alerts for the 10th, 15th and 20th occurrences - and more if you think a pupil will reach those levels.
-
-The starting and ending thresholds are counted according to the **Alert period**. You can choose to count from the current reporting period (“Period”), the current year, month, week or a pupil’s entire career at your school (“Total”).
-
-The last two options determine who ADAM will send the alerts to.
-
-Choosing a staff member in the **Email staff** block will cause that staff member to always be emailed. In the case of a detention, for example, this might be the head of discipline.
-
-The second option, **Email teachers of these subjects**, will alert any staff member that teaches the offending pupil for one of the selected subjects. While this may include academic staff, the list of teachers would also be those of subjects like “Registration Class” or boarder house parents. In these cases, you would select “Registration Class” or “Boarding House” and the teacher who has that pupil in his or her class would be notified of the pupil’s alert.
-
-Click on **Save changes** to save the alert.
+Records and Points alerts email staff when pupils reach a set number of records in a category, such as their fifth demerit. They are set up on the Staff Alerts page: see [Records and Points alerts](staff-alerts.md#records-and-points-alerts).
 
 ## Certificates from Records and Points
 
