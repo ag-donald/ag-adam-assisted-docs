@@ -207,7 +207,7 @@ Under **What it looks for**:
 -   **From this many records** and **To this many records:** the range of records a pupil must have in the category to be listed. To hear about every record, choose 1 and 1000. To hear only about the fifth, choose 5 for both. To hear about every fifth record, add a copy for the fifth, another for the tenth, and so on.
 -   **Count the records:** the window the records are counted in, by the date of each record: **In total**, **This calendar year**, **This reporting period**, **In the last month** or **In the last week**. The last month and the last week end on the day the alert is sent.
 
-![The What it looks for section of a Records and Points alert copy: the category Demerit, from 5 to 5 records, counted This reporting period.](assets/screenshots/staff-alerts/staff-alerts-09.png)
+![The What it looks for section of a Records and Points alert copy: the category Behaviour Card, from 5 to 5 records, counted This reporting period.](assets/screenshots/staff-alerts/staff-alerts-09.png)
 
 Records and Points alerts are sent as a digest at set times on the days you choose. Each sending lists only the pupils given a new record in the category since the copy last ran, so a pupil is listed once for each new record that brings their count into the range. If ADAM was unable to send for a while, it looks back at most five days. A staff member who has nobody to be told about receives nothing, and if no pupil matches, nothing is sent.
 
