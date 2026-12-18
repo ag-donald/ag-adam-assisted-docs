@@ -6,7 +6,7 @@ api_prefixes:
 
 # Data Query
 
-Use these endpoints to read the whole-school scratch list, which is the list you configure under **Administration → Security → Manage Data Query API Fields**.
+Use these endpoints to read the whole-school scratch list, which is the list you configure under **Administration → Security Administration → Manage Data Query API Fields**.
 
 All endpoints on this page are under `/api/dataquery/`.
 

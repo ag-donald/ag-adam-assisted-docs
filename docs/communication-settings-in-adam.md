@@ -17,11 +17,11 @@ The **Email Return Name** and **Email “From” Address** fields are used only 
 > [!NOTE]
 > Where a user sends a message from the Messaging Centre, ADAM will use their name as the “Return Name” and their email address and the “From Address”. This ensures that any replies to that person’s email are directed to them and not to another person who may not understand the reason for the reply.
 
-The **SMTP Server for Outgoing Mail** and the **SMTP Server Port for Outgoing Mail** need to be specified and your network support personnel are best positioned to tell you what details go here. This includes whether the connection is **SSL** protected, and the **SMTP Username**  and **SMTP Password**.
+The **SMTP Server for Outgoing Mail** and the **SMTP Server Port for Outgoing Mail** need to be specified and your network support personnel are best positioned to tell you what details go here. This includes whether the connection is **SMTP Server Uses TLS or SSL** protected, and the **SMTP Username**  and **SMTP Password**.
 
 The **SMTP Session Limit** tells ADAM how many emails its allowed to send once it has logged on to the server. Some servers have low limits, and others have higher limits. Again, your network support personnel are the best people to ask. If in doubt, leave this at **50**. It can always be changed later.
 
-The **Sending Mode** is important. The ideal scenario is to **Deliver from “sending user”**. However, this requires that the **SMTP Username** is permitted to send email on behalf of other users. This isn’t always allowed by email service providers.
+The **Sending Mode** is important. The ideal scenario is to **Deliver from 'sending user'**. However, this requires that the **SMTP Username** is permitted to send email on behalf of other users. This isn’t always allowed by email service providers.
 
 A good option as a second choice, but one which is not permitted by many email servers is option 2: deliver from “sending user” with the return path as the “from” address.
 
@@ -117,13 +117,13 @@ However, please take note of the following points:
 
 Instructions are provided here to configure popular mail servers to communicate through Google’s SMTP relay services, but configuring ADAM is reasonably straightforward.
 
-Navigate to the ADAM Site Settings: **Administrator → Site Administration → Edit site settings**.
+Navigate to the ADAM Site Settings: **Administration → Site Administration → Edit site settings**.
 
 On the **Communications** tab, scroll down to **Email Settings**. Update the following settings as indicated:
 
 -   **SMTP Server for Outgoing Mail:** smtp-relay.gmail.com
 -   **SMTP Server Port for Outgoing Mail:** 587
--   **SMTP Server Requires SSL:** Yes
+-   **SMTP Server Uses TLS or SSL:** Yes
 -   **SMTP Username:** The email address of the user account you wish to authenticate with, if you chose to authenticate with a user when setting up the relay. *If you are using IP address authentication, you can ignore this. Note that while it is possible to use IP authentication when you host on our cloud service, the IP address may change without notice.*
 -   **SMTP Password:** The password as set for that user. *Leave blank if using IP authentication.*
 -   **SMTP Session Limit:** 50
@@ -151,13 +151,13 @@ You will need to know the IP address of your ADAM server. If you make use of a h
 
 ### Configuring ADAM
 
-Navigate to the ADAM Site Settings: **Administrator → Site Administration → Edit site settings**.
+Navigate to the ADAM Site Settings: **Administration → Site Administration → Edit site settings**.
 
 On the **Communications** tab, scroll down to **Email Settings**. Update the following settings as indicated:
 
 -   **SMTP Server for Outgoing Mail:** The “POINTS TO” address
 -   **SMTP Server Port for Outgoing Mail:** 25
--   **SMTP Server Requires SSL:** Yes
+-   **SMTP Server Uses TLS or SSL:** Yes
 -   **SMTP Username:** leave blank
 -   **SMTP Password:** leave blank
 -   **SMTP Session Limit:** 50
@@ -175,7 +175,7 @@ Follow the [instructions on Office 365’s official help site](https://docs.micr
 
 ### Configuring ADAM - O365 Alternative Method
 
-Navigate to the ADAM Site Settings: **Administrator → Site Administration → Edit site settings**.
+Navigate to the ADAM Site Settings: **Administration → Site Administration → Edit site settings**.
 
 On the **Communications** tab, scroll down to **Email Settings**. Update the following settings as indicated:
 
@@ -183,7 +183,7 @@ On the **Communications** tab, scroll down to **Email Settings**. Update the fol
 -   **Email From Address:** give the address of the same user.
 -   **SMTP Server for Outgoing Mail:** smtp.office365.com
 -   **SMTP Server Port for Outgoing Mail:** 587
--   **SMTP Server Requires SSL:** Yes
+-   **SMTP Server Uses TLS or SSL:** Yes
 -   **SMTP Username:** give the address of the same user.
 -   **SMTP Password:** give the password of the same user.
 -   **SMTP Session Limit:** 50
@@ -203,7 +203,7 @@ ADAM processes email in a queue, and sends messages one at a time. This means th
 
 ### Step 1: Did ADAM send the message?
 
-The first thing for a site administrator to do is to check the messaging batch records. These can be found **Administration → Messaging Administration → View Messaging Centre Batches**.
+The first thing for a site administrator to do is to check the messaging batch records. These can be found **Administration → Messaging Administration → View Messaging Centre batches**.
 
 ![The Batch viewer list of messaging batches, with Batch, Module, Sender, Time, Messages and Status columns and a view link for each batch](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-06.png)
 
@@ -217,7 +217,7 @@ ADAM will list the time that the email message was processed if it was successfu
 
 If ADAM did not send the messages (there is an “Error” listed under “Processed”), then you will need to investigate:
 
-1.  Which server is ADAM talking to (set in the **Site Settings** under the **Communications** tab, look for **SMTP Server**)?
+1.  Which server is ADAM talking to (set in the **Site Settings** under the **Communications** tab, look for **SMTP Server for Outgoing Mail**)?
 2.  Is ADAM using the right authentication credentials to talk to the SMTP server?
 3.  Is the SMTP server on and configured to listen to ADAM?
 

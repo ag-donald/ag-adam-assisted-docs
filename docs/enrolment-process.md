@@ -185,7 +185,7 @@ The **Current year of entry** is the year that the pupils currently have set as 
 
 The **Roll-over to year** is the year that they should be changed to. Note that their dates of entry will be changed to January 1st of that year. This is typically set as the current year or next calendar year.
 
-**Old pupils to register as** indicates how ADAM should treat pupils who are too old to be registered in your school. For example, if a pupil is waitlisted and in Grade 12, they would be finished school in the following calendar year, and thus it makes no sense to keep them on the waitlist. Such pupils are moved into the selected status - in this case, a **Withdrawn applicant**.
+**Old pupils to register as** indicates how ADAM should treat pupils who are too old to be registered in your school. For example, if a pupil is waitlisted and in Grade 12, they would be finished school in the following calendar year, and thus it makes no sense to keep them on the waitlist. Such pupils are moved into the selected status - in this case, a **Withdrawn Applicant**.
 
 When you’re ready to proceed, click on the button.
 
@@ -298,7 +298,7 @@ Navigate to **Admissions → Reports → View enrolment by reporting period** to
 Navigate to **Admissions → Reports → View enrolment by month** to see the number of enrolled pupils per grade at the end of each calendar month.
 
 -   Choose a **From Month** and a **To Month** to set the range of months to report on. The start month must be on or before the end month.
--   Tick **Include unofficial enrolments** to also count pupils whose registration status has **Formal Enrolment** set to “No” (for example, exchange students). By default only formally enrolled, active, current pupils are counted.
+-   Tick **Options** to also count pupils whose registration status has **Formal Enrolment** set to “No” (for example, exchange students). By default only formally enrolled, active, current pupils are counted.
 -   Click **Show Report**.
 
 The report has one row per calendar month and one column per grade, plus a **Total** column. Each figure is the number of pupils registered in that grade on the last day of that month. Where the chosen range covers two or more months of the same calendar year, ADAM adds an **Average <year>** row after that year’s months, showing the average enrolment per grade across those months.
