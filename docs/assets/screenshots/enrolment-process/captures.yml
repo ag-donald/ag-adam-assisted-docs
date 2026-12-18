@@ -73,3 +73,42 @@
     Pupil chosen because three of the four log entries have no notes; the
     randomiser fills notes with Latin placeholder text.
   revert: none
+- image: enrolment-process-17.png
+  captured: 2026-12-18
+  host: docs.localhost:8125 (php -S serving ADAM worktree .claude/worktrees/docs-screens at origin/development bb4c3e4f09, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: /admin/pupils/deregister/5530 (Deregister a pupil, Kuhle Young)
+  frame:
+    mode: span
+    selectors: main > h1 to main > form.formtable (the Deregister button)
+    padding: 8
+  setup: >
+    New Registration Status left at Transferred/Leaver, First day no longer
+    at the school set to 01/12/2026, "Moving to another school" typed in
+    Notes, focus removed before capturing. The form was not submitted.
+  revert: none
+  note: >
+    Re-captured after ADAM PR 777 relabelled Exit Date as "First day no longer
+    at the school" with a help line and reworded the paragraph above the form.
+    Captured with a Playwright script on the MCP server's Chromium, 900x1200
+    viewport, en_ZA environment and every request outside the host aborted;
+    the Playwright MCP server was not loaded in this session.
+- image: enrolment-process-19.png
+  captured: 2026-12-18
+  host: docs.localhost:8125 (php -S serving ADAM worktree .claude/worktrees/docs-screens at origin/development bb4c3e4f09, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff
+  path: /admin/pupils/batch-deregistration/3 (Deregister Pupils in Bulk, status Current Enrolment)
+  frame:
+    mode: span
+    selectors: main > h1 to the third pupil row of #table_1
+    padding: 8
+  setup: >
+    First day no longer at the school set to 01/12/2026, Deregistration Note
+    left empty, the first pupil's Action set to Transferred/Leaver, the rest
+    left at (no change), focus removed before capturing. Deregister Selected
+    Pupils was not pressed.
+  revert: none
+  note: >
+    Replaces the old-theme capture, which carried a red highlight ellipse
+    (against house rules) and the label "Date of Deregistration". Same
+    method as enrolment-process-17.png above.
