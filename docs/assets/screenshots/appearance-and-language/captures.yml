@@ -76,3 +76,28 @@
   revert: none
   note: >
     Popover pinned to its computed position as for image 01.
+
+- image: appearance-and-language-04.png
+  captured: 2026-12-18
+  host: http://docs.localhost:8125 (php -S, ADAM origin/development 42e308b982, database adam_agent_docs, a copy of the randomised adam_agent_screenshot)
+  as: staff (staff_id 1)
+  path: /admin/settings/site → General category → Language heading
+  frame:
+    mode: element
+    selectors: >
+      The tbody that holds [name="setting[default_language]"] (the Language
+      heading row and the Default language row), clipped from a full-page
+      screenshot with 8px padding.
+    padding: 8
+  setup: >
+    None. Default language was already English, the default. Checks:
+    emailfromaddress testing+defaultfrom@adam.co.za, Open Sans served,
+    navigator.languages en-GB, body background rgb(239, 246, 255).
+  revert: none
+  note: >
+    Captured with a Playwright script (ADAM's node_modules, the same
+    Chromium build and en_ZA environment as .mcp.json, every request
+    outside http://docs.localhost:8125 aborted), not the Playwright MCP
+    server, which this session did not have. The setting is a pair of
+    radio buttons, not a drop-down list, so the page text and alt text
+    were corrected to match.

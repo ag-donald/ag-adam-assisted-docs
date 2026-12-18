@@ -74,9 +74,9 @@ A school chooses the language ADAM shows to anyone who has not yet picked one fr
 To choose it:
 
 1.  Open the [Site Settings](changing-site-settings.md#changing-site-settings).
-2.  In the **General** category, under the **Language** heading, set **Default language** to the language you want. The list holds the languages ADAM offers, English and Afrikaans.
-3.  Save the settings.
+2.  In the **General** category, under the **Language** heading, choose the language you want for **Default language**. The options are the languages ADAM offers, English and Afrikaans.
+3.  Click **Save Settings**.
 
-![The Language heading of the General site settings, with the Default language drop-down set to English](assets/screenshots/appearance-and-language/appearance-and-language-04.png)
+![The Language heading of the General site settings, with the Default language option set to English and the setting’s help text](assets/screenshots/appearance-and-language/appearance-and-language-04.png)
 
 The setting changes only what someone sees before they choose: anyone can still pick another language from the menu at the bottom of the page. Text your school has written itself, such as a rewritten online application message, is shown as you wrote it, whatever the language. Emails use your school’s own templates, and are not translated.
