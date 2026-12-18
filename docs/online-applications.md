@@ -94,6 +94,20 @@ Don’t forget to save the settings when you’ve updated them!
 
 The wording parents see at each stage is also yours to change. In the same settings screen, under the **Admissions** category and the **Online Applications** heading, **Collect ID Number** and **Collect Email Address** are the two messages shown above the opening form, **Confirmation of Email** is the message shown once the form has been submitted, **Confirm Submitting** is shown above the submit button on the review screen, and **Receipt of Application** is shown after the application has been submitted to the school. The default wording of **Collect ID Number** no longer promises existing parents a login step, because there is no longer one; if your school has customised that message, ADAM has left your version alone, so it is worth re-reading it for any promise it still makes about logging in.
 
+#### Applications in Other Languages
+
+Families can complete the online application in English or Afrikaans: they choose the language from the [**Language** menu](appearance-and-language.md#language) at the bottom of each page. ADAM’s own text follows that choice, including the headings, buttons, error messages and the document step. The names of the fields on the form, your agreements and your document descriptions are shown as your school wrote them.
+
+The five messages above work like this:
+
+-   **A message you have not changed** shows ADAM’s wording in the family’s language.
+-   **A message you have changed** is shown exactly as you wrote it, in every language. ADAM cannot translate your school’s own words.
+-   **A message you have emptied** shows nothing.
+
+To go back to ADAM’s wording, which follows the family’s language, put the original text back exactly.
+
+A family who has not chosen a language sees the [school’s default language](appearance-and-language.md#the-schools-default-language). If you write your messages in Afrikaans, set the default language to Afrikaans as well, so that a family’s first visit is in one language.
+
 ### Customising the Application Form
 
 ADAM has four different data capture screens for each of families and pupils. These are:

@@ -34,6 +34,8 @@ You will need:
 4.  The number of children you are applying for. One application can include between one and five children.
 5.  If the school asks for supporting documents, such as a birth certificate or a recent school report, a scanned copy or a clear photo of each one.
 
+You can complete the application in English or Afrikaans. To change the language, use the [**Language** button](appearance-and-language.md#language) at the bottom of the page. Messages the school has written itself are shown as the school wrote them.
+
 You do not need a password at any point during an application. You can save your application and come back to it later, but you must submit it within the number of days that the school allows. ADAM tells you that date after the first step.
 
 If you already have a child at the school and you log in to the parent portal, you can start your application from the portal instead. See [Starting from the parent portal](#starting-from-the-parent-portal).
