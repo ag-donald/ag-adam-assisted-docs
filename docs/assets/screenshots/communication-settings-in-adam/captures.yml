@@ -1,0 +1,23 @@
+- image: communication-settings-in-adam-01.png
+  captured: 2026-12-20
+  as: staff (staff_id 1, dev blank-password login)
+  host: http://emailshots.localhost:8126 (php -S, ADAM development 3f2b3ce60b, database adam_agent_screenshot, randomised; emailfromaddress starts testing+)
+  path: Administration → Site Administration → Edit site settings → Communications tab
+  frame:
+    mode: span
+    selectors: >
+      The Email Settings heading row down to the bottom of the Sending
+      Mode row.
+    padding: 8
+  setup: >
+    The floating save bar (div.control) was set to position: static in
+    the browser. The name, addresses, server and password were typed
+    into the form with made-up example.com values and never saved. The
+    site was served with a copy of its configuration that leaves out the
+    SMTP server settings, because ADAM hides a setting that its
+    configuration file fixes.
+  revert: none needed
+  note: >
+    Recaptured because ADAM now spells "email" without a hyphen. The
+    setting is now "SMTP Server Uses TLS or SSL", and Sending Mode is a
+    list of options instead of a drop-down.
