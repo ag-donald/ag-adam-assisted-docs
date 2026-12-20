@@ -1,7 +1,7 @@
 - image: family-detail-updates-05.png
   captured: 2026-12-20
   as: n/a (rendered email)
-  host: adam_agent_screenshot (randomised), ADAM development 3f2b3ce60b
+  host: adam_agent_screenshot (randomised), ADAM development 688ae9a392
   path: Online Details Update, as sent to a family with an update link
   frame:
     mode: page
