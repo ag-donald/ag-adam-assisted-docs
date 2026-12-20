@@ -329,3 +329,23 @@
     None. Captured before the temporary contract for staff-information-19.png
     was added, so all three former staff named Mann are plain leavers.
   revert: none
+
+- image: staff-information-08.png
+  captured: 2026-12-20
+  as: staff (staff_id 1, dev blank-password login)
+  host: http://emailshots.localhost:8126 (php -S, ADAM development 3f2b3ce60b, database adam_agent_screenshot, randomised; emailfromaddress starts testing+)
+  path: Administration → Site Administration → Edit site settings → Data Management tab → Detail Updates
+  frame:
+    mode: span
+    selectors: >
+      The table row of [name="setting[staffupdatemailer]"], the last
+      row of its section.
+    padding: 8
+  setup: >
+    The floating save bar (div.control) was set to position: static in
+    the browser. The two example.com addresses were typed into the form
+    and never saved.
+  revert: none needed
+  note: >
+    Recaptured because ADAM now spells "email" without a hyphen. The
+    previous image showed an old design of ADAM.

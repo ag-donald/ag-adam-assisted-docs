@@ -1,0 +1,24 @@
+- image: family-detail-updates-05.png
+  captured: 2026-12-20
+  as: n/a (rendered email)
+  host: adam_agent_screenshot (randomised), ADAM development 3f2b3ce60b
+  path: Online Details Update, as sent to a family with an update link
+  frame:
+    mode: page
+    selectors: >
+      A plain page holding the subject and "to" line above the email
+      HTML; 800 wide.
+    padding: 0
+  setup: >
+    The HTML is the output of the real email builder with ADAM's default
+    templates, for a family in the randomised database. The randomiser
+    had replaced the templates with placeholder text, so the defaults
+    were restored, and the update link made, inside a database
+    transaction that was rolled back. Nothing was sent. The subject and
+    "to" lines are drawn by the capture page, not by an email client,
+    and the address is made up.
+  revert: none (the transaction was rolled back)
+  note: >
+    Recaptured because ADAM now spells "email" without a hyphen. The
+    previous image dated from 2018 and showed the link as a web address;
+    it is now a button.
