@@ -10,7 +10,7 @@ In order to send emails from ADAM’s [Messaging Centre](messaging-centre.md#mes
 
 Navigate to **Administration → Site Administration → Edit site settings**. On the **Communications** tab, scroll down to the **Email Settings** section.
 
-![The Email Settings section of the site settings, showing the E-mail Return Name, E-mail From Address, SMTP Server for Outgoing Mail, SMTP Server Port, SMTP Server Verify SSL, SMTP Username, SMTP Password, SMTP Session Limit and Sending Mode fields](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-01.png)
+![The Email Settings section of the site settings, showing the Email Return Name, Email From Address, SMTP Server for Outgoing Mail, SMTP Server Port, SMTP Server Uses TLS or SSL, SMTP Username, SMTP Password, SMTP Session Limit and Sending Mode fields](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-01.png)
 
 The **Email Return Name** and **Email “From” Address** fields are used only when ADAM sends an automated notification email - in other words, an email that wasn’t sent by a person.
 

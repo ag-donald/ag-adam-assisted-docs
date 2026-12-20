@@ -164,7 +164,7 @@ Each banner is tied to the specific submission, so dismissing one will not suppr
 
 The courtesy magic-link email continues to work for families who do not log in to the portal. Parents receive an email similar to this:
 
-![An Online Details Update email from the school, with a unique update link that expires after seven days and a contact number for checking that the request is genuine](assets/screenshots/family-detail-updates/family-detail-updates-05.png)
+![An Online Details Update email from the school, with an Update Details button, the date the link expires and a contact number for checking that the request is genuine](assets/screenshots/family-detail-updates/family-detail-updates-05.png)
 
 Clicking the link in the email takes the parent straight into the update form sequence without requiring a portal login. The link is now tied to the specific trigger row rather than to the family record, and is valid for seven days by default (configurable in the [Site Settings](changing-site-settings.md#changing-site-settings)). If the link has expired the parent is sent to the family login page; once they sign in, the forced-update interrupt picks up the same outstanding triggers and walks them through the forms.
 

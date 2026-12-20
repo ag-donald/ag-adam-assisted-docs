@@ -18,7 +18,7 @@ Importing the feedback requires the **Import LURITS feedback files** permission,
 
 -   Once feedback has been received from the LURITS database (normally within 24 to 48 hours of submitting), you will receive a feedback file that you are required to import into ADAM. This ensures that ADAM is aware of any issues with the data and to synchronise the statuses of pupils and staff between ADAM and LURITS. For example, new pupils will receive a LURITS number. This number is imported as part of the feedback process.
 
--   The feedback file is normally sent by e-mail, and is normally a compressed ZIP file or RAR archive. Save it to your computer from your e-mail.
+-   The feedback file is normally sent by email, and is normally a compressed ZIP file or RAR archive. Save it to your computer from your email.
 
 -   **If it is a ZIP file, you do not need to extract it.** Upload the ZIP file to ADAM exactly as it arrived and ADAM will unpack it for you, importing every feedback file it finds inside.
 

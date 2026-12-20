@@ -227,7 +227,7 @@ Before a user can send messages from the messaging centre, they need a few permi
 
 ### Step 1:
 
-The first permission is a general one that is applied to the whole permission group. They require, at a minimum, “Can make use of the messaging centre (*messaging\_centre*)”. This is found on the **Messaging** tab, and under the heading **E-mail**. For more information on changing staff permissions, please see [Security Administration for Staff](security-administration-for-staff.md#security-administration-for-staff) elsewhere in this documentation.
+The first permission is a general one that is applied to the whole permission group. They require, at a minimum, “Can make use of the messaging centre (*messaging\_centre*)”. This is found on the **Messaging** tab, and under the heading **Email**. For more information on changing staff permissions, please see [Security Administration for Staff](security-administration-for-staff.md#security-administration-for-staff) elsewhere in this documentation.
 
 That permission covers the pupil and staff audiences. The remaining audiences are held separately, on the same **Messaging** tab but under the heading **Admissions and Alumni**:
 
