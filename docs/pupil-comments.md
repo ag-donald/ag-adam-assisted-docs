@@ -47,7 +47,7 @@ Pupil comments can either be captured by using the option from the menu (**Pupil
 
 The following screen is shown:
 
-![The Add a comment form for a pupil, with the Category, Visible to and Limit to staff groups fields, Email staff tick boxes by subject category and by staff member, Email Parents, the Comment box, Supporting Documentation and Save comment](assets/screenshots/pupil-comments/pupil-comments-04.png)
+![The Add a New Pupil Comment form, with Category, Visible to, Limit to staff groups, Email staff, Email Parents, Comment and Supporting Documentation, and the Save new comment button](assets/screenshots/pupil-comments/pupil-comments-04.png)
 
 The **Category** refers to the comment categories that were described in [Comment Categories](#comment-categories).
 
@@ -71,7 +71,7 @@ Below this, there is the space to enter a **comment**. If the comment category h
 
 Finally, if the user has [permissions to add documents](document-repository.md#staff-permissions) to any [document repository category](document-repository.md#categories), they will see a **Supporting Documentation** option at the bottom. Note that this only appears if it can be used.
 
-At the bottom is a button to **Save comment** which will add the comment to a pupil’s profile.
+At the bottom is a button to **Save new comment** which will add the comment to a pupil’s profile.
 
 ## AI Summaries
 

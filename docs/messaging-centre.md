@@ -242,7 +242,7 @@ Once they can use the Messaging Centre, ADAM will need to know which messaging m
 
 Here you will see a list of staff groups along the side and a list of enabled messaging modules along the top:
 
-![The Edit Messaging Privileges page, a grid of security groups with Staff, Class Pupils, All Pupils, Class Families and All Families tick boxes under each enabled module, and a Site Settings link at the top](assets/screenshots/messaging-centre/messaging-centre-11.png)
+![The Edit Messaging Permissions page, a grid of staff groups with Staff, Class Pupils, All Pupils, Class Families and All Families tick boxes under the Email module, and a Site Settings link at the top](assets/screenshots/messaging-centre/messaging-centre-11.png)
 
 If you wish to set permissions for other messaging modules, you will need to enable these modules in the [Site Settings](logging-on-to-adam.md#site-settings). A link to the correct place in the site settings is provided at the top of the page. Note that while it is possible to set permissions for enabled modules, the module must have the correct configuration details supplied in the Site Settings in order for it to be capable of delivering your messages.
 
@@ -328,7 +328,7 @@ Click on the **Next** button to begin composing your message.
 
 The screen shown is the standard messaging centre screen, which may have different options to those shown below, depending on your permissions:
 
-![The email composer for messaging a pupil's teachers, with Send email message on behalf of, Message Subject, Message, Disable rich-text editor, Mark as confidential and five Attachment rows, and the Send emails and Send a test email buttons](assets/screenshots/messaging-centre/messaging-centre-19.png)
+![The email composer for messaging a pupil’s teachers, with the sender, subject, message, Confidential Message, Delivery Time and Attachments fields, and the Send emails and Send a test email buttons](assets/screenshots/messaging-centre/messaging-centre-19.png)
 
 Click on **Send emails** to queue your email.
 

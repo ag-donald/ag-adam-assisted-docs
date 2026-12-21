@@ -36,9 +36,11 @@ Staff members have the ability to see, comment and amend pupils’ goals. There 
 
 We won’t discuss the mechanics of setting up staff permissions ([those are done elsewhere in this guide](security-administration-for-staff.md#managing-security-groups)) but the relevant permissions are found under the **Academic Admin** section of the permissions, under the subheading **Goal Setting**:
 
-![The Goal Setting staff permissions, listing three Comment permissions, three Modify permissions and four View permissions, each with its description](assets/screenshots/goal-setting/goal-setting-02.png)
+![The Goal Setting staff permissions, listing three Comment permissions, Manage Goal Strategies, three Modify permissions and four View permissions, each with its description](assets/screenshots/goal-setting/goal-setting-02.png)
 
 There are a number of permissions here and many share similarities. We will discuss the three broad actions that a teacher can have (“comment”, “modify” and “view”) and the different options within these.
+
+The list also includes **Manage Goal Strategies**. This permission does not give access to any pupil’s goals. It allows a staff member to change the strategies that ADAM suggests, using **Manage goal strategies** under the **Goal Setting** heading on the **Administration** tab.
 
 Not every school will use every option - some are provided to account for the different scenarios that different schools use around goal setting. For some schools, goal setting is driven by a single staff member, for others, it will be a teacher in a pastoral role (such as a homeroom teacher or housemaster), and for others it will be the academic subject teachers themselves.
 
@@ -56,7 +58,7 @@ The permissions above can be combined if required. This might allow for subject 
 
 ### Modifying a Pupil’s Academic Goals
 
-The next three permissions control which teachers are allowed to modify the actual goals set by pupils. Again, the permissions that are necessary here will heavily depend on how the school wishes to approach the goal setting exercise.
+The three “modify” permissions control which teachers are allowed to modify the actual goals set by pupils. Again, the permissions that are necessary here will heavily depend on how the school wishes to approach the goal setting exercise.
 
 In an identical fashion to [Commenting on Pupils’ Academic Goals](#commenting-on-pupils-academic-goals), the three options here allow for a global permission, a permission for pupils that are taught by a teacher, and a permission for a default teacher (register or homeroom teacher, for example) to modify the goals.
 

@@ -103,7 +103,7 @@ Descriptions of each permission are given next to the permission. If you require
 
 Click on the **membership** option next to a group to see who belongs to it:
 
-![The Staff Group Membership page for a group, with the Registered staff list on the left, the Not Registered list on the right, the add and remove buttons between them, and the privileges assigned to the group below](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
+![The Staff Group Membership page for a group, with a × beside each name in the Staff Members box, the Save members button, and the Permissions Assigned to this Group list below](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
 
 The **Staff Members** box holds the names of the current members.
 
@@ -160,4 +160,4 @@ It may be easier to deal with this report in a spreadsheet. You can copy and pas
 
 For an easier-to-read report, although perhaps more difficult to cross-check, can be found at **Administration → Staff Groups → View group permission report**. This report shows all the members of each group and all the permissions assigned to each.
 
-![The Staff Group Membership and Privilege Report, listing the members of a group and the privileges assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)
+![The Staff Group Membership & Permission Report, listing the members of a group and the permissions assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)

@@ -31,7 +31,7 @@ If a pupil is a member of a disabled group, even though their login will be succ
 
 The information required to add a new group is very simple.
 
-![The Edit Pupil Group form, with the Group Name, Group Description, the No information Message for Families and for Pupils, and the Save this Pupil Group button](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-02.png)
+![The Edit Pupil Permission Group form, with the Permission Group Name, Group Description, the No information messages for families and for pupils, and the Save this Pupil Permission Group button](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-02.png)
 
 Simply provide a **Permission Group Name** and, if you wish, an optional **Group Description**. ADAM shows the description in brackets after the group’s name when staff [choose a new group for a pupil](#assigning-pupils-to-groups-individually), so use it to say what the group is for. The group name is used to refer to this group in other places in ADAM, so it is important that it is clear and conveys its meaning well.
 
@@ -52,7 +52,7 @@ Once done, click on **Save this Pupil Permission Group**.
 
 If you click on the option to manage a group’s **permissions**, you will see a list of available pupil permissions, including any options that might be already selected for the group. Most options include a description of what they allow, but there are a few issues to note.
 
-![The privileges list for a pupil permission group, with Pupils and Families tick boxes for each privilege, starting with Pupil appears in portal, followed by the Academic privileges](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-04.png)
+![The Pupil Group Permissions page for one group, with Pupils and Families tick boxes for each permission, starting with Pupil appears in portal, followed by the Academic permissions](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-04.png)
 
 Most options in the list will have separate tick boxes for “Pupils” and “Families”. There are some exceptions to this, however, where this distinction doesn’t make sense. For example, it is never possible for a pupil to see into their parents’ document repositories or see records of communications sent to parents.
 

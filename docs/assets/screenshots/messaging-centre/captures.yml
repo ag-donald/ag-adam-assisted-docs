@@ -22,3 +22,68 @@
     composer's current form layout (To row, Confidential Message, Delivery
     Time). The first file was renamed from a longer name because the browser
     truncated it in the middle.
+
+- image: messaging-centre-10.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /admin/messaging/email/pupils?grades[]=12 → tick one pupil → Next (the
+    composer), the merge code list below the form
+  frame:
+    mode: custom
+    selectors: >
+      table.mergecodes (the first one), from its top to the line for Months
+      Since Application. Cropped with Pillow to the first 416 pixels of a
+      capture of the whole table.
+    padding: 8
+  setup: >
+    One pupil was ticked as a recipient. Nothing was sent.
+  revert: >
+    none needed, nothing was saved
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". Code 283 is now Pupil Permission Group.
+
+- image: messaging-centre-11.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Messaging Administration → Edit messaging permissions
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Edit Messaging Permissions" to the bottom of the eighth
+      group row.
+    padding: 8
+  setup: >
+    Nothing was changed. Email is the only module enabled on this site.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
+
+- image: messaging-centre-19.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /admin/pupils/email-teachers/10703 (Elizabeth van der Merwe) → tick one
+    teacher → Next (the composer)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Messaging Centre" to the bottom of the Send emails and Send
+      a test email buttons.
+    padding: 8
+  setup: >
+    The randomised message body was replaced in the browser with a greeting, a
+    placeholder line and a closing. Nothing was sent.
+  revert: >
+    none needed, nothing was saved
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". The composer now has a Delivery Time field and one attachment
+    row.

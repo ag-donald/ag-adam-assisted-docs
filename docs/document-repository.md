@@ -48,7 +48,7 @@ Even if you do give access to categories, parents still won’t get access to th
 
 To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit family and pupil permissions to the Document Repository**”.
 
-![The Document Category Privileges for Families table, listing family and pupil categories with their privilege groups and a change link, and the Reports category marked in red with a warning sign](assets/screenshots/document-repository/document-repository-02.png)
+![The Document Category Permissions for Families table, listing family and pupil categories with their permission groups and a change link, and the Reports category marked in red with a warning sign](assets/screenshots/document-repository/document-repository-02.png)
 
 Note, carefully, the warning messages that ADAM shows for certain categories (such as the “Reports” category in the image above). Some categories are used internally by ADAM and can store temporary documents. In the case of reports, for example, each time a report is generated, a copy is stored in the archive. This copy is continually updated until the report is published. If you allow parent access to this category, they will be able to see draft copies of the reports *before* the reports are published.
 
@@ -60,7 +60,7 @@ When done, click on the **Save permissions** button.
 
 If you change the permissions for one of the categories that ADAM uses internally, ADAM shows the following warning:
 
-![The Edit Category Privileges for Families page for the Reports category, with the warning Stop what you’re doing and read this carefully, advising against parent and pupil access](assets/screenshots/document-repository/document-repository-04.png)
+![The Edit Category Permissions for Families page for the Reports category, with the warning Stop what you’re doing and read this carefully, advising against parent and pupil access](assets/screenshots/document-repository/document-repository-04.png)
 
 Unlike the [staff permissions](security-administration-for-staff.md#security-administration-for-staff), we now are simply controlling whether the categories can be seen by families or pupils. Parents and pupils can only ever get read-only access from this screen.
 
