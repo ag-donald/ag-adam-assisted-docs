@@ -27,5 +27,25 @@
     typed the subject "Term 3 achievement certificate", which the Description
     copied. The form was not submitted: nothing was sent.
   revert: >
-    None. Set 3 stays unsent, and ADAM deletes it on 13 January 2027. It can
-    be used for email-personal-documents-03.png once a send is agreed.
+    None. Set 3 stays unsent, and ADAM deletes it on 13 January 2027.
+
+- image: email-personal-documents-03.png
+  captured: 2026-11-25
+  host: screenshot.theta.adam.co.za (adam_agent_screenshot)
+  build: ADAM feature/document-emailer at d39417332a (PR #643)
+  as: staff (staff_id 1, login bypass)
+  path: Email Personal Documents → set 2, after one send to Families
+  frame:
+    mode: span
+    selectors: main, from the Email Personal Documents heading to the bottom of the table
+    padding: 8
+    note: Captured at a 1200px viewport and cropped to 900x488; the page is too short to scroll.
+  setup: >
+    No ordinary-grade pupil on the screenshot site lacks a bulk-mail address, so before the send
+    General Communication was unticked on both email addresses of family 8606 (Tiago Alcock) on the
+    staff family edit page. The set was then emailed to Families (message body set to two plain
+    sentences), queuing four emails to testing+ addresses through the Mailtrap sandbox. A first set
+    (set 1, with Sean Hooper, who shows as Grade 17 in this data) was deleted unsent.
+  revert: >
+    General Communication ticked again on both of family 8606's addresses through the same page
+    after capturing. Set 2 and its Messaging Centre batch were left in place.

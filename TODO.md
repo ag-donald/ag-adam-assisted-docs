@@ -269,40 +269,25 @@ needs a person.
 
 ---
 
-## Email Personal Documents — picture of a sent set (`docs/email-personal-documents.md`)
-
-Images 01 and 02 were captured on 2026-12-14 on the development screenshot site
-(`docs.localhost:8125`). Set 3 there (five Grade 9 pupils' documents, not yet sent) is ready for
-this one.
-
-1. `email-personal-documents-03.png`: the set's page of the same set after one send to
-   **Families**, showing at least one **Queued** row and one **Not sent** row with its reason. Place
-   it after the list of outcomes under "The Set's Page". This needs a real send, so it waits until
-   the user agrees to one on the screenshot site.
-
 ## SA-SAMS Export — school profiles (`docs/sa-sams-export.md`)
 
-Issue 95 added the *School Profiles* section without pictures, and left one old picture in place.
+Issue 95 added the *School Profiles* section with one picture of the form, and left one old picture
+in place.
 
 1. `sa-sams-export-08.png`: the **School Profiles** page (**Administration → Site Administration →
    Edit school profiles**), framed from the **Add a profile** link to the bottom of the table. Place
    it in *School Profiles*, after the paragraph that starts “The page lists every profile”. The data
    should show the default profile and one extra profile, such as a high school with Grade 8 to
    Grade 12.
-2. `sa-sams-export-09.png`: the top of the **New School Profile** form, from **Name** and
-   **Grades** down to the first few rows of the **School Info** tab, so that **Principal** and one
-   **Same as default** tick-box show. Place it in *Adding a profile*, after the numbered steps.
-3. `sa-sams-export-04.png`: the first page of the export. Recapture it when the change that puts
-   the school-profiles advice above the date field is released. That change is in the ADAM
-   working copy, uncommitted, on 2026-11-30. Keep the same frame: the heading, the advice and the
-   date field with **Next**.
+2. `sa-sams-export-04.png`: the first page of the export. Recapture it: ADAM now shows the
+   school-profiles advice above the date field (ADAM commit `4849b8a298`, in ADAM's `main`). Keep
+   the same frame: the heading, the advice and the date field with **Next**.
 
-**The screenshot site's data does not suit 1 and 2 yet.** Its **startgrade** and **endgrade** site
-settings are -3 and 22, so the **Grades** tick-boxes run from “Grade 0000” to “Grade 22”. The
-randomiser also made three extra profiles (Riverside College #1 with Grade 15 to Grade 19,
-Summerton Technical Institute #2 with Grade 20 to Grade 22, and Summerton Technical Institute #3
-with Grade 0000 to Grade 7). Ask the user before changing the grade range or the profiles: other
-captures on the site may depend on them.
+**The screenshot site's data does not suit 1 yet.** Its grade range is 0 to 12 since 2026-11-30,
+and the two seeded profiles with only out-of-range grades are deleted. The third,
+Summerton Technical Institute #3, still holds Grade 0000, Grade 000 and Grade 00 (grades -3 to -1)
+as well as Grade 0 to Grade 7, so the table shows those names. Ask the user whether to delete it or
+give it Grade 0 to Grade 7 only, then add the high-school profile and capture.
 
 ## SA-SAMS Export — Information SA-SAMS Refused (`docs/sa-sams-export.md`)
 
