@@ -151,17 +151,7 @@ Absentee alerts tell staff which pupils are absent today, or alert pastoral care
 
 ## Absentee Recording Report
 
-ADAM is able to send an emailed report to one or more email addresses with a summary of the absentees for the day. This will include a list of all the default classes, the number of pupils present, absent and unaccounted for.
-
-To enable the reminders, navigate to the Site Settings (**Administration → Site Administration → Edit site settings**) and, on the **Attendance** tab, scroll down to the **Absentee Alerts** heading.
-
-Add in a **Time at which to send absentee recording report**. Also add in one or more email addresses in the **Recipients for absentee recording report** setting.
-
-![The site settings for the absentee recording report, showing the Time at which to send absentee recording report set to 09:00 and the Recipients for absentee recording report field with two email addresses](assets/screenshots/absentee-administration/absentee-administration-13.png)
-
-Don’t forget to click on the **Save** button at the bottom of the screen!
-
-The text of the email that is sent can be customised by editing the **Absentee Recording Report** email template in the [Email Message Templates](email-message-templates.md#email-message-templates).
+ADAM can email a summary of the day’s attendance: for each class in the school’s register subject, who records its absentees, and how many of its pupils are present, absent and not yet accounted for, with the totals. It is set up on the **Staff Alerts** page, with the school’s other alerts to staff. See [Absentee Recording Report](staff-alerts.md#absentee-recording-report) in Staff Alerts.
 
 ## Absentee Reports
 

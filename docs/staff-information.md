@@ -285,15 +285,7 @@ There are four steps in the process:
 
 ### Setting up ADAM:
 
-Before you begin, please make sure that ADAM has been configured with the email address of the person who will be responsible for verifying and approving this information. This is configured in “[Site Settings](changing-site-settings.md#changing-site-settings)” under “**Data Management**”, in the “**Detail Updates**” section.
-
-Add in one or more email addresses (separate them with commas if you have more than one) into the block for “Staff Detail Update Mail Recipients”:
-
-![The Staff Detail Update Mail Recipients site setting, holding two comma-separated email addresses](assets/screenshots/staff-information/staff-information-08.png)
-
-Save the site settings!
-
-The site administrator’s address is always included as well, so this setting adds to that list rather than replacing it. Notifications to reviewers are only sent if **Enable internal email** — in “Site Settings” under “**Communications**” — is set to **Yes**.
+Before you begin, choose who verifies and approves the information. They are the recipients of the [staff detail update alert](staff-alerts.md#family-and-staff-detail-updates), set up on the **Staff Alerts** page. The site administrator was a recipient of the old notification, so the alert starts with **Site administrator** among its recipients.
 
 ### Choosing which form staff are asked to complete
 

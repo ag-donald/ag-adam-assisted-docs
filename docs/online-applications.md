@@ -82,7 +82,7 @@ There are a few things that need to be checked first. In the [Site Settings](cha
 
 -   **Admissions / Online Applications:**
 
-    -   **Online Applications Recipients:** Enter an email address or a comma-separated list of email addresses of people who will be notified when an online application has been received by the school. The same people receive the [status email](#online-application-status-email) each weekday morning.
+    -   **Online Applications Recipients:** Enter an email address or a comma-separated list of email addresses of people who receive the [status email](#online-application-status-email) each weekday morning. Who is told each time an application is submitted is set on the **Staff Alerts** page: see [New Online Applications](staff-alerts.md#new-online-applications).
     -   **Enable online applications:** Ensure that this is set to “Yes” to allow parents access to the application form.
     -   **Expire applications (days):** This setting will automatically expire and eventually remove incomplete applications. These are applications that were started, but never submitted to the school for consideration. The default setting is 7 days, but some schools have it as low as 2 or 3. Ask yourself how long it should take a person to complete this information. ADAM also keeps the details of parents who never clicked the emailed link for this many days, so that they appear on the [**Unconfirmed**](#unconfirmed-applications) tab.
 
@@ -453,11 +453,11 @@ Then click on **Save settings**.
 
 ### Stopping the Email
 
-In the site settings, on the **Admissions** tab under the **Online Applications** heading, set **Send Daily Status Email** to “No” and click on **Save settings**. ADAM stops sending the status email. The **Notify School of Completed Application** email, which ADAM sends to the same recipients each time a parent submits an application, is not affected.
+In the site settings, on the **Admissions** tab under the **Online Applications** heading, set **Send Daily Status Email** to “No” and click on **Save settings**. ADAM stops sending the status email. The [new online application alert](staff-alerts.md#new-online-applications), which ADAM sends each time a parent submits an application, is not affected.
 
 Unticking every day in **Days on which to send the status email** also stops the status email, because ADAM then has no day on which to send it. When you tick a day again, ADAM goes back to the days and time you chose. If one of those days and times passed while the email was stopped, ADAM first sends one email the next time its scheduled tasks run.
 
-Do not clear **Online Applications Recipients** to stop the status email. That stops it too. However, ADAM then sends the **Notify School of Completed Application** email to the address in **System Admin's Email** instead (on the **General** tab of the site settings, under **System Administration**). If that is empty too, nobody at the school is told when an application is submitted.
+Clearing **Online Applications Recipients** stops the status email too.
 
 ### Changing Who Is Listed
 
