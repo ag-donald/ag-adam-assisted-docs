@@ -89,6 +89,8 @@ When the audience is **Families and pupils**, the reason names the half that was
 
 A pupil or staff member who is no longer on ADAM is listed as “A pupil no longer on ADAM” or “A staff member no longer on ADAM”.
 
+![The Email Personal Documents page of a set of five pupils’ documents after one email to families, with four rows showing “Queued: 1 email” and one “Not sent: No family email address is opted in to bulk mail.”](assets/screenshots/email-personal-documents/email-personal-documents-03.png)
+
 ## Emailing a Set
 
 On the set’s page, click **Email these documents**. The form is the Messaging Centre’s email form, described in [Composing Your Message](messaging-centre.md#composing-your-message), with these differences:
