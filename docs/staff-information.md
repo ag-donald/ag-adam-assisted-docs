@@ -69,7 +69,7 @@ This is the most important part, as far as ADAM is concerned, of adding a new st
 
 All the headings from **Department** to **Teaching Level (Additional)** are for Departmental uses and so should be captured carefully.
 
-ADAM will automatically fill in today’s date as the **Commencement Date** for a teacher. If you know the start date of a teacher, please capture it accurately. For a teacher who starts next year, enter their first day: they can be given classes before then. See [Staff who start later](#staff-who-start-later). Set **Indefinite Employment** to “No” and fill in a **Termination Date** only for a fixed-term contract. This is so that ADAM can work out the length of time teachers have worked at the school automatically.
+ADAM will automatically fill in today’s date as the **Commencement Date** for a teacher. If you know the start date of a teacher, please capture it accurately. For a teacher who starts next year, enter their first day: they can be given classes before then. See [Staff who start later](#staff-who-start-later). Leave **Indefinite Employment** set to “Yes” unless this is a fixed-term contract. For a fixed-term contract, set it to “No”: the **Termination Date** then becomes available, and you can fill in the last day of the contract. ADAM uses these dates to work out automatically how long teachers have worked at the school.
 
 The **Prior Teaching Experience** is a field that determines how much teaching experience a teacher has had *before* the started teaching at your school. With this number and the calculation that ADAM works out from the teacher’s start date, ADAM can also determine the total amount of teaching experience that a teacher has.
 
@@ -170,8 +170,8 @@ Open their **Employment History** page and click on **Add new employment contrac
 ![The Add Employment Record screen, with fields for the commencement date, whether the appointment is indefinite, a termination date and notes](assets/screenshots/staff-information/staff-information-17.png)
 
 -   **Commencement Date** is the day the staff member starts again. If you put a date in the future here, the staff member is only treated as current — and can only log in — from that date onwards. This is the safe way to prepare a return in advance.
--   **Indefinite Appointment** should be set to **Yes** for an open-ended appointment. When it is **Yes**, the **Termination Date** is ignored entirely.
--   **Termination Date** is only used when **Indefinite Appointment** is set to **No**, for a contract with a known end.
+-   **Indefinite Appointment** should be set to **Yes** for an open-ended appointment. While it is **Yes**, the **Termination Date** cannot be filled in.
+-   **Termination Date** is the last day of a contract with a known end. Set **Indefinite Appointment** to **No** to make this field available. It starts with today’s date, so remember to change it.
 -   **Notes** are shown in the Notes column of the employment history, and are a good place to record the post or the reason.
 
 Click on **Save Employment Record** to finish.
@@ -227,6 +227,8 @@ When a fixed-term contract comes to an end and the staff member is staying on, y
 ![The Edit Staff Employment Record screen, with the commencement date, an indefinite employment option, a termination date and notes](assets/screenshots/staff-information/staff-information-21.png)
 
 Editing an existing contract.
+
+To give an open-ended contract an end, click on **edit** and set **Indefinite Employment** to **No**. The **Termination Date** then becomes available. It starts with today’s date, so change it to the last day of the contract before you click on **Save record**.
 
 Take care to leave no gap when you intend none: a staff member with no current contract, even for a single day, cannot log in on that day.
 
