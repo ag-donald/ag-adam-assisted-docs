@@ -1,0 +1,19 @@
+- image: debugging-and-error-logging-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration → Debugging and Error Logging → View error log
+  frame:
+    mode: span
+    selectors: >
+      The Error logs and diagnostics heading down to the fifth row of the
+      table. The viewport was 1200 wide, not 900, so that the error_text
+      column is in view.
+    padding: 8 above, none below
+  setup: >
+    Filtered to Notice and Warning, Since 21/12/2026, 25 per page. The
+    "Database:" line was hidden in the browser, because it names the
+    database. The Warning entry is a real failed test email; see
+    communication-settings-in-adam-04.png in
+    ../communication-settings-in-adam/captures.yml.
+  revert: none needed

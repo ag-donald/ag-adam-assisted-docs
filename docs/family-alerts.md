@@ -167,7 +167,7 @@ If a parent tells you they have received nothing, work down this list:
 
 1.  **Enable Parent Alerts** is set to “No” — nothing at all is sent.
 2.  Today is not one of the configured **Send Alerts on which Days**, or the configured time has not yet passed.
-3.  The child is not in a pupil login permission group at all. ADAM skips these pupils and records the fact in the cron log. Assign the pupil a group as described under [Assigning pupils to login groups](security-administration-for-families-and-pupils.md#assigning-pupils-to-login-groups).
+3.  The child is not in a pupil login permission group at all. ADAM skips these pupils and records the fact in the [cron log](debugging-and-error-logging.md#the-cron-log). Assign the pupil a group as described under [Assigning pupils to login groups](security-administration-for-families-and-pupils.md#assigning-pupils-to-login-groups).
 4.  The child’s permission group has no alert types ticked, or neither **Sent to Family** nor **Sent to Pupil** is “Yes” for it.
 5.  Nothing qualified in the period — every absentee or roll call reason involved is excluded, the records and points categories are unpublished or sensitive, and no assessment was released. ADAM sends no email rather than an empty one.
 6.  For a **Pupil Alert** specifically, the pupil has no valid email address recorded.

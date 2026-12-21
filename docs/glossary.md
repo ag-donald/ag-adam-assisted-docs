@@ -86,7 +86,7 @@ The rule that decides whether parents can opt out of a type of email from ADAM. 
 
 ### Cron service
 
-The background process that runs every five minutes to do ADAM's scheduled work, such as database [snapshots](#snapshot), sending queued messages and recalculating changed marks. Staff alerts are also sent only while it runs. If it has not run for ten minutes, ADAM shows a warning on the login page. See [Cron Service](cron-service.md#cron-service).
+The background process that runs every minute to do ADAM's scheduled work, such as database [snapshots](#snapshot), sending queued messages and recalculating changed marks. Staff alerts are also sent only while it runs. If it has not run for ten minutes, ADAM shows a warning on the staff dashboard. See [Cron Service](cron-service.md#cron-service).
 
 ## D
 

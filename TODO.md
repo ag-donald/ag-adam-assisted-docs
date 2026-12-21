@@ -113,6 +113,23 @@ narrower-friendly, it is worth asking about that table at the same time.
 
 ---
 
+## Debugging and Error Logging — a cron report (`docs/debugging-and-error-logging.md`)
+
+### 1. `debugging-and-error-logging-02.png` — a cron report, open
+
+[Reading a Cron Report](docs/debugging-and-error-logging.md#reading-a-cron-report) explains the
+messages in a report, but has no picture of one. The randomised site has no cron reports, and the
+cron service must not be run there, because its jobs could send mail. This needs a site where the
+cron service runs safely.
+
+As a site administrator, open **Administration → Debugging and Error Logging → View cron log** and
+click on an entry. Frame the report window only, scrolled to a part that shows several jobs with
+different results: one that says **Next due to run at**, and one that says **CronJob completed
+successfully**. Check that no names, email addresses or server details are in view. Put the image
+under the first paragraph of the section.
+
+---
+
 ## Name Pronunciations (`docs/name-pronunciations.md`)
 
 Seven of the nine images this page needs are captured and placed; their setup is recorded in
