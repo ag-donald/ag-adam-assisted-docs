@@ -2,7 +2,7 @@
   captured: 2026-12-02
   host: screenshot.theta.adam.co.za (adam_agent_screenshot)
   as: staff
-  path: Classes → Edit a Class → Mathematics (College) → Mathematics: Grade 8 AS2 (class 4780)
+  path: 'Classes → Edit a Class → Mathematics (College) → Mathematics: Grade 8 AS2 (class 4780)'
   frame:
     mode: clip
     selectors: >
