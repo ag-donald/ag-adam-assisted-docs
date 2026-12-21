@@ -224,11 +224,9 @@ To force ADAM to calculate a YTD result, you can visit **Reporting → Promotion
 
 ![The Recalculate Report Marks and Symbols page, showing the Reporting Period drop-down list and the Next button](assets/screenshots/aggregated-results/aggregated-results-17.png)
 
-Choose the appropriate reporting period and click on the **Next** button.
+Choose the **Reporting Period** and the **Grade**, then click **Recalculate**. A progress page opens while ADAM does the work.
 
-![The Recalculate Report Marks and Symbols page for a chosen reporting period, showing the Grade drop-down list and the Next button](assets/screenshots/aggregated-results/aggregated-results-18.png)
-
-Then choose the appropriate grade. ADAM will now recalculate all the marks for the classes in that grade. This will include those with no marks, but who may get a YTD result.
+ADAM will now recalculate all the marks for the classes in that grade. This will include those with no marks, but who may get a YTD result.
 
 ### Using a different calculation for Semesterised Subjects
 

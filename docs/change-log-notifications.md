@@ -8,7 +8,7 @@ Change log notifications allow a staff member to be notified when specific field
 
 ## Creating a Change Log Notification
 
-Navigate to **Administration → Change Log → Manage Change Log notifications**. At first, your notification list might be empty.
+Navigate to **Administration → Change Log → Manage Change Log notifications**. The page lists the notifications that your school has set up, with the recipients and the interval of each. The list is empty until you add the first one.
 
 ![The Manage Change Log Notifications page, showing the Add a new notification link and a table of notifications with Name, Recipients, Fields and Interval columns and edit and delete links](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
 

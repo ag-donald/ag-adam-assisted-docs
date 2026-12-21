@@ -8,17 +8,19 @@ All login configurations take place in the Site Settings. These can be accessed 
 
 ## Login Security
 
-The login security settings, found on the **Administration** tab, under **Site Settings**, are shown in the screenshot below.
+The login security settings are on the **Security** tab of the Site Settings (**Administration → Site Administration → Edit site settings**). The settings on this tab are grouped under headings. The **Login Settings** heading controls how long a login lasts and what happens when somebody repeatedly gets a password wrong.
 
 ![The whole Security tab of Change Site Settings, with sections for Access Control, Authentication Provider: Active Directory, LDAP, OAuth and POP3, Login Settings, Passwords, Pupil & Family Access, Rate Limiting and Two-Factor Authentication](assets/screenshots/configuring-logins/configuring-logins-01.png)
 
-The general settings are shown at the top. These control what happens to users who repeatedly get their passwords wrong. The “Failed login limit” is the number of times a user can get their password wrong before the lock-out time is imposed on their computer’s IP address.
+-   **Login time out**: the number of minutes that a user can be inactive before ADAM logs them out. Closing the web browser does not log a user out.
+-   **Remember logged-in machines for**: how long ADAM remembers that a user has logged in on a computer. This is used for [login notifications](#login-notifications) and for [two-factor authentication](two-factor-authentication.md#two-factor-authentication).
+-   **Send login emails for new devices**: turns [login notifications](#login-notifications) on or off.
+-   **Lockout: failed attempts allowed**: how many times the wrong password can be entered for one username before ADAM blocks logins for that username.
+-   **Lockout: counting window (minutes)**: the period over which ADAM counts the failed attempts. A successful login starts the count again.
+-   **Lockout: duration (minutes)**: how long the username stays blocked. Until then, ADAM refuses every login for that username, even with the correct password. The lockout does not affect other users on the same network.
+-   **"Remember Me" Duration**: how long ADAM keeps a user logged in on a computer when they tick “Remember my login on this computer” on the login page. The login time out does not apply to these logins.
 
-During the “Lockout time”, they are unable to attempt any further logins.
-
-The “Login time out” is the number of minutes that ADAM will keep a user logged in without them performing any functions on ADAM in that time. Note that as soon as they close their web browser, they will also be logged out.
-
-Other settings, discussed under [Configuring Active Directory Authentication](#configuring-active-directory-authentication), [Google Sign-In](#google-sign-in-for-staff-and-pupils), [Microsoft Sign-in](#microsoft-sign-in-for-staff-and-pupils) and [Login Notifications](#login-notifications), are shown also.
+The other headings on the tab include the settings discussed under [Configuring Active Directory Authentication](#configuring-active-directory-authentication), [Google Sign-In](#google-sign-in-for-staff-and-pupils), [Microsoft Sign-in](#microsoft-sign-in-for-staff-and-pupils), [Parent Logins](#parent-logins) and [Pupil Logins](#pupil-logins).
 
 ## Staff Logins
 
@@ -230,7 +232,7 @@ ADAM sends a notification under the following circumstances:
 
 ### Changing Login Notification Settings
 
-In the **Site Settings**, navigate to the **Security** tab and scroll down to the section **Login Settings**. Search for the setting **Remember logged-in machines for** and change the setting to any value other than **disabled** to enable the notifications.
+In the **Site Settings**, navigate to the **Security** tab and scroll down to the section **Login Settings**. Set **Send login emails for new devices** to “Yes” to turn the notifications on. The setting **Remember logged-in machines for** decides how many days pass before ADAM notifies a user again about a computer that they have used before.
 
 ### Login Notification Emails
 
