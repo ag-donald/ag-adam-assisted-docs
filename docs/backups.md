@@ -39,6 +39,8 @@ The **Manage ADAM Backups** page lists the backup files and lets you make a new 
 > [!NOTE]
 > Only [site administrators](security-administration-for-staff.md#site-administrator-users) can open this page. The permission cannot be given to a staff group.
 
+![The Manage ADAM Backups page, with the five buttons that force a backup above a list of ZIP files, each with its size and a name that shows the date, time and type of backup](assets/screenshots/backups/backups-01.png)
+
 Look at this page from time to time to check that recent snapshots are there.
 
 ### Downloading a backup
