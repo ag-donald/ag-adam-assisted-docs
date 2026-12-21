@@ -14,7 +14,12 @@ To manage sensitive information fields, please visit **Administration → Databa
 
 ![The Manage Personal Information Fields page, with a Select Data Fields drop-down set to Pupil Fields and an Edit button](assets/screenshots/database-field-management/database-field-management-01.png)
 
-You can manage personal information for Pupils, Staff and Families. Note carefully that this setting is used to ensure that these fields are erased when the information is no longer relevant. This should include, as examples, medical information and contact information. However, you should **not** set fields such as Names here since they will be erased and you will have unidentifiable information stored in your database. This is problematic from an archival perspective since if you are requested for historical educational records, you won’t have a way to access it.
+You can mark personal information for Pupils, Staff and Families. Mark fields such as medical information and contact information.
+
+> [!IMPORTANT]
+> Ticking a field only marks it as personal information. ADAM does not erase the information in ticked fields, even though the page says that it will. If your school must erase someone’s information, do not rely on this setting.
+
+Do **not** tick fields such as names. The page is meant to control which information is removed once it is no longer relevant, and a record without a name cannot be identified. If you are asked for historical educational records, you would not be able to find them.
 
 ![The Pupil Fields list on Manage Personal Information Fields, with a data loss warning and Field Name, Field Description and Personal Info columns, where fields such as Allergies, Date of Birth and Cell Phone Number are ticked](assets/screenshots/database-field-management/database-field-management-02.png)
 
@@ -22,48 +27,92 @@ Tick the fields that you consider to be sensitive and then click on the **Save**
 
 ## Managing Custom Database Fields
 
-It is possible to store any other information you wish in ADAM which is not catered for by the core database fields. You can create custom fields for each of the pupils, staff and family data types.
+It is possible to store any other information you wish in ADAM which is not catered for by the core database fields. You can create custom fields for pupils, families, staff and alumni.
 
 Before you create a new custom field, please speak to the development team to see if it would be best served if that field was a part of the core data!
 
 The options for managing the custom database fields are found on the **Administration** tab under the **Database Administration** heading. Click on **Manage custom data fields** to begin.
 
+The page lists your custom fields under **Pupil Fields**, **Staff Fields**, **Family Fields** and **Alumni Fields**. To change the order of the fields, drag a row up or down. ADAM saves the new order immediately. This is the order in which the fields appear in lists such as the scratch list options. The order of the fields on an input form is [set on the form itself](#managing-data-input-forms).
+
+![The Manage Custom Data Fields page, with an Add a new custom field link and one field under Pupil Fields, showing the Sensitive, Uses and Actions columns and the edit and delete links](assets/screenshots/database-field-management/database-field-management-14.png)
+
 ### Adding a new custom field
 
-At the top of the table of fields is an option to **Add a new custom field…**. Click on this link to begin the process.
+At the top of the page is an option to **Add a new custom field**. Click on this link to begin the process.
 
--   Table: Choose which database table the information belongs with. If you wish to have it with more than one table, you will have to add a custom field for each table.
--   Field Category: This is the heading under which the field will appear. If the category matches one of the core database fields’ categories (see above), then the custom field will appear at the end of that category in data capture screens.
--   Field Name: Type in the name that should appear next the field on data capture screens.
--   Field Type: Choose what sort of information is to be stored in this field. The different options are explained:
+![The Add a New Custom Field form filled in for a pupil field named Bursary, a Single option field with the options None, Partial and Full, Sensitive Information set to Yes and Field Visibility set to ALL STAFF](assets/screenshots/database-field-management/database-field-management-12.png)
 
--   Text box: This is a straightforward text entry box. Nothing fancy happens!
--   Text box with recall: This textbox will suggest options based on previously entered options.
--   Long text box: This text box will provide a number of lines for text entry. This is useful for longer notes or paragraphs of text.
--   Date: this field will store a date. A date-picker will automatically be shown for this field.
--   Single Option: A user will choose one out of several possible options that are shown.
--   Multiple Option: A user will choose many out of several possible options that are shown.
+-   **Table**: Choose which type of record the information belongs with: **Pupils**, **Families**, **Staff** or **Alumni**. If you wish to have it with more than one table, you will have to add a custom field for each table.
 
--   Field Parameters: This is only used for the “Single Option” and “Multiple Option” field types. List the options that you wish to have available to the users. Do not leave any blank lines since this will make a blank option available. Any duplicates will be ignored.
--   Default Value: What value should ADAM assume for any fields that have not yet been updated with an actual value? If you are working with a “Single Option” or “Multiple Option” field, the default value must be one of the options provided.
--   Sort order: This determines the order in which the custom fields are sorted. Lower numbers mean earlier in the list. If two fields have the same number, they are sorted by their field names.
--   Show for Scratch List: Should this field be made available on the scratch list options?
--   Sensitive Information: Should the contents of this field be made available to staff who do not have the permissions to see sensitive information?
--   Show on the Detail Update Form: Should this field appear on a detail update form?
+    ADAM has no form on which to fill in an **Alumni** field. To record something about former pupils, add a field to the **Pupils** table instead.
 
-Note that custom fields are always available on “Add” and “Edit” operations.
+-   **Field Name**: Type in the name that should appear next to the field on forms and lists.
+-   **Field Type**: Choose what sort of information is to be stored in this field:
 
-**Save** the field once you are finished.
+    -   **Text box**: This is a straightforward text entry box. Nothing fancy happens!
+    -   **Text box with recall**: This text box will suggest options based on previously entered values.
+    -   **Long text box**: This text box will provide a number of lines for text entry. This is useful for longer notes or paragraphs of text.
+    -   **Date**: This field will store a date. A date-picker will automatically be shown for this field.
+    -   **Single option**: A user will choose one out of several possible options that are shown.
+    -   **Multiple option**: A user will choose any number of the options that are shown.
 
-You will need to [add your custom data field to one or more input forms](#managing-data-input-forms) for it to be useful.
+-   **Field Length**: The largest number of characters that can be typed into the field, up to 999. It starts at 50. This applies only to the **Text box** and **Text box with recall** types. If you need longer text, use a **Long text box**.
+-   **Field Parameters**: The options that users can choose from, each on its own line. This applies only to the **Single option** and **Multiple option** types. Blank lines and duplicates are ignored. Do not use a full stop in an option: ADAM shows only the text after it, so “St. Mary’s” would appear as “Mary’s”.
+-   **Default Value**: What value should ADAM assume for any records that have not yet been given a value? For a **Single option** or **Multiple option** field, the default value must be one of the options in **Field Parameters**.
+-   **Sensitive Information**: Choose **Yes** to mark the field as one that holds sensitive personal information. The mark appears in the **Sensitive** column of the list of custom fields. It does not hide the field from anybody, and it does not cause ADAM to erase the information. To limit who can see the field, use **Field Visibility**.
+-   **Help**: The guidance that should appear next to the field on forms. ADAM keeps the first 250 characters.
+-   **Field Visibility**: Choose the staff groups that may see the information in this field. See [Choosing who can see a custom field](#custom-field-visibility).
+
+Click on **Save field** once you are finished. ADAM then asks you [which forms the field should appear on](#custom-field-input-forms).
+
+### Choosing who can see a custom field { #custom-field-visibility }
+
+A new field starts with **ALL STAFF** in **Field Visibility**, so every staff member can see it. To limit the field to certain groups, remove **ALL STAFF** and choose the groups. If **ALL STAFF** stays in the list, the other groups make no difference. If you leave the list empty, only site administrators can see the field.
+
+This setting applies wherever ADAM shows the information or puts it in a file, not only in scratch lists. For example, it applies to:
+
+-   [scratch lists](scratch-lists.md#scratch-lists) and their filters;
+-   the **Overview** of a [pupil, family or staff profile](profile-overview-customisation.md#profile-overview-layouts);
+-   [labels](labels.md#labels);
+-   merge codes in messages; and
+-   data exported to CSV files.
+
+It does not apply to input forms. A staff member who is allowed to edit a pupil sees every field on the **Edit a Pupil** form, whatever the field’s visibility. Parents see the field if it is on a form that they fill in.
+
+You can change the groups later by [editing the field](#editing-custom-fields), or for many fields at once with [**Manage scratch list field permissions**](scratch-lists.md#controlling-access-to-scratch-list-fields).
+
+### Adding a custom field to input forms { #custom-field-input-forms }
+
+A custom field can be filled in only on the forms that it has been added to. When you save a new field, ADAM opens a page headed **Add ‘*the name of your field*’ to Input Forms**, which lists every form for that table. For a pupil field, these include **Add New Pupil**, **Edit a Pupil**, **Online Application - Pupil Details** and **Online Update - Pupil Details**. Every form is ticked at first.
+
+![The Add Bursary to Input Forms page, with a Skip link, four pupil forms all ticked, an Audience column showing two Internal and two External forms, and the Add to selected forms button](assets/screenshots/database-field-management/database-field-management-13.png)
+
+> [!WARNING]
+> Check the **Audience** column before you continue. Parents fill in the **External** forms for pupils and families, and staff members fill in the **External** form for their own details. If you leave an external form ticked, these people will see the field and can answer it. Untick the external forms if the field is only for staff to manage.
+
+1.  Untick each form that should not have the field.
+2.  Click on **Add to selected forms**. If the field should not be on any form yet, click on **Skip — do not add to any forms** instead.
+
+ADAM adds the field at the end of each form, under the heading **Custom Fields**, with its **Help** text. The field is not required. To move it, put it in another section, make it required or remove it, [edit the form](#managing-data-input-forms).
+
+ADAM shows this page only once, straight after you add the field. To put the field on another form later, edit that form and add the field from its **Unused Fields** list. You will need to type the **Help** text again there.
+
+There are no input forms for alumni, so ADAM returns to the list of custom fields when you save an **Alumni** field.
 
 ### Editing custom fields
 
 You can edit any custom field by clicking on the **edit** link next to its entry. A description of the fields is provided under [Adding a new custom field](#adding-a-new-custom-field).
 
+Be careful when you edit a field that is already in use. The information that has already been captured is not converted, so it may no longer fit if you change the **Table**, the **Field Type** or the **Field Parameters**.
+
+A new **Field Name** appears on every form that has the field. A new **Help** text does not: each form keeps its own copy, which you can change by [editing the form](#managing-data-input-forms).
+
 ### Deleting custom fields
 
-It is possible to delete the custom field. Note that the table shows the number of times the field has been used. If you delete a custom field, you will lose ***all*** the information that it contained.
+To delete a custom field, click on the **delete** link next to its entry, and then on the button to confirm. The **Uses** column shows how many records have a saved value for the field. A value that was saved blank is counted too.
+
+If you delete a custom field, ADAM removes it from every form and list, and you will lose access to ***all*** the information that it contained. ADAM has no option to bring a deleted field back.
 
 ## Managing Data Input Forms
 
@@ -86,6 +135,8 @@ For each field, ADAM shows the internal field name, a Section header, a Label, H
 -   ADAM will display fields in the order shown here, regardless of the Section that you put them in. ADAM puts in a new Section heading on the form whenever it sees the Section change. It does not keep track of what sections are already shown and so if you mix the fields up, you may end up with the same heading being repeated in the form.
 
 -   The **Label** is the heading that would appear on the left of the form.
+
+-   The label of a custom field is always its **Field Name**. ADAM does not keep a different label typed here. To change it, [edit the custom field](#editing-custom-fields).
 
 -   While you can change the wording to anything you’d like, please note that changing the name of the field does ***not*** change its function and, especially, will not change how ADAM treats the field. If you want a field that isn’t present in the list of fields, you will need to add a new field first.
 
@@ -149,12 +200,12 @@ To remove a rule, click on its description and then on **Always show**. **Cancel
 
 #### Which fields can decide
 
-Only a field with a fixed list of answers can decide whether another field is shown. Examples are **Gender**, **Home Language**, **At School Prior to Enrolling**, **Requires Study Permit**, the grade, and custom fields of the **Single Option** or **Multiple Option** type. A text box or a date cannot decide.
+Only a field with a fixed list of answers can decide whether another field is shown. Examples are **Gender**, **Home Language**, **At School Prior to Enrolling**, **Requires Study Permit**, the grade, and custom fields of the **Single option** or **Multiple option** type. A text box or a date cannot decide.
 
 The deciding field must be on the same form, in the **Form Fields** table. A field cannot depend on itself.
 
 -   **The grade** is always listed as **Grade**, whatever label it has on the form. On an application form it is the **Grade of Entry** that the parent chooses for the child. On an update form it is the child’s current grade.
--   **A Multiple Option field** shows the dependent field if *any* of the parent’s chosen answers is one that you ticked.
+-   **A Multiple option field** shows the dependent field if *any* of the parent’s chosen answers is one that you ticked.
 -   **Rules can follow on from each other.** A field can depend on a field that has a rule of its own. If the first field is hidden, every field that depends on it is hidden too. ADAM refuses rules that go round in a loop, where a field ends up depending on itself.
 
 Each field can have one rule, based on one deciding field. That rule can list as many answers as you like.

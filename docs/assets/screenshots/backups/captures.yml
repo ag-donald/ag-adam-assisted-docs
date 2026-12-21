@@ -1,0 +1,24 @@
+- image: backups-01.png
+  captured: 2026-12-21
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  as: staff
+  path: Administration tab → Debugging and Error Logging → Manage backups
+  frame:
+    mode: span
+    selectors: >
+      main#body, from the Manage ADAM Backups heading to the last file in the
+      list
+    padding: 8
+  setup: >
+    The files are placeholders, not real backups. The site's backup location is
+    a folder of its own that holds nine dummy ZIP files named for a
+    database called adam_school: four daily, and one each of weekly, monthly,
+    messaging, errorlog and yearend. No backup button was pressed and no file
+    was downloaded.
+  revert: none
+  note: >
+    The times in the names of the weekly, monthly, messaging and errorlog
+    placeholders were evening times, which ADAM does not use for those
+    snapshots. They were changed in the browser, just before the capture, to
+    the early morning times at which ADAM takes them. The files themselves were
+    not renamed.

@@ -21,3 +21,43 @@
     Recaptured because ADAM now spells "email" without a hyphen. The
     setting is now "SMTP Server Uses TLS or SSL", and Sending Mode is a
     list of options instead of a drop-down.
+
+- image: communication-settings-in-adam-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration → Debugging and Error Logging → View error log
+  frame:
+    mode: span
+    selectors: >
+      The filter form down to the bottom of the table, at the left of the page.
+    padding: 8 above, none below
+  setup: >
+    Filtered to Warning, Since 21/12/2026, Page contains EmailMessage.
+    The entry is real. The mail server in the site's configuration was
+    changed to mail.example.com, a name that does not resolve, and one test
+    email to a testing+ address was sent from Administration → Messaging
+    Administration → Send test emails. ADAM could not deliver it.
+  revert: >
+    The mail server setting was restored. The entry stays in the site's
+    error log.
+
+- image: communication-settings-in-adam-05.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration → Debugging and Error Logging → View error log
+  frame:
+    mode: span
+    selectors: >
+      The table only, with the page scrolled fully to the right.
+    padding: none
+  setup: >
+    Filtered to Warning, Since 21/12/2026, Page contains EmailMessage.
+    The entry is real. The mail server in the site's configuration was
+    changed to mail.example.com, a name that does not resolve, and one test
+    email to a testing+ address was sent from Administration → Messaging
+    Administration → Send test emails. ADAM could not deliver it.
+  revert: >
+    The mail server setting was restored. The entry stays in the site's
+    error log.

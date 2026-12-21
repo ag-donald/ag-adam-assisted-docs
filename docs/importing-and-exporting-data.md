@@ -302,7 +302,7 @@ The **Classes** import creates classes and puts pupils into them from one file. 
 To run it, follow the steps in [Performing the Import](#performing-the-import) and choose **Classes** in the **Data** list. The **Import operation type** and **Create records for unknown IDs** options have no effect on this import: ADAM always matches or creates classes as described in [Structuring the classes file](#structuring-the-classes-file).
 
 > [!WARNING]
-> A Classes import can move many pupils between classes at once. Make a [backup](backups.md) before you import the file.
+> A Classes import can move many pupils between classes at once. Make a [backup](backups.md#forcing-a-backup) before you import the file.
 
 ### Structuring the classes file
 

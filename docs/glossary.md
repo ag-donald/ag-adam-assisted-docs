@@ -86,7 +86,7 @@ The rule that decides whether parents can opt out of a type of email from ADAM. 
 
 ### Cron service
 
-The background process that runs every five minutes to do ADAM's scheduled work, such as database [snapshots](#snapshot), sending queued messages and recalculating changed marks. Staff alerts are also sent only while it runs. If it has not run for ten minutes, ADAM shows a warning on the login page. See [Cron Service](cron-service.md#cron-service).
+The background process that runs every minute to do ADAM's scheduled work, such as database [snapshots](#snapshot), sending queued messages and recalculating changed marks. Staff alerts are also sent only while it runs. If it has not run for ten minutes, ADAM shows a warning on the staff dashboard. See [Cron Service](cron-service.md#cron-service).
 
 ## D
 
@@ -344,7 +344,7 @@ A group of staff to which permissions are given; staff get permissions only thro
 
 ### Sensitive information fields
 
-Fields that a school marks as personal information, such as medical or contact details, so that ADAM erases them once the information is no longer relevant. Names should not be marked, or the records become unidentifiable. See [Database Field Management](database-field-management.md#sensitive-information).
+Fields that a school marks as personal information, such as medical or contact details. The mark does not cause ADAM to erase the information. Names should not be marked. See [Database Field Management](database-field-management.md#sensitive-information).
 
 ### Sign-up
 

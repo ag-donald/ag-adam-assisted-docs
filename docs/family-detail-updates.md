@@ -10,7 +10,9 @@ ADAM offers two ways to keep family contact and personal information current. A 
 
 Schools usually do not want to expose every field in a parent's view. A pupil's sport house, grade or general-notes field are typical examples of information that staff manage internally and that should not appear on an update form.
 
-ADAM lets each field be flagged as visible or hidden on update forms. The settings are described in the documentation on [core database fields](database-field-management.md) and [custom database fields](database-field-management.md#managing-custom-database-fields). The same visibility rules govern both the [hardcopy](#hard-copy-detail-update-forms) and the [online](#online-detail-updates) forms, so there is no need to re-audit the field configuration when you start using online updates.
+You choose the fields by editing the update forms, **Online Update - Family Details** and **Online Update - Pupil Details**, as described in [Managing Data Input Forms](database-field-management.md#managing-data-input-forms). Remove any field that parents should not see, and add any that is missing. A [custom field](database-field-management.md#managing-custom-database-fields) appears only on the forms that it has been added to.
+
+Both the [hard copy](#hard-copy-detail-update-forms) and the [online](#online-detail-updates) updates use these forms, unless an [update profile](#configuring-an-update-profile) chooses a different one.
 
 A field on an update form can also be given a [**Show when** rule](database-field-management.md#show-when-rules), so that the parent is asked the question only when an earlier answer on the same form calls for it. The online form hides the field until then. A hidden field is not sent with the form, so the review screen shows no change for it and the value ADAM already holds is kept. The printed form cannot hide a question, so it prints every field and adds the condition after the label, for example *Country of Previous School (only if At School Prior to Enrolling is Yes)*.
 

@@ -113,6 +113,23 @@ narrower-friendly, it is worth asking about that table at the same time.
 
 ---
 
+## Debugging and Error Logging — a cron report (`docs/debugging-and-error-logging.md`)
+
+### 1. `debugging-and-error-logging-02.png` — a cron report, open
+
+[Reading a Cron Report](docs/debugging-and-error-logging.md#reading-a-cron-report) explains the
+messages in a report, but has no picture of one. The randomised site has no cron reports, and the
+cron service must not be run there, because its jobs could send mail. This needs a site where the
+cron service runs safely.
+
+As a site administrator, open **Administration → Debugging and Error Logging → View cron log** and
+click on an entry. Frame the report window only, scrolled to a part that shows several jobs with
+different results: one that says **Next due to run at**, and one that says **CronJob completed
+successfully**. Check that no names, email addresses or server details are in view. Put the image
+under the first paragraph of the section.
+
+---
+
 ## Name Pronunciations (`docs/name-pronunciations.md`)
 
 Seven of the nine images this page needs are captured and placed; their setup is recorded in
@@ -381,6 +398,20 @@ the screenshot site.
 Zimbabwe” upload (or any upload with two or three files). Frame the whole form, from the **Name**
 field to the **Save File Upload** button, as the old image does. Then update its alt text, which
 still lists the **Notify** field.
+
+## Database Field Management — the list of input forms (`docs/database-field-management.md`)
+
+### 1. `database-field-management-03.png` — needs recapturing
+
+The page now has a **Create New External Form** link between the heading and the list. The picture
+does not show it, although [Creating a new external form](docs/database-field-management.md#creating-a-new-external-form)
+tells the reader to click on it at the top of the list.
+
+As staff, open **Administration → Database Administration → Manage Input Forms**. Frame from the
+**Manage Input Forms** heading to the last row of the list, with the link in view. The list must
+hold only the eleven forms that ADAM ships with. Update the alt text to name the link.
+
+---
 
 ## Pictures made out of date by the text corrections of 2026-11-18
 
