@@ -33,7 +33,7 @@ Here you will be shown a list of existing rule sets, if there are any.
 
 Click the **Add new rule set** link at the top of the page.
 
-![The Add a New Academic Points Rule Set form, showing the Rule Set Name, Grade, Type, Calculation, Records and Points Category and Subjects fields with a Save button](assets/screenshots/academic-points/academic-points-01.png)
+![The Add a New Academic Points Rule Set form, showing the Rule Set Name, Grade, Type, Calculation, Records and Points Category, Subjects and Assessment Categories fields with a Save button](assets/screenshots/academic-points/academic-points-01.png)
 
 The **Rule Set Name** allows you to refer back to what this particular rule does. Since a rule-set can only belong to a single **Grade**, it would make sense to include the Grade name here too. Examples might be:
 
@@ -63,7 +63,7 @@ Click on the **Save** button to save the rule set.
 
 Here is an example of a completed rule set:
 
-![The Edit an Academic Points Rule Set form completed for Grade 8, with Type set to Subject Results, Calculation set to Term Mark, the Academic Points category and a list of selected subjects](assets/screenshots/academic-points/academic-points-02.png)
+![The Add a New Academic Points Rule Set form completed for Grade 8, with Type set to Subject Results, Calculation set to Term Mark, a Records and Points category and four selected subjects](assets/screenshots/academic-points/academic-points-02.png)
 
 ### Maintaining Rules
 

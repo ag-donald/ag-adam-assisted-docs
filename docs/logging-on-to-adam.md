@@ -190,14 +190,12 @@ There are several possibilities as to why this might happen. If a parent doesn�
 >
 > However, if we do this, it would also help hackers and criminals find real ID numbers in our system. Not only is it against the law to share information with people who shouldn’t have it, but it’s even more serious because it could put children in danger if someone finds out they go to a certain school.
 
+### “Too many failed login attempts for this account”
+
+ADAM blocks logins for a username for a short time after the wrong password has been entered for it too many times. This stops automated tools from trying many different passwords in quick succession. While the username is blocked, ADAM refuses every login for it, even with the correct password.
+
+Wait a few minutes and then try again. With ADAM’s default settings, a username is blocked for 15 minutes after 10 failed logins within 15 minutes. An administrator can change these limits in the [login security settings](configuring-logins.md#login-security).
+
 ### The login is very slow
 
-The most likely reason is that ADAM is implementing a login delay which is based on a sudden influx of failed logins.
-
-If ADAM detects a large number of failed login attempts, it begins to implement a delay before it validates the login. This is done to delay anyone who may be trying to try lots of different passwords in very quick succession using automated tools. This technique, credential stuffing, commonly employed by hackers.
-
-This login delay will resolve over time, assuming that the failed login attempts stop.
-
-ADAM administrators should check the logs for information related to these possible login failures.
-
-A second reason, specifically for schools who use remote authentication mechanisms is that the communication between the ADAM server and the authentication server is being delayed. This could be because of network congestion or a performance issue with the authentication server.
+For schools who use remote authentication mechanisms, the most likely reason is that the communication between the ADAM server and the authentication server is being delayed. This could be because of network congestion or a performance issue with the authentication server.

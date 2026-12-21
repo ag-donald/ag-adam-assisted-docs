@@ -26,7 +26,7 @@ https://www.youtube.com/watch?v=gQMr6nsfMb8
 
 Once you have chosen a class, you will be presented with two lists – the left showing pupils currently in the class, and the right showing pupils who are not registered for any classes in the subject.
 
-![The class registration page with a Registered list of pupils on the left, a Not registered list on the right, add and remove buttons between them, and the Show students from and Add students from an existing class options below](assets/screenshots/class-registration/class-registration-04.png)
+![The Subject Registrations page for a class, with the In this class and Not in this class lists, add and remove buttons between them, and the Show students from and Add students from an existing class options below](assets/screenshots/class-registration/class-registration-04.png)
 
 ### To add individual pupils to the class
 
@@ -98,13 +98,13 @@ If you wish to register classes for an **individual pupil**, which you might wis
 
 On the “**Classes**” tab, click on “**Subject registrations for a pupil**” under the “**Registration Administration**” heading.
 
-![The Subject Registrations search page, with a Pupil's Name field and a Next button](assets/screenshots/class-registration/class-registration-13.png)
+![The Subject Registrations search page, with a Pupil field and a Next button](assets/screenshots/class-registration/class-registration-13.png)
 
 Search for the pupil you wish to enrol and click on the **Next** button.
 
 A list of current classes is shown for the pupil, with a tab for each subject category:
 
-![The Subject Registrations list for a pupil, with Subject, Assigned Classes, Teacher and Options columns and drop and change buttons for each subject](assets/screenshots/class-registration/class-registration-14.png)
+![The Subject Registrations page for a pupil, with a tab for each subject category and a table of Subject, Assigned Class, Teacher and Actions, with drop and change buttons for each subject](assets/screenshots/class-registration/class-registration-14.png)
 
 Next to each subject is an option to **drop** the subject altogether or to **change** classes within the same subject. The distinction is important here. Dropping will remove any marks from open Reporting Periods whereas changing will transfer marks from one class to another.
 
@@ -118,12 +118,12 @@ The same options are on the **classes** section of the pupil’s profile.
 
 Clicking on **drop** will produce this confirmation page in ADAM:
 
-![A confirmation page asking whether the pupil must drop Swimming, with Yes and No buttons](assets/screenshots/class-registration/class-registration-15.png)
+![A confirmation page asking whether the pupil must drop Basketball, with Yes and No buttons](assets/screenshots/class-registration/class-registration-15.png)
 
 Confirm by clicking on **Yes**.
 
 If you change a class, ADAM will show other available classes in the same grade as the pupil to choose from:
 
-![The Change Classes page, with a drop-down of other Afrikaans classes and Save the Change and Cancel buttons](assets/screenshots/class-registration/class-registration-16.png)
+![The Change Classes page for a pupil’s Afrikaans class, with a New Class list and a Save the Change button](assets/screenshots/class-registration/class-registration-16.png)
 
 Once the correct class has been chosen, click on **Save the Change** to confirm.

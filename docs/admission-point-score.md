@@ -57,7 +57,7 @@ Navigate to **Reporting → Admission Point Score → AP Score Grade List**. Cho
 
 ADAM then lists each pupil with their **Pupil** name and **Class**, followed by one column per active definition holding that pupil’s score. As with the preview, a score that draws on fewer counting subjects than the definition requires is marked with an asterisk (`*`) to show it is incomplete. Click any column heading to sort the list by that column — handy for finding the highest or lowest scorers on a particular definition.
 
-![The AP Scores list for Grade 12, with an export to Excel link, a note that an asterisk marks an incomplete score, and Pupil and Class columns followed by one score column per definition](assets/screenshots/admission-point-score/admission-point-score-08.png)
+![The AP Scores list for Grade 12, with an export to Excel button, a note that an asterisk marks an incomplete score, and Pupil and Class columns followed by one score column per definition](assets/screenshots/admission-point-score/admission-point-score-08.png)
 
 Only enabled definitions appear as columns. If no definitions are enabled, ADAM tells you so and invites you to enable or create one first.
 

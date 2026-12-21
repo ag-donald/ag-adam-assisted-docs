@@ -10,7 +10,7 @@ All login configurations take place in the Site Settings. These can be accessed 
 
 The login security settings are on the **Security** tab of the Site Settings (**Administration → Site Administration → Edit site settings**). The settings on this tab are grouped under headings. The **Login Settings** heading controls how long a login lasts and what happens when somebody repeatedly gets a password wrong.
 
-![The whole Security tab of Change Site Settings, with sections for Access Control, Authentication Provider: Active Directory, LDAP, OAuth and POP3, Login Settings, Passwords, Pupil & Family Access, Rate Limiting and Two-Factor Authentication](assets/screenshots/configuring-logins/configuring-logins-01.png)
+![The Login Settings section of the Security tab, showing the login time out, remembered machines, login emails, the three Lockout settings and the Remember Me duration, each with help text](assets/screenshots/configuring-logins/configuring-logins-01.png)
 
 -   **Login time out**: the number of minutes that a user can be inactive before ADAM logs them out. Closing the web browser does not log a user out.
 -   **Remember logged-in machines for**: how long ADAM remembers that a user has logged in on a computer. This is used for [login notifications](#login-notifications) and for [two-factor authentication](two-factor-authentication.md#two-factor-authentication).
@@ -70,12 +70,6 @@ Access is only granted if all three steps can be followed.
 
 > [!NOTE]
 > ADAM cannot tell, in this instance, why a user's credentials might have been denied. Common reasons include a) an incorrect password, b) a locked user account or c) a forced password change is pending (because this cannot be done over LDAP, the login is denied).
-
-### POP3 Authentication
-
-POP3 authentication was removed from ADAM on 1 October 2026 because it is not secure. Any staff member or pupil who was still using it had their authentication method changed to **Suspended**, which prevents them from logging in.
-
-To restore someone's access, change their **Authentication Method** to **Internal Password**, **Active Directory Server** or **LDAP Server**. Once they are no longer suspended, staff can also use **Sign in with Google** or **Sign in with Microsoft** if your school has turned these on. To list everyone who is suspended, use **Staff scratch list using filters** on the **Staff** tab, or **Scratch list using filters** on the **Pupils** tab, both under the **Lists and Labels** heading. Filter on the **Authentication** field with **is equal to**, and choose **Suspended** from the drop-down.
 
 ### Configuring Internal Passwords
 

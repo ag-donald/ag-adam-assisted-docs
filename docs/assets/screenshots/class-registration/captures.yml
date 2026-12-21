@@ -1,0 +1,79 @@
+- image: class-registration-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Classes → Registration Administration → Subject registrations for a class → Divinity, Grade 10 MW3
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Add students from an existing class table.
+    padding: 8
+  setup: >
+    A class in a subject that not every pupil takes, so that both lists have names. Nothing changed.
+  revert: >
+    none
+
+- image: class-registration-13.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Classes → Registration Administration → Subject registrations for a pupil
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Next button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
+
+- image: class-registration-14.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Classes → Registration Administration → Subject registrations for a pupil → pupil 5278
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the box that holds the category tabs.
+    padding: 8
+  setup: >
+    none
+  revert: >
+    none
+
+- image: class-registration-15.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Classes → Registration Administration → Subject registrations for a pupil → pupil 5278 → drop, next to Basketball
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Yes button.
+    padding: 8
+  setup: >
+    Neither button was clicked.
+  revert: >
+    none
+
+- image: class-registration-16.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Classes → Registration Administration → Subject registrations for a pupil → pupil 5278 → change, next to Afrikaans First Additional Language
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Save the Change button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
