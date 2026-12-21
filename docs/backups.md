@@ -101,23 +101,8 @@ Open the page again to check that the warning is gone and that your files are li
 
 These backups are not much use by themselves. They exist on the same machine as the actual database and so if there is a physical machine failure, it is possible that your backups will be lost too. For this reason, it is incredibly important that your backups are copied to a different physical machine at the very least.
 
-You can download backups by hand from the [Manage ADAM Backups page](#managing-backups), but it is easy to forget. ADAM can also upload them to an FTP server for you.
+You can download backups by hand from the [Manage ADAM Backups page](#managing-backups), but it is easy to forget. Ask the person who looks after your server to copy the backup folder to another machine automatically, every day. The copy should preferably be kept in a different building.
 
-### Off-site FTP Backup
+The files in the document repository are not in these backups. Ask for them to be copied to the other machine as well.
 
-You need an FTP server on a different machine, and preferably in a different building. It must accept FTP or FTP with SSL (FTPS). ADAM cannot use SFTP.
-
-1.  Go to **Administration → Site Administration → Edit site settings** and open the **Backups & Maintenance** tab.
-2.  Under the **Off-site FTP Backup** heading, set **Upload to off-site FTP** to **Yes**.
-3.  Choose the **FTP backup function**:
-    -   **Upload** adds new files and never deletes any. We recommend this one, but you must clear out old files yourself.
-    -   **Mirror** also deletes every file from the FTP folder that is not in ADAM’s own backup folder. If you choose it, use a folder that holds nothing else.
-4.  Fill in the FTP server, port (usually 21), username, password and folder.
-5.  Set **Use SSL connection** to **Yes** if your FTP server supports it. Without it, the password and the files are sent unprotected.
-6.  Set **Use “PASV” FTP transfer** to **Yes** if your FTP server needs passive mode.
-7.  Choose the **FTP backup times**. Pick a time after the last of your **Backup times**, so that the newest snapshot is included.
-8.  Click on **Save settings**.
-
-ADAM uploads the document repository in the same run, directly after the backups. It has its own server details, which you fill in under the **Document Repository Backup** heading on the same tab. ADAM never deletes documents from the FTP server. If your school’s documents are not stored on the ADAM server itself, ADAM does not upload them.
-
-After the first upload, look on the FTP server to check that the files have arrived. Check again from time to time.
+Look at the other machine from time to time to check that recent files are there.
