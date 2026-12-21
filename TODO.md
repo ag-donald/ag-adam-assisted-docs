@@ -382,6 +382,20 @@ Zimbabwe” upload (or any upload with two or three files). Frame the whole form
 field to the **Save File Upload** button, as the old image does. Then update its alt text, which
 still lists the **Notify** field.
 
+## Database Field Management — the list of input forms (`docs/database-field-management.md`)
+
+### 1. `database-field-management-03.png` — needs recapturing
+
+The page now has a **Create New External Form** link between the heading and the list. The picture
+does not show it, although [Creating a new external form](docs/database-field-management.md#creating-a-new-external-form)
+tells the reader to click on it at the top of the list.
+
+As staff, open **Administration → Database Administration → Manage Input Forms**. Frame from the
+**Manage Input Forms** heading to the last row of the list, with the link in view. The list must
+hold only the eleven forms that ADAM ships with. Update the alt text to name the link.
+
+---
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the

@@ -85,7 +85,7 @@ To find or change these later, use **Edit a staff member’s details**. [Staff L
 
 ### Custom Fields
 
-If you have created any custom fields, please note that they will appear below this information in the next section.
+If your school has added any [custom fields to this form](database-field-management.md#custom-field-input-forms), they appear in this section.
 
 ### Finishing the process
 

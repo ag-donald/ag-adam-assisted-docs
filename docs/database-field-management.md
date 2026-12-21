@@ -30,9 +30,13 @@ The options for managing the custom database fields are found on the **Administr
 
 The page lists your custom fields under **Pupil Fields**, **Staff Fields**, **Family Fields** and **Alumni Fields**. To change the order of the fields, drag a row up or down. ADAM saves the new order immediately. This is the order in which the fields appear in lists such as the scratch list options. The order of the fields on an input form is [set on the form itself](#managing-data-input-forms).
 
+![The Manage Custom Data Fields page, with an Add a new custom field link and one field under Pupil Fields, showing the Sensitive, Uses and Actions columns and the edit and delete links](assets/screenshots/database-field-management/database-field-management-14.png)
+
 ### Adding a new custom field
 
 At the top of the page is an option to **Add a new custom field**. Click on this link to begin the process.
+
+![The Add a New Custom Field form filled in for a pupil field named Bursary, a Single option field with the options None, Partial and Full, Sensitive Information set to Yes and Field Visibility set to ALL STAFF](assets/screenshots/database-field-management/database-field-management-12.png)
 
 -   **Table**: Choose which type of record the information belongs with: **Pupils**, **Families**, **Staff** or **Alumni**. If you wish to have it with more than one table, you will have to add a custom field for each table.
 
@@ -76,6 +80,8 @@ You can change the groups later by [editing the field](#editing-custom-fields), 
 ### Adding a custom field to input forms { #custom-field-input-forms }
 
 A custom field can be filled in only on the forms that it has been added to. When you save a new field, ADAM opens a page headed **Add ‘*the name of your field*’ to Input Forms**, which lists every form for that table. For a pupil field, these include **Add New Pupil**, **Edit a Pupil**, **Online Application - Pupil Details** and **Online Update - Pupil Details**. Every form is ticked at first.
+
+![The Add Bursary to Input Forms page, with a Skip link, four pupil forms all ticked, an Audience column showing two Internal and two External forms, and the Add to selected forms button](assets/screenshots/database-field-management/database-field-management-13.png)
 
 > [!WARNING]
 > Check the **Audience** column before you continue. Parents fill in the **External** forms for pupils and families, and staff members fill in the **External** form for their own details. If you leave an external form ticked, these people will see the field and can answer it. Untick the external forms if the field is only for staff to manage.

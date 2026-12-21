@@ -101,3 +101,58 @@
     the sensitive option was removed (ADAM commit 229385c911). Same 900px
     viewport and fresh db:install database as image 08.
   revert: none
+
+- image: database-field-management-12.png
+  captured: 2026-12-21
+  as: staff
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration tab → Database Administration → Manage custom data fields → Add a new custom field
+  frame:
+    mode: span
+    selectors: >
+      From the page's h1 (Add a New Custom Field) down to the bottom of
+      form.formtable, which holds the Save field button; full 900px width.
+      The viewport is 672px high: the button bar floats over the form when
+      the viewport is shorter than the form.
+    padding: 8
+  setup: >
+    Form filled in but not yet saved: Table Pupils, Field Name Bursary, Field
+    Type Single option, Field Parameters None / Partial / Full on separate
+    lines, Default Value None, Sensitive Information Yes, Help "The bursary
+    that the pupil receives this year.", Field Visibility left at ALL STAFF.
+    Field Length is hidden for this type.
+  revert: none for this image; see image 14
+
+- image: database-field-management-13.png
+  captured: 2026-12-21
+  as: staff
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration tab → Database Administration → Manage custom data fields → Add a new custom field → Save field
+  frame:
+    mode: span
+    selectors: >
+      From the page's h1 (Add 'Bursary' to Input Forms) down to the Add to
+      selected forms button; full 900px width, viewport 404px high
+    padding: 8
+  setup: >
+    Reached by saving the form in image 12. All four pupil forms are ticked,
+    as ADAM shows them.
+  revert: none for this image; see image 14
+
+- image: database-field-management-14.png
+  captured: 2026-12-21
+  as: staff
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: Administration tab → Database Administration → Manage custom data fields
+  frame:
+    mode: span
+    selectors: >
+      From the page's h1 (Manage Custom Data Fields) down to the bottom of
+      table.sorted_table; full 900px width, viewport 317px high
+    padding: 8
+  setup: >
+    Reached with Skip — do not add to any forms from the page in image 13.
+    Bursary was the only custom field on the site.
+  revert: >
+    Bursary was deleted with its delete link after the capture. The list was
+    empty before and after. The field was never added to a form.
