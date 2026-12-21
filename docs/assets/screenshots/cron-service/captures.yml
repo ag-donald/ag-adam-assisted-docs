@@ -1,0 +1,13 @@
+- image: cron-service-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  path: The staff dashboard, after logging in
+  frame:
+    mode: element
+    selectors: The section that holds the Cron Status heading
+    padding: 0
+  setup: >
+    hide_all_banners was set to No in the site's configuration for this
+    capture. The site's last cron run was on 2026-11-25.
+  revert: hide_all_banners set back to Yes

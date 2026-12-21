@@ -47,13 +47,13 @@ If you get an error message reported, you may need to check the error logs to se
 
 Navigate to **Administration → Debugging and Error Logging → View error log**. [The Error Log](debugging-and-error-logging.md#the-error-log) explains this page.
 
-In the log, within the first few rows, you may see one or more “Warnings” that are associated with the page “classes/ADAM/EmailMessage”. To see only these, type “EmailMessage” in **Page contains** and click **Filter**:
+In the log, within the first few rows, you may see one or more “Warnings” that are associated with the page “classes/ADAM/EmailMessage”. To see only these, choose **Warning** under **Error Level**, type “EmailMessage” in **Page contains** and click **Filter**:
 
-![The error log with Warning rows highlighted whose error_page is classes/ADAM/EmailMessage.php](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-04.png)
+![The error log filtered to Warning entries with EmailMessage in Page contains, showing one entry whose error_page is classes/ADAM/EmailMessage.php](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-04.png)
 
-On the right-hand side (you may need to scroll across, horizontally to see it), you should see an error message (in the diagram below, we’ve covered up some confidential information!):
+On the right-hand side (you may need to scroll across, horizontally to see it), you should see an error message in the **error_text** column. In this example, ADAM could not find the mail server, because its name is wrong:
 
-![The error_text column of the error log, showing An exception was thrown while sending mail: Connection could not be established with host, ending in Connection timed out, with the host details blacked out](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-05.png)
+![The right-hand side of the error log, with an error_text reading: An exception was thrown while sending mail: Connection could not be established with host mail.example.com, ending in No address associated with hostname](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-05.png)
 
 Be sure to pass this error message on to your network support personnel for them to assist in resolving the issue.
 

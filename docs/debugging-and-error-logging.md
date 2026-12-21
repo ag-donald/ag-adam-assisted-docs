@@ -14,6 +14,8 @@ The same heading has the **Manage backups** option, which only [site administrat
 
 Navigate to **Administration → Debugging and Error Logging → View error log**. The page is headed **Error logs and diagnostics**.
 
+![The Error logs and diagnostics page, showing the row of links, the Log Level, the filters with Notice and Warning chosen, and a table of entries with the newest at the top](assets/screenshots/debugging-and-error-logging/debugging-and-error-logging-01.png)
+
 The log is a table with the newest entry at the top. These columns are the useful ones:
 
 | Column | What it shows |

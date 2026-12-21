@@ -14,7 +14,7 @@ The Cron service runs every minute to ensure that background process happen in A
 
 It is important that the cron service runs regularly. If it has not run for 10 minutes or more, ADAM shows a **Cron Status** warning on the staff dashboard, the page that staff see when they log in:
 
-![The cron status warning on the login page, reading: It appears that the cron service has not run since 2019-05-30 09:29:51 - 4 hours ago.](assets/screenshots/cron-service/cron-service-01.png)
+![The Cron Status card on the staff dashboard, with an amber warning reading: It appears that the cron service has not run since Wednesday, 25 November 2026, at 15:25 - 3 weeks before.](assets/screenshots/cron-service/cron-service-01.png)
 
 The warning is shown to [site administrators](security-administration-for-staff.md#site-administrator-users), and to staff who have the **See Site Warning Messages** permission (**Site Admin**). It goes away by itself once the cron service runs again.
 
