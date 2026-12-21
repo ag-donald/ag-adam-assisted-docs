@@ -88,7 +88,7 @@ The page now exposes two additional controls above the submit button:
     - *Email families who have not logged in in the last N months* — only appears when the chosen profile has a cadence configured; the *N* and *month / months* in the label are filled in from the profile's own cadence. When more than one profile is offered and at least one has a cadence, the label degrades to *"Email families who have not logged in within the selected profile's cadence period."* Useful for catching families that have drifted away from the portal.
     - *Email all selected families* — equivalent to the pre-2026 behaviour.
 
-ADAM also lists the email address(es) that will be notified when a submission arrives for review. The address list is configurable from the [Site Settings](changing-site-settings.md#changing-site-settings) and may contain more than one recipient.
+When a family submits the form, ADAM tells the staff who receive the [family detail update alert](staff-alerts.md#family-and-staff-detail-updates), set up on the **Staff Alerts** page.
 
 Tick the families to include and click **Flag families for update**. On submission, ADAM:
 

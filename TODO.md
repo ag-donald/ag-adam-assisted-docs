@@ -384,6 +384,19 @@ so that the table is not empty. Frame from the heading (the list’s address) do
 the **Add a member of staff** and **Add a pupil** buttons, the Name / Role / Remove table, and the
 first rows of **Members ADAM put on the list**. Place it at the comment under **Extra members**.
 
+## Document Repository — the upload form without Notify (`docs/document-repository.md`)
+
+The **Notify** field left the Edit a File Upload form when document upload notifications moved to
+Staff Alerts (phinor/adam, branch `claude/project-thread-misvza`). Recapture once that change is on
+the screenshot site.
+
+### 1. `document-repository-06.png` — the Edit a File Upload form
+
+**Administration → Document Repository → Manage parent and pupil uploads**, edit the “Sports Tour to
+Zimbabwe” upload (or any upload with two or three files). Frame the whole form, from the **Name**
+field to the **Save File Upload** button, as the old image does. Then update its alt text, which
+still lists the **Notify** field.
+
 ## Pictures made out of date by the text corrections of 2026-11-18
 
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the

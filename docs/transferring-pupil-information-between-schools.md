@@ -31,7 +31,7 @@ To this end, ADAM has some precautions built in to mitigate against accidental d
 
 ## Initial Setup
 
-The receiving school should nominate one or more people to be notified of incoming data transfers. Navigate to the [Site Settings](changing-site-settings.md#changing-site-settings) and on the **Admissions** tab, scroll down to the bottom for the section **Pupil Transfers In**. Add in one or more email addresses, separated by commas, that should be notified when a new pupil is transferred to the school.
+The receiving school should choose the people to be told of incoming data transfers. They are set up on the **Staff Alerts** page, as the recipients of the [pupil transfers received](staff-alerts.md#pupil-transfers-received) alert.
 
 ## Transfers Out
 
