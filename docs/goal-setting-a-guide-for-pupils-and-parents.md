@@ -46,7 +46,7 @@ While the goal-setting window is open, a message at the top of the page starts �
 
 1.  On the **Academic Goal Setting** page, click **edit** next to any subject. ADAM opens a form that lists all your subjects for that reporting period, so you can set every goal in one go.
 2.  For each subject:
-    -   Type your goal in the box next to the subject’s name. The goal is a percentage, as a whole number from 0 to 100.
+    -   Type your goal in the box next to the subject’s name. The goal is a percentage, as a whole number from 0 to 100. If you have not set a goal for the subject before, the box starts at 60: change it to your own goal.
     -   Under **My strategy to reach this goal:**, describe what you will do to reach the goal. The box shows an example strategy to get you started.
 3.  Click **Save**. ADAM saves your goals and takes you back to the **Academic Goal Setting** page.
 
