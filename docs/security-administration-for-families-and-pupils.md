@@ -16,7 +16,7 @@ Navigate to the **Pupils** tab, and under the **Security** heading is an option 
 
 ![The Manage Pupil Permission Groups page, with the Add new Pupil Permission Group link and tables of active and disabled groups showing the number of Pupils and the edit, disable or enable, permissions and pupils actions](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-01.png)
 
-The **Pupils** column shows how many pupils are in each group. Next to each group is an option to **edit** it, manage its **permissions**, or list its **pupils**. At the top of the table is an option to add a new login group.
+The **Pupils** column shows how many pupils are in each group. Next to each group is an option to **edit** it, manage its **permissions**, or list its **pupils**. Above the table is the **Add new Pupil Permission Group** link.
 
 **disable** appears only for a group that has no pupils in it. To disable a group that is in use, first move its pupils to another group:
 
@@ -33,7 +33,7 @@ The information required to add a new group is very simple.
 
 ![The Edit Pupil Group form, with the Group Name, Group Description, the No information Message for Families and for Pupils, and the Save this Pupil Group button](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-02.png)
 
-Simply provide a **group name** and, if you wish, an optional **group description** for the group. The description is not used anywhere, but may serve as a reminder to you or another administrator of the purpose of the new group. The group name is used to refer to this group in other places in ADAM, so it is important that it is clear and conveys its meaning well.
+Simply provide a **Permission Group Name** and, if you wish, an optional **Group Description**. ADAM shows the description in brackets after the group’s name when staff [choose a new group for a pupil](#assigning-pupils-to-groups-individually), so use it to say what the group is for. The group name is used to refer to this group in other places in ADAM, so it is important that it is clear and conveys its meaning well.
 
 Two **“No information”** message boxes are also shown. These messages are shown on the login screen to a user who does not have permission to see any information on their login, an example shown below:
 
@@ -56,7 +56,9 @@ If you click on the option to manage a group’s **permissions**, you will see a
 
 Most options in the list will have separate tick boxes for “Pupils” and “Families”. There are some exceptions to this, however, where this distinction doesn’t make sense. For example, it is never possible for a pupil to see into their parents’ document repositories or see records of communications sent to parents.
 
-The **first option is the most important** since it governs whether the pupil’s record will show in the portal or not. Everything else can be ticked (all “Pupil” and all “Family” options in the lists that follow), but the pupil will simply not appear. An example of how this might be used: in a prep school, families are allowed to see some information, but there is no reason for a prep school pupil to log in. Thus the “Pupil” option at the top would remain unticked. This means that even if they did log in, ADAM would show an error message explaining that no information is allowed to be shown.
+The **first option**, **Pupil appears in portal**, **is the most important** since it governs whether the pupil’s record will show in the portal or not. Everything else can be ticked (all “Pupil” and all “Family” options in the lists that follow), but the pupil will simply not appear. An example of how this might be used: in a prep school, families are allowed to see some information, but there is no reason for a prep school pupil to log in. Thus the “Pupil” option at the top would remain unticked. This means that even if they did log in, ADAM would show an error message explaining that no information is allowed to be shown.
+
+When you have ticked the permissions that the group needs, click on **Save Permission Group** at the bottom of the page.
 
 ## Assigning pupils to login groups
 
@@ -82,7 +84,7 @@ To assign a new group to the pupil, simply select it from the dropdown list at t
 
 ### Assigning pupils to groups by class
 
-From the **Pupil** tab, look under the **Security** heading and click on the option **Change permissions groups for a class**.
+From the **Pupils** tab, look under the **Security** heading and click on the option **Change permissions groups for a class**.
 
 Choose the class of pupils whose permissions you would like to change.
 

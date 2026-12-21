@@ -22,7 +22,7 @@ ADAM allows you to create multiple categories in which to save your documents.
 > [!NOTE]
 > Two categories behave differently from the rest. Photographs placed in the **Photographs** category become a pupil’s or staff member’s display picture, and audio placed in the **Name Pronunciation** category is played from their name card. The **Name Pronunciation** categories are also the one place in the repository where a permission granted elsewhere carries weight: a staff member holding **Manage Name Pronunciations** may delete from them even without category access, because rejecting a recording has to destroy it. See [Name Pronunciations](name-pronunciations.md#name-pronunciations).
 
-To edit the categories, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit Document Repository Categories**”.
+To edit the categories, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit Document Repository categories**”.
 
 ### Adding a New Category
 
@@ -46,23 +46,23 @@ If you allow parent and pupil access to the Document Repository through the Pare
 
 Even if you do give access to categories, parents still won’t get access to the Document Repository until they are given the permission to actually [see the Document Repository in the portal](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils).
 
-To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit family and pupil permissions**”.
+To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit family and pupil permissions to the Document Repository**”.
 
 ![The Document Category Privileges for Families table, listing family and pupil categories with their privilege groups and a change link, and the Reports category marked in red with a warning sign](assets/screenshots/document-repository/document-repository-02.png)
 
 Note, carefully, the warning messages that ADAM shows for certain categories (such as the “Reports” category in the image above). Some categories are used internally by ADAM and can store temporary documents. In the case of reports, for example, each time a report is generated, a copy is stored in the archive. This copy is continually updated until the report is published. If you allow parent access to this category, they will be able to see draft copies of the reports *before* the reports are published.
 
-Click on the “change” option to adjust the permissions for that group:
+Click on the “change” option to adjust the permissions for that category:
 
-![The Edit Category Permissions for Families page for the Timetable category, with Family and Pupil tick boxes for each privilege group and the Save permissions button](assets/screenshots/document-repository/document-repository-03.png)
+![The Edit Category Permissions for Families page for the Timetable category, with Family and Pupil tick boxes for each permission group and the Save permissions button](assets/screenshots/document-repository/document-repository-03.png)
 
 When done, click on the **Save permissions** button.
 
-Note that if you change the permissions for a restricted group, ADAM will show the following warning:
+If you change the permissions for one of the categories that ADAM uses internally, ADAM shows the following warning:
 
 ![The Edit Category Privileges for Families page for the Reports category, with the warning Stop what you’re doing and read this carefully, advising against parent and pupil access](assets/screenshots/document-repository/document-repository-04.png)
 
-Unlike the [staff permissions](security-administration-for-staff.md#security-administration-for-staff), we now are simply controlling whether the groups can be seen by families or pupils. Parents and pupils can only ever get read-only access from this screen.
+Unlike the [staff permissions](security-administration-for-staff.md#security-administration-for-staff), we now are simply controlling whether the categories can be seen by families or pupils. Parents and pupils can only ever get read-only access from this screen.
 
 ## Parent Uploads into the Document Repository
 
@@ -151,15 +151,18 @@ You can customise the access to the Document Repository based on the staff secur
 
 To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit staff permissions**”.
 
-The different groups are listed and, next to them, are the current permissions that have been assigned to them. The Staff Groups are shown with one or more of three letters shown:
+The different categories are listed and, next to each, the staff groups that have permissions for it. Each group is followed by a three-character code. The characters stand for reading, adding and deleting, in that order:
 
 -   R – the group has permission to read and view the files.
 -   A – the group has permission to add files to that category.
 -   D – the group has permission to delete files from that category.
+-   A dash (-) – the group does not have that permission.
 
-Next to each category is a “change” option. Click on this option to change the permissions for that group.
+A lower-case letter is a limited permission. In a pupil category, “t” means that staff may read the files of pupils they teach, and “d” means that they may read the files of pupils in their own register class (the class in your school’s default subject). In a staff category, “o” means that staff may read, add or delete only their own files.
 
-Next to each option, click on “Read”, “Add” or “Delete” to assign that group the associated permissions.
+Next to each category is a “change” option. Click on this option to change the permissions for that category.
+
+Next to each group, choose an option in the **Read Documents**, **Add Documents** and **Delete Documents** drop-down lists.
 
 Click on the “Save permissions” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
 

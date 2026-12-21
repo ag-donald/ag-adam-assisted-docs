@@ -240,7 +240,7 @@ These are deliberately separate from the general permission. A user who can mess
 
 Once they can use the Messaging Centre, ADAM will need to know which messaging modules they may use and which people they may send to. Visit **Administration → Messaging Administration → Edit messaging permissions**.
 
-Here you will see a list of permission groups along the side and a list of enabled messaging modules along the top:
+Here you will see a list of staff groups along the side and a list of enabled messaging modules along the top:
 
 ![The Edit Messaging Privileges page, a grid of security groups with Staff, Class Pupils, All Pupils, Class Families and All Families tick boxes under each enabled module, and a Site Settings link at the top](assets/screenshots/messaging-centre/messaging-centre-11.png)
 
@@ -254,7 +254,7 @@ Here you can specify which groups can use which modules to send to which audienc
 -   **Class Families:** This allows the user to send messages to the parents of any pupils that they teach.
 -   **All Families:** This allows the user to send messages to all parents of the school. This permission is also required to send messages to the parents of applicants.
 
-Once you’ve set up the permissions, please click on the **Save** button at the bottom of the page.
+Once you’ve set up the permissions, click on the **Save changes** button at the bottom of the page.
 
 ## Managing Messaging Centre Batches
 
