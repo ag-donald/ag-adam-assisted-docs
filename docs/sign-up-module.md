@@ -75,13 +75,13 @@ Here are some examples to illustrate the differences to you.
 
 On the “**Pupils”** tab, under the “**Sign Ups”** heading, click on the option to “**Manage event categories**”.
 
-![The Sign-up Categories list, with an Add new Sign-up Category link, edit, disable and events links for each category, and an empty Disabled Sign-up Categories list](assets/screenshots/sign-up-module/sign-up-module-01.png)
+![The Manage Sign-up Categories page, with an Add new Sign-up Category link, edit, disable and events links for each category, and an empty Disabled Sign-up Categories list](assets/screenshots/sign-up-module/sign-up-module-01.png)
 
 ### Adding a new Signup Category
 
 At the top of the page, click on the “**Add new Sign-up Category**” link.
 
-![The Add Sign-up Category form, with Category Description, About this category, Notify teacher for each sign-up, Notify teacher of final sign-up list and Limit number of signups fields, and a Save this Sign-up Category button](assets/screenshots/sign-up-module/sign-up-module-02.png)
+![The Add Sign-up Category form, with Category Description, About this category, Yes and No choices for the two Default notify teacher settings and Default Appointment Limit, and a Save this Sign-up Category button](assets/screenshots/sign-up-module/sign-up-module-02.png)
 
 The fields have the following meanings:
 
@@ -89,19 +89,19 @@ The fields have the following meanings:
 -   **About this category:** This field is a note field and is not used for display purposes.
 -   **Default notify teacher after each sign-up:** This is the starting value of **Notify teacher on each sign-up** for each new event in the category. If it is “Yes”, the organising teacher will receive an email after each pupil signs up for the event. Please choose this setting carefully as a wildly popular event could cause a lot of mail to be delivered.
 -   **Default notify teacher of final sign-up list:** This is the starting value of **Notify teacher on sign-up close** for each new event in the category. If it is “Yes”, the organising teacher will receive a list of signed-up participants when the booking time closes.
--   **Default Appointment Limit:** This option sets a default limit for each appointment (it is easily overridden later). This serves to prevent an activity being oversubscribed.
+-   **Default Appointment Limit:** This is a “Yes” or “No” choice and does not set a number. Whichever you choose, the **Limit** of each new appointment starts at “Unlimited”. To prevent an activity being oversubscribed, set the limit when you [create the appointment slots](#creating-appointment-slots).
 
 Click on “**Save this Sign-up Category**” to save it.
 
 Once saved, you should be taken back to the “Sign-up Categories” list shown in [Managing Event Categories](#managing-event-categories). Click on the “events” option in the table next to the new category.
 
-![The Sign-up Categories list with the new Catering Lists category added and its events link highlighted](assets/screenshots/sign-up-module/sign-up-module-03.png)
+![The Sign-up Categories list with the new Catering Lists category first, and an events link next to each category](assets/screenshots/sign-up-module/sign-up-module-03.png)
 
 ### Creating Events
 
 This will display any events that have been created for this category. Because ours is still new, it says that there are no events scheduled in this category. Click on the link “**Add a new event**”.
 
-![The Create New Event form, with Event name, Category, Organising Teacher, Event information, Limit pupil signups, Limit to classes, Confirmation reminders, Appointment Approval and Approving Subject Teacher fields](assets/screenshots/sign-up-module/sign-up-module-04.png)
+![The Create New Event form filled in for a Hot Lunches event, from Event name, Category and Appointment Type to Appointment Approval and Approving Subject Teacher, with a Save this event button](assets/screenshots/sign-up-module/sign-up-module-04.png)
 
 The fields on this page are explained as follows:
 
@@ -145,11 +145,11 @@ We will work through each appointment type:
 
 #### Team or Group Sign-up
 
-![The Add appointments page for a team or group sign-up, with one row of Descrp., Limit, Signup Start and Signup End fields, a del link, an Add a new appointment link and a Save appointments button](assets/screenshots/sign-up-module/sign-up-module-06.png)
+![The Add appointments page for a team or group sign-up, with one row of Descrp., Finish Date, Finish Time, Limit, Signup Start and Signup End fields, a bin icon and an Add a new appointment link](assets/screenshots/sign-up-module/sign-up-module-06.png)
 
 -   In this instance, the description (**Descrp.**) is the most important option since it will differentiate it from the other appointments.
 -   The **Finish Date** and **Finish Time** are when the activity finishes, for example the end of the season.
--   The **Limit** will default to what you set in the event category. You can override it here on an appointment-by-appointment basis.
+-   The **Limit** is the number of places available. It starts at “Unlimited”, and you can set it separately for each appointment.
 -   Please ensure to choose the signup **start** and **end** dates and times carefully. ADAM currently does not check for poorly chosen entries (such as things that close before they open). When the signup end date is reached, ADAM sends the organising teacher a list of attendees if **Notify teacher on sign-up close** is set to “Yes” for the event.
 
 Below the table is an option to “**Add a new appointment**”. Clicking on this will duplicate the row, including the signup start and end dates. Set the sign-up start and end dates and times on the first row before you add more appointments, so that each new row copies the right values.
@@ -158,7 +158,7 @@ Click on the bin icon at the end of any row to remove the appointment, except th
 
 Here is an example of what a “Team sign-up” set of appointments may look like:
 
-![The Add appointments page with five team sign-up appointments, Hiking, Sailing, Reading, Sky Diving and Running, each with its own limit and the same signup start and end dates](assets/screenshots/sign-up-module/sign-up-module-07.png)
+![The Add appointments page with five clubs, Hiking, Sailing, Reading, Sky Diving and Running, each with its own limit and the same finish and signup dates](assets/screenshots/sign-up-module/sign-up-module-07.png)
 
 Notice that the limits on each appointment are entirely independent of each other. In this example, the sign-up dates are the same for every activity, and each activity has its own limit on the number of places. Only 10 people, for example, can sign up for “Sky Diving”.
 
@@ -180,7 +180,7 @@ For this particular type of appointment, a description is not necessary since it
 
 Clicking on the “**Add next day**” option will add a new appointment for the next day, including Saturdays and Sundays. Weekend rows are shaded darker so that you can spot them. It will also advance the sign-up *end date* by a day also, but keep the signup start date the same. In the example below, on the second entry, ADAM kept the sign-up start date the same, but moved both the date of the appointment and the sign-up end date a day later.
 
-![The Add appointments page after Add next day, with the second row's date and signup end date highlighted, each one day later than the first row's](assets/screenshots/sign-up-module/sign-up-module-10.png)
+![The Add appointments page after Add next day, with a second row whose Date and Signup End are each one day later than the first row's and whose Signup Start is the same](assets/screenshots/sign-up-module/sign-up-module-10.png)
 
 Clicking on the option for “**Add for rest of reporting period**” will add an appointment for every day, weekends included, from the last date in the form until the end of the reporting period. ADAM uses the current or future reporting period that ends first. If there is no current or future reporting period, the option does not appear.
 
@@ -198,7 +198,7 @@ By clicking on the “**Add a new consecutive appointment**” option, ADAM will
 
 If, however, you click on the option “**Add next day**”, ADAM will add in a new appointment for the next day, but at the same time as the last appointment. The signup ending time is also changed:
 
-![The Add appointments page after Add next day, with a third appointment highlighted on the next day at the same time as the last one, and its signup end date a day later](assets/screenshots/sign-up-module/sign-up-module-13.png)
+![The Add appointments page after Add next day, with a third appointment on the next day at the same time as the second one, and its Signup End a day later](assets/screenshots/sign-up-module/sign-up-module-13.png)
 
 Therefore you may have to adjust the appointment time before adding in new consecutive appointments.
 
@@ -206,7 +206,7 @@ Once you’re happy with your appointments, click on “**Save appointments**”
 
 ADAM then takes you back to the “**View appointments**” page, which lists the appointments we created:
 
-![The View appointments page for a Hot Lunches event, listing one appointment per day with an Attendance of 0 / unlimited and edit and cancel links](assets/screenshots/sign-up-module/sign-up-module-15.png)
+![The View appointments page for a Hot Lunches event, with the names of three pupils, attendees and add to classes links on the first day, and 0 / unlimited on the other days](assets/screenshots/sign-up-module/sign-up-module-15.png)
 
 The **Attendance** column shows who has signed up for each appointment. If between one and nine people have signed up, it lists their names. Otherwise, it shows the number signed up and the limit, for example “0 / unlimited”.
 
@@ -237,7 +237,7 @@ Staff members can sign up pupils for events, and pupils can sign themselves up f
 
 Navigate to the pupil’s profile and click on the “**Sign-Up**” link:
 
-![The Sign-Up page of a pupil's profile, listing the pupil's recent and future events, with cancel links and a withdraw link for one appointment whose approval is still outstanding](assets/screenshots/sign-up-module/sign-up-module-16.png)
+![The Sign-Up page of a pupil's profile, with three bookings under Signed Up Events, the last one awaiting approval with a withdraw link, and four event bars under Sign-up for Other Events](assets/screenshots/sign-up-module/sign-up-module-16.png)
 
 The top of the page, under **Signed Up Events**, shows any recent and upcoming events that the pupil has signed up for. Notice that for the last one, the pupil has signed up for it, but approval for the event is still pending.
 

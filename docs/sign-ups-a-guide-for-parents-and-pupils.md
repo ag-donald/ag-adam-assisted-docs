@@ -121,6 +121,8 @@ Each list is a table with three columns: **Appointment**, **Booking** and **Acti
 
 An event may be open only to pupils in certain classes. If you are not in one of those classes, the event does not appear on your list.
 
+![The Sign ups page of the pupil portal, with one booking and a cancel link under Signed Up Events, and an open event bar under Sign Up for Other Events listing clubs with spaces available and sign up links](assets/screenshots/sign-up-module/sign-up-module-21.png)
+
 ### Signing Up
 
 1.  Under **Sign Up for Other Events**, click the event’s bar to open it.
