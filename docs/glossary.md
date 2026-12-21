@@ -344,7 +344,7 @@ A group of staff to which permissions are given; staff get permissions only thro
 
 ### Sensitive information fields
 
-Fields that a school marks as personal information, such as medical or contact details, so that ADAM erases them once the information is no longer relevant. Names should not be marked, or the records become unidentifiable. See [Database Field Management](database-field-management.md#sensitive-information).
+Fields that a school marks as personal information, such as medical or contact details. The mark does not cause ADAM to erase the information. Names should not be marked. See [Database Field Management](database-field-management.md#sensitive-information).
 
 ### Sign-up
 
