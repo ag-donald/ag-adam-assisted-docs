@@ -17,10 +17,11 @@
   revert: none
 
 - image: staff-information-17.png
-  captured: 2026-08-13
+  captured: 2026-12-21
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
   as: staff
   path: >
-    Staff tab → Staff Administration → Staff Info → Mann, Mr Ross (staff 265) →
+    Staff tab → Staff Administration → Staff Info → Jared Singh (staff 313) →
     Employment History → Add new employment contract
   frame:
     mode: span
@@ -28,12 +29,15 @@
     padding: 8
   setup: >
     None. The form was captured unsubmitted, at its defaults: today's date in
-    both date fields and Indefinite Appointment set to Yes.
+    both date fields and Indefinite Appointment set to Yes, which disables the
+    Termination Date.
   revert: none
   note: >
     The first attempt caught the autofocus sitting in the Commencement Date
     field, where Chromium highlights the month segment in blue. The field is
-    blurred before the shot so the form is shown at rest.
+    blurred before the shot so the form is shown at rest. Recaptured for
+    issue 178. A disabled date field keeps its normal text colour and only
+    loses its calendar button.
 
 - image: staff-information-18.png
   captured: 2026-08-13
@@ -100,18 +104,19 @@
   revert: none
 
 - image: staff-information-21.png
-  captured: 2026-08-13
+  captured: 2026-12-21
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
   as: staff
   path: >
-    Staff tab → Staff Administration → Staff Info → Mann, Mr Ross (staff 265) →
-    Employment History → edit (second contract, record 303)
+    Staff tab → Staff Administration → Staff Info → Jared Singh (staff 313) →
+    Employment History → edit (record 314)
   frame:
     mode: span
     selectors: main#body > h1 (Edit Staff Employment Record) and form#emprecedit
     padding: 8
   setup: >
     None. The form was captured unsubmitted, showing the stored values for
-    that contract (2024-01-01 to 2026-04-10, Indefinite Employment set to No).
+    that contract (2024-01-01 to 2024-12-04, Indefinite Employment set to No).
     Nothing was saved.
   revert: none
 
@@ -230,9 +235,10 @@
     behaviour worth documenting.
 
 - image: staff-information-04.png
-  captured: 2026-11-16
+  captured: 2026-12-21
+  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
   as: staff
-  path: Staff tab → Staff Administration → Add a new staff member
+  path: Staff tab → Staff Administration → Add a staff member
   frame:
     mode: element
     selectors: >
@@ -241,15 +247,14 @@
     padding: 0
   setup: >
     None. The form was captured unsubmitted, at its defaults: today's date as
-    the Commencement Date and Indefinite Employment set to Yes. The focused
-    field was blurred first. The viewport was made as tall as the page so the
-    sticky Save information bar rests below the form instead of over it.
+    the Commencement Date and Indefinite Employment set to Yes, which disables
+    the Termination Date. The focused field was blurred first. The viewport was
+    made as tall as the page so the sticky Save information bar rests below the
+    form instead of over it.
   revert: none
   note: >
-    Captured against adam_agent_screenshot, a randomised copy of adam_dev
-    served at http://screenshot.localhost:8124/, not dev.theta. Replaces an
-    image from a much older ADAM that showed Login Name, Authentication Method
-    and Start/End Date fields in this section.
+    Recaptured for issue 178, which changed the Termination Date field and the
+    help text beside Indefinite Employment.
 
 - image: staff-information-01.png
   captured: 2026-11-16
