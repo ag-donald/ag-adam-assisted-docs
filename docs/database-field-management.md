@@ -14,7 +14,12 @@ To manage sensitive information fields, please visit **Administration → Databa
 
 ![The Manage Personal Information Fields page, with a Select Data Fields drop-down set to Pupil Fields and an Edit button](assets/screenshots/database-field-management/database-field-management-01.png)
 
-You can manage personal information for Pupils, Staff and Families. Note carefully that this setting is used to ensure that these fields are erased when the information is no longer relevant. This should include, as examples, medical information and contact information. However, you should **not** set fields such as Names here since they will be erased and you will have unidentifiable information stored in your database. This is problematic from an archival perspective since if you are requested for historical educational records, you won’t have a way to access it.
+You can mark personal information for Pupils, Staff and Families. Mark fields such as medical information and contact information.
+
+> [!IMPORTANT]
+> Ticking a field only marks it as personal information. ADAM does not erase the information in ticked fields, even though the page says that it will. If your school must erase someone’s information, do not rely on this setting.
+
+Do **not** tick fields such as names. The page is meant to control which information is removed once it is no longer relevant, and a record without a name cannot be identified. If you are asked for historical educational records, you would not be able to find them.
 
 ![The Pupil Fields list on Manage Personal Information Fields, with a data loss warning and Field Name, Field Description and Personal Info columns, where fields such as Allergies, Date of Birth and Cell Phone Number are ticked](assets/screenshots/database-field-management/database-field-management-02.png)
 
