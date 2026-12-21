@@ -45,9 +45,9 @@ If you get an error message reported, you may need to check the error logs to se
 
 ### Checking the Error Logs
 
-Navigate to **Administration → Debugging and Error Logging → View error log**.
+Navigate to **Administration → Debugging and Error Logging → View error log**. [The Error Log](debugging-and-error-logging.md#the-error-log) explains this page.
 
-In the log, within the first few rows, you may see one or more “Warnings” that are associated with the page “classes/ADAM/EmailMessage”:
+In the log, within the first few rows, you may see one or more “Warnings” that are associated with the page “classes/ADAM/EmailMessage”. To see only these, type “EmailMessage” in **Page contains** and click **Filter**:
 
 ![The error log with Warning rows highlighted whose error_page is classes/ADAM/EmailMessage.php](assets/screenshots/communication-settings-in-adam/communication-settings-in-adam-04.png)
 
@@ -223,7 +223,7 @@ If ADAM did not send the messages (there is an “Error” listed under “Proce
 
 Advanced network administrators will want to check the logs of their SMTP server to see if there are clues there are to why the emails from ADAM are not being accepted for delivery.
 
-Further information as to *why* ADAM didn’t succeed in delivery are shown in the ADAM Error Logs.
+Further information as to *why* ADAM didn’t succeed in delivery are shown in ADAM’s [error log](debugging-and-error-logging.md#the-error-log).
 
 ### Step 2: Check your mail server for issues
 

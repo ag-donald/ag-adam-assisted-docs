@@ -10,9 +10,20 @@ The Cron service runs every minute to ensure that background process happen in A
 2.  Processing the messaging queue
 3.  Recalculating of changed marks
 
-It is important that the cron service runs regularly. ADAM will notify system administrators by way of an error message on the login page if the cron process has not run for at least 10 minutes:
+## The Cron Status Warning
+
+It is important that the cron service runs regularly. If it has not run for 10 minutes or more, ADAM shows a **Cron Status** warning on the staff dashboard, the page that staff see when they log in:
 
 ![The cron status warning on the login page, reading: It appears that the cron service has not run since 2019-05-30 09:29:51 - 4 hours ago.](assets/screenshots/cron-service/cron-service-01.png)
+
+The warning is shown to [site administrators](security-administration-for-staff.md#site-administrator-users), and to staff who have the **See Site Warning Messages** permission (**Site Admin**). It goes away by itself once the cron service runs again.
+
+If you see the warning:
+
+1.  Check whether ADAM is in [Maintenance Mode](server-setup-and-configuration.md#maintenance-mode). The cron service does no work during Maintenance Mode.
+2.  Open [the cron log](debugging-and-error-logging.md#the-cron-log) to see when the cron service last ran.
+3.  If your school looks after its own server, ask the person responsible to check that the server is running the [cron task](#setting-up-the-cron-service).
+4.  If the warning stays, contact the ADAM Helpdesk ([help@adam.co.za](mailto:help@adam.co.za)). Say when the cron service last ran.
 
 ## Setting up the Cron Service
 
@@ -63,9 +74,7 @@ ADAM cannot validate the licence at least once in the preceding 7 day window, AD
 
 #### The Cron Process is not running
 
-If the cron process is not running, then the Ping process cannot run. Check for any “cron status” errors on the login landing page.
-
-![The cron status warning on the login page, saying that the cron service has not run since a given date and time, 4 hours ago](assets/screenshots/cron-service/cron-service-06.png)
+If the cron process is not running, then the Ping process cannot run. Check for [the Cron Status warning](#the-cron-status-warning) on the staff dashboard.
 
 #### The ADAM Server is not able to query DNS
 
