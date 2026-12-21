@@ -106,17 +106,9 @@ At the top of the “Manage Registration Statuses” screen (see [Managing the R
 
 Next to each option in the “[Manage Registration Statuses](#managing-the-registration-statuses)” page (except for the default statuses), it is possible to disable the registration statuses. This will not delete them or have any effect on people who are currently assigned to that status, but no further pupils will be able to be assigned to that status.
 
-### Managing Registration Status Alerts
+### Registration Status Alerts
 
-Next to each registration status in the list provided on the “[Manage Registration Statuses](#managing-the-registration-statuses)” page, there is an **alerts** option.
-
-Clicking on this option allows you to select specific staff members who will be notified by ADAM whenever a pupil is added to this registration status.
-
-![The Registration Status Alerts page for a registration status, showing the Staff members field and the Save alert button](assets/screenshots/enrolment-process/enrolment-process-06.png)
-
-The registration status alerts are sent daily at set times. These can be configured in the [Site Settings](changing-site-settings.md#changing-site-settings) on the **Notifications & Scheduling** tab, under the heading **Registration Status Alerts**, with the **Times to send registration alerts** setting.
-
-![The Registration Status Alerts site setting, with Times to send registration alerts set to 08:00](assets/screenshots/enrolment-process/enrolment-process-07.png)
+To tell staff when pupils move into a registration status, set up a registration status alert on the **Staff Alerts** page: see [Registration Status Alerts](staff-alerts.md#registration-status-alerts). Each alert lists the pupils who have moved into its statuses since it was last sent.
 
 ## Moving Pupils from one Admissions Status to Another
 

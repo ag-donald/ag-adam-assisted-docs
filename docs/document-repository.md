@@ -90,10 +90,7 @@ In other words, only documents collected *during an online application* are file
 
 Note also, that the audience choice (pupils vs families) will dictate which of the [document repository categories](#categories) you can choose from. Choosing a “Family” audience and a “Pupil” category will result in the documents being uploaded to the “Unfiled” category in the “Family” section of the document repository. The same is true if a “Pupil” audience is selected, but a family category is chosen.
 
-The people listed under the **Notify** option will be notified when new documents have been uploaded to ADAM for approval. Documents will *not* appear in the document repository until they have been approved by a staff member with the permission to approve them.
-
-> [!WARNING]
-> If no staff members are listed under the **Notify** option, then all staff who have permissions to approve documents will be notified. Depending on your permission setup, this could be many staff members.
+Documents will *not* appear in the document repository until they have been approved by a staff member with the permission to approve them. Who is told that new documents are waiting is set on the **Staff Alerts** page: see [Document Uploads](staff-alerts.md#document-uploads). A new upload is reported by a document upload alert that chooses no uploads, or by one you add it to.
 
 You can add more upload slots by clicking on the “**add a new file**” at the bottom. You can remove existing slots by clicking on the “**bin**” next to the row.
 
@@ -131,7 +128,7 @@ Step-by-step instructions written for parents and pupils, including the messages
 
 ### Approving Documents
 
-ADAM will notify the selected staff member when new documents have been uploaded to ADAM and which require approval.
+The staff who receive the [document upload alert](staff-alerts.md#document-uploads) are told when new documents have been uploaded and need approval.
 
 To begin the approval process, navigate to **Administration → Document Repository → Approve parent and pupil uploads**.
 

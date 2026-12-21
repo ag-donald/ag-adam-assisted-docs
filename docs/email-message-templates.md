@@ -42,12 +42,14 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Applications | Notify Parent of Application Submission | Confirms to the parent that their application has been received. |
 | Applications | Notify Parent of Application Approval | Tells the parent their application was successful and explains the next steps. |
 | Applications | Notify Parent of Application Rejection | Tells the parent that their application was unsuccessful. |
-| Applications | Notify School of Completed Application | Alerts the school that a parent has completed an online application. |
-| Applications | Online Application Status (to Staff) | The weekday [status email](online-applications.md#online-application-status-email) to the school’s online application recipients: new applications, parents who have not clicked their link, and applications close to expiry. The merge codes are listed on that page. |
+| Applications | Alumni Registration (to Staff) | The [alumni registration alert](staff-alerts.md#alumni-registrations): the details an alumnus has submitted. |
+| Applications | Notify School of Completed Application | The [new online application alert](staff-alerts.md#new-online-applications): a parent has completed an online application. |
+| Applications | Online Application Status (to Staff) | The [online applications status](staff-alerts.md#online-applications-status) staff alert: new applications, parents who have not clicked their link, and applications close to expiry. The merge codes are listed under [Changing the Wording](online-applications.md#changing-the-wording). |
+| Applications | Pupil Transfer Received (to Staff) | The [pupil transfers received alert](staff-alerts.md#pupil-transfers-received): another school has sent a pupil’s information. |
 | Applications | Reminder: Application Not Started | Reminds a parent who has been invited to apply but has not yet begun. |
 | Applications | Reminder: Application Incomplete | Reminds a parent who has started an application but not yet submitted it. |
 | Families | Detail Update - Family Request | Sent to a family inviting them to review and update their details online. See [Family Detail Updates](family-detail-updates.md#family-detail-updates). |
-| Families | Detail Update - School Notifications | Notifies the school when a family submits changes to their details. |
+| Families | Detail Update - School Notifications | The [family detail update alert](staff-alerts.md#family-and-staff-detail-updates): a family has submitted changes to their details. |
 | Families | Password Creation Email | Sent to a parent so they can create a password for the [parent portal](configuring-logins.md#configuring-logins). |
 | Families | Password Reset Email | Sent to a parent who has requested a password reset. |
 | Families | Send Class and Teacher Details to Parents | Sends a pupil's class and teacher allocation to their parents. |
@@ -85,14 +87,17 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Signup Module | Family Signup Appointment Cancelled (to Families) | Tells each booked family that an appointment it booked has been cancelled. |
 | SMS Zoom | SMS Reply Message | Forwards a parent's reply to an SMS batch to the school by email. See [SMS Services](sms-services.md#sms-services). |
 | Staff | Detail Update - Staff Request | Invites a staff member to review and update their own details online. |
-| Staff | Detail Update - Reviewer Notification | Notifies the nominated reviewer when a staff member submits detail changes. |
+| Staff | Detail Update - Reviewer Notification | The [staff detail update alert](staff-alerts.md#family-and-staff-detail-updates): a staff member has submitted detail changes. |
 | Staff | Password Change Notification | Confirms to a staff member that their ADAM password has been changed. |
 | Staff | Password Reset Notification | Sent to a staff member who has requested a password reset. |
 | Staff | Pending Leave Approval Notification - Staff | Reminds the relevant approver that staff leave requests are awaiting approval. |
 | Staff Alerts | Absentee Alert | The daily [absentee](absentee-administration.md#absentee-administration) digest sent to staff. |
 | Staff Alerts | Absentee Reminder | Reminds a teacher to record absentees for a class. |
-| Staff Alerts | Absentee Recording Report | Reports back on absentees recorded by email reply. |
+| Staff Alerts | Absentee Recording Report | The [absentee recording report](staff-alerts.md#absentee-recording-report): how many pupils in each register class are present, absent and unaccounted for. |
+| Staff Alerts | Document Uploads | The [document upload alert](staff-alerts.md#document-uploads): the files parents and pupils have uploaded for approval. |
 | Staff Alerts | Birthday Alerts | The [birthday alert](staff-alerts.md#birthday-alerts): the upcoming birthdays of pupils, staff and parents. |
+| Staff Alerts | Registration Status Alert | The [registration status alert](staff-alerts.md#registration-status-alerts): the pupils who have moved into the chosen registration statuses. |
+| Staff Alerts | School Event Log | The [school event log alert](staff-alerts.md#school-event-log): the entries added to the school event log. |
 | Staff Alerts | Off-sport Alert | The [off-sport alert](staff-alerts.md#off-sport-alerts): the pupils currently excused from sport for one reason. |
 | Staff Alerts | Staff Alert Not Delivered (to Administrator) | Tells the site administrator that a [staff alert](staff-alerts.md#notices-to-the-administrator) could not reach anyone, or failed. |
 | Staff Alerts | Staff Alert Privilege Review (to Administrator) | Tells the site administrator which staff no longer receive a staff alert because they lack a permission. |
