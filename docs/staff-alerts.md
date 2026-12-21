@@ -21,6 +21,9 @@ These alerts are set up on this page:
 | [Alumni registrations](#alumni-registrations) | The details an alumnus submits on the alumni registration form. | **Alumni update recipients**, in the site settings. |
 | [New online applications](#new-online-applications) | A note that a family has completed an online application. | **Online Applications Recipients**, in the site settings. |
 | [Pupil transfers received](#pupil-transfers-received) | A note that another school has sent a pupil’s information. | **Notify Email Addresses** under **Pupil Transfers In**, in the site settings. |
+| [Online applications status](#online-applications-status) | How many online applications came in, the parents who have not clicked their emailed link, and the applications about to expire. | **Send Daily Status Email**, **Online Applications Recipients** and two schedule settings, in the site settings. |
+| [Registration status alerts](#registration-status-alerts) | The pupils who have moved into the chosen registration statuses since the last alert. | The **alerts** option beside each status on **Manage Registration Statuses**, and a site setting. |
+| [Document uploads](#document-uploads) | The files parents and pupils have uploaded for approval since the last alert. | The **Notify** field of each document upload, and a site setting. |
 
 When your school was upgraded, ADAM moved the old settings onto this page for you. See [What Changed When the Alerts Moved](#what-changed-when-the-alerts-moved).
 
@@ -81,10 +84,10 @@ Under **When it is sent**, choose how the copy is sent in **Send**. Each alert o
 
 | Choice | What happens | Offered by |
 | --- | --- | --- |
-| **At set times on each day of the week** | The copy is sent at the times you choose for each day. Click a day’s box and choose one or more times from the list, which offers every quarter of an hour. Type to narrow the list: `13` lists the times from 13:00 to 13:45. Remove a time with the **×** beside it. Leave a day empty to send nothing that day. **Copy Monday to all weekdays** copies Monday’s times to Tuesday to Friday. | Birthday alerts, absentee alerts, Records and Points alerts, off-sport alerts, the absentee recording report, the school event log |
+| **At set times on each day of the week** | The copy is sent at the times you choose for each day. Click a day’s box and choose one or more times from the list, which offers every quarter of an hour. Type to narrow the list: `13` lists the times from 13:00 to 13:45. Remove a time with the **×** beside it. Leave a day empty to send nothing that day. **Copy Monday to all weekdays** copies Monday’s times to Tuesday to Friday. | Birthday alerts, absentee alerts, Records and Points alerts, off-sport alerts, the absentee recording report, the school event log, the online applications status, registration status alerts, document uploads |
 | **As soon as each item is raised** | The alert is sent as soon as ADAM has something to send. | Medical examination alerts, family and staff detail updates, alumni registrations, new online applications, pupil transfers received |
 | **A set number of minutes after the first item** | ADAM waits for the number of **Minutes to wait** after the first item, then sends it. Items that arrive while it waits are sent with it. | The same alerts as **As soon as each item is raised** |
-| **Every set number of minutes** | The copy is sent every **Minutes between sends**. | None of the alerts on this page |
+| **Every set number of minutes** | The copy is sent every **Minutes between sends**. | Document uploads |
 
 A send time given before the list was offered, such as 07:20, is kept. It appears in that day’s list beside the quarter hours, already chosen.
 
@@ -143,7 +146,7 @@ Some alerts hold information that only some staff may see. A staff member chosen
 | Absentee recording report | **List absentees** |
 | School event log | **Receive daily log by email** or **View school log** |
 | Alumni registrations | **Add and edit families** |
-| Family and staff detail updates, new online applications, pupil transfers received | Nothing: every recipient receives it. |
+| Family and staff detail updates, new online applications, pupil transfers received, the online applications status, registration status alerts, document uploads | Nothing: every recipient receives it. |
 
 **Receive off-sport alerts** and **Receive medical examination alerts** let a staff member receive the alert without seeing anything else in the Medical module. Give one of them to a coach who should be told who is off sport, but who should not read pupils’ medical records. Both are under **Wellbeing → Medical Administration** when you [change the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
 
@@ -296,7 +299,7 @@ The alert is sent **As soon as each item is raised** or **A set number of minute
 
 ## New Online Applications
 
-The new online application alert tells the admissions staff each time a family completes an [online application](online-applications.md#online-applications). Each application is sent in its own message, which names the children applied for. The [daily status email](online-applications.md#online-application-status-email) is separate: it still goes to the addresses in **Online Applications Recipients**.
+The new online application alert tells the admissions staff each time a family completes an [online application](online-applications.md#online-applications). Each application is sent in its own message, which names the children applied for. The [online applications status](#online-applications-status) is a separate alert.
 
 The alert is sent **As soon as each item is raised** or **A set number of minutes after the first item**, and is managed with the **Manage all staff alerts** permission.
 
@@ -305,6 +308,28 @@ The alert is sent **As soon as each item is raised** or **A set number of minute
 The pupil transfers received alert tells the admissions staff when another school [sends a pupil’s information](transferring-pupil-information-between-schools.md#transfer-in) to your ADAM. Each transfer is sent in its own message, which names the pupil and the school that sent them, and links to the page on which the information is received. You will need a PIN from the sending school to open it.
 
 The alert is sent **As soon as each item is raised** or **A set number of minutes after the first item**, and is managed with the **Manage all staff alerts** permission.
+
+## Online Applications Status
+
+The online applications status alert is the summary that admissions staff receive each morning: how many [online applications](online-applications.md#online-applications) came in since the last alert, the parents who have not clicked the link ADAM emailed them, and the applications that will soon expire, with telephone numbers to call. What it contains, and the settings that choose who is listed, are described under [Online Application Status Email](online-applications.md#online-application-status-email).
+
+It is sent at set times on the days you choose. If there is nothing to report, or online applications are switched off, nothing is sent. There is nothing to choose under **What it looks for**. It is managed with the **Manage all staff alerts** permission.
+
+## Registration Status Alerts
+
+A registration status alert lists the pupils who have moved into the chosen [registration statuses](enrolment-process.md#managing-the-registration-statuses) since the alert was last sent, under the name of each status. Each pupil is shown with their gender, their grade (for an applicant, the grade and year they are applying for) and the notes written when their status changed.
+
+Under **What it looks for**, choose one or more **Registration statuses**. To send different statuses to different staff, add a copy for each.
+
+The alert is sent at set times on the days you choose. If no pupil moved into its statuses, nothing is sent. Registration status alerts are managed with the **Edit the registration status alerts** permission, or **Manage all staff alerts**.
+
+## Document Uploads
+
+The document upload alert lists the files that parents and pupils have [uploaded for approval](document-repository.md#parent-uploads-into-the-document-repository) since the alert was last sent: who uploaded each file, the document upload it was sent to and the file that was asked for. A button opens the page on which uploads are approved.
+
+Under **What it looks for**, choose the **Document uploads** whose files the copy reports. Choose none to report every document upload, including those added later. To send different uploads to different staff, add a copy for each.
+
+The alert is sent **Every set number of minutes** or **At set times on each day of the week**. If nothing was uploaded, nothing is sent. Document upload alerts are managed with the **Manage parent and pupil file uploads** permission, or **Manage all staff alerts**.
 
 ## Notices to the Administrator
 
@@ -332,6 +357,9 @@ The text above and below the list in each alert, and the subject of the email, c
 | **Applications** | **Alumni Registration (to Staff)** | Alumni registrations |
 | **Applications** | **Notify School of Completed Application** | New online applications |
 | **Applications** | **Pupil Transfer Received (to Staff)** | Pupil transfers received |
+| **Applications** | **Online Application Status (to Staff)** | The online applications status |
+| **Staff Alerts** | **Registration Status Alert** | Registration status alerts |
+| **Staff Alerts** | **Document Uploads** | Document upload alerts |
 | **Staff Alerts** | **Staff Alert Not Delivered (to Administrator)** | The notice that a copy reached nobody or failed |
 | **Staff Alerts** | **Staff Alert Privilege Review (to Administrator)** | The notice listing staff who stopped receiving a copy |
 
@@ -370,12 +398,14 @@ Stopping an alert affects only you. The administrator sees on the Staff Alerts p
 | **Add or edit Records and Points alerts** (`disciplinaryalert_edit`) | **Records and Points** | Manage the Records and Points alerts only. |
 | **Edit Off Sport Alerts** (`offsportalert_edit`) | **Wellbeing → Medical Administration** | Manage the off-sport alerts only. |
 | **Manage Medical Examination Details** (`medical_exam_manage`) | **Wellbeing → Medical Administration** | Manage the medical examination alerts only, as well as the examination types. |
+| **Edit the registration status alerts** (`registrationstages_alerts`) | **Admissions and Alumni** | Manage the registration status alerts only. |
+| **Manage parent and pupil file uploads** (`docrep_upload_manage`) | **Document Repository** | Manage the document upload alerts only, as well as the document uploads. |
 | **Receive absentee alerts** (`absentees:receive-alerts`) | **Attendance → Absentees** | Receive the absentee alerts the staff member is a recipient of, without other access to attendance records. |
 | **Receive Records and Points alerts** (`recordsandpoints:receive-alerts`) | **Records and Points** | Receive the Records and Points alerts the staff member is a recipient of, without other access to Records and Points. |
 | **Receive off-sport alerts** (`medical:receive-offsport-alerts`) | **Wellbeing → Medical Administration** | Receive the off-sport alerts the staff member is a recipient of, without other access to medical records. |
 | **Receive medical examination alerts** (`medical:receive-exam-alerts`) | **Wellbeing → Medical Administration** | Receive the medical examination alerts the staff member is a recipient of, without other access to medical records. |
 
-A staff member with only **Modify absentee alerts**, **Add or edit Records and Points alerts**, **Edit Off Sport Alerts** or **Manage Medical Examination Details** sees only that alert on the Staff Alerts page. **Staff Alerts** appears on the **Administration** menu for anyone who holds one of the first five permissions.
+A staff member with only **Modify absentee alerts**, **Add or edit Records and Points alerts**, **Edit Off Sport Alerts**, **Manage Medical Examination Details**, **Edit the registration status alerts** or **Manage parent and pupil file uploads** sees only that alert on the Staff Alerts page. **Staff Alerts** appears on the **Administration** menu for anyone who holds one of the first seven permissions.
 
 The **My Alerts** page needs no permission.
 
@@ -389,7 +419,10 @@ When your school was upgraded, ADAM moved the old settings onto the Staff Alerts
 -   **Records and Points alerts.** Each alert on the old **Edit the Records and Points alerts** screen, including the disabled ones, became one copy, named “Records and Points:” and its category. Each copy kept the alert’s category, thresholds, period and named staff. Its subjects became the **Subject teachers** and **Subject teaching assistants** roles, limited to those subjects. Every copy took the school’s **Records and Points alerts times** on every day of the week, or 16:00 if the school never changed that setting. A copy was left switched off if its category had been deleted or is in a sensitive group. The **Records and Points alerts times** site setting and the **Edit the Records and Points alerts** menu option were removed.
 -   **Absentee recording report.** The **Recipients for absentee recording report** and **Time at which to send absentee recording report** site settings became the one **Absentee recording report** copy, sent at that time on every day of the week (it still waits for a school day). It was switched on only if both settings were filled in.
 -   **School event log.** The daily log email became the one **School event log** copy, sent at 06:00 every day to the staff who hold **Receive daily log by email**. It was switched on only if somebody held that permission.
--   **Notifications sent to a list of addresses.** The **Family Detail Update Recipients**, **Staff Detail Update Mail Recipients**, **Alumni update recipients**, **Online Applications Recipients** and **Notify Email Addresses** (**Pupil Transfers In**) site settings each became one copy, sent by email as soon as something happens. An address that belongs to one current staff member became that staff member, so they can also receive it on their dashboard and see it on My Alerts. Any other address was kept as an email address. Where the old notification went to the **System Admin’s Email** when its setting was empty, the copy has **Site administrator** as its recipient; staff detail updates always went to the administrator, so that copy has both. The family and staff detail update copies were left switched off if **Enable internal email** was “No”. These settings were removed, except **Online Applications Recipients**, which still chooses who receives the daily online application status email.
+-   **Notifications sent to a list of addresses.** The **Family Detail Update Recipients**, **Staff Detail Update Mail Recipients**, **Alumni update recipients**, **Online Applications Recipients** and **Notify Email Addresses** (**Pupil Transfers In**) site settings each became one copy, sent by email as soon as something happens. An address that belongs to one current staff member became that staff member, so they can also receive it on their dashboard and see it on My Alerts. Any other address was kept as an email address. Where the old notification went to the **System Admin’s Email** when its setting was empty, the copy has **Site administrator** as its recipient; staff detail updates always went to the administrator, so that copy has both. The family and staff detail update copies were left switched off if **Enable internal email** was “No”. These settings were removed.
+-   **Online application status email.** The status email became the one **Online applications status** copy, sent on the days and at the time of **Days on which to send the status email** and **Time at which to send the status email**, to the addresses in **Online Applications Recipients** (matched to staff members as above; it never went to the administrator). It was switched on only if **Send Daily Status Email** was “Yes”. Those four settings were removed. The wording of the email was kept: the two lists now come after the text above the list, and whatever followed them in the template, such as the button, moved to the text below it.
+-   **Registration status alerts.** The staff chosen on each status’s **alerts** page became copies: staff who were chosen for exactly the same statuses share one copy, named “Registration statuses:” and those statuses, so each staff member receives the same pupils as before. Every copy is sent every day at the times of **Times to send registration alerts**. That setting and the **alerts** pages were removed.
+-   **Document upload notifications.** The **Notify** field of each document upload became copies: uploads that notified the same staff share one copy, named “Document uploads:” and those uploads, sent every **Upload Notification Interval** minutes. Staff who have left were dropped. An upload whose list was empty, or held only staff who have left, notified everyone who may approve uploads, so its copy is sent to the staff with the **Approve any parent and pupil file uploads** permission. When every upload notified the same people, the one copy chooses no uploads, so it also covers uploads you add later. The **Notify** field and the **Upload Notification Interval** setting were removed.
 -   **Medical examination notifications.** Each examination type with staff in **Automatically notify staff** became one **Medical examination alerts** copy for that type, sent by email as soon as an examination is saved, to the same staff. The field was removed from the examination type.
 
 A converted copy was switched on only if the old setting was in use and the copy could reach somebody. None of them sent anything at the upgrade: each sends first at its next send time.
@@ -402,5 +435,7 @@ Some things now work differently:
 -   **Medical examination alerts from Health Monitoring.** These are now sent for examinations recorded through Health Monitoring too, one message per pupil checked.
 -   **The school event log lists what was added since the last email.** The old email listed the events of the previous day, and was sent even when there were none. Now an entry is sent once, whenever it was written, and nothing is sent when the log is empty.
 -   **The alumni registration alert is sent.** The old email had no wording to send, so schools did not receive it.
+-   **New document uploads need a copy.** A document upload added after the upgrade is reported only by a copy that chooses no uploads, or by one you add it to.
+-   **The registration status alert has a new wording.** It was built in code; it is now the **Registration Status Alert** template, which you can change.
 -   **The absentee recording report waits for the school day.** The old report was skipped if the threshold was not reached at its time; now ADAM keeps checking until the end of the day.
 -   **A birthday alert with nobody to send to** now produces a [notice to the administrator](#notices-to-the-administrator), where before nothing happened.

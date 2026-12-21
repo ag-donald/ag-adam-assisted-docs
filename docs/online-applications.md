@@ -82,7 +82,6 @@ There are a few things that need to be checked first. In the [Site Settings](cha
 
 -   **Admissions / Online Applications:**
 
-    -   **Online Applications Recipients:** Enter an email address or a comma-separated list of email addresses of people who receive the [status email](#online-application-status-email) each weekday morning. Who is told each time an application is submitted is set on the **Staff Alerts** page: see [New Online Applications](staff-alerts.md#new-online-applications).
     -   **Enable online applications:** Ensure that this is set to “Yes” to allow parents access to the application form.
     -   **Expire applications (days):** This setting will automatically expire and eventually remove incomplete applications. These are applications that were started, but never submitted to the school for consideration. The default setting is 7 days, but some schools have it as low as 2 or 3. Ask yourself how long it should take a person to complete this information. ADAM also keeps the details of parents who never clicked the emailed link for this many days, so that they appear on the [**Unconfirmed**](#unconfirmed-applications) tab.
 
@@ -183,7 +182,7 @@ In the “**Applications**” section, you will find the emails that are relevan
 -   **Notify Parent of Application Rejection** is used when the application is rejected. We strongly discourage the use of this email template and suggest that schools make direct contact with parents.
 -   **Notify Parent of Application Submission** is sent to parents when they click on the final button to submit their application.
 -   **Notify School of Completed Application** is used to notify a member of staff at the school that a new application form is waiting for acceptance of rejection.
--   **Online Application Status (to Staff)** is the [status email](#online-application-status-email) that the school’s recipients receive each weekday morning.
+-   **Online Application Status (to Staff)** is the [status email](#online-application-status-email) that the admissions staff receive each morning.
 
 Because you are customising the template for your school, you do not have to make use of the other codes that are provided.
 
@@ -400,21 +399,15 @@ Yes, the automatic reminder system runs continuously regardless of term dates or
 
 ### Overview
 
-Each weekday morning, ADAM sends a summary of online applications to the people listed in **Online Applications Recipients**. The email says how many applications have arrived, and it lists the parents who may need a phone call: parents who never clicked the link ADAM emailed them, and parents whose application will soon expire. The email does not change anything in ADAM.
+Each morning, ADAM can send the admissions staff a summary of online applications. The email says how many applications have arrived, and it lists the parents who may need a phone call: parents who never clicked the link ADAM emailed them, and parents whose application will soon expire. The email does not change anything in ADAM.
 
-ADAM sends the email only when all of these are true:
-
--   **Enable online applications** is set to “Yes”;
--   **Send Daily Status Email** is set to “Yes”, which is the default;
--   **Online Applications Recipients** holds at least one email address.
-
-To stop the email, see [Stopping the Email](#stopping-the-email). Every recipient receives the same email. If there is nothing to report — no new applications, no parents who have not clicked their link, and no applications close to expiry — ADAM does not send an email that day.
+The email is the **Online applications status** staff alert. Who receives it, and on which days and at what times, is set on the **Staff Alerts** page: see [Online Applications Status](staff-alerts.md#online-applications-status). Every recipient receives the same email. If there is nothing to report — no new applications, no parents who have not clicked their link, and no applications close to expiry — or **Enable online applications** is set to “No”, ADAM does not send an email.
 
 ### What the Email Contains
 
 The email opens with three numbers:
 
--   **new:** the applications that parents started since the previous email was due, together with parents who gave their details in that time but have not yet clicked the link. Monday’s email therefore covers the weekend. An application counts as new even if the parent has already submitted it. If more than four days have passed since the previous email was due, the count covers only the last 72 hours.
+-   **new:** the applications that parents started since the previous email was sent, together with parents who gave their details in that time but have not yet clicked the link. Monday’s email therefore covers the weekend. An application counts as new even if the parent has already submitted it. If more than four days have passed since the previous email, the count covers only the last four days.
 -   **not confirmed:** parents who gave their details on the application form, but who had still not clicked the emailed link after 24 hours.
 -   **expiring:** applications that have not been submitted and that will expire within 3 days.
 
@@ -438,26 +431,13 @@ Every telephone number in the lists is a link, and so is every email address in 
 
 ### When the Email Is Sent
 
-By default, the email is sent on Monday to Friday at 07:00.
+When your school was upgraded to staff alerts, the email kept its days and time: by default, Monday to Friday at 07:00. To change them, open the **Online applications status** copy on the **Staff Alerts** page and change **When it is sent**: see [When It Is Sent](staff-alerts.md#when-it-is-sent).
 
-ADAM sends the email from its scheduled tasks, which run every few minutes (see [Cron Service](cron-service.md#cron-service)). The email therefore arrives a few minutes after the time you set. If the scheduled tasks are not running at that time, the email goes when they next run. If they miss several send times, ADAM sends one email when they start again, and its **new** count covers the time since the previous send time, as described under [What the Email Contains](#what-the-email-contains).
-
-After ADAM is updated to include this email, the first run of the scheduled tasks only notes the time; it sends nothing. The first email goes at the next send time after that, and it covers the time since the update.
-
-To change the days or the time, click on the **Administration** tab, then under the **Site Administration** heading, click on **Edit site settings**. On the **Notifications & Scheduling** tab, under the **Online Application Status** heading, change:
-
--   **Days on which to send the status email**
--   **Time at which to send the status email**
-
-Then click on **Save settings**.
+ADAM sends the email from its scheduled tasks, which run every few minutes (see [Cron Service](cron-service.md#cron-service)). The email therefore arrives a few minutes after the time you set. If the scheduled tasks are not running at that time, the email goes when they next run.
 
 ### Stopping the Email
 
-In the site settings, on the **Admissions** tab under the **Online Applications** heading, set **Send Daily Status Email** to “No” and click on **Save settings**. ADAM stops sending the status email. The [new online application alert](staff-alerts.md#new-online-applications), which ADAM sends each time a parent submits an application, is not affected.
-
-Unticking every day in **Days on which to send the status email** also stops the status email, because ADAM then has no day on which to send it. When you tick a day again, ADAM goes back to the days and time you chose. If one of those days and times passed while the email was stopped, ADAM first sends one email the next time its scheduled tasks run.
-
-Clearing **Online Applications Recipients** stops the status email too.
+Switch the **Online applications status** copy off on the **Staff Alerts** page: see [Switching a Copy Off and Deleting It](staff-alerts.md#switching-a-copy-off-and-deleting-it). The [new online application alert](staff-alerts.md#new-online-applications), which ADAM sends each time a parent submits an application, is not affected.
 
 ### Changing Who Is Listed
 
@@ -470,21 +450,21 @@ The 24 hours and the 3 days in the lists described under [What the Email Contain
 
 The wording of the email can be [customised](email-message-templates.md#email-message-templates) like the other application emails. Click on the **Administration** tab, then under the **Site Administration** heading, click on **Manage email messages**. The template is called **Online Application Status (to Staff)**, in the **Applications** section. Its default subject is “Online applications — {date}”.
 
-ADAM builds the two lists itself and places them where the `{notconfirmedlist}` and `{expiringlist}` codes appear. Keep both codes in the template, or the lists will not appear in the email.
+ADAM builds the two lists itself and places them between the text above the list and the text below it, as it does for every staff alert.
 
 **Available merge codes:**
 
 |Merge Code|Description|
 |----------|-----------|
 |`{school}`|The name of your school|
-|`{date}`|Today’s date, for example “Friday 30 October”|
+|`{date}`|Today’s date, for example “Friday, 30 October 2026”|
+|`{greeting}`|The first name of the staff member receiving the email|
+|`{copyname}`|The name of the staff alert copy|
 |`{newcount}`|The number of new applications since the previous email|
 |`{notconfirmedcount}`|The number of parents who have not clicked the emailed link|
 |`{expiringcount}`|The number of applications that will soon expire|
 |`{notconfirmedhours}`|The value of **Status email: hours before "not confirmed"**|
 |`{expirydays}`|The value of **Status email: days before expiry**|
-|`{notconfirmedlist}`|The list of parents who have not clicked the emailed link|
-|`{expiringlist}`|The list of applications that will soon expire|
 |`{link}`|The address of the **Manage Online Applications** page|
 |`{button:Text}`|A button linking to the **Manage Online Applications** page (e.g., `{button:Manage online applications}`)|
 
@@ -494,11 +474,10 @@ ADAM builds the two lists itself and places them where the `{notconfirmedlist}` 
 
 One of these is the reason:
 
--   Today is not one of the days in **Days on which to send the status email**, or the time has not yet come.
+-   Today is not one of the days chosen for the **Online applications status** copy, or the time has not yet come.
 -   There was nothing to report: all three numbers would have been zero.
--   **Enable online applications** or **Send Daily Status Email** is set to “No”, or **Online Applications Recipients** is empty.
+-   **Enable online applications** is set to “No”, or the **Online applications status** copy is switched off or reaches nobody.
 -   ADAM’s scheduled tasks are not running. See [Cron Service](cron-service.md#cron-service).
--   ADAM was updated to include this email since the last send time. The first email goes at the next send time.
 
 #### Why is a parent not in the email?
 

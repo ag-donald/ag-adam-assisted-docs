@@ -44,7 +44,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Applications | Notify Parent of Application Rejection | Tells the parent that their application was unsuccessful. |
 | Applications | Alumni Registration (to Staff) | The [alumni registration alert](staff-alerts.md#alumni-registrations): the details an alumnus has submitted. |
 | Applications | Notify School of Completed Application | The [new online application alert](staff-alerts.md#new-online-applications): a parent has completed an online application. |
-| Applications | Online Application Status (to Staff) | The weekday [status email](online-applications.md#online-application-status-email) to the school’s online application recipients: new applications, parents who have not clicked their link, and applications close to expiry. The merge codes are listed on that page. |
+| Applications | Online Application Status (to Staff) | The [online applications status](staff-alerts.md#online-applications-status) staff alert: new applications, parents who have not clicked their link, and applications close to expiry. The merge codes are listed under [Changing the Wording](online-applications.md#changing-the-wording). |
 | Applications | Pupil Transfer Received (to Staff) | The [pupil transfers received alert](staff-alerts.md#pupil-transfers-received): another school has sent a pupil’s information. |
 | Applications | Reminder: Application Not Started | Reminds a parent who has been invited to apply but has not yet begun. |
 | Applications | Reminder: Application Incomplete | Reminds a parent who has started an application but not yet submitted it. |
@@ -94,7 +94,9 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Staff Alerts | Absentee Alert | The daily [absentee](absentee-administration.md#absentee-administration) digest sent to staff. |
 | Staff Alerts | Absentee Reminder | Reminds a teacher to record absentees for a class. |
 | Staff Alerts | Absentee Recording Report | The [absentee recording report](staff-alerts.md#absentee-recording-report): how many pupils in each register class are present, absent and unaccounted for. |
+| Staff Alerts | Document Uploads | The [document upload alert](staff-alerts.md#document-uploads): the files parents and pupils have uploaded for approval. |
 | Staff Alerts | Birthday Alerts | The [birthday alert](staff-alerts.md#birthday-alerts): the upcoming birthdays of pupils, staff and parents. |
+| Staff Alerts | Registration Status Alert | The [registration status alert](staff-alerts.md#registration-status-alerts): the pupils who have moved into the chosen registration statuses. |
 | Staff Alerts | School Event Log | The [school event log alert](staff-alerts.md#school-event-log): the entries added to the school event log. |
 | Staff Alerts | Off-sport Alert | The [off-sport alert](staff-alerts.md#off-sport-alerts): the pupils currently excused from sport for one reason. |
 | Staff Alerts | Staff Alert Not Delivered (to Administrator) | Tells the site administrator that a [staff alert](staff-alerts.md#notices-to-the-administrator) could not reach anyone, or failed. |
