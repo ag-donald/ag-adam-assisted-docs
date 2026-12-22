@@ -74,3 +74,47 @@
     New Group shows the first group in the list. Nothing was saved.
   revert: none needed
   note: Recaptured for issue 115. The focused control was blurred before the capture.
+
+- image: security-administration-for-families-and-pupils-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Pupils tab → Security → Manage permissions groups → edit (No Access, group
+    2)
+  frame:
+    mode: span
+    selectors: >
+      From the h2 "Edit Pupil Permission Group" to the bottom of the Save this
+      Pupil Permission Group button.
+    padding: 8
+  setup: >
+    The two No information messages are randomised Latin on this site. An
+    English message was typed in both boxes in the browser only.
+  revert: >
+    none needed, nothing was saved
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
+
+- image: security-administration-for-families-and-pupils-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Pupils tab → Security → Manage permissions groups → permissions (RC
+    Default, group 6)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Pupil Group Permissions" to the bottom of the View archived
+      terms' reports row. Bottom padding 2, so that the next row does not
+      show.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

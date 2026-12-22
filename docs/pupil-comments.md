@@ -47,13 +47,13 @@ Pupil comments can either be captured by using the option from the menu (**Pupil
 
 The following screen is shown:
 
-![The Add a comment form for a pupil, with the Category, Visible to and Limit to staff groups fields, Email staff tick boxes by subject category and by staff member, Email Parents, the Comment box, Supporting Documentation and Save comment](assets/screenshots/pupil-comments/pupil-comments-04.png)
+![The Add a New Pupil Comment form, with Category, Visible to, Limit to staff groups, Email staff, Email Parents, Comment and Supporting Documentation, and the Save new comment button](assets/screenshots/pupil-comments/pupil-comments-04.png)
 
 The **Category** refers to the comment categories that were described in [Comment Categories](#comment-categories).
 
 The next two settings, **Visible to** and **Limit to staff groups** require some explanation because the two settings work in concert with each other to restrict who can see the pupil’s comment. Note that all the staff who can see the comment will be shown in the list below the option **Email staff**. That setting only controls whether they receive an email copy of the comment. Even if they don’t receive an emailed copy, *any listed staff member* would see the pupil’s comment appear on their profile.
 
-The **Visible to** option provides a general idea of how sensitive the comment is in terms of who can see it. **Any staff member** would mean anyone that can log in to ADAM using the staff login page. **Staff members who teach the pupil** would include only those where the staff member has been assigned to a class with that pupil in it *in addition to* any staff members who have the permission to see sensitive comments. The last option, **Only staff members who have permissions to view sensitive comments** would only include the teachers who have those permissions.
+The **Visible to** option provides a general idea of how sensitive the comment is in terms of who can see it. **Any staff member** would mean anyone that can log in to ADAM using the staff login page. **Only staff members who teach the pupil** would include only those where the staff member has been assigned to a class with that pupil in it *in addition to* any staff members who have the permission to see sensitive comments. The last option, **Only staff members who have permissions to view sensitive information** would only include the teachers who have those permissions.
 
 The next option will restrict the visibility of the comment to specific permission groups. The groups listed here are ones that have been given **secondary permission status** (see [staff permission groups](security-administration-for-staff.md#managing-security-groups) for more information). On a default setup, schools would only see “All staff” listed as an option here and additional groups would need to be added.
 
@@ -71,7 +71,7 @@ Below this, there is the space to enter a **comment**. If the comment category h
 
 Finally, if the user has [permissions to add documents](document-repository.md#staff-permissions) to any [document repository category](document-repository.md#categories), they will see a **Supporting Documentation** option at the bottom. Note that this only appears if it can be used.
 
-At the bottom is a button to **Save comment** which will add the comment to a pupil’s profile.
+At the bottom is a button to **Save new comment** which will add the comment to a pupil’s profile.
 
 ## AI Summaries
 

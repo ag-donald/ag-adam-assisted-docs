@@ -63,3 +63,19 @@
   note: >
     Re-capture for phinor/adam#606: one Total weight for the whole form,
     where the old screen had drop-down lists and a share per term.
+
+- image: aggregated-results-17.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Reporting → Promotion Results → Recalculate Marks and Symbols
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Recalculate button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Recalculate was not clicked.
+  revert: >
+    none

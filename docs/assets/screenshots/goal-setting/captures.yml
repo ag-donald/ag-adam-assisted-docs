@@ -1,0 +1,19 @@
+- image: goal-setting-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Staff Groups → Manage staff groups → permissions (General
+    Teacher, group 3) → Academic Admin tab
+  frame:
+    mode: span
+    selectors: >
+      From the "Goal Setting" heading to the end of the list below it.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". The list now includes Manage Goal Strategies.

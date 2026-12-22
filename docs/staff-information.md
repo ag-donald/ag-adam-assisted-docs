@@ -130,9 +130,9 @@ If a staff member leaves the school, it is usually desirable that they should no
 
 The way to stop this is simply to terminate their employment contract. Visit the staff member’s information page and click on **Employment History**:
 
-![A staff member’s information page with the employment history tab circled, showing the Employment Contract History table with the active contract in bold and its terminate option circled](assets/screenshots/staff-information/staff-information-05.png)
+![The employment history tab of a staff member’s information page, with the Employment Contract History table showing the active contract in bold and a terminate option beside each contract](assets/screenshots/staff-information/staff-information-05.png)
 
-If there are multiple employment records, as appear in the screenshot above, one will be highlighted in bold. Click on the **terminate** option.
+If there are multiple employment records, as appear in the screenshot above, the active one is highlighted in bold. Click on the **terminate** option next to it.
 
 ![The Terminate an Employment Contract page, showing the Commencement Date, the Termination Date circled, the Notes, and an arrow pointing to the Terminate employment button](assets/screenshots/staff-information/staff-information-06.png)
 
@@ -397,7 +397,7 @@ Many report templates allow for the automatic placement of electronic signatures
 
 ADAM can hold a short recording of how a staff member’s name is said. Once one exists, a media control appears on the name card in their profile and users can click it to listen to the name.
 
-![A staff member’s name card on the Staff Information page, with an arrow pointing to the play button of the name pronunciation media control](assets/screenshots/staff-information/staff-information-15.png)
+![A staff member’s name card on the Staff Information page, with the media control that plays the name pronunciation](assets/screenshots/staff-information/staff-information-15.png)
 
 The simplest way to provide one is to **record it in the browser**. Every staff member has a **Name Pronunciations** tab on their own profile, which plays the current recording and offers a recorder; a name recorded there is audible straight away. See [Name Pronunciations](name-pronunciations.md#name-pronunciations) for the whole feature.
 

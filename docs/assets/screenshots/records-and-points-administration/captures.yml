@@ -119,3 +119,22 @@
     this shot was taken at a 1120×1043 viewport (scrolled to 225) and cropped
     with Pillow to x 20–1100, giving a 1080×1043 image. The screen's code is
     the same on ADAM main and development.
+
+- image: records-and-points-administration-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /admin/records-and-points/groups?action=add
+  frame:
+    mode: span
+    selectors: >
+      From the h1 to the bottom of the save button.
+    padding: 8
+  setup: >
+    The form is empty, as it opens. Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

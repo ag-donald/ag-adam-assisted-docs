@@ -1,0 +1,63 @@
+- image: absentee-administration-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Administration → Absentees → Edit the absentee reasons
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the first table.
+    padding: 8
+  setup: >
+    none
+  revert: >
+    none
+
+- image: absentee-administration-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Administration → Absentees → Edit the absentee reasons → Add new Absentee Reason
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the save button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
+
+- image: absentee-administration-06.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Pupils → Absentees → Add absentee records (by class)
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Next button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
+
+- image: absentee-administration-07.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Pupils → Absentees → Add absentee records (by class) → Form Class → Grade 8 DR2 → 21 December 2026
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Save changes button.
+    padding: 8
+  setup: >
+    A date with no records, so that every pupil is on PRESENT. The floating save bar (div.control) was set to position static in the browser. Nothing saved.
+  revert: >
+    none

@@ -101,18 +101,18 @@ Descriptions of each permission are given next to the permission. If you require
 
 ### Changing Membership of a Group
 
-By clicking on the **membership** option next to each group, you will be presented with a screen similar to this:
+Click on the **membership** option next to a group to see who belongs to it:
 
-![The Staff Group Membership page for a group, with the Registered staff list on the left, the Not Registered list on the right, the add and remove buttons between them, and the privileges assigned to the group below](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
+![The Staff Group Membership page for a group, with a × beside each name in the Staff Members box, the Save members button, and the Permissions Assigned to this Group list below](assets/screenshots/security-administration-for-staff/security-administration-for-staff-05.png)
 
-Each of the existing members of the group are listed on the left (there are two in the diagram opposite) and those who are not in the group are listed on the right.
+The **Staff Members** box holds the names of the current members.
 
-To add members to the group, select their names from the list on the right and choose the “**<< add**” option. Their names should then move from the right to the left.
+-   To add a member, click in the box, type part of the person’s name and choose them from the list.
+-   To remove a member, click on the **×** next to their name.
 
-To remove, members, select their names from the list on the left and choose the “**remove >>**” option. Their names should move from the left to the right.
+Click on **Save members** when you are done. Nothing changes until you save.
 
-> [!WARNING]
-> Remember that you can highlight multiple names by holding down “Ctrl” on your keyboard while you click on the names.
+Below the box, **Permissions Assigned to this Group** lists what the group allows its members to do. If you may change permissions, **Edit these permissions** opens the page described in [Changing the Permissions of a Group](#changing-the-permissions-of-a-group).
 
 ### Editing Group Memberships in bulk
 
@@ -160,4 +160,4 @@ It may be easier to deal with this report in a spreadsheet. You can copy and pas
 
 For an easier-to-read report, although perhaps more difficult to cross-check, can be found at **Administration → Staff Groups → View group permission report**. This report shows all the members of each group and all the permissions assigned to each.
 
-![The Staff Group Membership and Privilege Report, listing the members of a group and the privileges assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)
+![The Staff Group Membership & Permission Report, listing the members of a group and the permissions assigned to it](assets/screenshots/security-administration-for-staff/security-administration-for-staff-09.png)

@@ -1,7 +1,7 @@
 - image: configuring-logins-08.png
   captured: 2026-09-23
   as: staff
-  path: Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth
+  path: "Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth"
   frame:
     mode: span
     selectors: >
@@ -22,7 +22,7 @@
 - image: configuring-logins-10.png
   captured: 2026-09-23
   as: staff
-  path: Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth
+  path: "Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth"
   frame:
     mode: span
     selectors: same as configuring-logins-08.png
@@ -36,7 +36,7 @@
 - image: configuring-logins-12.png
   captured: 2026-09-23
   as: staff
-  path: Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth
+  path: "Administration tab → Edit site settings → Security tab → Authentication Provider: OAuth"
   frame:
     mode: span
     selectors: >
@@ -48,3 +48,19 @@
   note: >
     All three images were re-captured the same day, after the help text of
     the two Skip settings was cut from five sentences to two.
+
+- image: configuring-logins-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Administration → Site Administration → Edit site settings → Security → Login Settings
+  frame:
+    mode: clip
+    selectors: >
+      The Login Settings heading row down to the last row of the section.
+    padding: 8
+  setup: >
+    Login time out was set to 60 and Remember logged-in machines for to 30 days, which are ADAM’s defaults, on screen and never saved. The floating save bar (div.control) was set to position static in the browser.
+  revert: >
+    none

@@ -334,3 +334,44 @@
     None. Captured before the temporary contract for staff-information-19.png
     was added, so all three former staff named Mann are plain leavers.
   revert: none
+
+- image: staff-information-05.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Staff profile (staff 320) → employment history
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Staff Information" to the Total Length of Service line.
+    padding: 8
+  setup: >
+    Nothing was changed. Staff 320 was chosen because it has two contracts,
+    one of them current.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". The old picture had circles drawn on it.
+
+- image: staff-information-15.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Staff profile (staff 320) → overview
+  frame:
+    mode: custom
+    selectors: >
+      From the h1 "Staff Information" to the bottom of the section bar.
+    padding: 8
+  setup: >
+    A two-second generated tone (WAV) was uploaded to the Name Pronunciation
+    category of the staff member's document repository, so that the media
+    control shows.
+  revert: >
+    The file was deleted, and the media control was checked to be gone.
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". The old picture had an arrow drawn on it.

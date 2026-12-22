@@ -1,0 +1,31 @@
+- image: academic-points-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Reporting → Academic Points → Maintain Academic Points rule sets → Add new rule set
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Save button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
+
+- image: academic-points-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Reporting → Academic Points → Maintain Academic Points rule sets → Add new rule set
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Save button.
+    padding: 8
+  setup: >
+    The form was filled in for Grade 8 with four subjects and never saved, because ADAM has no screen that deletes a rule set.
+  revert: >
+    none

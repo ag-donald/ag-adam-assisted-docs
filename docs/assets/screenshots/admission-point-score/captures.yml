@@ -1,0 +1,15 @@
+- image: admission-point-score-08.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Reporting → Admission Point Score → AP Score Grade List → Grade 12, College Michaelmas Term 2026
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the eleventh pupil row, which has an incomplete score.
+    padding: 8
+  setup: >
+    none
+  revert: >
+    none

@@ -1,0 +1,52 @@
+- image: learning-support-and-accommodations-module-07.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /mod/docrep/admin/staff-privileges/127 (change next to Learning Support)
+  frame:
+    mode: span
+    selectors: >
+      From the h2 'Category: "Learning Support"' to the bottom of the Save
+      permissions button.
+    padding: 8
+  setup: >
+    A Learning Support category was added under Pupils (Top Level) through Add
+    a category. General Teacher was set to Read "Yes, if teacher", and Learner
+    Support to "Yes, any" for read, add and delete, and saved. The site has no
+    Learning Support Team group, so the closest existing group was used. The
+    page lists 24 groups. All rows except General Teacher, Learner Support and
+    Logged Out were removed in the browser only, because the page text
+    promises an abbreviated set.
+  revert: >
+    The four permissions were set back to No and the category was deleted
+    through its delete page. The list was checked and no longer shows it.
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
+
+- image: learning-support-and-accommodations-module-08.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /mod/docrep/admin/staff-privileges
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Document Category Permissions" to the row after Learning
+      Support. No bottom padding.
+    padding: 8
+  setup: >
+    A Learning Support category was added under Pupils (Top Level) through Add
+    a category. General Teacher was set to Read "Yes, if teacher", and Learner
+    Support to "Yes, any" for read, add and delete, and saved. The site has no
+    Learning Support Team group, so the closest existing group was used. The
+    rows of the custom sub-categories were removed in the browser only, to
+    keep the picture short.
+  revert: >
+    The four permissions were set back to No and the category was deleted
+    through its delete page. The list was checked and no longer shows it.
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

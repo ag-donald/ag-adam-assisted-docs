@@ -1,0 +1,31 @@
+- image: change-log-notifications-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Administration → Change Log → Manage Change Log notifications
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the table.
+    padding: 8
+  setup: >
+    One notification was saved with a randomised staff member as its recipient and with no watch fields, so that it could not send any email.
+  revert: >
+    Done: the notification was deleted on the same page and the list is empty again.
+
+- image: change-log-notifications-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: >
+    Administration → Change Log → Manage Change Log notifications → Add a new notification
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the Save button.
+    padding: 8
+  setup: >
+    Focus removed from the first field. Nothing saved.
+  revert: >
+    none
