@@ -19,32 +19,25 @@
   revert: none
 
 - image: report-publishing-19.png
-  captured: 2026-08-05
-  as: staff
-  path: Families tab → family profile for Mr & Ms Veer and Jacqui Anderson (family 1902) → Login Privileges
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Families tab → family profile (family 2304) → Login Permissions
   frame:
     mode: span
     selectors: >
-      From the "Login Permissions for Riley Anderson" h2 down to and
-      including the "Matthew is currently assigned to the permission group
-      Full Access." paragraph that follows the second h2 — so that the
-      one-block-per-child layout is visible, along with the New Permissions
-      Group dropdown, the Notes box, the Update Permissions button and the
-      change-history table.
+      From the first "Login Permissions for …" h2 into the block of the second
+      child, so that one block per child shows.
     padding: 8
   setup: >
-    Family chosen because both of its children (Riley Anderson, grade 10, and
-    Matthew Anderson, an active alumnus) are already assigned to the "Full
-    Access" group and Riley has a change-history row, so the history table is
-    not empty. No permission was changed before capturing. Riley Anderson is
-    the demonstration pupil already used on the Profile Overview Layouts
-    page.
-  revert: none
+    Nothing was changed. Family 2304 was chosen because both children are in
+    the Full Access group and have a history row.
+  revert: >
+    none needed
   note: >
-    TODO.md asks for demo pupil Brandon Dayne Jarred Clark (admin 48619) on
-    pages other than Profile Overview Layouts, but no pupil of that name
-    exists in the current demonstration data — the pupil autocomplete returns
-    no Brandon Clark. The Anderson family was used instead.
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
 
 - image: report-publishing-20.png
   captured: 2026-10-14

@@ -1,27 +1,26 @@
 - image: family-alerts-02.png
-  captured: 2026-08-13
-  as: staff
-  path: Families tab → Security → Manage Family Alerts
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Families tab → Security → Manage Family Alerts (/admin/families/alerts)
   frame:
-    mode: element
-    selectors: "#table_1"
-    padding: 0
+    mode: span
+    selectors: >
+      From the header of the first table to the bottom of its sixth body row.
+      No bottom padding. The frame stops before a disabled group that is also
+      called No Reports.
+    padding: 8
   setup: >
-    The demonstration school had no pupils assigned to any pupil login
-    permission group, so the new "Current Pupils" column read 0 on every row and
-    the picture said nothing. Through ADAM's own screens: three classes were
-    assigned to groups on Pupils tab → Security → Change permissions groups for
-    a class (class 7160 → Full Access, 7161 → No Markbook,
-    7173 → No Reports, giving 24/23/18 current pupils); the "Receive Family
-    Alerts" permission was granted to pupils on the Full Access group so the
-    "Sent to Pupil" column shows a Yes as well as a No; and a spread of alert
-    boxes was ticked on the configuration table itself so that no column is
-    uniformly empty.
-  revert: none
+    The alert boxes of the six groups were ticked in the browser only, in a
+    pattern that leaves no column empty and ticks nothing for a group that
+    sends no alerts. Nothing was saved and no pupil was moved, so Current
+    Pupils shows the site as it is.
+  revert: >
+    none needed, nothing was saved
   note: >
-    Re-capture. The previous image predated the "Current Pupils" and "Roll Call"
-    columns, and showed an em dash in the "Sent to…" columns which ADAM no
-    longer renders — it prints Yes or No.
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
 
 - image: family-alerts-03.png
   captured: 2026-08-13

@@ -1,31 +1,24 @@
 - image: parent-and-pupil-portal-09.png
-  captured: 2026-08-04
-  as: staff
-  path: Pupils tab → Security → Manage permissions groups → privileges (Full Access group, id 1)
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Pupils tab → Security → Manage permissions groups → permissions (Full
+    Access, group 1)
   frame:
     mode: span
     selectors: >
-      Birthdays heading li, its permission row li (View birthdays);
-      2 rows above from the Academic Goal Setting section (Capture academic
-      goals, View academic goals); the Family heading li and its first 2
-      permission rows (Request online detail update form, Upload family
-      documents)
+      From the Capture academic goals row to the bottom of the Upload family
+      documents row.
     padding: 8
   setup: >
-    Group chosen: "Full Access" — the only pupil login group with any pupils
-    assigned (3), against "No Academics", "No Access", "No Markbook" and
-    "No Reports" which all have 0. View birthdays was already ticked for both
-    Pupils and Families on this group (Full Access grants everything by
-    default), so no change was made before capturing.
-  revert: none
+    View birthdays was ticked for Pupils and Families in the browser only. It
+    is not ticked on this site.
+  revert: >
+    none needed, nothing was saved
   note: >
-    Re-captured 2026-08-04 (same day, fix round 1): the original capture used
-    the browser's DejaVu Sans fallback because fonts.googleapis.com is
-    blocked by the allowed-origins rail and no Open Sans/Arial was installed
-    on the machine. Open Sans was installed locally and the browser
-    restarted; this file is the re-capture, same framing and group, only the
-    typeface differs (image height changed slightly, 386px content height
-    became 421px, because Open Sans and DejaVu Sans have different metrics).
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
 
 - image: parent-and-pupil-portal-10.png
   captured: 2026-08-04

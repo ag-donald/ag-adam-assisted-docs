@@ -18,3 +18,23 @@
     ADAM (in-house), which is why the status box says so while the form
     shows Claude's settings. No key was entered and nothing was sent.
   revert: none
+
+- image: pupil-comments-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    /admin/comments/add/10703 (Elizabeth van der Merwe)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Add a New Pupil Comment" to the bottom of the Save new
+      comment button.
+    padding: 8
+  setup: >
+    Nothing was submitted.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

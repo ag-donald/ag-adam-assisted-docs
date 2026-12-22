@@ -93,3 +93,50 @@
     was saved.
   revert: none needed
   note: Recaptured for issue 115 ("Save privileges" is now "Save permissions").
+
+- image: document-repository-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Document Repository → Edit family and pupil permissions
+    (/mod/docrep/admin/family-privileges)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Document Category Permissions for Families" to the bottom
+      of the table.
+    padding: 8
+  setup: >
+    On the change page of Reports (category 9), Family and Pupil were ticked
+    for Full Access and saved, so that the row shows the red warning. The
+    table has 28 rows. The rows of the custom sub-categories (ids 104, 105,
+    106, 108, 110, 113 to 116, 118 to 121, 123, 124 and 126) were removed in
+    the browser only, to keep the picture short.
+  revert: >
+    Both boxes on Reports were unticked and saved, and the row was checked to
+    be empty again.
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
+
+- image: document-repository-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Document Repository → Edit family and pupil permissions →
+    change (Reports, category 9)
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Edit Category Permissions for Families" to the bottom of
+      the warning box.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".
