@@ -60,6 +60,8 @@ ADAM cannot offer a file marked “Not downloadable”. Ask the person who looks
 
 The **Deletions** tab shows what was deleted (a pupil, family, staff member, assessment or reporting period) and the ID number that it had in ADAM.
 
+ADAM keeps a deletion file for one year. After that, a daily clean-up deletes it permanently, because it holds the personal information of people whom your school chose to delete. ADAM uses the date shown on the **Deletions** tab, which is the date of the file itself. The clean-up does not delete copies that you have downloaded or saved elsewhere, so delete those yourself.
+
 ![The Deletions tab of the Manage ADAM Backups page, listing four files, each with its date, what was deleted, the ID number, the size and the file name](assets/screenshots/backups/backups-02.png)
 
 > [!WARNING]

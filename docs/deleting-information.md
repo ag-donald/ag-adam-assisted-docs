@@ -43,7 +43,7 @@ A minimal amount of information and activity would be indicated by a single row 
 
 ### Undoing a Deletion
 
-ADAM does make a *backup* of the deleted data. However, this backup cannot be applied by an end user and technical support must be requested to restore these backups. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup).
+ADAM does make a *backup* of the deleted data. However, this backup cannot be applied by an end user and technical support must be requested to restore these backups. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup). ADAM deletes the file permanently after one year, so ask for help before then.
 
 ### Some additional warnings
 
@@ -58,7 +58,7 @@ When a family has been duplicated or added in error, you will need to delete the
 
 ### Undoing a Deletion {#deleting-families-undoing-a-deletion}
 
-The restoration of a deleted family cannot be done from within the ADAM interface since it requires restoring backups and extracting the family’s information from the backup. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup).
+The restoration of a deleted family cannot be done from within the ADAM interface since it requires restoring backups and extracting the family’s information from the backup. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup). ADAM deletes the file permanently after one year, so ask for help before then.
 
 > [!WARNING]
 > Most SLAs do not cover data rescue as an included service meaning that if we are required to rescue such deleted data, additional charges will be incurred.
@@ -107,7 +107,7 @@ Click on the button to **Delete all <staff member>’s data…** and ADAM will b
 
 ### Undoing a Deletion {#deleting-staff-undoing-a-deletion}
 
-ADAM does make a *backup* of the deleted data. However, this backup cannot be applied by an end user and technical support must be requested to restore these backups. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup).
+ADAM does make a *backup* of the deleted data. However, this backup cannot be applied by an end user and technical support must be requested to restore these backups. [Site administrators](security-administration-for-staff.md#site-administrator-users) can see the file on the **Deletions** tab of the [Manage ADAM Backups page](backups.md#downloading-a-backup). ADAM deletes the file permanently after one year, so ask for help before then.
 
 ### Some additional warnings {#deleting-staff-some-additional-warnings}
 
