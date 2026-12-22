@@ -8,12 +8,14 @@ Academic Points are an extension of the [Record and Points](records-and-points-a
 
 ## An Overview of Academic Points
 
-Academic Points are awarded for one of four things:
+Academic Points are awarded for one of six things:
 
 1.  Subject Results (marks-based)
 2.  Aggregate Results (marks-based)
 3.  Subject Symbols (symbol-based)
 4.  Aggregate Symbols (symbol-based)
+5.  Assessment Category Results (marks-based)
+6.  Assessment Category Symbols (symbol-based)
 
 In each case, ADAM will be told to use either the Reporting Period’s Term mark or Year-to-date (YTD) mark.
 
@@ -31,7 +33,7 @@ Here you will be shown a list of existing rule sets, if there are any.
 
 Click the **Add new rule set** link at the top of the page.
 
-![The Add a New Academic Points Rule Set form, showing the Rule Set Name, Grade, Type, Calculation, Records and Points Category and Subjects fields with a Save button](assets/screenshots/academic-points/academic-points-01.png)
+![The Add a New Academic Points Rule Set form, showing the Rule Set Name, Grade, Type, Calculation, Records and Points Category, Subjects and Assessment Categories fields with a Save button](assets/screenshots/academic-points/academic-points-01.png)
 
 The **Rule Set Name** allows you to refer back to what this particular rule does. Since a rule-set can only belong to a single **Grade**, it would make sense to include the Grade name here too. Examples might be:
 
@@ -43,13 +45,16 @@ The **Type** of rule is next and depends on how your points are calculated.
 -   If you award points for the marks obtained in individual subjects, then you can choose “Subject Results”.
 -   If you award points for the symbols obtained in individual subjects, then you can choose “Subject Symbols”. This option can be useful if your teachers don’t make use of the markbook.
 -   If you award points for their overall aggregate at the end of the reporting cycle, then you can choose “Aggregate Results”.
--   If you award points for their overall aggregate symbol at the end of the reporting cycle, then you can choose “Aggregate Symbol”.
+-   If you award points for their overall aggregate symbol at the end of the reporting cycle, then you can choose “Aggregate Symbols”.
+-   If you award points for the marks or symbols obtained in particular assessment categories within a subject, such as examinations, then you can choose “Assessment Category Results” or “Assessment Category Symbols”.
 
 The **Calculation** setting tells ADAM whether it should consult their Term Mark or their Year-to-Date Mark. If you’ve chosen “Symbol” options above, ADAM will look at the symbols in the Term or YTD results accordingly.
 
 You will need to choose a **[Records and Points category](records-and-points-administration.md#adding-a-new-records-and-points-category)** where these points will be saved if you choose to save these points to the Records and Points module. If you haven’t yet set up a Records and Points category, now might be a good time to do so.
 
-If you have chosen one of the **Subject** types above, then you must specify which subjects ADAM must look at in order to determine the final results. If you have chosen an “Aggregate” type, then this setting is ignored.
+If you have chosen one of the **Subject** or **Assessment Category** types above, then you must specify which **Subjects** ADAM must look at in order to determine the final results. If you have chosen an “Aggregate” type, then this setting is ignored.
+
+If you have chosen one of the **Assessment Category** types, then you must also choose the **Assessment Categories**. ADAM awards points for each chosen category in each chosen subject. The other types ignore this setting.
 
 > [!WARNING]
 > Please remember, if you add new subjects in future, they will not automatically be included in this calculation.
@@ -58,7 +63,7 @@ Click on the **Save** button to save the rule set.
 
 Here is an example of a completed rule set:
 
-![The Edit an Academic Points Rule Set form completed for Grade 8, with Type set to Subject Results, Calculation set to Term Mark, the Academic Points category and a list of selected subjects](assets/screenshots/academic-points/academic-points-02.png)
+![The Add a New Academic Points Rule Set form completed for Grade 8, with Type set to Subject Results, Calculation set to Term Mark, a Records and Points category and four selected subjects](assets/screenshots/academic-points/academic-points-02.png)
 
 ### Maintaining Rules
 
@@ -72,7 +77,7 @@ Click on the **Criteria** option next to the rule set you’d like to update. In
 
 ![The Manage Rule Set Criteria page for the Grade 8 rule set, with Back to the Rule Sets and Add a new criterion buttons and an empty Value, Points and Actions table](assets/screenshots/academic-points/academic-points-04.png)
 
-We can now add new criteria to the list. Click on **Add new criterion**.
+We can now add new criteria to the list. Click on **Add a new criterion**.
 
 ![The Add New Criterion form, with Value set to 90 and Points set to 2, and help text explaining each field](assets/screenshots/academic-points/academic-points-05.png)
 

@@ -33,3 +33,44 @@
     staff member with a normal account in two groups, General Teacher and HOD,
     as the page text describes.
   revert: none
+
+- image: security-administration-for-staff-05.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Staff Groups → Manage staff groups → membership
+    (Timetable Managers, group 24)
+  frame:
+    mode: span
+    selectors: >
+      The whole of the main content, from the h1 "Staff Group Membership" to
+      the end of the permission list.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege". The page now has one Staff Members box.
+
+- image: security-administration-for-staff-09.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Staff Groups → View group permission report
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Staff Group Membership & Permission Report" to the end of
+      the Class Admin line of the first group, Administration.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

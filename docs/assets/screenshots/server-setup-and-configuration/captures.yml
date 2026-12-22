@@ -1,0 +1,20 @@
+- image: server-setup-and-configuration-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Site Administration → Edit site settings → General tab
+  frame:
+    mode: element
+    selectors: >
+      The tbody of the Maintenance Mode section. Bottom padding 2.
+    padding: 8
+  setup: >
+    Yes was selected in the browser only. It must never be saved here, because
+    that closes the site.
+  revert: >
+    none needed. Nothing was saved, and the setting was checked to read No
+    afterwards.
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

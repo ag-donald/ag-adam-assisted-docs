@@ -28,7 +28,7 @@ When forms come back, staff must re-key any corrections — an obvious overhead.
 
 ### Producing a form for a single family
 
-Navigate to **Families → Family Administration → Family Info** and open the **General Information** tab for the family. The action row offers a **print update form** link:
+Navigate to **Families → Family Administration → Family Info** and open the **Overview** section for the family. The action row offers a **print update form** link:
 
 ![The overview of a family's Family Information page, with the print update form link circled in the action row beside edit information, require detail update and generate update link](assets/screenshots/family-detail-updates/family-detail-updates-02.png)
 
@@ -103,7 +103,7 @@ A summary line confirms how many families were newly flagged, how many were re-r
 
 #### From a family profile
 
-On the **Family Info → General Information** page (illustrated in [Producing a form for a single family](#producing-a-form-for-a-single-family)) the single-family equivalents are:
+On the **Family Info → Overview** page (illustrated in [Producing a form for a single family](#producing-a-form-for-a-single-family)) the single-family equivalents are:
 
 - **require detail update** — opens *Send a Single Online Update Link*. This flags the family for the chosen update profile and optionally queues a courtesy email, exactly like the class-level flow but for one family. The submit button reads **Flag family for update**.
 - **generate update link** — opens *Generate a Single Online Update Link*. Instead of flagging the family, this issues a fresh magic-link URL that you can copy or hand to the parent through some other channel. Generating a new link invalidates any link previously sent to the same family.

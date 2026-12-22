@@ -27,11 +27,11 @@ Absentee Reasons allow us to categorise the pupil’s absence from school. While
 
 To manage the list of absentee reasons, click on the **Administration** tab and then, under the **Absentees** heading, click on the option **Edit the absentee reasons**.
 
-![The Manage Absentee Reasons page, showing the Add new Absentee Reason button and a list of reasons with their Counts as Absent value and edit and disable links](assets/screenshots/absentee-administration/absentee-administration-01.png)
+![The Manage Absentee Reasons page, showing the Add new Absentee Reason button and a table of reasons with Counts as Absent, Family Alerts and edit and disable actions](assets/screenshots/absentee-administration/absentee-administration-01.png)
 
 To add a new absentee reason, click on the link at the top of the page **Add new Absentee Reason**. You can also choose to edit an existing reason by clicking on the **edit** link next to the reason.
 
-![The Add Absentee Reason form, showing the Absentee Reason field, the Counts as Absent Yes and No options and the Save this Absentee Reason button](assets/screenshots/absentee-administration/absentee-administration-02.png)
+![The Add Absentee Reason form, showing the Absentee Reason field, the Counts as Absent and Include in Family Alerts options and the Save this Absentee Reason button](assets/screenshots/absentee-administration/absentee-administration-02.png)
 
 In this screen you can give a name for the absentee reason (or change it, if you are editing an existing reason). The second option, **Counts as Absent**, will tell ADAM whether this reason should count as absent. The third, **Include in Family Alerts**, decides whether absences recorded against this reason are reported to parents in the periodic [Family Alerts](family-alerts.md#absentee-records) email. Set it to “No” for reasons parents do not need to be told about — a pupil marked “Present”, for example.
 
@@ -79,7 +79,7 @@ There are a number of ways in which absentees can be recorded, depending on how 
 
 ### Adding Absentees Individually
 
-Navigate to the **Pupils** tab and, under the **Absentee Administration**, click on the option **Add Absentee Records (individually)**.
+Navigate to the **Pupils** tab and, under the **Absentees** heading, click on the option **Add absentee records (individual)**.
 
 Type in the name of the pupil and click on the **Next** button.
 
@@ -91,11 +91,11 @@ Choose the “**Date From**” and “**Date To**” (if the pupil has been off 
 
 Please note that if you wish to record a single day’s absence in advance of their absence (for example, you receive a letter from the parents to excuse the child from school at the end of the week), you will need to change the “Date To” field to in order to reflect a date that is either the same or after the “Date From”. Otherwise, not absentee record will be recorded.
 
-If you are entering in absentee records for a large range of dates (perhaps a pupil is on exchange for a month), you can choose to **ignore weekends**. If you set this to “No”, ADAM will also add in absentee records for Saturdays and Sundays which may spoil your absentee statistics.
+If you are entering in absentee records for a large range of dates (perhaps a pupil is on exchange for a month), you can leave **Exclude Weekends** on “Yes”. If you set this to “No”, ADAM will also add in absentee records for Saturdays and Sundays which may spoil your absentee statistics.
 
-Choose an **absentee type** (see [Absentee Reasons](#absentee-reasons) for more information). If you wish to enter a note to explain the absence, you may do so in the “Notes” block.
+Choose a **Type** (see [Absentee Reasons](#absentee-reasons) for more information). If you wish to enter a note to explain the absence, you may do so in the “Notes” block.
 
-Click on **Record absenteeism** to record this.
+Click on **Update absentee record** to save this.
 
 Once saved, the new absentee record should appear in the log and summary at the bottom of the page.
 
@@ -105,15 +105,17 @@ If you add a date by accident, you simply need to enter in the erroneous date ag
 
 ### Adding Absentees by Class
 
+Navigate to **Pupils → Absentees → Add absentee records (by class)**.
+
 One can either select a specific subject and class - useful for schools that perform registration during lesson 1, for example - or you can click on the option immediately under the heading which will take you to select one of the classes belonging to the “Default Subject”.
 
-![The Class Absentees page, showing a link to skip ahead to choose a Registration Class class, a subject category drop-down list and a Next button](assets/screenshots/absentee-administration/absentee-administration-06.png)
+![The Class Absentees page, showing a button to skip ahead to choose a Form Class class, the Subject Category and Subject lists and a Next button](assets/screenshots/absentee-administration/absentee-administration-06.png)
 
 Once you have selected your class, confirm that you wish to enter absentees for today’s date (you can change it if you wish).
 
-You will then see a list of pupils in that class. All pupils are assumed present unless otherwise indicated.
+You will then see a list of pupils in that class. Each pupil starts on “PRESENT”, unless a record has already been saved for that date or your school has changed the [default absentee reason](#default-absentee-reasons).
 
-![The Class Absentees page for a chosen date, listing the pupils in the class with each Absent Reason set to not absent, a Notes field for each and a Save changes button](assets/screenshots/absentee-administration/absentee-administration-07.png)
+![The Class Absentees page for a chosen class and date, listing the pupils with each Absent Reason set to PRESENT, a Notes field for each and a Save changes button](assets/screenshots/absentee-administration/absentee-administration-07.png)
 
 Once you have selected the reason for the absent pupils and recorded it, you should click on the **Save changes** button at the bottom of the screen. Any notes will also be recorded.
 

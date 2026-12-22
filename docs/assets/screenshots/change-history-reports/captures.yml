@@ -1,0 +1,64 @@
+- image: change-history-reports-01.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login; a randomised name)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: Administration → Change Log → Group changes (audit)
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the last name under By staff member who made changes.
+    padding: 8
+  setup: >
+    Three randomised staff were added to two groups on Administration → Staff
+    Groups → Manage staff groups (two to Class Management, one to Staff
+    Management) and then removed again.
+  revert: >
+    Done: both groups have the members they had before. The audit rows stay.
+
+- image: change-history-reports-02.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login; a randomised name)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: Administration → Change Log → Group changes (audit) → Class Management
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the table.
+    padding: 8
+  setup: >
+    Three randomised staff were added to two groups on Administration → Staff
+    Groups → Manage staff groups (two to Class Management, one to Staff
+    Management) and then removed again.
+  revert: >
+    Done: both groups have the members they had before. The audit rows stay.
+
+- image: change-history-reports-03.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login; a randomised name)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: Administration → Change Log → Group changes (audit) → the staff member under By staff member who made changes
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the table.
+    padding: 8
+  setup: >
+    Three randomised staff were added to two groups on Administration → Staff
+    Groups → Manage staff groups (two to Class Management, one to Staff
+    Management) and then removed again.
+  revert: >
+    Done: both groups have the members they had before. The audit rows stay.
+  note: Focus was removed from the From field before the capture.
+
+- image: change-history-reports-04.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, dev blank-password login; a randomised name)
+  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
+  path: Administration → Change Log → Site settings history
+  frame:
+    mode: clip
+    selectors: >
+      From the h1 to the bottom of the table.
+    padding: 8
+  setup: none; the rows were already on the site
+  revert: none

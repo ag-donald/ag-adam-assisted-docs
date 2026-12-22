@@ -180,5 +180,46 @@ class TestBuildSpec(unittest.TestCase):
         self.assertEqual(built['paths']['/pupils/image/{pupil_id}']['get']['x-adam-permission'], 'pupils/image:get')
 
 
+class TestScopedEntries(unittest.TestCase):
+    """An entry that names an OAuth scope is not opened by a school's API token."""
+
+    SCOPED = textwrap.dedent('''\
+
+        ### Portal/marks:get
+
+        Returns a pupil's marks.
+
+        #### Access
+
+        - Scope: `results:read`
+        - Connection: parent or pupil
+
+        #### Request
+
+        ```
+        GET /api/portal/marks/<pupil>
+        ```
+        ''')
+
+    def setUp(self):
+        built = spec.build_spec(
+            [{'title': 'Portal', 'url': 'api-portal.html', 'description': '', 'markdown': PAGE + self.SCOPED}],
+            'https://help.adam.co.za/', '2026-12-21')
+        self.schemes = built['components']['securitySchemes']
+        self.scoped = built['paths']['/portal/marks/{pupil}']['get']
+        self.unscoped = built['paths']['/pupils/add']['post']
+
+    def test_scoped_operation_asks_for_the_portal_scheme_with_its_scope(self):
+        self.assertEqual(self.scoped['security'], [{'portalOAuth': ['results:read']}])
+        self.assertIn('portalOAuth', self.schemes)
+
+    def test_scoped_operation_names_no_resource_to_grant(self):
+        self.assertNotIn('x-adam-permission', self.scoped)
+
+    def test_other_operations_keep_the_token_schemes(self):
+        self.assertNotIn('security', self.unscoped)
+        self.assertEqual(self.unscoped['x-adam-permission'], 'pupils/add:post')
+
+
 if __name__ == '__main__':
     unittest.main()

@@ -1,0 +1,19 @@
+- image: scratch-lists-11.png
+  captured: 2026-12-21
+  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
+  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  path: >
+    Administration → Database Administration → Manage scratch list field
+    permissions
+  frame:
+    mode: span
+    selectors: >
+      From the h1 "Control field visibility" to the bottom of the Save button.
+    padding: 8
+  setup: >
+    Nothing was changed.
+  revert: >
+    none needed
+  note: >
+    Recaptured because ADAM says "permission" where the old picture said
+    "privilege".

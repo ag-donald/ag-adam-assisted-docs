@@ -183,6 +183,7 @@ nav:
     - Assessment: api-assessment.md
     - Calendar: api-calendar.md
     - Classes: api-classes.md
+    - Connected Apps: api-connected-apps.md
     - Data Query: api-data-query.md
     - DevMan Export: api-devman-export.md
     - Documents: api-documents.md
@@ -190,6 +191,7 @@ nav:
     - Family Relationships: api-family-relationships.md
     - Messaging Logs: api-messaging-logs.md
     - Online Applications: api-applications.md
+    - Parent and Pupil Portal: api-portal.md
     - Psychometric: api-psychometric.md
     - Pupils: api-pupils.md
     - Records and Points: api-records-and-points.md

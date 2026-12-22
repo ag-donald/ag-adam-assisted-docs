@@ -31,7 +31,7 @@
   path: Family portal → Family → Family sign-ups
   frame:
     mode: element
-    selectors: main, with the Parent-Teacher Evening: Mr Smith bar under Sign Up for Other Events opened
+    selectors: "main, with the Parent-Teacher Evening: Mr Smith bar under Sign Up for Other Events opened"
     padding: 0
   setup: >
     Four ten-minute appointments added to the event through Add new appointments and Add a new
@@ -48,7 +48,7 @@
   captured: 2026-11-18
   host: screenshot.theta.adam.co.za (adam_agent_screenshot, randomised)
   as: staff (staff_id 1, Wade Beckley)
-  path: Pupils tab → Sign Ups → View appointment slots for an event → Parent-Teacher Evening: Mr Smith → attendees (Thu, 26 Nov, 18:00–18:10)
+  path: "Pupils tab → Sign Ups → View appointment slots for an event → Parent-Teacher Evening: Mr Smith → attendees (Thu, 26 Nov, 18:00–18:10)"
   frame:
     mode: element
     selectors: main (toast removed and focus cleared first)
@@ -72,3 +72,257 @@
     Same bookings as image 19. The page shows the van der Merwe request under Approve
     Appointments and the approved de Villiers booking under Recently Approved Appointments.
   revert: none
+- image: sign-up-module-01.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Added the categories Clubs and Societies, Support Lessons and Visiting Speakers through Add
+    new Sign-up Category, with the defaults kept. Parent-Teacher Meetings was there from image
+    17.
+  revert: none — the categories stay for later captures
+- image: sign-up-module-02.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → Add new Sign-up Category
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Category Description "Catering Lists", About this category "Various catering lists.", the
+    three Yes/No settings left at No. Saved after the capture.
+  revert: none
+- image: sign-up-module-03.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    The list after Catering Lists was saved, with the page reloaded to clear the message.
+  revert: none
+- image: sign-up-module-04.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Catering Lists) → Add a new event
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Event name "Hot Lunches", Single daily appointment, Organising Teacher Smith, Mr Caden
+    (staff 1189), Event information about hot lunches, everything else at its default. Before
+    saving, Confirmation reminders was changed to No reminders, so that the site sends no mail
+    for the event. Three more events were made the same way, all with Mr Smith as organiser and
+    No reminders: Term 1 Clubs (Clubs and Societies, Team or group sign-up, pupil limit 2),
+    Careers Talk (Visiting Speakers, Once-off event) and Maths (Support Lessons, Multiple daily
+    appointments, pupil limit 2).
+  revert: none — the events stay for later captures
+  note: >
+    Taken with a tall viewport, so that the floating Save this event bar sits at the foot of the
+    form.
+- image: sign-up-module-06.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Clubs and Societies) → appointments (Term 1 Clubs) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    First row, name left empty: finish 24 Mar 2027 16:00, Limit Unlimited as the form opened,
+    bookings 14 Dec 2026 08:00 to 15 Jan 2027 23:59.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-07.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Clubs and Societies) → appointments (Term 1 Clubs) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    The form of image 06 with five rows added through Add a new appointment: Hiking 20, Sailing
+    20, Reading 30, Sky Diving 10, Running 20. Saved after the capture.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-08.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Visiting Speakers) → appointments (Careers Talk) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Description "Hall", 21 Jan 2027 19:00 to 20:30, Unlimited, bookings 14 Dec 2026 08:00 to 20
+    Jan 2027 23:59. Saved after the capture.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-09.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Catering Lists) → appointments (Hot Lunches) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    One row for 18 Jan 2027, bookings 14 Dec 2026 08:00 to 17 Jan 2027 12:00. The Add for rest
+    of reporting period link appears only if there is a current or future reporting period, and
+    the site had none. A temporary period, "Sign-up capture period 2027" (13 Jan to 24 Mar
+    2027), was added through Add a Reporting Period.
+  revert: >
+    The temporary reporting period was deleted after image 10 through Delete a Reporting Period,
+    and is gone from the list.
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-10.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Catering Lists) → appointments (Hot Lunches) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    The form of image 09 after one click on Add next day. After the capture, three more days
+    were added and the five days saved.
+  revert: See image 09.
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-11.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Support Lessons) → appointments (Maths) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    One row: 26 Jan 2027, 14:00 to 14:15, limit 1, bookings 14 Dec 2026 08:00 to 25 Jan 2027
+    23:59.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-12.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Support Lessons) → appointments (Maths) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    The form of image 11 after Add a new consecutive appointment.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-13.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → Manage event categories → events (Support Lessons) → appointments (Maths) → Add new appointments
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    The form of image 12 after Add next day. The three appointments were saved after the
+    capture.
+  revert: none
+  note: >
+    Taken at a viewport width of 1100px, not the house 900px, because the appointment table does
+    not fit 900px and scrolls sideways.
+- image: sign-up-module-15.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupils tab → Sign Ups → View appointment slots for an event → Catering Lists → Hot Lunches
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Three pupils of Mathematics Grade 9 JL4 (pupils 5219, 9442 and 5176) were signed up for Mon,
+    18 Jan through Classes tab → Sign Ups → Sign up for an event by class.
+  revert: none — the bookings stay
+- image: sign-up-module-16.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: staff (staff_id 1, Wade Beckley, development login bypass)
+  path: Pupil's profile → sign-up (/admin/pupil/profile/5219/signup)
+  frame:
+    mode: span
+    selectors: >
+      From the first row of the profile's section links, just below the name card, to the foot
+      of main. 1051px.
+    padding: 0
+  setup: >
+    Pupil 5219 with the Hiking booking of image 21, the Hot Lunches booking of image 15 and a
+    Maths booking for 26 Jan 14:00. The Maths booking was made with sign up while the event
+    needed no approval. The event was then edited to Approval by organising teacher required, so
+    the booking shows as outstanding and no approval email was sent.
+  revert: >
+    The Maths booking was withdrawn, so that no approval is outstanding. The Maths event still
+    needs the organiser's approval.
+  note: >
+    The name card is left out because it shows a pupil tag that has nothing to do with sign-ups.
+- image: sign-up-module-21.png
+  captured: 2026-12-21
+  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised; ADAM development 443b6d0e9b)
+  as: pupil 5219 (Pupil Login, user name angelo5219)
+  path: Pupil portal → General → View sign-ups (/portal/pupil/5219/mod/signup/signup)
+  frame:
+    mode: element
+    selectors: >
+      main (focus cleared first)
+    padding: 0
+  setup: >
+    Pupil 5219 had no login permission group and was put in Full Access, which already grants
+    View and allow sign-ups to pupils. The pupil booked Hiking with sign up on this page. The
+    page was reloaded and the Term 1 Clubs bar opened.
+  revert: >
+    none — the booking stays, and the pupil stays in Full Access

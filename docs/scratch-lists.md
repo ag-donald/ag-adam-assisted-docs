@@ -209,7 +209,7 @@ A list of data types will appear. Click on one of the headings to expose the fie
 
 ![The Pupils heading opened on the Control field visibility page, listing each field under The field and the groups under Is visible to staff, with ALL STAFF set for each](assets/screenshots/scratch-lists/scratch-lists-12.png)
 
-Next to each field, you can choose the groups that are able to see each group. You can select one or more groups for each field.
+Next to each field, you can choose the groups that are able to see it. You can select one or more groups for each field.
 
 ![The Is visible to staff list opened for a pupil field, showing the staff groups that can be chosen, with General Teacher already selected](assets/screenshots/scratch-lists/scratch-lists-13.png)
 

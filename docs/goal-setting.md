@@ -36,9 +36,11 @@ Staff members have the ability to see, comment and amend pupils’ goals. There 
 
 We won’t discuss the mechanics of setting up staff permissions ([those are done elsewhere in this guide](security-administration-for-staff.md#managing-security-groups)) but the relevant permissions are found under the **Academic Admin** section of the permissions, under the subheading **Goal Setting**:
 
-![The Goal Setting staff permissions, listing three Comment permissions, three Modify permissions and four View permissions, each with its description](assets/screenshots/goal-setting/goal-setting-02.png)
+![The Goal Setting staff permissions, listing three Comment permissions, Manage Goal Strategies, three Modify permissions and four View permissions, each with its description](assets/screenshots/goal-setting/goal-setting-02.png)
 
 There are a number of permissions here and many share similarities. We will discuss the three broad actions that a teacher can have (“comment”, “modify” and “view”) and the different options within these.
+
+The list also includes **Manage Goal Strategies**. This permission does not give access to any pupil’s goals. It allows a staff member to change the strategies that ADAM suggests, using **Manage goal strategies** under the **Goal Setting** heading on the **Administration** tab.
 
 Not every school will use every option - some are provided to account for the different scenarios that different schools use around goal setting. For some schools, goal setting is driven by a single staff member, for others, it will be a teacher in a pastoral role (such as a homeroom teacher or housemaster), and for others it will be the academic subject teachers themselves.
 
@@ -56,7 +58,7 @@ The permissions above can be combined if required. This might allow for subject 
 
 ### Modifying a Pupil’s Academic Goals
 
-The next three permissions control which teachers are allowed to modify the actual goals set by pupils. Again, the permissions that are necessary here will heavily depend on how the school wishes to approach the goal setting exercise.
+The three “modify” permissions control which teachers are allowed to modify the actual goals set by pupils. Again, the permissions that are necessary here will heavily depend on how the school wishes to approach the goal setting exercise.
 
 In an identical fashion to [Commenting on Pupils’ Academic Goals](#commenting-on-pupils-academic-goals), the three options here allow for a global permission, a permission for pupils that are taught by a teacher, and a permission for a default teacher (register or homeroom teacher, for example) to modify the goals.
 
@@ -108,7 +110,7 @@ Pupils will only be able to set their goals while the window is open. Once the w
 
 Pupils whose login group has the **Capture academic goals** permission see **Academic goals** under the **Academic** heading of their portal page. The option appears whenever the permission is granted, but pupils can only enter or change goals while a **Capture Goals (for pupils)** time frame is open and their grade is set to set goals for that reporting period (see [Setting up a Reporting Period for Goal Setting](#setting-up-a-reporting-period-for-goal-setting)). The **View academic goals** permission does not add this option.
 
-The form lists each academic subject the pupil is registered for in that reporting period. Pupils enter a goal (a whole-number percentage from 0 to 100) and a strategy for each subject. Goals start empty: beside each subject ADAM suggests a goal, calculated from the pupil’s recent assessment results (the mean plus one standard deviation of up to seven recent results, leaving out the highest and lowest when there are more than five, rounded to the nearest 5%). Where the pupil has no assessment results in a subject, ADAM usually makes no suggestion for that subject.
+The form lists each academic subject the pupil is registered for in that reporting period. Pupils enter a goal (a whole-number percentage from 0 to 100) and a strategy for each subject. Every goal starts at 60 until it is changed. Beside each subject ADAM suggests a goal, calculated from the pupil’s recent assessment results (the mean plus one standard deviation of up to seven recent results, leaving out the highest and lowest when there are more than five, rounded to the nearest 5%). Where the pupil has no assessment results in a subject, ADAM usually makes no suggestion for that subject.
 
 The step-by-step instructions for pupils, and what parents see, are in [Goal Setting: A Guide for Pupils and Parents](goal-setting-a-guide-for-pupils-and-parents.md#goal-setting-a-guide-for-pupils-and-parents). You can send that page to pupils and parents.
 

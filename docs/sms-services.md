@@ -84,7 +84,7 @@ And then:
 ![The SMS Providers settings in ADAM, showing the SMSweb Username and Password fields and the ZoomConnect Email Address, ZoomConnect API Key and ZoomConnect Low Balance Threshold fields filled in](assets/screenshots/sms-services/sms-services-09.png)
 
 -   **Save** the Settings
--   On the “Administration” tab, under the heading “Staff Groups”, look for the option “**Edit messaging permissions**”.
+-   On the “Administration” tab, under the heading “Messaging Administration”, look for the option “**Edit messaging permissions**”.
 -   This page allows you to decide which modules each group is allowed to use and to send to which particular set of users.  Ensure that the appropriate groups are given the appropriate permissions under the “ZoomConnect” settings. You may wish to remove any settings from other SMS modules while you are there.
 
 ![The Edit Messaging Privileges page, a grid of tick boxes for each security group under SMSweb, ZoomConnect SMS and Email, each split into Staff, Pupils and Families, with the Save changes button](assets/screenshots/sms-services/sms-services-10.png)

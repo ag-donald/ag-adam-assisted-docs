@@ -265,11 +265,11 @@ An example of a Learning Support category created in the Pupils section is shown
 
 Here, we show permissions being set for an abbreviated set of permission groups for the **Learning Support** category.
 
-![The permissions page for the Learning Support document category, with General Teacher set to Read Documents Yes, if teacher, and Learning Support Team set to Yes, any for read, add and delete](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-07.png)
+![The permissions page for the Learning Support document category, with General Teacher set to Read Documents Yes, if teacher, and Learner Support set to Yes, any for read, add and delete](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-07.png)
 
 Once saved, this should appear as follows:
 
-![The Document Category Permissions list, showing General Teacher (t--) and Learning Support Team (RAD) against the Learning Support category](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-08.png)
+![The Document Category Permissions list, showing General Teacher (t--) and Learner Support (RAD) against the Learning Support category](assets/screenshots/learning-support-and-accommodations-module/learning-support-and-accommodations-module-08.png)
 
 *Note the “t--” is the code that represents “read if teacher”, and “RAD” represents “Read, Add and Delete”.*
 

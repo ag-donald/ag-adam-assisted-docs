@@ -25,7 +25,7 @@ The opening page is split into two lists:
 
 Choosing a group from the **By group** list shows that group's changes in date order.
 
-![The Group Change Audit history for the Class Management group, with When, Change and By columns listing two members removed from the group](assets/screenshots/change-history-reports/change-history-reports-02.png)
+![The Group Change Audit history for the Class Management group, with When, Change and By columns listing two members added to the group and then removed](assets/screenshots/change-history-reports/change-history-reports-02.png)
 
 The table has three columns:
 
@@ -42,7 +42,7 @@ The table has three columns:
 
 Choosing a name from the **By staff member who made changes** list shows every group change made by that person.
 
-![The Group Change Audit list of changes made by one staff member, with the From and To date filter and Filter button highlighted above a table with When, Group, Change and By columns](assets/screenshots/change-history-reports/change-history-reports-03.png)
+![The Group Change Audit list of changes made by one staff member, with the From and To date filter and the Filter button above a table with When, Group, Change and By columns](assets/screenshots/change-history-reports/change-history-reports-03.png)
 
 This view adds a **Group** column so you can see which group each change affected. Because a single person may have made a great many changes, this view also offers a date filter. Enter a **From** and **To** date and time and click **Filter** to narrow the list to a particular period.
 
@@ -55,7 +55,7 @@ Every change to a site setting is recorded, and super administrators can review 
 
 To open the report, navigate to **Administration → Change Log → Site settings history**.
 
-![The Site Settings History table, with Time and Date, Setting, Old Value, New Value and Changed By columns, listing changes to Attendance and Pupils and Families settings](assets/screenshots/change-history-reports/change-history-reports-04.png)
+![The Site Settings History table, with Time and Date, Setting, Old Value, New Value and Changed By columns, listing changes to Pupils & Families and Academics settings](assets/screenshots/change-history-reports/change-history-reports-04.png)
 
 The table lists every setting change, newest first:
 
