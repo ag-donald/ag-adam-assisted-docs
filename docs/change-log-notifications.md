@@ -1,53 +1,57 @@
 ---
-description: How to set up Change Log notifications in ADAM that email staff when chosen family, pupil, staff or site setting fields change.
+description: How to set up change log alerts in ADAM, which tell staff when chosen family, pupil, staff or site setting fields change.
 ---
 
-# Change Log Notifications
+# Change Log Alerts
 
-Change log notifications allow a staff member to be notified when specific fields in a parent, pupil or staff profile changes.
+A change log alert tells staff members when chosen fields of a family, pupil or staff record, or chosen site settings, are changed. For example, the school office can hear of every change to a family’s address, with the Family Admin Number beside it.
 
-## Creating a Change Log Notification
+Change log alerts are one of the [staff alerts](staff-alerts.md#staff-alerts). They used to be set up under **Administration → Change Log → Manage Change Log notifications**. When your school was upgraded, ADAM moved each notification to the Staff Alerts page: see [What Changed When the Alerts Moved](staff-alerts.md#what-changed-when-the-alerts-moved).
 
-Navigate to **Administration → Change Log → Manage Change Log notifications**. The page lists the notifications that your school has set up, with the recipients of each and its interval in minutes. The list is empty until you add the first one.
+## Adding a Change Log Alert
 
-![The Manage Change Log Notifications page, showing the Add a new notification button and a table with one notification, its recipient, its interval of 1440 minutes and edit and delete buttons](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
+Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Change log alerts**, click **Add a copy**, or click the name of a copy to change it.
 
-Click on the option to **Add a new notification**.
+![The Change log alerts section of the Staff Alerts page, with an Add a copy link and a table of copies showing when each is sent, its recipients and the fields it watches.](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
 
-![The Add a New Notification form, showing the Notification Name field, the Notification Interval list set to 1 day, the Staff Members, Watch Fields and Include Fields boxes and a Save button](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
+The form is the same for every staff alert, and is described under [Adding or Changing a Copy](staff-alerts.md#adding-or-changing-a-copy). For a change log alert:
 
-Enter the **name** of the notification at the top. This is used to generate the email subject, so it helps if it is named sensibly.
+-   **Name** is used in the subject of the email, so choose one that says what is watched, such as “Family addresses”.
+-   **Send** is **Every set number of minutes** or **At set times on each day of the week**. An alert is sent only if something changed since the last one.
+-   **Fields to watch:** the fields and site settings whose changes are listed. The list has a heading for **Family information**, **Pupil information**, **Staff information** and **Site settings**. Your school’s [custom fields](database-field-management.md#adding-a-new-custom-field) are listed too. One alert may watch fields of more than one kind.
+-   **Fields to include:** fields that are always shown beside a change, whether or not they changed, such as the Family Admin Number. Only fields of the changed record are shown: an included family field appears beside a change to a family, but not beside a change to a pupil.
 
-Secondly, choose the **notification interval**. ADAM can monitor for changes at intervals from 5 minutes to 1 week. Notifications will be sent only if changes have been made in that time span.
+![The What it looks for section of a change log alert copy, with a family’s residential address fields chosen in Fields to watch and the Family Admin Number chosen in Fields to include.](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
 
-> [!WARNING]
-> If you are testing the notifications, set the interval to 5 minutes. Once happy that the correct fields are included, you can set the interval up to one of your choosing. ADAM will only send notifications for any changes made while the alert is active. If you set an alert for every week, it will be at least a week before you get your first notification.
+> [!TIP]
+> To test an alert, set **Minutes between sends** to 5, switch the copy on and change one of the fields. Once you are happy with it, choose a longer time. ADAM only reports changes made after the copy was switched on.
 
-Choose which **staff members** should be notified in this alert.
+## What the Alert Shows
 
-Next, choose the fields that ADAM should **monitor for changes**.
+The alert has a table for each record that changed, under the name of the family, pupil or staff member. Each change shows the **Field**, its **Old value** and **New value**, and who made it, in the **Changed by** column. Any included fields follow under **Included information**.
 
-> [!WARNING]
-> Please don’t mix field types here. Either choose all family, all pupil or all staff. Set up multiple notifications if you need to.
+Changes that ADAM makes itself are listed too, and name the process that made them: **ADAM upgrade**, **ADAM scheduled task**, **ADAM command line** or **ADAM background job**. A change that another program made through ADAM’s API names the API token, as **API:** followed by the token’s notes (see [Changes Made Through a Token](api-access-to-adam.md#changes-made-through-a-token)).
 
-Finally, if you require **additional information** to be included - perhaps an account number, choose this field from the selection at the bottom. Once again, please don’t mix the fields in this alert.
+If ADAM was unable to send for a while, it looks back at most seven days.
 
-Finally, click on the button at the bottom to save the notification.
+## Who May Receive It
 
-Each notification lists who made each change in the **Changed By** column. Changes that ADAM makes itself are included too, and name the process that made them: **ADAM upgrade**, **ADAM scheduled task**, **ADAM command line** or **ADAM background job**. A change that another program made through ADAM’s API names the API token, as **API:** followed by the token’s notes (see [Changes Made Through a Token](api-access-to-adam.md#changes-made-through-a-token)).
+A staff member receives a change log alert only if they hold one of these permissions:
+
+-   **Receive change log alerts**, under **Site Admin → Change Logs**, which gives no other access to the change log;
+-   **View Pupil information change log**, **View Family information change log** or **View Staff information change log**.
+
+Some fields are marked as sensitive, such as a staff member’s ID number, or a custom field that your school marked as sensitive. A change to a sensitive field reaches only the recipients who may view the change log of that kind of record: **View Staff information change log** for a staff field, for example. The same applies to every change in an alert that includes a sensitive field of the changed record. Email addresses and the site administrator are not checked against permissions, so take care when you send them sensitive fields.
+
+Change log alerts are managed with the **Manage change log alerts** permission, or **Manage all staff alerts**.
 
 ## Watching Site Settings
 
-As well as profile fields, you can watch your **site settings** for changes. In the field selection you will find a **Site Settings** group listing every setting that can be monitored.
+As well as fields, you can watch your **site settings**. The **Site settings** heading in **Fields to watch** lists every setting that can be watched.
 
-![The Add a New Notification form with site settings typed in the Watch Fields box, listing settings such as Maintenance mode, System Admin's Email, Time Zone and Main School Colour](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
-
-Choose the settings you want to watch in the same way as any other field, and a notification will be sent whenever one of them changes.
+![The Fields to watch box of a change log alert copy with “backup” typed in, listing the matching settings under the Site settings heading.](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
 
 > [!NOTE]
-> Secret settings – such as passwords – are deliberately left out of this list, so their values are never included in an alert.
+> Secret settings, such as passwords, are left out of this list, so their values are never included in an alert.
 
-> [!WARNING]
-> Treat Site Settings as a field type of their own. Just as you shouldn’t mix family, pupil and staff fields, set up a separate notification for the site settings you want to watch rather than combining them with profile fields.
-
-If you would rather review setting changes after the fact than be alerted to them, super administrators can see the complete audit trail on the **Site settings history** page. See [Change History Reports](change-history-reports.md) for details.
+To review setting changes afterwards, super administrators can see the complete audit trail on the **Site settings history** page. See [Change History Reports](change-history-reports.md) for details.
