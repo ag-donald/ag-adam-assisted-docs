@@ -116,8 +116,8 @@ The difference between the two ways of stopping a token is important:
 ### Changes Made Through a Token
 
 When a program changes information in ADAM through a token, ADAM records the change against that token. Wherever ADAM
-shows who made a change — for example the **Changed by** column on a class’s **History** tab, or the **Changed By**
-column of a [change log notification](change-log-notifications.md#change-log-notifications) — the token is named by its
+shows who made a change — for example the **Changed by** column on a class’s **History** tab, or the **Changed by**
+column of a [change log alert](change-log-notifications.md#change-log-alerts) — the token is named by its
 notes, as **API:** followed by the notes. A token with the notes “Timetabling system” appears as
 **API: Timetabling system**.
 

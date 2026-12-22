@@ -488,7 +488,6 @@ change it with the picture.
 - **Aggregated Results:** `-17` and `-18` are titled **Recalculate Report Marks and Symbols**; the
   menu path in the text says “Recalculate Marks and Symbols”.
 - **Change History Reports:** `-03` shows names in the Change column unblurred, where `-02` blurs them.
-- **Change Log Notifications:** `-01` shows a notification where the text says the list may be empty.
 - **Class Registration:** `-10` shows the newer **Change Class Registrations** options, which may
   replace the bottom-of-page options the text describes from the old `-14`.
 - **Communication Settings in ADAM:** `-01` says **SMTP Server Verify SSL**; the text says “SMTP
