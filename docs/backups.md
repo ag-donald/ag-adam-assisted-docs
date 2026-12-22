@@ -39,7 +39,7 @@ The **Manage ADAM Backups** page lists the backup files and lets you make a new 
 > [!NOTE]
 > Only [site administrators](security-administration-for-staff.md#site-administrator-users) can open this page. The permission cannot be given to a staff group.
 
-![The Manage ADAM Backups page, with the five buttons that force a backup above a list of ZIP files, each with its size and a name that shows the date, time and type of backup](assets/screenshots/backups/backups-01.png)
+![The Manage ADAM Backups page, with the five buttons that force a backup above three tabs of files. The Backups tab is open and shows the date, type, size and name of each backup](assets/screenshots/backups/backups-01.png)
 
 Look at this page from time to time to check that recent snapshots are there.
 
@@ -59,6 +59,8 @@ Each tab lists the newest file first, with its date and size. Click on a tab to 
 ADAM cannot offer a file marked “Not downloadable”. Ask the person who looks after your server for it.
 
 The **Deletions** tab shows what was deleted (a pupil, family, staff member, assessment or reporting period) and the ID number that it had in ADAM.
+
+![The Deletions tab of the Manage ADAM Backups page, listing four files, each with its date, what was deleted, the ID number, the size and the file name](assets/screenshots/backups/backups-02.png)
 
 > [!WARNING]
 > A backup holds personal information about every pupil, parent and staff member. Keep downloaded files somewhere safe, and delete them when you no longer need them.
