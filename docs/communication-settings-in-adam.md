@@ -23,11 +23,11 @@ The **SMTP Session Limit** tells ADAM how many emails its allowed to send once i
 
 The **Sending Mode** is important. The ideal scenario is to **Deliver from 'sending user'**. However, this requires that the **SMTP Username** is permitted to send email on behalf of other users. This isn’t always allowed by email service providers.
 
-A good option as a second choice, but one which is not permitted by many email servers is option 2: deliver from “sending user” with the return path as the “from” address.
+A good option as a second choice, but one which is not permitted by many email servers, is the second option: **Deliver from 'sending user' with return-path as 'smtp username'**.
 
-Depending on how your email server is configured, if it doesn’t allow the SMTP Username to deliver on behalf of other users, you may have to rely on a “reply-to” address for the sending user. The safest option is likely “5”, but this looks least professional on the receiving end.
+Depending on how your email server is configured, if it doesn’t allow the SMTP Username to deliver on behalf of other users, you may have to rely on a “reply-to” address for the sending user. The safest option is likely the last one, **Deliver from 'smtp username' with reply-to as 'sending user'**, but this looks least professional on the receiving end.
 
-If you’re in doubt, experiment with these in order from 1 to 5 to see which works for your network.
+If you’re in doubt, experiment with these in order, from the first to the last, to see which works for your network.
 
 ## Testing Mail Sending
 
