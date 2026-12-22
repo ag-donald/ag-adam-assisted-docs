@@ -4,13 +4,13 @@ description: How to set up change log alerts in ADAM, which tell staff when chos
 
 # Change Log Alerts
 
-A change log alert tells staff members when chosen fields of a family, pupil or staff record, or chosen site settings, are changed. For example, the accounts department can hear of every change to a parent’s address, with the family’s account number beside it.
+A change log alert tells staff members when chosen fields of a family, pupil or staff record, or chosen site settings, are changed. For example, the school office can hear of every change to a family’s address, with the Family Admin Number beside it.
 
 Change log alerts are one of the [staff alerts](staff-alerts.md#staff-alerts). They used to be set up under **Administration → Change Log → Manage Change Log notifications**. When your school was upgraded, ADAM moved each notification to the Staff Alerts page: see [What Changed When the Alerts Moved](staff-alerts.md#what-changed-when-the-alerts-moved).
 
 ## Adding a Change Log Alert
 
-Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Change Log alerts**, click **Add a copy**, or click the name of a copy to change it.
+Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Change log alerts**, click **Add a copy**, or click the name of a copy to change it.
 
 ![The Change log alerts section of the Staff Alerts page, with an Add a copy link and a table of copies showing when each is sent, its recipients and the fields it watches.](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
 
@@ -19,7 +19,7 @@ The form is the same for every staff alert, and is described under [Adding or Ch
 -   **Name** is used in the subject of the email, so choose one that says what is watched, such as “Family addresses”.
 -   **Send** is **Every set number of minutes** or **At set times on each day of the week**. An alert is sent only if something changed since the last one.
 -   **Fields to watch:** the fields and site settings whose changes are listed. The list has a heading for **Family information**, **Pupil information**, **Staff information** and **Site settings**. Your school’s [custom fields](database-field-management.md#adding-a-new-custom-field) are listed too. One alert may watch fields of more than one kind.
--   **Fields to include:** fields that are always shown beside a change, whether or not they changed, such as an account number. Only fields of the changed record are shown: an included family field appears beside a change to a family, but not beside a change to a pupil.
+-   **Fields to include:** fields that are always shown beside a change, whether or not they changed, such as the Family Admin Number. Only fields of the changed record are shown: an included family field appears beside a change to a family, but not beside a change to a pupil.
 
 ![The What it looks for section of a change log alert copy, with a family’s residential address fields chosen in Fields to watch and the Family Admin Number chosen in Fields to include.](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
 

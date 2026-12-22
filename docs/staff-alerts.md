@@ -112,7 +112,7 @@ A staff member who has no email address receives the alert only if **Dashboard i
 
 ### What It Looks For
 
-The fields under **What it looks for** depend on the alert. They are described with each alert below: [birthday alerts](#birthday-alerts), [absentee alerts](#absentee-alerts), [Records and Points alerts](#records-and-points-alerts), [off-sport alerts](#off-sport-alerts) and [medical examination alerts](#medical-examination-alerts). The other alerts have nothing to choose here.
+The fields under **What it looks for** depend on the alert. They are described with each alert below. An alert with nothing to choose does not have this part of the form.
 
 ### Who Receives It
 
@@ -271,7 +271,7 @@ Medical examination alerts are managed with the **Manage Medical Examination Det
 
 The absentee recording report lists each class in the school’s register subject, with who records its absentees and how many of its pupils are **Present**, **Absent** and **Unaccounted for**, then a line of totals. Use it to see which registers have not been taken yet.
 
-The report is sent at set times on the days you choose, but only on a school day: like [absentee alerts](#absentee-alerts), ADAM waits until enough pupils have an attendance record that day (the **School Day Threshold** site setting). Until then it checks again each minute, until the end of the day. There is nothing to choose under **What it looks for**.
+The report is sent at set times on the days you choose, but only on a school day: like [absentee alerts](#absentee-alerts), ADAM waits until enough pupils have an attendance record that day (the **School Day Threshold** site setting). Until then it checks again each minute, until the end of the day.
 
 The absentee recording report is managed with the **Modify absentee alerts** permission, or **Manage all staff alerts**.
 
@@ -279,7 +279,7 @@ The absentee recording report is managed with the **Modify absentee alerts** per
 
 The school event log alert lists the entries added to the school event log (**Administration → School Event Log**) since the alert was last sent, grouped by the day of each event. Each entry shows the time of the event, who wrote it and what they wrote. An entry written today about an event last week is sent once, under the day of the event.
 
-The alert is sent at set times on the days you choose. If nothing was added to the log, nothing is sent. There is nothing to choose under **What it looks for**.
+The alert is sent at set times on the days you choose. If nothing was added to the log, nothing is sent.
 
 The school event log alert is managed with the **Manage all staff alerts** permission. Like the birthday alert, a staff member can stop receiving it on their [My Alerts](#stopping-an-alert) page.
 
@@ -290,7 +290,7 @@ The school event log alert is managed with the **Manage all staff alerts** permi
 
 These two alerts tell the reviewers that new details are waiting: **Family detail updates** when a family submits a [detail update form](family-detail-updates.md#family-detail-updates), and **Staff detail updates** when a staff member [updates their details](staff-information.md#staff-information). Each submission is sent in its own message, which names the family or the staff member and links to the page on which the changes are reviewed. A family or staff member who submits twice before the alert is sent is reported once.
 
-They are sent **As soon as each item is raised** or **A set number of minutes after the first item**. There is nothing to choose under **What it looks for**.
+They are sent **As soon as each item is raised** or **A set number of minutes after the first item**.
 
 Both alerts are managed with the **Manage all staff alerts** permission.
 
@@ -318,7 +318,7 @@ The alert is sent **As soon as each item is raised** or **A set number of minute
 
 The online applications status alert is the summary that admissions staff receive each morning: how many [online applications](online-applications.md#online-applications) came in since the last alert, the parents who have not clicked the link ADAM emailed them, and the applications that will soon expire, with telephone numbers to call. What it contains, and the settings that choose who is listed, are described under [Online Application Status Email](online-applications.md#online-application-status-email).
 
-It is sent at set times on the days you choose. If there is nothing to report, or online applications are switched off, nothing is sent. There is nothing to choose under **What it looks for**. It is managed with the **Manage all staff alerts** permission.
+It is sent at set times on the days you choose. If there is nothing to report, or online applications are switched off, nothing is sent. It is managed with the **Manage all staff alerts** permission.
 
 ## Registration Status Alerts
 
@@ -347,7 +347,7 @@ Each lists the pupil, the leave type, the date and time of departure and the ans
 
 The recipient is the role **Staff who approve the leave**: the teachers and teaching assistants of the pupil’s class in the leave type’s **Subject for Approval**. Each receives only the requests of their own pupils. You can add other recipients, such as a head of boarding, who receive every request.
 
-There is nothing to choose under **What it looks for**. Both alerts are managed with the **Manage all staff alerts** permission. Parents are asked for their approval by separate emails, which are not staff alerts.
+Both alerts are managed with the **Manage all staff alerts** permission. Parents are asked for their approval by separate emails, which are not staff alerts.
 
 ## Notices to the Administrator
 
