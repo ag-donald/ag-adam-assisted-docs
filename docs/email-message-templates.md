@@ -61,7 +61,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Leaves | Approval Notification to Parents | Tells a parent that a pupil's [leave](leave-module.md#leave-module) request has been approved. |
 | Leaves | Denial Notification to Parents | Tells a parent that a pupil's leave request has been denied. |
 | Leaves | Cancellation Notification to Parents | Tells a parent that a pupil's leave has been cancelled. |
-| Leaves | Pending Leave Approval Notification - Families | Reminds the relevant approver that family leave requests are awaiting approval. |
+| Leaves | Pending Leave Approval Notification - Families | Reminds parents that leave requests are awaiting their approval. |
 | Login | Login Notification | Notifies a user that their account has been logged into. See [Login Messages](login-messages.md#login-messages). |
 | Medical | Medical Exams - Notify Staff | The [medical examination alert](staff-alerts.md#medical-examination-alerts) sent to staff when an examination is saved. |
 | Online Agreements | Online Agreement - Copy of Response | Sends a respondent a copy of the [online agreement](online-agreements.md#online-agreements) they have completed. |
@@ -90,10 +90,11 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Staff | Detail Update - Reviewer Notification | The [staff detail update alert](staff-alerts.md#family-and-staff-detail-updates): a staff member has submitted detail changes. |
 | Staff | Password Change Notification | Confirms to a staff member that their ADAM password has been changed. |
 | Staff | Password Reset Notification | Sent to a staff member who has requested a password reset. |
-| Staff | Pending Leave Approval Notification - Staff | Reminds the relevant approver that staff leave requests are awaiting approval. |
+| Staff | Pending Leave Approval Notification - Staff | The [leave approval alerts](staff-alerts.md#leave-approval-alerts): leave requests that need a staff member’s approval. |
 | Staff Alerts | Absentee Alert | The daily [absentee](absentee-administration.md#absentee-administration) digest sent to staff. |
 | Staff Alerts | Absentee Reminder | Reminds a teacher to record absentees for a class. |
 | Staff Alerts | Absentee Recording Report | The [absentee recording report](staff-alerts.md#absentee-recording-report): how many pupils in each register class are present, absent and unaccounted for. |
+| Staff Alerts | Change Log Alert | The [change log alert](change-log-notifications.md#change-log-alerts): the changes made to the fields a copy watches. |
 | Staff Alerts | Document Uploads | The [document upload alert](staff-alerts.md#document-uploads): the files parents and pupils have uploaded for approval. |
 | Staff Alerts | Birthday Alerts | The [birthday alert](staff-alerts.md#birthday-alerts): the upcoming birthdays of pupils, staff and parents. |
 | Staff Alerts | Registration Status Alert | The [registration status alert](staff-alerts.md#registration-status-alerts): the pupils who have moved into the chosen registration statuses. |

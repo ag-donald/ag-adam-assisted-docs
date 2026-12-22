@@ -1,31 +1,49 @@
 - image: change-log-notifications-01.png
-  captured: 2026-12-21
-  as: staff (staff_id 1, dev blank-password login)
-  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
-  path: >
-    Administration → Change Log → Manage Change Log notifications
+  captured: 2026-12-22
+  host: docs.localhost:8125 (development screenshot site, ADAM claude/project-thread-apgsb5 65d426a999)
+  database: adam_agent_docs
+  as: staff (staff_id 1, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts
   frame:
-    mode: clip
+    mode: span
     selectors: >
-      From the h1 to the bottom of the table.
+      The "Change Log" heading down to the foot of the Change log alerts table.
     padding: 8
+    viewport: 1280 wide — an exception to the house 900px, as for staff-alerts-01.png
   setup: >
-    One notification was saved with a randomised staff member as its recipient and with no watch fields, so that it could not send any email.
-  revert: >
-    Done: the notification was deleted on the same page and the list is empty again.
-
+    Through the page: added two Change log alerts copies, both switched on, every 1440 minutes, by
+    email. "Family addresses" watches the Household Information residential address 1 and 2, suburb,
+    city and code, includes the Family Admin Number, and goes to two staff members who hold View
+    Family information change log. "Pupil fees accounts" watches Account Addressed to, includes the
+    pupil's Account Number, and goes to one staff member. No cron runs against this site, so
+    nothing was sent.
+  revert: both copies were deleted through the page after the captures
 - image: change-log-notifications-02.png
-  captured: 2026-12-21
-  as: staff (staff_id 1, dev blank-password login)
-  host: screenshot.theta.adam.co.za (ADAM development 443b6d0e9b, adam_agent_screenshot, randomised)
-  path: >
-    Administration → Change Log → Manage Change Log notifications → Add a new notification
+  captured: 2026-12-22
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Family addresses
   frame:
-    mode: clip
+    mode: span
     selectors: >
-      From the h1 to the bottom of the Save button.
-    padding: 8
-  setup: >
-    Focus removed from the first field. Nothing saved.
-  revert: >
-    none
+      The "What it looks for" heading row down to the Fields to include row. Focus blurred.
+    padding: 0
+  setup: the Family addresses copy described under change-log-notifications-01.png
+  revert: the copy was deleted after capture
+  note: >
+    Shows the Family Admin Number, not the account number, in Fields to include. The account number
+    is a pupil field, and ADAM shows an included field only beside a change to its own kind of record.
+- image: change-log-notifications-03.png
+  captured: 2026-12-22
+  host: docs.localhost:8125
+  database: adam_agent_docs
+  as: staff (staff_id 1, development login bypass)
+  path: Administration tab → Messaging Administration → Staff Alerts → Change log alerts, Add a copy
+  frame:
+    mode: span
+    selectors: >
+      The Fields to watch row down to the foot of the open list, with "backup" typed in the box.
+    padding: 2
+  setup: none; the new copy was not saved
+  revert: none
