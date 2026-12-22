@@ -24,7 +24,7 @@
 - image: name-pronunciations-01.png
   captured: 2026-10-28
   as: staff
-  path: Pupils tab → Names and Faces → Record Name Pronunciations by Class → Register Class: Grade 4 CM9 (class 17)
+  path: 'Pupils tab → Names and Faces → Record Name Pronunciations by Class → Register Class: Grade 4 CM9 (class 17)'
   frame:
     mode: span
     selectors: >
@@ -64,7 +64,7 @@
 - image: name-pronunciations-09.png
   captured: 2026-10-28
   as: staff
-  path: Register Class: Grade 4 CM9 (class 17) → Record the missing
+  path: 'Register Class: Grade 4 CM9 (class 17) → Record the missing'
   frame:
     mode: span
     selectors: >

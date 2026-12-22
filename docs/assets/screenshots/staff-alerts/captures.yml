@@ -33,35 +33,35 @@
   host: docs.localhost:8125
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  path: 'Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury'
   frame:
     mode: span
     selectors: >
       The "Staff alert: Off-sport: Injury" h1 down to the Off-sport reason row. Viewport 900x2600,
       so that the sticky Save bar sits below the form. Focus blurred.
     padding: 8
-  setup: the Off-sport: Injury copy described under staff-alerts-01.png
+  setup: 'the Off-sport: Injury copy described under staff-alerts-01.png'
   revert: the copy was deleted after capture
 - image: staff-alerts-03.png
   captured: 2026-12-10
   host: docs.localhost:8125
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  path: 'Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury'
   frame:
     mode: span
     selectors: >
       The "Who receives it" heading row down to the Save and Preview recipients buttons.
       Viewport 900x2600.
     padding: 8
-  setup: the Off-sport: Injury copy described under staff-alerts-01.png
+  setup: 'the Off-sport: Injury copy described under staff-alerts-01.png'
   revert: the copy was deleted after capture
 - image: staff-alerts-04.png
   captured: 2026-12-10
   host: docs.localhost:8125
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  path: 'Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury'
   frame:
     mode: span
     selectors: >
@@ -107,7 +107,7 @@
   host: docs.localhost:8126 (php -S serving the ADAM worktree .worktrees/alert-times, branch claude/project-thread-fql3aa 92e1825891)
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  path: 'Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury'
   frame:
     mode: span
     selectors: >
@@ -130,7 +130,7 @@
   host: docs.localhost:8126 (as staff-alerts-02.png, same session)
   database: adam_agent_docs
   as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury
+  path: 'Administration tab → Messaging Administration → Staff Alerts → Off-sport: Injury'
   frame:
     mode: span
     selectors: >
@@ -138,7 +138,7 @@
       list open after typing 13 (it offers 13:00, 13:15 and 13:45; 13:30 is already chosen).
       Viewport 900x2600. Cropped horizontally to the page column (x 20 to 880).
     padding: 8
-  setup: the Off-sport: Injury copy described under the 2026-12-17 staff-alerts-02.png entry
+  setup: 'the Off-sport: Injury copy described under the 2026-12-17 staff-alerts-02.png entry'
   revert: the copy was deleted after capture; the typed 13 was never saved
 - image: staff-alerts-08.png
   captured: 2026-12-18
