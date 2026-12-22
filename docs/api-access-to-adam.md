@@ -31,6 +31,9 @@ random set of characters to be used as the API key and you are strongly encourag
 Each API token can be given access to one or more [API resources](#api-resources). Anyone who knows the API token can
 access all the resources that have been allocated to that token.
 
+A token gives access on behalf of the school. An app or AI agent that reads what one parent or pupil sees in the portal
+does not use a token: that person approves the app instead. See [Connected Apps](api-connected-apps.md#connected-apps).
+
 API tokens can be revoked at any point and can have their resources changed and added to over time. A token can also be
 **suspended** — temporarily blocked without deleting it — and later **reactivated**. Any changes you make to the token
 and its API resource assignments will take place immediately.
@@ -274,6 +277,7 @@ The ADAM API is organised by module. Each page below documents the endpoints for
 - [Assessment](api-assessment.md)
 - [Calendar](api-calendar.md)
 - [Classes](api-classes.md)
+- [Connected Apps](api-connected-apps.md)
 - [Data Query](api-data-query.md)
 - [DevMan Export](api-devman-export.md)
 - [Documents](api-documents.md)
@@ -281,6 +285,7 @@ The ADAM API is organised by module. Each page below documents the endpoints for
 - [Family Relationships](api-family-relationships.md)
 - [Messaging Logs](api-messaging-logs.md)
 - [Online Applications](api-applications.md)
+- [Parent and Pupil Portal](api-portal.md)
 - [Psychometric](api-psychometric.md)
 - [Pupils](api-pupils.md)
 - [Records and Points](api-records-and-points.md)
@@ -295,7 +300,7 @@ The same endpoints are published as an [OpenAPI 3.1 specification](https://help.
 tools such as Postman and Insomnia, client-code generators and AI coding assistants can read directly. It is generated
 from these pages every time the manual is published, so the two always agree. Each operation's description is the
 entry from these pages, and its `x-adam-permission` names the resource to grant to a token, such as
-`pupils/image:get`. Set the server's `host` to your school's ADAM address.
+`pupils/image:get`. An operation for the parent and pupil portal names a scope instead. Set the server's `host` to your school's ADAM address.
 
 ## Trying the API
 

@@ -44,6 +44,9 @@ The next two fields determine whether acceptance is required and which responses
 
 However, should the second option be set to “No”, ADAM will also consider the possible responses listed in the next box: “**Acceptable Responses**”. These should be listed one-per-line. There can be as many as you’d like. Note that the first option will appear as a bright blue button (the “default” option) and any others will appear as a light blue button. The first option, therefore, should be the one that you expect most of your audience to choose.
 
+> [!WARNING]
+> Leave **Acceptable Responses** empty for an agreement with the **Applicants** audience. Applicants always see the standard buttons. If “**Acceptance Required**” is “No” and you list other responses, ADAM does not save the applicant’s answer. It shows them the same agreement again, and they cannot reach the application form.
+
 **Agreement is Rescindable** sets whether a parent may withdraw their family’s response later and respond again. The default is “No”. Parents see the **rescind response** link only when this is set to “Yes”. See [Rescission of Online Agreements](#rescission-of-online-agreements) below.
 
 We can now set, with **Email Responses**, whether we would like the text of the agreement and the response chosen by the parent to be **emailed** to them.

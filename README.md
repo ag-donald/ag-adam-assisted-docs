@@ -112,7 +112,8 @@ Every build also writes `/openapi.json`, an OpenAPI 3.1 description of the ADAM 
 [`hooks/openapi_spec.py`](hooks/openapi_spec.py) from the `docs/api-*.md` pages. Nothing has to be kept in step
 by hand: change an API page and the spec follows on the next deploy. The pages must keep their current shape
 for it to work: `api_prefixes` front matter, one `### Prefix/name:method` heading per endpoint, and a
-`#### Request` block whose first line is the method and path. An entry the hook cannot read is left out of
+`#### Request` block whose first line is the method and path. An entry that needs an OAuth scope instead of a
+school's API token names it in an `#### Access` section, as ``- Scope: `results:read` ``. An entry the hook cannot read is left out of
 the spec with a warning in the build log; it never fails the build. Run its tests with
 `python -m unittest discover -s hooks`.
 

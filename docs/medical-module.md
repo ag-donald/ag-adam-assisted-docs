@@ -261,12 +261,10 @@ The **Description** is the name of the field and appears next to the input box. 
 
 The **Unit** field will be displayed next to the input box. Examples of this are things like “cm”, “°C” or “mmHg”. This is to aid the data capturer in guiding them to choose the correct information.
 
-For numerical data, you can choose to have ADAM show a **graph** of the information on the pupil’s medical information page. This should be saved for the most important information. It can be changed later. You might want to have temperature displayed while you are conducting daily health monitoring checks but then not displayed after that. In this case, you would need to edit this metric again and change the “Graph Type” to “None”.
+ADAM shows a **graph** of the readings on the pupil’s medical information page. It draws a line graph for every metric that has readings, and each graph shows all of the pupil’s readings.
 
 > [!NOTE]
-> While this list currently promises a “bar chart”, kindly note that all charts will currently be displayed as a line. We’ll get there!
-
-If you are displaying a graph, ADAM can also limit the number of data points that it shows. A reading of “0” means that ADAM will show all the data points. If you want to limit the chart to show only the last 10 readings, then enter a 10 for **Maximum Data Points**.
+> **Graph Type** and **Maximum Data Points** do not currently change the graphs. ADAM draws a line graph even if **Graph Type** is “None”. Readings that are words, such as the answers to most **Choice** metrics, are drawn as 0.
 
 You can specify what **type** of information you are collecting. Options here are:
 

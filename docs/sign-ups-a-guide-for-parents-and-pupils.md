@@ -121,6 +121,8 @@ Each list is a table with three columns: **Appointment**, **Booking** and **Acti
 
 An event may be open only to pupils in certain classes. If you are not in one of those classes, the event does not appear on your list.
 
+![The Sign ups page of the pupil portal, with one booking and a cancel link under Signed Up Events, and an open event bar under Sign Up for Other Events listing clubs with spaces available and sign up links](assets/screenshots/sign-up-module/sign-up-module-21.png)
+
 ### Signing Up
 
 1.  Under **Sign Up for Other Events**, click the event’s bar to open it.
@@ -164,7 +166,7 @@ The **Booking** column shows one of these messages for each appointment:
 | --- | --- |
 | “Bookings are open until …” | You can book now. If the appointment has a limited number of places, the number still free is shown in brackets, for example “(3 spaces available)”. |
 | “Bookings will open on …” | You cannot book yet. The message says when bookings open and for how long. |
-| “Bookings closed at …” | Bookings have closed. You can no longer book or cancel online. |
+| “Bookings closed on …” | Bookings have closed. You can no longer book or cancel online. |
 | “Bookings are closed: this appointment has been filled.” | Every place has been taken. |
 | “You have requested to attend this appointment. Approval is still outstanding.” | You have signed up, and a teacher has not yet approved it. On **Family sign-ups**, this reads “Your family has requested this appointment. Approval is still outstanding.” |
 | “You are attending this appointment.” | You are booked. This appears after the booking dates. On **Family sign-ups**, this reads “Your family is attending this appointment.” |
@@ -193,6 +195,6 @@ Choose another appointment for the same event if there is one. A place becomes f
 Each appointment has a booking period set by the school. Outside that period there is no **sign up** link:
 
 -   Before the period starts, the **Booking** column reads “Bookings will open on …”. Come back when bookings open.
--   After the period ends, the **Booking** column reads “Bookings closed at …”. You can no longer book or cancel that appointment online.
+-   After the period ends, the **Booking** column reads “Bookings closed on …”. You can no longer book or cancel that appointment online.
 
 If you need to book, cancel or change an appointment after bookings have closed, contact the school or the teacher who organises the event. Staff can still make changes for you.
