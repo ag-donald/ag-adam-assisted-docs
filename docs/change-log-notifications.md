@@ -18,7 +18,7 @@ The form is the same for every staff alert, and is described under [Adding or Ch
 
 -   **Name** is used in the subject of the email, so choose one that says what is watched, such as “Family addresses”.
 -   **Send** is **Every set number of minutes** or **At set times on each day of the week**. An alert is sent only if something changed since the last one.
--   **Fields to watch:** the fields and site settings whose changes are listed. The list has a heading for **Family information**, **Pupil information**, **Staff information** and **Site settings**. Your school’s [custom fields](database-field-management.md#database-field-management) are listed too. One alert may watch fields of more than one kind.
+-   **Fields to watch:** the fields and site settings whose changes are listed. The list has a heading for **Family information**, **Pupil information**, **Staff information** and **Site settings**. Your school’s [custom fields](database-field-management.md#adding-a-new-custom-field) are listed too. One alert may watch fields of more than one kind.
 -   **Fields to include:** fields that are always shown beside a change, whether or not they changed, such as an account number. Only fields of the changed record are shown: an included family field appears beside a change to a family, but not beside a change to a pupil.
 
 ![The What it looks for section of a change log alert copy, with family address fields chosen in Fields to watch and the account number chosen in Fields to include.](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
