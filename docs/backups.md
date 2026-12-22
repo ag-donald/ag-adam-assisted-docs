@@ -45,16 +45,25 @@ Look at this page from time to time to check that recent snapshots are there.
 
 ### Downloading a backup
 
-The files are listed under the **Files:** heading, each with its size. Click on a file to download it.
+The files are in tabs. The number next to the name of each tab is the number of files in it.
 
-Each file name starts with the date and time of the backup, as in 20260914_180000 for 14 September 2026 at 18:00. The end of the name shows the type of backup: for example **weekly**, **monthly**, **messaging**, **errorlog** or **yearend**. A daily snapshot has none of these words at the end.
+| Tab | What it lists |
+| --- | ------------- |
+| **Backups** | Daily, weekly, monthly and year-end snapshots, and the quick and full backups that you force. ADAM shows the type of a daily snapshot as **Snapshot**. |
+| **Messaging and error logs** | The separate backups of messages and of the error logs. |
+| **Deletions** | The records that ADAM removed when something was [deleted](deleting-information.md). These files are not backups of the whole database. |
+| **Other files** | ZIP and SQL files in the backup folder that ADAM does not recognise. This tab appears only when there are such files. |
 
-Files with names that start with **deletion** are not backups of the whole database. Each one holds the records that ADAM removed when something was [deleted](deleting-information.md).
+Each tab lists the newest file first, with its date and size. Click on a tab to see its files, then click on a file name in the **Download** column to download that file.
+
+ADAM cannot offer a file marked “Not downloadable”. Ask the person who looks after your server for it.
+
+The **Deletions** tab shows what was deleted (a pupil, family, staff member, assessment or reporting period) and the ID number that it had in ADAM.
 
 > [!WARNING]
 > A backup holds personal information about every pupil, parent and staff member. Keep downloaded files somewhere safe, and delete them when you no longer need them.
 
-The snapshots, and the backups that you force, are ZIP files encrypted with a password. This is the **Backup password** setting, under the same **Snapshots** heading in the site settings. Click on the eye icon next to the setting to show the password. Keep a copy of it outside ADAM, because you will need it if ADAM itself is lost. If you change the password, files that were made earlier still need the old one.
+The snapshots, the backups that you force and the deletion files are ZIP files encrypted with a password. This is the **Backup password** setting, under the same **Snapshots** heading in the site settings. Click on the eye icon next to the setting to show the password. Keep a copy of it outside ADAM, because you will need it if ADAM itself is lost. If you change the password, files that were made earlier still need the old one.
 
 The ZIP tool that is built into Windows may not be able to open these files, because they use AES encryption. A program such as 7-Zip can.
 
@@ -76,9 +85,11 @@ If you are not sure which to use, choose **Force a backup to be generated now**.
 
 No backup includes data that ADAM keeps only for a short time, such as uploads that are waiting to be reviewed.
 
-Leave the page open while ADAM works. This can take several minutes. When it is done, the page shows “The backup was created successfully.” and the new file is in the list.
+Leave the page open while ADAM works. This can take several minutes. When it is done, the page shows “The backup was created successfully.” and the new file is on its tab.
 
 If the page shows “The backup could not be created!”, another backup may already be running. Wait half an hour and try again. If it fails again, look for the reason in the [error log](debugging-and-error-logging.md).
+
+If the error log says “There is no backup password”, ADAM’s configuration file sets the backup password to nothing. ADAM cannot encrypt the files, so it makes no backups at all, and the automatic snapshots have stopped too. Ask the person who looks after your server to put a password in the configuration file, or to remove that line so that the **Backup password** setting is used.
 
 > [!NOTE]
 > A forced backup counts towards the limit for its type. For example, **Force a backup to be generated now** counts as a daily snapshot, and can cause the oldest daily snapshot to be deleted. **QUICK** and **FULL** backups have no limit. ADAM never deletes them, so ask the person who looks after your server to remove old ones.
@@ -96,6 +107,10 @@ Act on this at once. Ask the person who looks after your server to:
 3.  Change the **Backup location** setting, under **Snapshots** on the **Backups & Maintenance** tab of the site settings. If that setting says “Set in the configuration file.”, it must be changed in ADAM’s configuration file instead.
 
 Open the page again to check that the warning is gone and that your files are listed.
+
+### The backup folder could not be read
+
+If the page shows “The backup folder could not be read.” in place of the tabs, the folder in the **Backup location** setting does not exist, or ADAM is not allowed to open it. Ask the person who looks after your server to correct this at once, because ADAM may not be able to save new backups either.
 
 ## Copying Backups to Another Machine
 
