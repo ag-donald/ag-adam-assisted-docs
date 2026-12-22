@@ -21,7 +21,7 @@ The form is the same for every staff alert, and is described under [Adding or Ch
 -   **Fields to watch:** the fields and site settings whose changes are listed. The list has a heading for **Family information**, **Pupil information**, **Staff information** and **Site settings**. Your school’s [custom fields](database-field-management.md#adding-a-new-custom-field) are listed too. One alert may watch fields of more than one kind.
 -   **Fields to include:** fields that are always shown beside a change, whether or not they changed, such as an account number. Only fields of the changed record are shown: an included family field appears beside a change to a family, but not beside a change to a pupil.
 
-![The What it looks for section of a change log alert copy, with family address fields chosen in Fields to watch and the account number chosen in Fields to include.](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
+![The What it looks for section of a change log alert copy, with a family’s residential address fields chosen in Fields to watch and the Family Admin Number chosen in Fields to include.](assets/screenshots/change-log-notifications/change-log-notifications-02.png)
 
 > [!TIP]
 > To test an alert, set **Minutes between sends** to 5, switch the copy on and change one of the fields. Once you are happy with it, choose a longer time. ADAM only reports changes made after the copy was switched on.
@@ -49,7 +49,7 @@ Change log alerts are managed with the **Manage change log alerts** permission, 
 
 As well as fields, you can watch your **site settings**. The **Site settings** heading in **Fields to watch** lists every setting that can be watched.
 
-![The Fields to watch box of a change log alert copy with site settings typed in, listing settings under the Site settings heading.](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
+![The Fields to watch box of a change log alert copy with “backup” typed in, listing the matching settings under the Site settings heading.](assets/screenshots/change-log-notifications/change-log-notifications-03.png)
 
 > [!NOTE]
 > Secret settings, such as passwords, are left out of this list, so their values are never included in an alert.
