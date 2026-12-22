@@ -25,7 +25,11 @@ What the pages give, and so what the spec holds:
   "the standard ADAM envelope" and leaves `data` to the description. It does
   not invent types the pages do not state;
 - `x-adam-permission`, the resource name (`pupils/image:get`) that a token must
-  be granted, which is how a reader learns what to tick in ADAM.
+  be granted, which is how a reader learns what to tick in ADAM;
+- for an entry with a "- Scope: `results:read`" bullet in an `#### Access`
+  section, the `portalOAuth` security scheme and that scope instead. A parent
+  or pupil approves those endpoints for an application; a token that a school
+  creates does not open them, so naming a resource to grant would mislead.
 
 A page the parser cannot follow is not fatal: the entry is left out with a
 warning naming it, and the rest of the spec is still written. A spec is a
@@ -57,6 +61,8 @@ SUBHEADING = re.compile(r'^#### ([^\n{]+?)\s*(?:\{[^}\n]*\})?[ \t]*$', re.M)
 REQUEST_LINE = re.compile(r'\b(GET|POST|PUT|PATCH|DELETE)`?\s+(?:to\s+)?`?(/api/[^\s`]+)')
 # "- `<pupil_id>`: The internal identifier..." in a Parameters section.
 PARAMETER_BULLET = re.compile(r'^\s*[-*]\s+`<?([A-Za-z_][A-Za-z0-9_]*)>?`\s*:?\s*(.+)$', re.M)
+# "- Scope: `results:read`" in an Access section: the OAuth scope the entry needs.
+SCOPE_BULLET = re.compile(r'^\s*[-*]\s+Scope:\s+`([a-z]+:[a-z]+)`', re.M)
 JSON_BLOCK = re.compile(r'```json\s*\n(.*?)\n```', re.S)
 MARKDOWN_LINK = re.compile(r'(\]\()([^)\s]+)(\))')
 ATTR_LIST = re.compile(r'[ \t]*\{[#.][^}\n]*\}[ \t]*$', re.M)
@@ -174,6 +180,9 @@ def build_spec(api_pages, base_url, version):
                 }
                 if not operation['parameters']:
                     del operation['parameters']
+                if entry['scope']:
+                    del operation['x-adam-permission']
+                    operation['security'] = [{'portalOAuth': [entry['scope']]}]
                 if entry['body_example'] is not None:
                     operation['requestBody'] = {
                         'content': {'application/json': {
@@ -197,7 +206,10 @@ def build_spec(api_pages, base_url, version):
                 'Every school runs its own ADAM, at its own address. A token is created in ADAM '
                 'by an administrator, and is granted each resource it may use: the '
                 '`x-adam-permission` of an operation names the resource to grant. See '
-                f'[API Access to ADAM]({base_url}api-access-to-adam.html).'
+                f'[API Access to ADAM]({base_url}api-access-to-adam.html).\n\n'
+                'An operation with the `portalOAuth` security scheme is different: it reads what one '
+                'parent or pupil sees in the portal, needs an access token that the person approved, '
+                f'and has no resource to grant. See [Connected Apps]({base_url}api-connected-apps.html).'
             ),
             'license': {'name': 'CC BY-NC-SA 4.0', 'identifier': 'CC-BY-NC-SA-4.0'},
         },
@@ -220,6 +232,14 @@ def build_spec(api_pages, base_url, version):
                                'description': 'The API token, as `Authorization: Bearer <token>`.'},
                 'basicAuth': {'type': 'http', 'scheme': 'basic',
                               'description': 'Any username, with the API token as the password.'},
+                # `http` and not `oauth2`: an oauth2 scheme needs absolute URLs for its
+                # endpoints, and every school has its own address.
+                'portalOAuth': {'type': 'http', 'scheme': 'bearer',
+                                'description': 'An OAuth access token that a parent or pupil approved for an '
+                                               'application, as `Authorization: Bearer <token>`. Each operation '
+                                               'names the scope it needs. The addresses of the authorization '
+                                               'server are at `/.well-known/oauth-authorization-server` on the '
+                                               f"school's ADAM address: see {base_url}api-connected-apps.html"},
             },
             'schemas': {'Envelope': ENVELOPE},
         },
@@ -238,6 +258,7 @@ def parse_entries(markdown):
 
         sections = _sections(body)
         request = REQUEST_LINE.search(sections.get('request', ''))
+        scope = SCOPE_BULLET.search(sections.get('access', ''))
         example = _json_example(sections.get('parameters', '') + sections.get('body', ''))
 
         entries.append({
@@ -247,6 +268,7 @@ def parse_entries(markdown):
             'summary': _summary(sections.get('', ''), heading.group(1)),
             'body': ATTR_LIST.sub('', body).strip(),
             'request': (request.group(1), request.group(2)) if request else None,
+            'scope': scope.group(1) if scope else None,
             'parameters': {m.group(1): m.group(2).strip()
                            for m in PARAMETER_BULLET.finditer(sections.get('parameters', ''))},
             'body_example': example,
