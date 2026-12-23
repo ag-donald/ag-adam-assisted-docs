@@ -1,24 +1,36 @@
 - image: backups-01.png
-  captured: 2026-12-21
-  host: docs.localhost:8125 (ADAM origin/development f987fc7a3e, adam_agent_docs, randomised)
+  captured: 2026-12-22
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/main, release PR
+    820; database built by `php adam browser:database`, which holds only a
+    made-up fixture school and no school's data)
   as: staff
   path: Administration tab → Debugging and Error Logging → Manage backups
   frame:
     mode: span
     selectors: >
-      main#body, from the Manage ADAM Backups heading to the last file in the
-      list
+      main#body, from the Manage ADAM Backups heading to the last file on the
+      Backups tab
     padding: 8
   setup: >
-    The files are placeholders, not real backups. The site's backup location is
-    a folder of its own that holds nine dummy ZIP files named for a
-    database called adam_school: four daily, and one each of weekly, monthly,
-    messaging, errorlog and yearend. No backup button was pressed and no file
-    was downloaded.
+    The files are empty placeholders, not real backups, in a backup location of
+    their own. They are named for a database called adam_school, so the
+    fixture database was copied to that name. Backups tab: four daily, and one
+    each of weekly, quick, monthly and yearend. No backup button was pressed
+    and no file was downloaded.
   revert: none
-  note: >
-    The times in the names of the weekly, monthly, messaging and errorlog
-    placeholders were evening times, which ADAM does not use for those
-    snapshots. They were changed in the browser, just before the capture, to
-    the early morning times at which ADAM takes them. The files themselves were
-    not renamed.
+- image: backups-02.png
+  captured: 2026-12-22
+  host: the same as backups-01.png
+  as: staff
+  path: Administration tab → Debugging and Error Logging → Manage backups → Deletions
+  frame:
+    mode: span
+    selectors: .tabset, with the Deletions tab open
+    padding: 8
+  setup: >
+    Four empty placeholder files with made-up ID numbers: one each for a
+    pupil, a family, an assessment and a staff member. ADAM takes the date of
+    a deletion file from the file itself, so each was given its own date.
+    Nothing was deleted in ADAM.
+  revert: none
