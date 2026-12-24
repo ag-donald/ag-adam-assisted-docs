@@ -53,7 +53,7 @@ It is important to note that the **primary** parent in each family will be used 
 
 The primary parent of the family that you search for first will become the primary parent in the merged family. The primary parent of the family that you search for second will become the secondary parent in the merged family. If you get these the wrong way around, you can always [switch the primary and secondary parents](#swapping-parents-in-a-family) after you’ve merged.
 
-If a family you choose to merge has a secondary parent, that parent is separated from the primary parent before the merge takes place. For the **first** family, its secondary parent is [split off into a new family](#splitting-a-family-in-two). For the **second** family, its secondary parent stays behind in the original family and keeps that household’s existing history (its communication records and uploaded documents), while its primary parent joins the merged family. Please check the important notes about splitting a family in [Splitting a Family in Two](#splitting-a-family-in-two).
+If a family you choose to merge has a secondary parent, that parent is separated from the primary parent before the merge takes place. For the **first** family, its secondary parent is [split off into a new family](#splitting-a-family-in-two). For the **second** family, its secondary parent stays behind in the original family and keeps that household’s existing history (its communication records and uploaded documents), while its primary parent joins the merged family. Messages that ADAM sent to one parent alone [go with that parent](#what-happens-to-messages). Please check the important notes about splitting a family in [Splitting a Family in Two](#splitting-a-family-in-two).
 
 > [!WARNING]
 > When you merge two families, the communication records and uploaded documents belonging to the second family follow into the merged family rather than being lost. The parent who joins the merged family also keeps their own login and password.
@@ -84,7 +84,21 @@ To confirm the operation, click on the **Split** button at the bottom of the scr
 The children that were linked to the family will automatically be linked to both families.
 
 > [!WARNING]
-> Note that the secondary parent’s new family will contain no communication history or uploaded documents, because ADAM creates a brand new family in this process. However, that parent keeps their own login and password, so they can still sign in with their existing credentials.
+> The uploaded documents stay with the original family, because ADAM creates a brand new family for the secondary parent. That parent keeps their own login and password, so they can still sign in with their existing credentials.
+
+### What Happens to Messages
+
+Messages that ADAM sent to one parent stay with that parent. The messages that went only to the secondary parent move to the message log of the new family, and no longer show in the original family’s log.
+
+| Message | After the split |
+|---|---|
+| An SMS to the secondary parent | Moves to the new family |
+| An email that ADAM addressed to the secondary parent alone | Moves to the new family |
+| A message to the primary parent | Stays with the original family |
+| A message to the whole family, such as an email from the [Messaging Centre](messaging-centre.md) | Stays with the original family |
+| An older message, from before ADAM recorded which parent it was sent to | Stays with the original family |
+
+If your school lets parents see their messages on the portal, each parent sees the messages of their own family after the split.
 
 ## Swapping Parents in a Family
 
