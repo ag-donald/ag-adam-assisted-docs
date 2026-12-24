@@ -55,7 +55,7 @@ Each grade is able to have its own reporting template with its own set of requir
 
 ![The Report Template section for a grade, showing the Report Template drop-down list, three Periods to Display slots and the Comment box](assets/screenshots/reporting-period-administration/reporting-period-administration-05.png)
 
--   The **Report Template** field determines which template will be used with the grade that has been selected. Note that ADAM will only show enabled templates here (unless a selected template has since been disabled, then it, too, will show). See the section on [managing reporting templates](report-publishing.md#managing-report-templates) for more information.
+-   The **Report Template** field determines which template will be used with the grade that has been selected. Note that ADAM will only show enabled templates here (unless a selected template has since been disabled, then it, too, will show). A template that belongs to your school has “(school template)” after its name (see [School Templates](report-publishing.md#school-templates)). See the section on [managing reporting templates](report-publishing.md#managing-report-templates) for more information.
 
     If a grade is set to have “(No Report)”, then ADAM will not generate reports for them, and their list of historical reports will not reflect a report from this reporting period.
     
@@ -137,7 +137,7 @@ Below the list of subjects, **Show/hide advanced settings…** shows the rest of
 -   In most normal circumstances, ADAM calculates a result for each of the **LOs based on** the markbook using the term result. However, an end of year result might elect to have the results calculated based on the promotion result instead.
 -   The **Non-academic Behavioural Indicators** fields allow schools to collect indicators about items, but specifically for subjects that are not classified as academic. This follows the same structure as the Academic Behavioural Indicators that were discussed in [Reporting Screen Options](#reporting-screen-options).
 -   ADAM can set an overriding option to **Show this markbook on the portal**. In cases where schools might want to adopt the portal at a future date, but hide existing markbooks, this option should be turned on. Note that it is grade-specific.
--   Some schools choose to show the unpublished term mark on the portal. Many schools opt not to do this so that teachers can adjust weightings later on in the term without raising questions as to why marks have changed. Your school’s academic policy will determine whether this should be turned on or not.
+-   Some schools choose to show the unpublished term mark on the portal. Many schools opt not to do this so that teachers can adjust weightings later on in the term without raising questions as to why marks have changed. Your school’s academic policy will determine whether this should be turned on or not. The setting is **Show averages on the parent portal when**: **Unpublished** shows the average before the report is published, **Published** only afterwards, and **Never** not at all. **Unpublished** also puts the unpublished term on the [progress graphs that parents and pupils see](progress-graphs.md#showing-an-unpublished-term).
 -   In some cases, schools may not wish to publish a mark for a pupil unless they have written an examination. In this instance, ADAM requires that every assessment category has a mark and the final term mark is calculated as absent unless marks from all categories are present.
 
 #### Pupil Reflections

@@ -17,7 +17,7 @@ New templates are disabled by default. Before a template can be used for reporti
 
     ![The Reporting Administration heading on the Reporting tab, with Manage reporting templates fifth in its list](assets/screenshots/report-publishing/report-publishing-20.png)
 
-3.  The **Manage Reporting Templates** page opens. It has two lists. The first, **Report Templates**, holds the templates your school has already enabled. The second, **Disabled Report Templates**, holds every template that is available but not yet enabled.
+3.  The **Manage Reporting Templates** page opens. It has two lists of ADAM’s templates. The first, **Report Templates**, holds the templates your school has already enabled. The second, **Disabled Report Templates**, holds every template that is available but not yet enabled.
 
     ![The top of the Manage Reporting Templates page, showing the Show all templates button and the list of enabled templates](assets/screenshots/report-publishing/report-publishing-21.png)
 
@@ -62,7 +62,26 @@ Enabling a template makes it available, but ADAM will not use it until it has be
 
 6.  Repeat steps 4 and 5 for each grade that should use the template, then click on the **Save reporting period** button.
 
-The **Report Template** list only shows enabled templates, which is why Step 1 has to come first. See [Report Template Options](reporting-period-administration.md#report-template-options) for the other settings under the **Report Template** heading.
+The **Report Template** list only shows enabled templates, which is why Step 1 has to come first. [School templates](#school-templates) are the exception: they are always in the list. See [Report Template Options](reporting-period-administration.md#report-template-options) for the other settings under the **Report Template** heading.
+
+### School Templates
+
+A **school template** is a copy of one of ADAM’s report templates that belongs to your school alone. If your school has any, the **Manage Reporting Templates** page lists them under **School Templates**, above the other lists:
+
+![The School Templates list, with one template and its Template Name, Code, Version, Published date and the template it was Copied from](assets/screenshots/report-publishing/report-publishing-25.png)
+
+-   **Template Name** is the name that you will see in the reporting period settings.
+-   **Code** identifies the template. The code of a school template starts with “db-”.
+-   **Version** is the number of the version that reports are printed from.
+-   **Published** is the date and time of that version.
+-   **Copied from** is the code of the ADAM template that it was copied from.
+
+School templates do not need to be enabled. To use one, follow [Step 3](#step-3-select-the-template-in-your-reporting-period-settings) and choose it from the **Report Template** list, where it has “(school template)” after its name. This switches that grade to the school template for that reporting period only.
+
+![The Grade 9 tab of a reporting period, with a template marked “(school template)” chosen in the Report Template list](assets/screenshots/report-publishing/report-publishing-26.png)
+
+> [!NOTE]
+> For now, only ADAM EduTech can create a school template. You cannot add, change or delete one yourself, and a school template has no settings page yet. If you would like a school template, or a change to one, contact ADAM EduTech at [help@adam.co.za](mailto:help@adam.co.za).
 
 ## Staff Signatures
 
