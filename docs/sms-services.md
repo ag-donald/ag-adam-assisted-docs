@@ -91,6 +91,14 @@ And then:
 
 -   **Save** the changes.
 
+### Replies to SMS Messages
+
+When somebody replies to an SMS that was sent through ZoomConnect, ADAM emails the reply to the staff member who sent the SMS. This needs the “Message Forward URL” described in [Configuring ZoomConnect](#configuring-zoomconnect).
+
+The email names the person the SMS was sent to. For an SMS to a parent, this is the parent it was addressed to, even if both parents have the same cell number or the number has changed since. For older messages, from before ADAM recorded which parent an SMS was sent to, ADAM looks for the parent by cell number. It then names the primary parent if both have the same number, and “Unknown” if neither parent has that number any more.
+
+The wording of the email is the **SMS Reply Message** template (see [Email Message Templates](email-message-templates.md)).
+
 ## SMSguys Setup
 
 @todo - Please lest us know if you are setting up an SMSguys account and we will gladly assist!

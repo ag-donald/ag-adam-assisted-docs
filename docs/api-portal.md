@@ -687,7 +687,7 @@ With **View academic goals**, the list has the goals of every period. Otherwise 
 
 ### Portal/progress:get
 
-Returns a graph of a pupil’s overall result over the terms of their published reports.
+Returns a graph of a pupil’s result in each subject over the terms that the portal shows, with one line for each subject. See [What Parents and Pupils See](progress-graphs.md#what-parents-and-pupils-see) for which terms these are.
 
 #### Access {#portalprogressget-access}
 
@@ -718,7 +718,7 @@ Returns an image file, 700 pixels wide, not a JSON object. The `Content-Type` he
 
 ### Portal/subjectprogress:get
 
-Lists the subjects that have a progress graph for a pupil: those on the pupil’s latest published report.
+Lists the subjects that have a progress graph for a pupil: the academic subjects on the latest report that the portal’s graphs may show.
 
 #### Access {#portalsubjectprogressget-access}
 
@@ -762,7 +762,7 @@ GET /api/portal/subjectprogress/<pupil>
 
 ### Portal/subjectgraph:get
 
-Returns a graph of a pupil’s result in one subject over the terms of their published reports.
+Returns a graph of a pupil’s result in one subject, against the results of the grade, over the terms that the portal shows. See [What Parents and Pupils See](progress-graphs.md#what-parents-and-pupils-see) for which terms these are.
 
 #### Access {#portalsubjectgraphget-access}
 

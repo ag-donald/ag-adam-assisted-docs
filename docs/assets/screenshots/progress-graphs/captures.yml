@@ -1,0 +1,56 @@
+- image: progress-graphs-01.png
+  captured: 2026-12-24
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    8bcadc5ebe; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Assessment tab → Results Analysis → Longitudinal progress graphs → Mathematics → Grade 9 A
+  frame:
+    mode: span
+    selectors: >
+      From the page heading to the first .adam-chart, with the mouse over T2 25
+    padding: 8
+  setup: >
+    A made-up grade of 30 pupils with made-up marks in six subjects for the
+    eight terms of 2025 and 2026, written to that throwaway database. Term 4
+    2026 is not published.
+  revert: none
+
+- image: progress-graphs-02.png
+  captured: 2026-12-24
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    8bcadc5ebe; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Assessment tab → Results Analysis → Subject progress graphs → Mathematics → Grade 9 A
+  frame:
+    mode: span
+    selectors: >
+      From the page heading to the first .adam-chart, with the mouse over T2 25
+    padding: 8
+  setup: >
+    A made-up grade of 30 pupils with made-up marks in six subjects for the
+    eight terms of 2025 and 2026, written to that throwaway database. Term 4
+    2026 is not published.
+  revert: none
+
+- image: progress-graphs-03.png
+  captured: 2026-12-24
+  as: pupil
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    8bcadc5ebe; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Portal → Academic progress graphs
+  frame:
+    mode: span
+    selectors: >
+      .adam-chart in a 390px-wide touch viewport at twice the pixel density, after a tap on T2 26
+    padding: 8
+  setup: >
+    A made-up grade of 30 pupils with made-up marks in six subjects for the
+    eight terms of 2025 and 2026, written to that throwaway database. Term 4
+    2026 is not published.
+  revert: none
