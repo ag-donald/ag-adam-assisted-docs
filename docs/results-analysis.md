@@ -4,7 +4,7 @@ description: How to use the subject averages and results summary by grade report
 
 # Results Analysis
 
-The **Results Analysis** heading, on both the **Assessment** tab and the **Reporting** tab, lists reports that look at the results of a whole grade or of the whole school. Parents and pupils cannot see these reports. This page describes **View subject averages** and **View results summary (by grade)**. The other reports under the heading are not yet described in this manual.
+The **Results Analysis** heading, on both the **Assessment** tab and the **Reporting** tab, lists reports that look at the results of a whole grade or of the whole school. Parents and pupils cannot see these reports. This page describes **View subject averages** and **View results summary (by grade)**. For **Subject progress graphs** and **Longitudinal progress graphs**, see [Progress Graphs](progress-graphs.md). The other reports under the heading are not yet described in this manual.
 
 ## Subject Averages
 
