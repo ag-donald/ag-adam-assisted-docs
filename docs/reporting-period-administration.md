@@ -55,7 +55,7 @@ Each grade is able to have its own reporting template with its own set of requir
 
 ![The Report Template section for a grade, showing the Report Template drop-down list, three Periods to Display slots and the Comment box](assets/screenshots/reporting-period-administration/reporting-period-administration-05.png)
 
--   The **Report Template** field determines which template will be used with the grade that has been selected. Note that ADAM will only show enabled templates here (unless a selected template has since been disabled, then it, too, will show). See the section on [managing reporting templates](report-publishing.md#managing-report-templates) for more information.
+-   The **Report Template** field determines which template will be used with the grade that has been selected. Note that ADAM will only show enabled templates here (unless a selected template has since been disabled, then it, too, will show). A template that belongs to your school has “(school template)” after its name (see [School Templates](report-publishing.md#school-templates)). See the section on [managing reporting templates](report-publishing.md#managing-report-templates) for more information.
 
     If a grade is set to have “(No Report)”, then ADAM will not generate reports for them, and their list of historical reports will not reflect a report from this reporting period.
     

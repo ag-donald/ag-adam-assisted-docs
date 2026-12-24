@@ -148,3 +148,42 @@
     Recaptured for issue 115 ("required privileges" is now "required
     permissions"). The old image had its surnames blacked out by hand and no
     recorded host.
+
+- image: report-publishing-25.png
+  captured: 2026-12-24
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    8bcadc5ebe; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Reporting tab → Reporting Administration → Manage reporting templates
+  frame:
+    mode: span
+    selectors: >
+      From the School Templates heading to the end of its table
+    padding: 8
+  setup: >
+    A copy of the ADAM template default_2019, made with
+    `php adam templates:import` and renamed "Senior School Report" in that
+    throwaway database.
+  revert: none
+
+- image: report-publishing-26.png
+  captured: 2026-12-24
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    8bcadc5ebe; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Reporting tab → Reporting Administration → Edit reporting period → Term 4 2026 → Grade 9
+  frame:
+    mode: span
+    selectors: >
+      From the grade tabs to the Report Template row
+    padding: 8
+  setup: >
+    A copy of the ADAM template default_2019, made with
+    `php adam templates:import` and renamed "Senior School Report" in that
+    throwaway database. The template was chosen in the browser
+    only; the form was not saved.
+  revert: none
