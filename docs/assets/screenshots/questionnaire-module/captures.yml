@@ -228,7 +228,7 @@
   revert: none
   note: >
     Re-captured 2026-12-26 after a chart was added to each question whose
-    answers are counted.
+    answers are counted. Options have horizontal bars.
 
 - image: questionnaire-module-12.png
   captured: 2026-12-26
@@ -268,4 +268,23 @@
     check-in, Staff wellbeing survey, Learning in my classes) in that
     throwaway database. The questionnaires, rounds and answers were
     entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-14.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#972; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Term review → rounds → results, for a round that has ended
+  frame:
+    mode: span
+    selectors: >
+      Heading "The next 3 questions compared" to the end of the chart below it
+    padding: 8
+  setup: >
+    A staff questionnaire with three Scale questions from 1 to 5 in a row, and
+    100 made-up responses. They were written straight into the throwaway
+    database, not entered through ADAM's screens.
   revert: none

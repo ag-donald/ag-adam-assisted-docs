@@ -344,8 +344,12 @@ You can read the results if you created the round, or if you have the **View que
 
 For each question, a chart and a table show how many people gave each answer. The table also gives their **Share** of the people who answered that question. If people could choose several options, the shares can add up to more than 100%. Written answers are listed in full, without a chart.
 
--   Point to a bar, or tap it, to see its answer in full. A long option is shortened under the chart, but not in the table.
+-   Point to a bar, or tap it, to see its answer and its number of responses.
 -   When the answers to a **Number** question are far apart, each bar stands for a group of numbers, such as 50–59. The table still lists every number that was given.
+
+When questions that follow each other have the same scale, or the same options to choose one from, a chart above them compares them. Each question has one bar, divided by the share of people who gave each answer. The colours follow the order of the answers, from light to dark. They do not show which answers are good.
+
+![A chart with the heading The next 3 questions compared, with one bar for each of three statements, divided into the shares of people who answered 1, 2, 3, 4 and 5](assets/screenshots/questionnaire-module/questionnaire-module-14.png)
 
 If the questionnaire is not anonymous, **Individual responses** at the bottom of the page shows who gave each answer.
 
