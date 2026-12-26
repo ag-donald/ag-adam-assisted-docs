@@ -316,6 +316,10 @@ A record of attendance at a lesson, event or activity. Roll calls are scheduled 
 
 The main step of the year-end functions, in which ADAM decides what happens to every class (move up with pupils, move up empty, keep empty, or delete), processes promotions and graduates leaving pupils. A roll-over done before 1 January puts ADAM into **roll-over mode**, which treats many dates as 1 January of the new year until that day arrives. See [Year-end Functions](year-end-functions.md#step-3-the-roll-over).
 
+### Round
+
+One occasion on which a questionnaire is sent out. Each round has its own name, due date and results, so the same questionnaire can be sent every term. See [Questionnaire Module](questionnaire-module.md#sending-a-questionnaire-to-staff-or-pupils).
+
 ## S
 
 ### SA-SAMS
