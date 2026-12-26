@@ -297,7 +297,9 @@ The school does still know some things, and it is fair to tell people so:
 -   Until someone submits, their saved answers are kept with their name, so that they can finish later. A backup made in that time holds those answers too.
 -   If only a few people are asked, someone may be recognised by what they wrote or how they wrote it.
 
-The people who answer see all of this above the questions. Answers that were saved but never submitted are not in the results, and ADAM deletes them 30 days after the deadline.
+A short message above the questions tells people that the school can see whether they have responded, that saved answers stay linked to their name until they submit, and that they should avoid giving details that could identify them. It does not mention backups.
+
+Answers that were saved but never submitted are not in the results, and ADAM deletes them 30 days after the deadline.
 
 An administrator who uses “log in as” to work as someone else cannot open that person’s anonymous questionnaire.
 
