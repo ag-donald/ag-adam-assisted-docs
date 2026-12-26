@@ -91,14 +91,22 @@ ADAM opens the **Questionnaire questions** page when you save a questionnaire. T
 
 Click **Add a new question**, fill in the form, and click **Save this question**.
 
-![The Edit a question form for a Choose one option question, with four options listed one per line, empty Lowest value and Highest value fields, and An answer is required set to Yes](assets/screenshots/questionnaire-module/questionnaire-module-02.png)
+![The Edit a question form for a Choose one option question, with four options shown as chips and a box for adding another, empty Lowest value and Highest value fields, and An answer is required set to Yes](assets/screenshots/questionnaire-module/questionnaire-module-02.png)
 
 -   **Question type**: see [Question Types](#question-types).
 -   **Question**: the wording of the question, up to 255 characters.
 -   **Explanation**: smaller text below the question. For a scale, use it to say what the lowest and highest values mean.
--   **Options, one per line (choice questions only)**: the answers to choose from. Type each one on its own line. An option may contain a comma.
+-   **Options**: the answers to choose from. This field appears only when the type is **Choose one option** or **Choose any options**. See [Adding the Options](#adding-the-options).
 -   **Lowest value** and **Highest value**: the range of a scale or number question. Both are needed.
 -   **An answer is required**: a required question is marked with an asterisk (*). A response is not complete until every required question has an answer.
+
+### Adding the Options
+
+Type an option in **+ Add option** and press **Enter**. It becomes a chip (a small rounded box), and you can type the next one. An option may contain a comma. If you already have the options in a list, copy the list and paste it into **+ Add option**: each line becomes an option.
+
+-   To change an option, click its text and type.
+-   To remove an option, click the **×** on its chip.
+-   To change the order, drag a chip by the three lines on its left.
 
 ### Question Types
 

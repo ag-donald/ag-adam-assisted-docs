@@ -22,8 +22,8 @@
   captured: 2026-12-26
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
   path: Manage Questionnaires → questions (Classroom check-in) → edit (the homework question)
   frame:
@@ -32,18 +32,21 @@
       Page heading to the Save this question button
     padding: 8
   setup: >
-    Made-up staff, pupils, classes and three questionnaires (Classroom
-    check-in, Staff wellbeing survey, Learning in my classes) in that
-    throwaway database. The questionnaires, rounds and answers were
-    entered through ADAM's own screens.
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
   revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
 
 - image: questionnaire-module-03.png
   captured: 2026-12-26
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
   path: Manage Questionnaires → questions (Classroom check-in)
   frame:
@@ -52,31 +55,37 @@
       Page heading to the end of the table
     padding: 8
   setup: >
-    Made-up staff, pupils, classes and three questionnaires (Classroom
-    check-in, Staff wellbeing survey, Learning in my classes) in that
-    throwaway database. The questionnaires, rounds and answers were
-    entered through ADAM's own screens.
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
   revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
 
 - image: questionnaire-module-04.png
   captured: 2026-12-26
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
-  path: Assign a questionnaire to a class → Mathematics → Grade 8 A → Classroom check-in → Confirm and assign
+  path: Assign a questionnaire to a class → Browser Mathematics → its class → Classroom check-in → Confirm and assign
   frame:
     mode: span
     selectors: >
       Page heading to the end of the Add new pupils form
     padding: 8
   setup: >
-    Made-up staff, pupils, classes and three questionnaires (Classroom
-    check-in, Staff wellbeing survey, Learning in my classes) in that
-    throwaway database. The questionnaires, rounds and answers were
-    entered through ADAM's own screens.
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
   revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
 
 - image: questionnaire-module-05.png
   captured: 2026-12-26
