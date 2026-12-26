@@ -1,0 +1,59 @@
+- image: questionnaires-a-guide-for-pupils-01.png
+  captured: 2026-12-26
+  as: pupil
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: The front page of the pupil portal
+  frame:
+    mode: element
+    selectors: >
+      The questionnaires card
+    padding: 0
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaires-a-guide-for-pupils-02.png
+  captured: 2026-12-26
+  as: pupil
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Portal → My questionnaires
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the table
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaires-a-guide-for-pupils-03.png
+  captured: 2026-12-26
+  as: pupil
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Portal → My questionnaires → respond
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the form
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none

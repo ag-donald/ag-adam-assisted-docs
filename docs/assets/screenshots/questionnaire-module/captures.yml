@@ -1,0 +1,290 @@
+- image: questionnaire-module-01.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Pupils → Questionnaires → Manage Questionnaires → Add new questionnaire
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the Save this questionnaire button
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-02.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Manage Questionnaires → questions (Classroom check-in) → edit (the homework question)
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the Save this question button
+    padding: 8
+  setup: >
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
+  revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
+
+- image: questionnaire-module-03.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Manage Questionnaires → questions (Classroom check-in)
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the table
+    padding: 8
+  setup: >
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
+  revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
+
+- image: questionnaire-module-04.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#970, 129192a4; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Assign a questionnaire to a class → Browser Mathematics → its class → Classroom check-in → Confirm and assign
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the Add new pupils form
+    padding: 8
+  setup: >
+    The fixture school's own staff and pupils, all made up. One Staff about
+    pupils questionnaire, Classroom check-in, entered through ADAM's own
+    screens.
+  revert: none
+  note: >
+    Re-captured 2026-12-26 after the options became chips and the pipes
+    between action links were removed. The bar that holds the form's button
+    follows the screen, so it was fixed in its place for the picture.
+
+- image: questionnaire-module-05.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Send a questionnaire to staff or pupils → rounds (Staff wellbeing survey) → Create this round
+  frame:
+    mode: span
+    selectors: >
+      Page heading to Nobody has been asked yet.
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-06.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Send a questionnaire to staff or pupils → rounds (Learning in my classes) → Create this round
+  frame:
+    mode: span
+    selectors: >
+      Ask pupils heading to the Next button
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-07.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: The same round → Next
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the Confirm and assign button
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-08.png
+  captured: 2026-12-26
+  as: staff (a Mathematics teacher)
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Complete questionnaires → Classroom check-in
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the table
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-09.png
+  captured: 2026-12-26
+  as: staff (a Mathematics teacher)
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Complete questionnaires → Classroom check-in → respond
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the form
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-10.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM claude/project-thread-km0vik
+    eaeaeae5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Complete questionnaires → Staff wellbeing survey → respond
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the form
+    padding: 8
+  setup: >
+    A made-up Staff wellbeing survey with three questions, entered, sent and
+    answered through ADAM's own screens in that throwaway database.
+  revert: none
+  note: >
+    Re-captured 2026-12-26 because the message above the questions was
+    reworded.
+
+- image: questionnaire-module-11.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#972; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Staff wellbeing survey → rounds → results, for a round that has ended
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the last table
+    padding: 8
+  setup: >
+    The questionnaire, its round and seven made-up responses, the same
+    answers as in the previous picture. They were written straight into the
+    throwaway database, not entered through ADAM's screens.
+  revert: none
+  note: >
+    Re-captured 2026-12-26 after a chart was added to each question whose
+    answers are counted. Options have horizontal bars.
+
+- image: questionnaire-module-12.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Learning in my classes → rounds → results, after five pupils had answered
+  frame:
+    mode: span
+    selectors: >
+      Page heading to the end of the Results by person table
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-13.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b2f9eba5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: A pupil’s profile → Questionnaires, after two teachers had answered
+  frame:
+    mode: span
+    selectors: >
+      Questionnaires heading to the end of the table
+    padding: 8
+  setup: >
+    Made-up staff, pupils, classes and three questionnaires (Classroom
+    check-in, Staff wellbeing survey, Learning in my classes) in that
+    throwaway database. The questionnaires, rounds and answers were
+    entered through ADAM's own screens.
+  revert: none
+
+- image: questionnaire-module-14.png
+  captured: 2026-12-26
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#972; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: Term review → rounds → results, for a round that has ended
+  frame:
+    mode: span
+    selectors: >
+      Heading "The next 3 questions compared" to the end of the chart below it
+    padding: 8
+  setup: >
+    A staff questionnaire with three Scale questions from 1 to 5 in a row, and
+    100 made-up responses. They were written straight into the throwaway
+    database, not entered through ADAM's screens.
+  revert: none
