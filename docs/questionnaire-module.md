@@ -340,9 +340,12 @@ This applies to every type except **Staff about pupils**.
 
 You can read the results if you created the round, or if you have the **View questionnaire summaries** permission. The steps above also need **Assign pupils to questionnaires for completion**.
 
-![The Questionnaire results page for a staff survey with 7 responses, with a table of each answer, its number of responses and its share for two questions, and a list of the written answers to the third](assets/screenshots/questionnaire-module/questionnaire-module-11.png)
+![The Questionnaire results page for a staff survey with 7 responses, with a bar chart beside a table of each answer, its number of responses and its share for two questions, and a list of the written answers to the third](assets/screenshots/questionnaire-module/questionnaire-module-11.png)
 
-For each question, ADAM shows how many people gave each answer and their **Share** of the people who answered that question. If people could choose several options, the shares can add up to more than 100%. Written answers are listed in full.
+For each question, a chart and a table show how many people gave each answer. The table also gives their **Share** of the people who answered that question. If people could choose several options, the shares can add up to more than 100%. Written answers are listed in full, without a chart.
+
+-   Point to a bar, or tap it, to see its answer in full. A long option is shortened under the chart, but not in the table.
+-   When the answers to a **Number** question are far apart, each bar stands for a group of numbers, such as 50–59. The table still lists every number that was given.
 
 If the questionnaire is not anonymous, **Individual responses** at the bottom of the page shows who gave each answer.
 

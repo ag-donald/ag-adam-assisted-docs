@@ -212,21 +212,23 @@
   captured: 2026-12-26
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM pull request
+    phinor/adam#972; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
-  path: Staff wellbeing survey → rounds → results, after all seven staff had submitted
+  path: Staff wellbeing survey → rounds → results, for a round that has ended
   frame:
     mode: span
     selectors: >
       Page heading to the end of the last table
     padding: 8
   setup: >
-    Made-up staff, pupils, classes and three questionnaires (Classroom
-    check-in, Staff wellbeing survey, Learning in my classes) in that
-    throwaway database. The questionnaires, rounds and answers were
-    entered through ADAM's own screens.
+    The questionnaire, its round and seven made-up responses, the same
+    answers as in the previous picture. They were written straight into the
+    throwaway database, not entered through ADAM's screens.
   revert: none
+  note: >
+    Re-captured 2026-12-26 after a chart was added to each question whose
+    answers are counted.
 
 - image: questionnaire-module-12.png
   captured: 2026-12-26
