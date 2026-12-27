@@ -18,3 +18,59 @@
     Replaces an earlier image of the Edit class version screen with a red
     ellipse drawn on it. The section describes the class editing screen,
     whose Effective from hint changed in phinor/adam#679.
+- image: class-management-07.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Classes → Class Administration → Staged classes for next year
+  frame:
+    mode: span
+    selectors: >
+      Heading to the end of the table of staged classes
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database. Four Grade 8
+    classes were copied up a grade with their pupils through ADAM's own
+    page.
+  revert: none
+- image: class-management-08.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Staged classes for next year → Copy this year's classes, Grade 8
+  frame:
+    mode: span
+    selectors: >
+      Heading to the Copy classes button
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database. Four classes
+    were selected and not submitted.
+  revert: none
+- image: class-management-09.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Staged classes for next year → a staged class
+  frame:
+    mode: span
+    selectors: >
+      Heading to the Add pupils button
+    padding: 8
+  setup: >
+    As class-management-07.
+  revert: none

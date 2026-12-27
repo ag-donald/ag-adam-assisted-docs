@@ -35,28 +35,23 @@
     capturing.
   revert: none
 - image: results-analysis-03.png
-  captured: 2026-11-24 (recaptured the same day)
-  host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised)
+  captured: 2026-12-27
   as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
   path: >
-    View results summary (by grade) → Next, with Reporting Period College
-    Trinity Term 2026 (48), Compare Results Against College Easter Term 2026
-    (42), Grade 10, Term Results, 80 % and 30 %
+    View results summary (by grade), Term 3 2026 compared with Term 2 2026,
+    Grade 8, Term Results, 80 % and 30 %
   frame:
     mode: span
     selectors: >
-      From the top of the h1 (Reporting Period Summary of Results: Grade 10:
-      College Trinity Term 2026) to the bottom of the paragraph holding the
-      View the full promotions report... link; viewport 900x752, scrollY 316
+      Heading to the View the full promotions report link
     padding: 8
   setup: >
-    None. Grade 10 was chosen because it has results in both periods and five
-    promotion decisions.
+    Made-up aggregates and promotion decisions for 25 pupils.
   revert: none
-  note: >
-    Recaptured after the screenshot site's grade names were reset to
-    "Grade n" on Administration → Edit grade settings (grades 3 to 22; this
-    grade was "Upper IV"). Same parameters and framing as the first capture.
 - image: results-analysis-04.png
   captured: 2026-11-24 (recaptured the same day)
   host: screenshot.theta.adam.co.za (database adam_agent_screenshot, randomised)

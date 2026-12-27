@@ -17,3 +17,98 @@
   note: >
     Recaptured because ADAM says "permission" where the old picture said
     "privilege".
+- image: scratch-lists-05.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Pupils → Lists and Labels → Scratch list (whole school), Output Pivot
+    Table, fields Age Group, Grade Text and Gender
+  frame:
+    mode: span
+    selectors: >
+      The .pvtUi table
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database.
+  revert: none
+- image: scratch-lists-06.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Pupils → Lists and Labels → Scratch list (whole school), Output Pivot
+    Table, fields Age Group, Grade Text and Gender
+  frame:
+    mode: span
+    selectors: >
+      The .pvtUi table
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database.
+  revert: none
+- image: scratch-lists-07.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Pupils → Lists and Labels → Scratch list (whole school), Output Pivot
+    Table, fields Age Group, Grade Text and Gender
+  frame:
+    mode: span
+    selectors: >
+      The .pvtUi table
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database.
+  revert: none
+- image: scratch-lists-08.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Pupils → Lists and Labels → Scratch list (whole school), Output Pivot
+    Table, fields Age Group, Grade Text and Gender
+  frame:
+    mode: span
+    selectors: >
+      The .pvtUi table
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database.
+  revert: none
+- image: scratch-lists-09.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Pupils → Lists and Labels → Scratch list (whole school), Output Pivot
+    Table, fields Age Group, Grade Text and Gender
+  frame:
+    mode: span
+    selectors: >
+      The .pvtUi table
+    padding: 8
+  setup: >
+    146 made-up pupils in Grades 8 to 12, three made-up teachers and
+    register classes were added to that throwaway database.
+  revert: none
