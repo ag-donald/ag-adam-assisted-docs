@@ -30,9 +30,29 @@ To add a new category, click on the “Add new document category” at the top o
 
 Simply enter the name of the category, a description and then the parent category. The parent category (staff, pupils or families) cannot be changed later, although the category can be moved around within those three areas.
 
+You can also choose when ADAM should [delete the documents of people who have left](#deleting-documents-of-people-who-have-left). A new category starts at **Never**.
+
 ### Editing a Category
 
-ADAM allows you to edit any custom categories and not the built in ones. Some of these categories are required. Editing a category allows you to change its name and its parent (within its existing group of staff, pupils or family).
+You can edit both your own categories and the built-in ones. Editing a category allows you to change its name, its parent (within its existing group of staff, pupils or family) and the time after which ADAM deletes the documents of people who have left. The built-in categories cannot be deleted, because ADAM needs them.
+
+### Deleting Documents of People Who Have Left
+
+Each category has a choice called **Delete documents of people who have left**. When the chosen time has passed since somebody left, ADAM deletes their documents in that category. This applies to past pupils, withdrawn applicants and past staff members. The times run from **Within 48 hours** to **Five years**. Every category starts at **Never**, so nothing is deleted until you choose a time.
+
+> [!WARNING]
+> Check how long your school must keep each kind of document before you choose a time. What ADAM deletes cannot be brought back.
+
+To choose a time, click on the edit option next to the category, make your choice and save it. ADAM then says how many documents are already past that time and will start to be deleted that night. The **Deleted after people leave** column in the list of categories shows the choice for each one.
+
+-   The time counts from the date that the person left, not from the date of the document. For a pupil or applicant, this is the date of their current registration status. Documents of somebody without such a date are not deleted.
+-   A document that also belongs to somebody else, such as a sibling who is still at the school, stays with that person. ADAM deletes it only when nobody else has it.
+-   The choice applies to every kind of document in the category, including archived reports, photographs and name recordings.
+-   A subcategory does not take over the choice of the category above it. Choose a time for each one.
+-   Documents of families and site documents are not deleted.
+-   ADAM deletes up to 100 documents at a time, so a large number takes several runs.
+
+ADAM can also clear the personal information in the records of people who have left. See [Clearing personal information](database-field-management.md#clearing-personal-information).
 
 ### Deleting a Category
 
@@ -162,7 +182,7 @@ A lower-case letter is a limited permission. In a pupil category, “t” means 
 
 Next to each category is a “change” option. Click on this option to change the permissions for that category.
 
-Next to each group, choose an option in the **Read Documents**, **Add Documents** and **Delete Documents** drop-down lists.
+In the **Staff Group** column, find the group. Next to it, choose an option in the **Read Documents**, **Add Documents** and **Delete Documents** drop-down lists.
 
 Click on the “Save permissions” button at the bottom to save these changes. The permission category table should now reflect these new permissions.
 

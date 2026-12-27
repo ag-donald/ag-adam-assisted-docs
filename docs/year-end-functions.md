@@ -17,6 +17,8 @@ Please ensure that your ADAM installation meets the following requirements:
 -   **The roll-over process will affect your class lists.** Until you have an opportunity to add in your classes for the following year, we suggest that you temporarily [remove the permission which allows pupils and families to see a list of teachers](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) in the pupil and parent portal. This will, of course, depend on how you perform the roll-over and which options you choose when processing your classes in [Step 3: The Roll-Over](#step-3-the-roll-over).
 -   **Check your graduating grades.** ADAM allows for a school to have multiple exit points. These are defined by the [graduating grades](grade-settings.md#grade-settings). During the roll-over, any pupil in a graduating grade is moved to the alumni status.
 
+You can also plan next year’s classes before the roll-over, with their teachers and pupils, without changing this year’s. See [Staged classes for next year](class-management.md#staged-classes-for-next-year). This is optional.
+
 ## Step 1: Process any Transferring Students
 
 Once your academic year is over, it is time to process the pupils who are leaving the school for any reason *other than graduation* from last year offered by your school. If you are a primary school, for example, then this would exclude your Grade 7 learners and, if you are a high school, this would exclude your Grade 12 learners. ADAM takes care of graduating pupils separately and automatically.
@@ -217,6 +219,8 @@ As soon as a reporting period is created, ADAM will be able to accurately determ
 ## Step 6: Update Class Registrations and Class Details
 
 This final step is to ensure that the class registrations are accurate for the following year.
+
+If you planned your classes as [staged classes](class-management.md#staged-classes-for-next-year), first [create the real classes from them](class-management.md#creating-the-real-classes). Then use the steps below for anything that is left.
 
 1.  Add new classes – especially for junior grades if the classes were “moved up” as part of the roll-over procedure.
 

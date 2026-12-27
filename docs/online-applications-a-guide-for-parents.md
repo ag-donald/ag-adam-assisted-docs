@@ -167,9 +167,9 @@ To return to your application, click the button or link in the **second** email:
 
 Please remember:
 
--   You must submit the application by the date that ADAM showed you after the first step. After that date, the application expires.
+-   You must submit the application by the date that ADAM showed you after the first step. After that date, the application expires. The link in the second email works until then.
 -   If your school sends reminder emails, each reminder also contains a link to your application.
--   If the link in your email stops working before you have submitted, contact the school. They can send you a new link while your application is still open.
+-   If you lose the email, or the link stops working before you have submitted, contact the school. They can send you a new link while your application is still open.
 
 ## Uploading Supporting Documents
 
@@ -244,9 +244,13 @@ ADAM shows the same message whatever the reason. What to do depends on what happ
 -   **If you never clicked Start Application**, your application was not created. Go back to the school’s application form, or click **Start a new application**, and fill in the form again. ADAM will email you a new link.
 -   **If you already clicked Start Application**, your application exists. Use the link in the **second** email to return to it. Starting again creates a new, separate application.
 
-**The link in the second email** (the one that returns you to your application form) also stops working after a time. If it shows the **Invalid Link** page and you have not yet submitted, contact the school and ask them to send you a new link.
+**The link in the second email** (the one that returns you to your application form) works until your application expires. That date is counted from the day your application was created, even if the school sends you a new link later. If the link shows the **Invalid Link** page before then, contact the school and ask them to send you a new one.
 
-If ADAM shows *Sorry - this application has already been submitted. No more changes are possible.* but you have not submitted, the application may have expired. Contact the school.
+If your application can no longer be changed, the page says why:
+
+-   *Sorry - this application expired before it was submitted. No more changes are possible.* You did not submit the application in time. Contact the school, or start a new application.
+-   *Sorry - this application has already been submitted. No more changes are possible.* The school has your application.
+-   *The school has already processed this application. No more changes are possible.* Contact the school to find out the outcome.
 
 ## Help! The Email Has Not Arrived!
 

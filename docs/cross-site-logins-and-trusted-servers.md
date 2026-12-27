@@ -83,6 +83,8 @@ In order for ADAM to allow cross-site logins, the following must be in place for
 -   Their **Admin Number** must be the same on both servers. If they are not, ADAM will not be able to find the corresponding user and log them in.
 -   Note that if the Admin Numbers are not standardised, then ADAM may log a user into another user’s profile.
 
+Staff and pupils whose **Authentication Method** is set to **Suspended** on the other server cannot switch to it.
+
 ### Performing Cross-Site Logins
 
 Once ADAM has been configured with at least once trusted server relationship that allows logins for the appropriate type of user, the following icon will appear on their navigation bar:
@@ -96,6 +98,8 @@ When  they click on that option, a list of Trusted Servers will appear:
 ![The Switch to a Trusted Server page, listing a trusted school with its server address and a login button in the Actions column](assets/screenshots/cross-site-logins-and-trusted-servers/cross-site-logins-and-trusted-servers-09.png)
 
 The user should click on the “login” option next to the server. ADAM will request a login from the trusted server and, if the trusted server grants the request, the user is then logged on to the trusted server.
+
+A staff member who has set up [two-factor authentication](two-factor-authentication.md) on the trusted server is asked for a code there, unless that server already remembers the browser.
 
 ## Technical Details
 

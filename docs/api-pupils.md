@@ -35,7 +35,7 @@ GET /api/pupils/image/123/400
 
 Unlike other API calls, this returns an image file and not a JSON object.
 
-The image data is always in PNG format. The response's `Content-Type` header gives the file type of the photograph as it was uploaded to ADAM (for example `image/jpeg`), which may not be PNG. Read the image data as PNG, or detect the format from the data itself, rather than relying on the `Content-Type` header.
+The image data is always in PNG format. The response's `Content-Type` header is always `image/png`, whatever type of file was uploaded to ADAM.
 
 A 404 response, with no body, means that there is no photograph for that pupil identifier, or that the photograph could not be read as an image.
 

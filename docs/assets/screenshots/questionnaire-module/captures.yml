@@ -1,21 +1,19 @@
 - image: questionnaire-module-01.png
-  captured: 2026-12-26
+  captured: 2026-12-27
   as: staff
   host: >
     browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
+    4a47f012; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
-  path: Pupils → Questionnaires → Manage Questionnaires → Add new questionnaire
+  path: >
+    Pupils → Questionnaires → Manage Questionnaires → Add new questionnaire
   frame:
     mode: span
     selectors: >
       Page heading to the Save this questionnaire button
     padding: 8
   setup: >
-    Made-up staff, pupils, classes and three questionnaires (Classroom
-    check-in, Staff wellbeing survey, Learning in my classes) in that
-    throwaway database. The questionnaires, rounds and answers were
-    entered through ADAM's own screens.
+    None.
   revert: none
 
 - image: questionnaire-module-02.png
@@ -188,25 +186,23 @@
   revert: none
 
 - image: questionnaire-module-10.png
-  captured: 2026-12-26
+  captured: 2026-12-27
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM claude/project-thread-km0vik
-    eaeaeae5; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
-  path: Complete questionnaires → Staff wellbeing survey → respond
+  path: >
+    Complete questionnaires → Staff wellbeing survey → respond
   frame:
     mode: span
     selectors: >
       Page heading to the end of the form
     padding: 8
   setup: >
-    A made-up Staff wellbeing survey with three questions, entered, sent and
-    answered through ADAM's own screens in that throwaway database.
+    A made-up anonymous staff survey with three questions, sent to all
+    staff. The answers were typed and not submitted.
   revert: none
-  note: >
-    Re-captured 2026-12-26 because the message above the questions was
-    reworded.
 
 - image: questionnaire-module-11.png
   captured: 2026-12-26

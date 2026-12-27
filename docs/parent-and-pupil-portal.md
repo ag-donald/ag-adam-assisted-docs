@@ -24,6 +24,8 @@ The username and authentication method can be set individually for each pupil. I
 
 ![The ADAM Access section of a pupil's profile, showing the Username field and the Method of Authentication options, with Active Directory Server selected](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-01.png)
 
+To stop a pupil from logging in, set their authentication method to **Suspended**. ADAM logs the pupil out everywhere and refuses every way of logging in, including a passkey, a Google or Microsoft account and a [cross-site login](cross-site-logins-and-trusted-servers.md). When you lift the suspension, the pupil must log in again.
+
 If a pupil has an *internal* password and it needs to be changed, this can be done by a staff member by navigating to **Pupils → Security → Change a pupil’s password**.
 
 ![The Change password for a pupil page, with New password and Confirm password fields and a greyed-out Change password button](assets/screenshots/parent-and-pupil-portal/parent-and-pupil-portal-02.png)
@@ -131,6 +133,8 @@ Many schools have a staff member who has children at the school. Such a staff me
 Alternatively, an excellent way to test is to create a new family and link some children to the family. Then use this new family to log in.
 
 If you want to verify the information that can be seen by a specific family, system administrators can navigate to **Families → Security → Login as a family**. Then, by searching for the family concerned, ADAM will perform a login as if you were that family. This login is in all senses indistinguishable from a normal family login.
+
+The first parent of the family must have an ID or passport number in ADAM. Without one, ADAM does not log you in, and says why.
 
 ## Parent Login Instructions
 

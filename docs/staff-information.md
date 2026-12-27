@@ -279,8 +279,14 @@ There are four steps in the process:
 
 1.  Ask the selected staff members to update their information.
 2.  ADAM prompts each of them at their next sign-in, and emails them a reminder.
-3.  They check their details, change what has changed, and save the form.
+3.  They check their details, change what has changed, and save the form. If they made a mistake, they can [withdraw the update](#withdrawing-a-staff-update) for ten minutes.
 4.  An email goes to an administrative contact, who approves the changes before they reach the database.
+
+### Withdrawing a staff update
+
+For ten minutes after a staff member sends a required update, a banner at the top of the page asks **Did you make a mistake in your changes?** Click on **Withdraw and correct my changes**, and again on the page that opens. The form opens with the answers already given, to correct and send again.
+
+This is possible only while nobody has reviewed any of the changes. If an approver has the review page open at the time, they can no longer save decisions on the update that was withdrawn.
 
 ### Setting up ADAM:
 

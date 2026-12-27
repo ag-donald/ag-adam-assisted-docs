@@ -251,7 +251,7 @@ You will be asked to choose a reporting period and a grade.
 
 If the report has not been published, forcing ADAM to recalculate both term and Year-to-Date results may update the results of an individual pupil and their report. This often needs to be done if marks were changed in a different reporting period that affect the Year-to-Date results of the current reporting period. ADAM only normally updates marks when the marks in that reporting period change.
 
-To effect the recalculation, visit **Reporting → Promotion Results → Recalculate Marks and Symbols**.
+To effect the recalculation, visit **Reporting → Promotion Results → Recalculate Report Marks and Symbols**.
 
 You will be asked to choose a reporting period and a Grade to recalculate. All the marks in all subjects will be recalculated.
 

@@ -135,7 +135,7 @@ The name is looked up each time the history is shown. If you edit a token’s no
 token has made, including earlier ones. If you delete a token, its notes are deleted with it, and its changes then
 appear as **API: Token #** followed by the token’s number. Suspending a token keeps its notes.
 
-Changes made through a token before ADAM started recording the token are shown as **Unknown**.
+Changes made through a token before ADAM started recording the token are shown as **Unknown (not attributed)**.
 
 ### Document Category Permissions
 
@@ -167,8 +167,7 @@ upload documents, and rename or move them.
   cannot rename, move or delete them unless `documents/document:patch` or `documents/document:delete` is also ticked on
   that category.
 - **A tick covers only the category it is on**, not the categories under it. Tick each subcategory the token needs. The
-  grid does not indent subcategories under their parent, so check the category list in the
-  [Document Repository](document-repository.md#categories) if you are unsure which is which.
+  grid shows each subcategory indented under its parent.
 - **Moving a document** to another category with `documents/document:patch` needs that tick on the document’s current
   category and on the category it moves to.
 - **Removing a document endpoint** from a token on **Manage API Tokens** also removes that endpoint’s ticks. If you give

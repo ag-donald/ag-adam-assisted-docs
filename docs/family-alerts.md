@@ -64,6 +64,8 @@ The Family Alerts can be **enabled** or disabled altogether here. If this settin
 
 One can choose **which days to send** the alerts, as well as the **time of the day** to send the alerts. ADAM defaults to once a week on Fridays. However, this could be daily. When determining which alerts to send, ADAM will only include alerts that have arisen since the last time it looked at that child — which is the last time alerts ran, whether or not that particular child had anything to report.
 
+What counts is when the record was made, not only the day it is about. An absence that is captured a few days late, or a detention whose attendance is marked later, still reaches the family in the next alert, as long as its own day is within the **maximum number of days to send**. An absence is sent again only if its reason changes.
+
 If alerts have not been sent before, or have been turned off for a long time, ADAM will only look back a **maximum number of days** as defined here. This prevents the first Family Alert from containing information from years back.
 
 > [!WARNING]

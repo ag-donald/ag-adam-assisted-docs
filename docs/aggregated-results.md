@@ -220,7 +220,7 @@ The problem is that these first semester subjects never get their results update
 
 ### Calculate Year-to-Date results for Semesterised Subjects
 
-To force ADAM to calculate a YTD result, you can visit **Reporting → Promotion Results → Recalculate Marks and Symbols**.
+To force ADAM to calculate a YTD result, you can visit **Reporting → Promotion Results → Recalculate Report Marks and Symbols**.
 
 ![The Recalculate Report Marks and Symbols page, showing the Reporting Period and Grade lists and the Recalculate button](assets/screenshots/aggregated-results/aggregated-results-17.png)
 

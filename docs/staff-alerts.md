@@ -57,7 +57,7 @@ Each row of the table shows:
 -   **Recipients:** who receives it. See [Who Receives It](#who-receives-it).
 -   **Options:** what the copy looks for, such as the off-sport reason it watches.
 -   **Warnings:** anything that stops the copy from working, such as a deleted off-sport reason, a copy with nobody to send to, or a schedule with no send times.
--   **Lack the privilege:** how many of its recipients will not receive it, because they do not hold the permission the alert needs. See [The Permission a Recipient Needs](#the-permission-a-recipient-needs).
+-   **Lack the permission:** how many of its recipients will not receive it, because they do not hold the permission the alert needs. See [The Permission a Recipient Needs](#the-permission-a-recipient-needs).
 -   **Opted out:** how many staff members have stopped receiving it on their [My Alerts](#my-alerts) page. This is blank for an alert that staff cannot stop.
 -   **Last run:** when ADAM last checked the copy, or **Never**.
 -   **Delete**, for an alert that can have more than one copy.
@@ -129,7 +129,7 @@ Under **Who receives it**, choose the recipients. You can combine any of these, 
     A staff member reached by a role receives only the items for their own pupils. A coach chosen through **Subject teachers** is told only about the pupils they coach.
 -   **Staff members:** named staff. They receive every item.
 -   **Staff groups:** everyone in the [staff permission group](security-administration-for-staff.md#security-administration-for-staff) when the alert is sent. They receive every item.
--   **Staff with a privilege:** everyone who holds any of the chosen permissions when the alert is sent. They receive every item.
+-   **Staff with a permission:** everyone who holds any of the chosen permissions when the alert is sent. They receive every item.
 -   **Email addresses:** one address per line, for a shared mailbox or somebody who is not on the staff. These addresses receive every item by email, and ADAM does not check them against permissions.
 -   **Site administrator:** the address in the **System Admin’s Email** site setting.
 
@@ -195,7 +195,7 @@ In a year without 29 February, a pupil born on 29 February is listed on 28 Febru
 The birthday alert is managed with the **Manage all staff alerts** permission. Unlike the other two alerts, a staff member can stop receiving it on their [My Alerts](#stopping-an-alert) page. Each birthday email to a staff member ends with a link to that page.
 
 > [!NOTE]
-> The **Receive birthday alert messages** permission, under **Site Admin → Birthdays**, does nothing on its own any more. When the birthday settings moved, ADAM chose **Staff with a privilege: Receive birthday alert messages** as the recipients of the birthday alert, so the staff who held it still receive the alert. You can change the recipients like those of any other copy.
+> The **Receive birthday alert messages** permission, under **Site Admin → Birthdays**, does nothing on its own any more. When the birthday settings moved, ADAM chose **Staff with the permission Receive birthday alert messages** as the recipients of the birthday alert, so the staff who held it still receive the alert. You can change the recipients like those of any other copy.
 
 ## Absentee Alerts
 
@@ -284,7 +284,7 @@ The alert is sent at set times on the days you choose. If nothing was added to t
 The school event log alert is managed with the **Manage all staff alerts** permission. Like the birthday alert, a staff member can stop receiving it on their [My Alerts](#stopping-an-alert) page.
 
 > [!NOTE]
-> The **Receive daily log by email** permission now chooses the recipients of this alert: when it moved, ADAM chose **Staff with a privilege: Receive daily log by email** as its recipients, so the staff who held it still receive the log. You can change the recipients like those of any other copy.
+> The **Receive daily log by email** permission now chooses the recipients of this alert: when it moved, ADAM chose **Staff with the permission Receive daily log by email** as its recipients, so the staff who held it still receive the log. You can change the recipients like those of any other copy.
 
 ## Family and Staff Detail Updates
 
@@ -381,7 +381,7 @@ The text above and below the list in each alert, and the subject of the email, c
 | **Staff Alerts** | **Change Log Alert** | Change log alerts |
 | **Staff** | **Pending Leave Approval Notification - Staff** | Both leave approval alerts |
 | **Staff Alerts** | **Staff Alert Not Delivered (to Administrator)** | The notice that a copy reached nobody or failed |
-| **Staff Alerts** | **Staff Alert Privilege Review (to Administrator)** | The notice listing staff who stopped receiving a copy |
+| **Staff Alerts** | **Staff Alert Permission Review (to Administrator)** | The notice listing staff who stopped receiving a copy |
 
 Every copy of an alert uses the same template. Two merge codes tell the copies apart: `{copyname}`, the name of the copy, and `{count}`, the number of items in the alert. See [Email Message Templates](email-message-templates.md#email-message-templates) for how to change a template.
 

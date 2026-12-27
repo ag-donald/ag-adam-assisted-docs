@@ -71,7 +71,7 @@ This endpoint takes no parameters.
 |---|---|
 | `type` | `family` for a parent, or `pupil`. |
 | `id` | The identifier of the family or the pupil. |
-| `name` | For a family, the title and name of its primary parent, whichever parent approved the app. For a pupil, their first and last names. |
+| `name` | For a family, the title and name of the parent who approved the app, whether that is the first or the second parent. For a pupil, their first and last names. |
 | `grade` | Only for a pupil. The grade as a number, or `null`. |
 
 The answer does not list a family’s children. Use [Portal/pupils:get](#portalpupilsget) for that.
@@ -1172,7 +1172,7 @@ GET /api/portal/calendarsubscription/<pupil>
 
 | Property | Description |
 |---|---|
-| `subscription_link` | The link, or `null` when ADAM could not create one. |
+| `subscription_link` | The link. It is `null` until somebody has opened the timetable page in the portal once, because that page creates the link. |
 
 Anyone who has the link can read the pupil’s calendar, so treat it like a password.
 
@@ -2302,7 +2302,7 @@ This endpoint takes no parameters.
 | `text` | The agreement without formatting. |
 | `response` | The answer given, or `null`. |
 | `status` | `Responded`, `Seen`, `Unseen` or `Cleared` (rescinded), or `null` when the person has not opened the agreement yet. |
-| `responded` | The date and time that the person was first shown the agreement, or `null`. |
+| `responded` | The date and time that the person responded. Until they respond, it is the time that they were first shown the agreement, or `null` when they have not seen it. |
 
 For a parent, the list has the family’s current and past agreements, starting from when the portal first showed each one to the family. For a pupil, it has only the agreements that still need an answer.
 

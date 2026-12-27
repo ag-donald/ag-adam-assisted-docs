@@ -20,7 +20,7 @@ Connected apps do not use the API tokens described in [API Access to ADAM](api-a
 | How long it lasts | Until the school deletes or suspends it | One hour, renewed by the app |
 | Can it change information | Yes, with the right resources | No |
 
-An API token has no parent or pupil behind it, so it cannot read anybody’s portal. The **Resources** list on **Manage API Tokens** includes the `portal/` endpoints and `profile/me:get`, but do not select them for a token. Connect an app instead.
+An API token has no parent or pupil behind it, so it cannot read anybody’s portal. For this reason, the **Resources** list on **Manage API Tokens** does not offer the `portal/` endpoints or `profile/me:get`. Connect an app instead.
 
 ## What the School Must Switch On
 

@@ -51,7 +51,7 @@ An event may be open only to families with a child in certain classes. If none o
 
 1.  Under **Sign Up for Other Events**, click the event’s bar to open it.
 2.  Find the appointment you want and click **sign up** in the **Actions** column.
-3.  ADAM shows the message “Your family is booked for this appointment.” and the appointment appears under **Your family’s sign-ups**.
+3.  ADAM shows the message “Your family is booked for this appointment.” and the appointment appears under **Your family’s sign-ups**. If ADAM cannot make the booking, it says why instead, for example “This appointment is full.” or “Bookings for this appointment are closed.”
 
 You do not choose a child when you book. The booking is for your family, and the school can see which of your children it concerns.
 
@@ -127,7 +127,7 @@ An event may be open only to pupils in certain classes. If you are not in one of
 
 1.  Under **Sign Up for Other Events**, click the event’s bar to open it.
 2.  Find the appointment you want and click **sign up** in the **Actions** column.
-3.  The page reloads. Check that the appointment now appears under **Signed Up Events for** your name. If someone else took the last place just before you clicked, ADAM does not book you, and the **Booking** column reads “Bookings are closed: this appointment has been filled.”
+3.  The page reloads. Check that the appointment now appears under **Signed Up Events for** your name. If ADAM cannot sign you up, a message at the top of the page says why. For example, if someone else took the last place just before you clicked, it says “This appointment is full.”
 
 ### How Many Appointments You May Book
 
