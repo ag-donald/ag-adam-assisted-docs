@@ -136,7 +136,9 @@ None of the old questions is required until you edit it and set **An answer is r
 
 Type `^n` in a question where the name of the person it is about should appear. A pupil’s first name is used, so “How often is ^n’s homework done?” becomes “How often is Ayanda’s homework done?”. For a member of staff, the title and full name are used.
 
-The results cover many people at once, so they show the question with `^n` still in it. Do not use `^n` in a survey, which is about nobody: the name is left out.
+The results show the same name. When they combine answers about several people, there is no single name to show, so the question says “this person” instead. The name is always that of the person the question is about, never of the person who answered it.
+
+Do not use `^n` in a survey, which is about nobody: the name is left out.
 
 ### Changing the Questions Later
 
