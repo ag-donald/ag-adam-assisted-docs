@@ -13,7 +13,7 @@
       Page heading to the Save this questionnaire button
     padding: 8
   setup: >
-    None.
+    The form was filled in for a made-up anonymous staff survey and never saved.
   revert: none
 
 - image: questionnaire-module-02.png
