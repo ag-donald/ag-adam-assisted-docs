@@ -251,12 +251,13 @@
   revert: none
 
 - image: questionnaire-module-13.png
-  captured: 2026-12-26
+  captured: 2026-12-27
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM origin/development
-    b2f9eba5; database built by `php adam browser:database`, which holds
-    only a made-up school and no school's data)
+    browser.localhost:8125 in a cloud container (ADAM branch
+    claude/project-thread-yzevz4 at 0cb533fa; database built by
+    `php adam browser:database`, which holds only a made-up school and no
+    school's data)
   path: A pupil’s profile → Questionnaires, after two teachers had answered
   frame:
     mode: span
