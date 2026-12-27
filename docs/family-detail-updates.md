@@ -162,6 +162,18 @@ The family portal shows a dismissible banner above every page when:
 
 Each banner is tied to the specific submission, so dismissing one will not suppress a later one.
 
+#### Withdrawing an update
+
+A parent who made a mistake can take back a required update for ten minutes after sending it, as long as the school has not reviewed any part of it. For that time, a banner at the top of the page asks **Did you make a mistake in your changes?**
+
+1.  Click on **Withdraw and correct my changes** in the banner.
+2.  The **Withdraw Your Changes** page opens. Click on **Withdraw and correct my changes**. ADAM may first ask the parent to [confirm their identity](#re-authentication-gate).
+3.  The form opens again with the answers that the parent gave. Correct them and send the form again.
+
+After ten minutes, or once the school has reviewed any of the changes, the parent can no longer withdraw the update. They can still send new changes.
+
+If a staff member has the review page open while the parent withdraws the update, the staff member can no longer save decisions on it.
+
 #### The magic-link backstop
 
 The courtesy magic-link email continues to work for families who do not log in to the portal. Parents receive an email similar to this:

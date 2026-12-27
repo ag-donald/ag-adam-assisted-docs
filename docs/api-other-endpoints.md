@@ -406,7 +406,7 @@ GET /api/staff/image/<staff_id>
 GET /api/reporting/staff/image/123
 ```
 
-Unlike other API calls, this will return an image file and not a JSON object. The image type will be specified by the response’s Content-Type header, but will almost certainly be a JPG image. A response code of 404 suggests that the image does not exist.
+Unlike other API calls, this will return an image file and not a JSON object. The image is always in PNG format, and the response’s `Content-Type` header is `image/png`. A response code of 404 suggests that the image does not exist.
 
 ### TableFields/fields:get
 

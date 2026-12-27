@@ -18,6 +18,8 @@ It is important that the cron service runs regularly. If it has not run for 10 m
 
 The warning is shown to [site administrators](security-administration-for-staff.md#site-administrator-users), and to staff who have the **See Site Warning Messages** permission (**Site Admin**). It goes away by itself once the cron service runs again.
 
+If the cron service has never run on the server, the card says “It appears that the *cron* service has not run on this server. Has it been set up correctly?” See [Setting up the Cron Service](#setting-up-the-cron-service).
+
 If you see the warning:
 
 1.  Check whether ADAM is in [Maintenance Mode](server-setup-and-configuration.md#maintenance-mode). The cron service does no work during Maintenance Mode.

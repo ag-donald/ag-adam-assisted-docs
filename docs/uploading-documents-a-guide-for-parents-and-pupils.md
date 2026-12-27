@@ -64,13 +64,13 @@ If you upload a file of another kind, ADAM does not save it. It shows a message 
 
 ### If the File Is Too Large
 
-Each document has a size limit, set by the school. If you choose a file that is larger than the limit, ADAM may warn you straight away with a message titled **Document is too large.** that tells you the limit in MB:
+Each document has a size limit, set by the school. If you choose a file that is larger than the limit, ADAM warns you straight away with a message titled **Document is too large.** that tells you the limit in MB:
 
 ![A Document is too large message saying a limit of 5 MB has been specified for this document, with an Okay button](assets/screenshots/document-repository/document-repository-10.png)
 
 Click **Okay**. The upload button for that box is now greyed out and reads **Documents too large...** until you fix the problem. To fix it, click **Choose file** again and choose a smaller file. In some browsers, you can also click **Cancel** in the window that opens to clear the file without choosing another one.
 
-If ADAM does not warn you straight away, it checks the size when you click the upload button. A file that is too large is not saved, and ADAM shows a message naming the document, followed by *The file was too large. A limit of … MB was set.*
+ADAM checks the size again when you click the upload button. A file that is too large is not saved, and ADAM shows a message naming the document, followed by *The file was too large. A limit of … MB was set.*
 
 > [!NOTE]
 > If one file in a box is rejected, the other files that you chose in the same box are still uploaded. Check the messages at the top of the page to see which files arrived.

@@ -91,15 +91,6 @@ nothing is outstanding there.
 
 ---
 
-## Medical Module — consultation form width (`docs/medical-module.md`)
-
-`medical-module-15.png` shows the consultation form cut off on the right at 900px. Recapture it when
-ADAM's layout changes (ADAM's `TODO.md`, “Medical consultations: the form does not fit a narrower
-window”). The setup is in `docs/assets/screenshots/medical-module/captures.yml`. Check `-17` (the off
-sport list, 1340px wide) at the same time.
-
----
-
 ## Debugging and Error Logging — a cron report (`docs/debugging-and-error-logging.md`)
 
 ### 1. `debugging-and-error-logging-02.png` — a cron report, open
@@ -169,8 +160,7 @@ each folder's `captures.yml`: `medical-module-09.png`, `online-agreements-09.png
 
 Neither image is used any more. Both show goals that ADAM filled in by itself, with an “automatically
 set by ADAM” note. ADAM no longer writes that note: it suggests a value beside each subject instead.
-It still fills in every goal with 60 (ADAM's `TODO.md`, “Goal setting: every goal opens at 60, and
-smaller faults”).
+A goal now starts empty.
 Recapture both, keeping the filenames, and place them in
 `docs/goal-setting-a-guide-for-pupils-and-parents.md`:
 
@@ -186,7 +176,7 @@ Recapture both, keeping the filenames, and place them in
 set the pupil’s grade to set goals in **Edit reporting period**, and open a **Capture Goals (for
 pupils)** time frame in **Edit reporting period timeframes**. Use a pupil whose permission group
 grants **Capture academic goals** to pupils. Opening the page creates a goal row for each of that
-pupil’s subjects, each set to 60, and goals cannot be removed from a reporting period once added (see the warning in
+pupil’s subjects, and goals cannot be removed from a reporting period once added (see the warning in
 *Choosing Which Grades Should Set Goals*), so use one pupil and say which in `captures.yml`. Close
 the time frame and reset the grade setting afterwards.
 
@@ -400,11 +390,6 @@ old screens. Recapture each on the screenshot site under the same file name.
 - `roll-calls-13.png` (*Configuring Roll Calls*): the **Roll Call** heading on the **Attendance**
   tab now starts with **Cron interval (minutes)** and ends with **Reason to show for Leaves** and
   **Reason to show for Off Sport**. The image has none of the three.
-- `goal-setting-01.png` (*Permissions required for Goal Setting*): says “privilege” where ADAM now
-  says “permission”. Wait until ADAM corrects the **View academic goals** help text (ADAM's
-  `TODO.md`, “Goal setting: every goal opens at 60, and smaller faults”), or the new image will show
-  the misleading description.
-
 ## Pictures that still say “privilege”
 
 ADAM says “permission” wherever it used to say “privilege” (issue 115). These images still show the
@@ -413,16 +398,14 @@ old wording. Recapture each on the screenshot site under the same file name.
 - `sms-services-10.png` says **Edit Messaging Privileges** and “security group”. It needs a second
   messaging module, such as ZoomConnect, switched on in the site settings. Saving the site settings
   emails the administrators, so ask the user first. Its alt text must change with it.
-- `staff-alerts-01.png` and `-03.png` match ADAM, which still says “privilege” on these screens. Wait
-  until ADAM changes them (ADAM's `TODO.md`, “"Privilege" is still on some screens, and other wording
-  faults”).
+- `staff-alerts-01.png` and `-03.png` still say “privilege”. ADAM's `development` now says
+  “permission” on these screens (issue 205). The setup is in
+  `docs/assets/screenshots/staff-alerts/captures.yml`.
 - In these, only the profile's section bar has the old word. Recapture each when its page is next
   worked on: `enrolment-process-08`, `-16` and `-20`, `year-end-functions-02`,
   `family-detail-updates-02`, `profile-overview-customisation-11`, `promotion-requirements-01`,
   `pupil-comments-03`, `pupil-information-07`, `tags-for-pupils-families-and-staff-04`, `-07` and
   `-08`, and `name-pronunciations-08`.
-
-`goal-setting-01.png` is listed above.
 
 ---
 
@@ -455,8 +438,7 @@ change it with the picture.
   happens. `-15` repeats the `-10`/`-13` crop and has no Examinations section. `-29` shows an existing
   assessment where the text describes a new one.
 - **Medical Module:** `-02` and `-06` say **Add new Medical Examination Type/Metric**; the text says
-  **Add**. `-03`'s help text says staff instructions appear on the form, which the page's warning
-  denies. `-07` says **Options for Choice**.
+  **Add**. `-07` says **Options for Choice**.
 - **Moodle Integration:** `-02` sets the course category to “Academic”; the running example says
   “Subject Resources”.
 - **Online Applications:** `-01` lists five email templates; the text lists eight.
@@ -561,27 +543,3 @@ The settings side is already done and needs no repeating: **Birthdays visible in
 Two pupils genuinely have a birthday today, so no date of birth needs moving — but note that the two
 with birthdays are **Yasmin Butcher** and **Coral Till**, in other families, which is exactly why the
 school-wide scope matters for this image.
-
-## Document Repository API Permissions — the category grid (`docs/api-access-to-adam.md`)
-
-Recapture `api-access-to-adam-07.png` when ADAM indents subcategories in the grid (ADAM's `TODO.md`,
-“Document Repository API permissions: subcategories are not indented”), and remove the sentence that
-says the grid does not indent them. The setup is in
-`docs/assets/screenshots/api-access-to-adam/captures.yml`.
-
----
-
-## Promotion Requirements History — the requirements in force (`docs/promotion-requirements.md`)
-
-Waits for ADAM to name DBE subjects correctly in the history (ADAM's `TODO.md`, “Promotion
-requirements: the history names the wrong DBE subjects, and two defaults miss two subjects”).
-
-### `promotion-requirements-16.png` — the requirements in force at the end of a period
-
-**Administration → Academic Administration → Edit promotion requirements → History of changes**,
-choose a reporting period whose last day is on or after the start of the history, and click on
-**Show requirements in force**. Frame the period list and button, the “In force at the end of …”
-heading, the paragraph under it, and the first decision with its result, grades and rule lines.
-Check that the rule lines name the same subjects as the decision’s rule editor. Place it in
-`docs/promotion-requirements.md` under **The requirements in force at the end of a reporting
-period**, after the numbered steps.

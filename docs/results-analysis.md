@@ -80,7 +80,7 @@ Click **Next**. The summary opens in a new tab or window, so the form stays open
 
 The heading names the grade and the reporting period, for example “Reporting Period Summary of Results: Grade 10: College Trinity Term 2026”. The summary counts the pupils who were in the grade on the last day of the reporting period and who have an aggregate for that period. A pupil without an aggregate is left out of every part of the summary. The summary uses the results as they are now, whether or not the reports have been published.
 
-![The results summary for Grade 10, with a Term Results Distribution bar graph of pupils in each ten-point band, a table of Promotion Decision and Number of Pupils, and the View the full promotions report link](assets/screenshots/results-analysis/results-analysis-03.png)
+![The results summary for Grade 8, with a Term Results Distribution bar graph of pupils in each ten-point band, a table of Promotion Decision and Number of Pupils, and the View the full promotions report link](assets/screenshots/results-analysis/results-analysis-03.png)
 
 #### Results distribution
 
@@ -107,7 +107,7 @@ A pupil is listed when their position changed by at least a tenth of the number 
 
 Each row shows the **Pupil**, their **Class** in the reporting period, and the number of **Positions** they moved. The class is the pupil’s class in the school’s default class subject, usually a register or form class.
 
-ADAM shows this table only when at least two pupils dropped, or at least two pupils improved, by that many positions.
+ADAM shows this table when at least one pupil dropped or improved by that many positions.
 
 #### Failures and distinctions
 

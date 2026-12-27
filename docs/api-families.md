@@ -154,7 +154,7 @@ On success, the **data** attribute contains the updated email address record, wi
 - `email_address`: the email address.
 - `email_description`: the description of the email address.
 - `email_maillog`: `Yes` or `No`.
-- `email_modify`: the date and time the record was last changed.
+- `email_modify`: the date and time the record was last changed, in ISO 8601 format and in UTC, as in [Families/email:get](#familiesemailget).
 
 Response codes:
 

@@ -22,9 +22,11 @@ The log is a table with the newest entry at the top. These columns are the usefu
 | --- | --- |
 | **error\_level** | How serious the entry is. From least to most serious, the levels are Debug, Info, Notice, Warning, Error, Critical, Alert and Emergency. |
 | **error\_page\_request\_id** | The number of the page request during which the error happened. It is 0 when the error did not come from a page, for example when it came from the cron service. |
+| **error\_user\_id** | The number of the user who was logged in. It is 0 when nobody was. |
 | **error\_time** | When the error happened. |
 | **error\_page** | The file and line in ADAM’s code that made the entry. |
 | **error\_text** | The message itself. Only the first 1,000 characters are shown. You may need to scroll to the right to see it. |
+| **error\_trace** | The steps in ADAM’s code that led to the entry. It is meant for the Helpdesk. |
 
 Not every entry is a fault that needs attention. Many notices and warnings are there only to help the Helpdesk.
 
@@ -58,7 +60,7 @@ The links above the table open other pages that help to find a fault:
 -   **SQL interface** is for use with the ADAM Helpdesk only.
 -   **Verify Installation** checks the server and its settings, and marks anything that needs attention. The **Server information** option in the menu opens the same page.
 
-Everyone who can open the error log sees these links. The cron log needs [its own permission](#permissions), and the other pages open only for site administrators.
+You see only the links that you can use. **Cron logs** is shown to staff who have [permission to view the cron log](#permissions). **Backups**, **PageLog tracer**, **SQL interface** and **Verify Installation** are shown only to site administrators.
 
 ### How Long Entries Are Kept
 
@@ -71,7 +73,7 @@ To keep entries for a shorter or longer time, navigate to **Administration → S
 The **TRUNCATE ERROR LOG** button, below the table, deletes every entry in the error log. Only staff with [permission to do so](#permissions) see it.
 
 > [!WARNING]
-> ADAM does not ask you to confirm, and the entries cannot be brought back from this page. The button ignores the filters: it deletes the whole log, not only the entries that are showing.
+> The entries cannot be brought back. ADAM asks you to confirm first. The button ignores the filters: it deletes the whole log, not only the entries that are showing.
 
 There is seldom a reason to clear the log, because ADAM removes old entries by itself. Do not clear it while the Helpdesk is investigating a fault.
 

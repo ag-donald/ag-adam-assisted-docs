@@ -17,3 +17,21 @@
   note: >
     Recaptured because ADAM says "permission" where the old picture said
     "privilege". The list now includes Manage Goal Strategies.
+- image: goal-setting-01.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Manage permissions groups → permissions (Full Access group)
+  frame:
+    mode: span
+    selectors: >
+      The Academic Goal Setting heading and its two permissions
+    padding: 8
+  setup: >
+    Capture academic goals ticked for Pupils only, and View academic goals
+    for both; not saved.
+  revert: none

@@ -126,6 +126,75 @@ A version can also be removed when it is safe to do so. A trash icon appears in 
 
 As when editing a class, moving a change into a reporting period whose reports have already been published requires the “**Edit class details within closed reporting periods**” permission.
 
+## Staged classes for next year
+
+Staged classes let you plan next year’s classes before the [year-end roll-over](year-end-functions.md). They are kept apart from the real classes: teachers, pupils and parents do not see them. After the roll-over, you create the real classes from them. Using staged classes is optional.
+
+Navigate to **Classes → Class Administration → Staged classes for next year**.
+
+![The Staged Classes page for next year, with links to add a class, copy this year’s classes, print all the class lists and create real classes, above a table of four classes with their number of pupils and Real class column](assets/screenshots/class-management/class-management-07.png)
+
+Anybody who may add classes can stage them. If you may add only your own classes, or only classes in subjects that you head, you can stage only those.
+
+### Copying this year’s classes
+
+This is the quickest way to start, one grade at a time:
+
+1.  Click on **Copy this year’s classes**.
+2.  Choose the grade that the classes are in now, and click on **Show classes**.
+3.  Choose the **Classes** to copy.
+4.  Under **How to copy them**, choose what happens to the grade and the pupils:
+    -   **Move the class up a grade and keep its pupils**
+    -   **Move the class up a grade without pupils**
+    -   **Keep the class in the same grade without pupils**
+5.  If the classes keep their pupils, check **Keep pupils with these statuses**. **Current Enrolment** is chosen to begin with, so pupils who have given notice are left out. Pupils who finish school this year are always left out.
+6.  Click on **Copy classes**.
+
+ADAM does not copy the same class twice, and it does not copy a class that would move past the last grade.
+
+![The Copy Classes form for Grade 8, with four classes selected, three choices under How to copy them, and Current Enrolment selected under Keep pupils with these statuses](assets/screenshots/class-management/class-management-08.png)
+
+### Adding a staged class
+
+To plan a class that does not exist this year, click on **Add a staged class**. The fields are the same as those for [a new class](#creating-a-new-class), except that there are no teaching assistants. Add those to the real class later.
+
+### Choosing the pupils
+
+Click on the name of a staged class to see its pupils. To add more:
+
+1.  Under **Add pupils**, choose the grade that the pupils will be in next year, and their **Registration statuses**. To include applicants, choose a status for them, such as the one for those who have accepted a place.
+2.  Click on **Show pupils**.
+3.  Choose the pupils and click on **Add pupils**.
+
+Pupils who are due to graduate, and applicants who start in a later year, are not in the list.
+
+To take a pupil out, click on **Remove** next to their name.
+
+![The page of one staged class, with links to edit it, print its list and email its pupils and families, a table of its pupils with Remove buttons, and the Add pupils form](assets/screenshots/class-management/class-management-09.png)
+
+> [!WARNING]
+> A pupil can be in more than one staged class of the same subject, and ADAM warns you about it. Only one is kept when the real classes are created: the class that the pupil was added to **last**.
+
+### Printing and emailing the lists
+
+-   **Print all the class lists** on the first page, or **Print the class list** on the page of one class, opens a [scratch list](scratch-lists.md#scratch-lists) of the pupils. This needs the permission for class scratch lists.
+-   **Email the pupils and families** opens the [Messaging Centre](messaging-centre.md#messaging-centre) with the pupils of the class. This needs permission to use the Messaging Centre. Applicants are listed only if you may send messages to applicants.
+
+### Creating the real classes
+
+You can do this only once the roll-over into the new year has been done.
+
+1.  On the **Staged classes for next year** page, click on **Create real classes**.
+2.  Choose the staged classes and click on **Create real classes**.
+
+ADAM creates each class and enrols its pupils:
+
+-   If a class with the same subject, grade and description already exists, ADAM does not make a second one. The pupils join that class, and those already in it stay.
+-   A pupil who is in another class of the same subject is moved out of it.
+-   Pupils without a current registration status, such as applicants who have not been enrolled yet, are left out, and ADAM names them. Use **Create real classes** again once they are enrolled.
+
+The **Real class** column on the first page shows which classes have been created, and how many pupils still have to be enrolled in each. Once a real class exists, change its details there and not in the staged class.
+
 ## Deleting a class
 
 Please follow the same instructions for “Editing an existing class”. On the editing screen, at the bottom, there will be a button to “DELETE CLASS”. Clicking on this will confirm that you are sure you want to continue. Clicking on “Yes, delete this class” will result in the class being deleted and all pupils will be un-enrolled from it.

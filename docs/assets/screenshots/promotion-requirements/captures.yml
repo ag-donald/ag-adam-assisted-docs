@@ -274,3 +274,23 @@
     matches chosen" and "Add all 30 matches", where the 2026-12-07 capture
     read "matchs". The tick boxes did not change size after phinor/adam
     530c7be6.
+- image: promotion-requirements-16.png
+  captured: 2026-12-27
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    4a47f012; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Edit promotion requirements → History of changes → Show requirements in
+    force
+  frame:
+    mode: span
+    selectors: >
+      The period list to the Life Orientation rule of the first decision
+    padding: 8
+  setup: >
+    The eight decisions without rules were disabled, and Promoted (Bachelor
+    - DBE Codes) and Promoted (Diploma - DBE Codes) enabled, through ADAM's
+    own page.
+  revert: none

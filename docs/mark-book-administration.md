@@ -465,7 +465,7 @@ Once you’ve scanned the barcode, a mark entry screen will appear for one pupil
 
 Mostly, ADAM will automatically recalculate the term mark for a particular subject based on the assessment results. This is done whenever the assessment results change. However, there are some circumstances where this recalculation might not happen or do not automatically recalculate. This seems to happen erratically and we have not yet identified the circumstances under which the results are not automatically recalculated. However, it does appear to happen very infrequently.
 
-To force ADAM to recalculate the mark book results, you can navigate to **Reporting → Promotion Results → Recalculate Marks and Symbols**.
+To force ADAM to recalculate the mark book results, you can navigate to **Reporting → Promotion Results → Recalculate Report Marks and Symbols**.
 
 ADAM will ask you to confirm a reporting period and a Grade, and then proceed to recalculate the results.
 

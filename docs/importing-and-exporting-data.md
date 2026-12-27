@@ -40,6 +40,14 @@ Importing data from CSV can be a great time saver is there is lots of informatio
 
 Importing needs the **Allow importing of data to the database** permission, which is on the **Database Admin** tab under the **Import and Export** heading when [changing the permissions of a group](security-administration-for-staff.md#changing-the-permissions-of-a-group).
 
+That permission is not enough by itself. You also need the permissions that ADAM asks for when the same information is added or edited by hand:
+
+-   to insert new records, the permission to add that kind of record;
+-   to update existing records, the permission to edit it;
+-   to do both, both permissions. The **Classes** import always needs both.
+
+The **Data** list shows only the kinds of data that you may import. If you may import none of them, ADAM shows a message in place of the form. If you choose an operation that you may not do, nothing is imported, and the message names the permissions that you still need.
+
 > [!WARNING]
 > Please pay careful attention to the formatting of numbers and dates in Excel before saving and importing the CSV file. Excel will do things such as reformat ID numbers, drop the leading 0s from phone numbers and so on. **It is strongly suggested that, once you have downloaded your export, that you make a copy of this file before starting to edit the contents.** In this way, you can always revert changes by importing the file you exported.
 
@@ -297,7 +305,7 @@ Navigate to **Administration → Absentees → Edit the absentee reasons**. Clic
 
 ## Importing Classes and Class Registrations
 
-The **Classes** import creates classes and puts pupils into them from one file. Each row of the file names one pupil and describes the class that pupil belongs in. ADAM looks for an existing class that matches the description. If it finds exactly one, it adds the pupil to that class. If it finds none, it creates the class first and then adds the pupil. Schools use this at the start of a year, or when they move to ADAM, to load class lists without adding each class by hand.
+The **Classes** import creates classes and puts pupils into them from one file. Each row of the file names one pupil and describes the class that pupil belongs in. ADAM looks for an existing class that matches the description. If it finds exactly one, it adds the pupil to that class. If it finds none, it creates the class first and then adds the pupil. If it finds more than one, it skips the row. Schools use this at the start of a year, or when they move to ADAM, to load class lists without adding each class by hand.
 
 To run it, follow the steps in [Performing the Import](#performing-the-import) and choose **Classes** in the **Data** list. The **Import operation type** and **Create records for unknown IDs** options have no effect on this import: ADAM always matches or creates classes as described in [Structuring the classes file](#structuring-the-classes-file).
 
@@ -308,7 +316,7 @@ To run it, follow the steps in [Performing the Import](#performing-the-import) a
 
 The first row holds the column names. The columns can be in any order. ADAM ignores every column that is not a pupil column or a class column, including the columns whose heading starts with `#`.
 
-**One pupil column.** This column identifies the pupil on each row. `pupil_id` or `pupil_admin` are the usual choices. Include only one column from the pupil record: if the file has more than one, ADAM uses the last of them to find the pupil. If two pupils have the same value, ADAM uses the pupil who was added to ADAM first. Rows whose pupil ADAM cannot find are skipped and counted in the result.
+**One pupil column.** This column identifies the pupil on each row. `pupil_id` or `pupil_admin` are the usual choices. Include only one column from the pupil record. If the file has more than one, ADAM uses `pupil_id` if it is there, and otherwise `pupil_admin`. If two pupils have the same value, ADAM uses the pupil who was added to ADAM first. Rows whose pupil ADAM cannot find are skipped and counted in the result.
 
 Without a pupil column, the import stops and the **Job result** reads: “The job did not complete successfully: I need a field to search for pupil. pupil\_id or pupil\_admin are normally great choices.”
 
@@ -325,12 +333,12 @@ Without a pupil column, the import stops and the **Job result** reads: “The jo
 
     These columns are also optional when ADAM creates a class: `class_language_id` (the **Language Of Teaching and Learning**, using the [language codes](appendix-a-import-and-export-codes.md#language-codes)), `class_venue` (**Teaching Venue(s)**), `class_teachingtime` (**Teaching Time**, in minutes per week) and `class_teacherreporttext` (**Reporting Teacher**). The fields are described in [Creating a new class](class-management.md#creating-a-new-class).
 
-    A row that matches no class, and that lacks one of the four required columns, names a subject that is not current, or names a staff member who has left the school, is skipped. The result does not mention these rows.
+    A row that matches no class, and that lacks one of the four required columns, names a subject that is not current, or names a staff member who has left the school, is skipped. The result says how many rows were skipped for this reason.
 
 Rows that describe the same class are grouped: ADAM creates the class once and adds every pupil on those rows to it.
 
 > [!WARNING]
-> **Describe each class completely.** If the class columns match more than one existing class, ADAM treats that as no match and creates another class. For example, a file with only `class_subject_id` and `class_description` creates a duplicate class when Grade 8 and Grade 10 Mathematics each already have an “A” class. Adding `class_gradeyear` tells them apart. Use `class_id` for classes that already exist.
+> **Describe each class completely.** If the class columns match more than one existing class, ADAM cannot tell which one you mean. It skips the row, and the result says so. For example, a file with only `class_subject_id` and `class_description` matches two classes when Grade 8 and Grade 10 Mathematics each have an “A” class. Adding `class_gradeyear` tells them apart. Use `class_id` for classes that already exist.
 
 ### What happens to each pupil
 
@@ -354,6 +362,15 @@ This file describes two academic Grade 10 classes of subject 12. It puts the fir
 
 ### After the classes import
 
-When the import finishes, the **Job result** on the **Queue Monitor** page gives a summary such as “Enrolled 412 pupils. Classes: 18 created, 3 matched. Skipped 2 unknown pupils.” The last sentence appears only when some pupils could not be found.
+When the import finishes, the **Job result** on the **Queue Monitor** page gives a summary such as “Enrolled 412 pupils. Classes: 18 created, 3 matched. Skipped 2 rows whose pupils were not found.”
 
-The number of enrolled pupils counts every row whose pupil and class ADAM found or created. It includes pupils that ADAM did not add because they are not current or are already in the class. To check the result, view the class lists.
+The number of enrolled pupils counts only the pupils whom ADAM really added to a class. The summary then says how many were left out, with a sentence for each reason that applies:
+
+-   the pupil was not found;
+-   the pupil is not current;
+-   the pupil is already in the class;
+-   the row matches more than one class;
+-   the class was not found and could not be created; or
+-   the pupil could not be enrolled.
+
+If rows were skipped, correct them in the file and import it again.

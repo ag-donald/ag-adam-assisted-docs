@@ -116,6 +116,8 @@ You are done. Two-factor authentication now protects your account.
 4. Type the six digits shown next to ADAM.
 5. Click on **Authenticate**.
 
+You have 15 minutes to type the code. After that, start again from the login page.
+
 ADAM never sends you this code. You always get it from the app on your phone.
 
 ## Recovery codes

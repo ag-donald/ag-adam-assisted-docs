@@ -42,10 +42,7 @@ The **Applicants** audience is a special case: applicants do not log in to ADAM,
 
 The next two fields determine whether acceptance is required and which responses are acceptable. If “**Acceptance Required**” is set to “Yes”, then ADAM provides a single button for the user to click on which reads “I agree to the conditions stated above.” If this option is set to “No”, then an additional button is shown which reads “I DO NOT agree to the conditions stated above.”
 
-However, should the second option be set to “No”, ADAM will also consider the possible responses listed in the next box: “**Acceptable Responses**”. These should be listed one-per-line. There can be as many as you’d like. Note that the first option will appear as a bright blue button (the “default” option) and any others will appear as a light blue button. The first option, therefore, should be the one that you expect most of your audience to choose.
-
-> [!WARNING]
-> Leave **Acceptable Responses** empty for an agreement with the **Applicants** audience. Applicants always see the standard buttons. If “**Acceptance Required**” is “No” and you list other responses, ADAM does not save the applicant’s answer. It shows them the same agreement again, and they cannot reach the application form.
+However, should the second option be set to “No”, ADAM will also consider the possible responses listed in the next box: “**Acceptable Responses**”. These should be listed one-per-line. There can be as many as you’d like. Note that the first option will appear as a bright blue button (the “default” option) and any others will appear as a light blue button. The first option, therefore, should be the one that you expect most of your audience to choose. These responses work for every audience, including **Applicants**.
 
 **Agreement is Rescindable** sets whether a parent may withdraw their family’s response later and respond again. The default is “No”. Parents see the **rescind response** link only when this is set to “Yes”. See [Rescission of Online Agreements](#rescission-of-online-agreements) below.
 

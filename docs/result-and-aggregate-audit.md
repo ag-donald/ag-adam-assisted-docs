@@ -23,7 +23,7 @@ Below the heading, the reporting periods that have something to audit are listed
 > [!NOTE]
 > The audit is available to any staff member who can see the pupil’s academic records: those with **View pupils’ academic records**, those with **View pupils’ academic records (teacher)** for the pupils they teach, and those with **View pupils’ academic records (default teacher)** for the pupils they teach in the default subject. It needs no further permission. In the menu, **subject progress graphs** appears only to staff with **View a Subject Progress Graph for a pupil**, and **academic transcript** only to staff with **View academic transcripts**. Parents and pupils cannot see these pages.
 
-The same menu can also be placed on the pupil’s profile overview with the **Academic Progress Menu** widget (see [Profile Overview Layouts](profile-overview-customisation.md#editing-the-blocks)). That widget is shown only to staff who also have **View a Subject Progress Graph for a pupil**.
+The same menu can also be placed on the pupil’s profile overview with the **Academic Progress Menu** widget (see [Profile Overview Layouts](profile-overview-customisation.md#editing-the-blocks)). That widget is shown to every member of staff who may see the pupil’s academic records.
 
 The audit used to be split over two pages. The result audit sat behind a **show result audit** link at the foot of the **assessment history** page, and the aggregate audit sat at the foot of the **aggregate and promotion history** page. Both are now on this page only.
 
@@ -148,7 +148,7 @@ Below the chart, one table explains each step of the calculation, starting with 
 
 A saved mark and a recalculated mark usually differ because something changed after the mark was saved: an assessment mark, a weighting, a calculation, or a subject’s aggregate settings.
 
-- To save the subject marks again, use **Reporting → Promotion Results → Recalculate Marks and Symbols**. See [Mark Book Results Recalculation](mark-book-administration.md#mark-book-results-recalculation).
+- To save the subject marks again, use **Reporting → Promotion Results → Recalculate Report Marks and Symbols**. See [Mark Book Results Recalculation](mark-book-administration.md#mark-book-results-recalculation).
 - To save the aggregates and promotion decisions again, use **Reporting → Promotion Results → Recalculate Aggregate and Promotions**. See [Recalculating promotion decisions](promotion-requirements.md#recalculating-promotion-decisions).
 
 A mark entered by hand on the report is not recalculated until the override is cancelled.

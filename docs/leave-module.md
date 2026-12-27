@@ -92,7 +92,7 @@ Some leaves can be configured to be taken only a limited number of times. These 
 > [!WARNING]
 > Note that if leave limits are not set for each pupil and for each leave type this will result in parents, staff and pupils being unable to apply for leaves of types where no limit has been set. In the same way pupils who have a balance of zero leaves for a particular type will not be allowed to request leaves of that type.
 
-Leave limits can be changed in one of two ways:
+You need either the **Modify Leave Limits by Subject** or the **Modify Leave Limits Globally** permission. Leave limits can be changed in one of two ways:
 
 1.  **Reset** - A hard reset of the number of leaves for a particular leave type. This can be used, for example, at the beginning of a term/semester/year to allocate an initial number of leaves to each pupil. Resetting leave limits in this way will overwrite the current leave balance for each pupil with a new predetermined value.
 2.  **Change** - This is a change in  the number of leaves relative to their total allowed leaves for a particular type. For example if pupils were allocated 3 overnight leaves at the beginning of a term/semester/year and each pupil has used a different number of leaves this method can be used to increase (or decrease) the number of available leaves for all pupils by a certain amount relative to their own balance.

@@ -33,7 +33,7 @@ The table has three columns:
 | ------ | ------- |
 | **When** | The date and time of the change. |
 | **Change** | A plain-language description – for example, a member being added or removed, a permission being granted or revoked, the group being renamed, disabled, or locked. A change to the group’s notes reads “Notes changed to:” followed by the new notes, or “Notes cleared”. |
-| **By** | The staff member who made the change. When ADAM made the change itself, with nobody signed in, the process that made it is named instead: **ADAM upgrade**, **ADAM scheduled task**, **ADAM command line** or **ADAM background job**. Such changes made before ADAM started naming the process are shown as **System**. |
+| **By** | The staff member who made the change. When ADAM made the change itself, with nobody signed in, the process that made it is named instead: **ADAM upgrade**, **ADAM scheduled task**, **ADAM command line** or **ADAM background job**. A change that nobody can be named for, such as one that ADAM made before it started naming the process, is shown as **Unknown (not attributed)**. |
 
 > [!TIP]
 > You can also reach a group's history directly from the group list. Navigate to **Administration → Staff Groups → Manage staff groups** and click the **history** (clock) icon next to a group. When you open the history this way, the **Back** button returns you to the group list rather than to the audit report.
@@ -65,7 +65,7 @@ The table lists every setting change, newest first:
 | **Setting** | The section and name of the setting that changed. |
 | **Old Value** | The value before the change. |
 | **New Value** | The value after the change. |
-| **Changed By** | The staff member who made the change, or the ADAM process that made it, as in the Group Change Audit. Changes ADAM made before it started naming the process are shown as **Unknown**. |
+| **Changed By** | The staff member who made the change, or the ADAM process that made it, as in the Group Change Audit. A change that nobody can be named for is shown as **Unknown (not attributed)**. |
 
 > [!WARNING]
 > Secret settings – such as passwords – are never written to the history, so their values are not exposed here.

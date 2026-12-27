@@ -312,7 +312,7 @@ A subject in a combined subject never counts on its own in that decision, even t
 
 Combined subjects belong to the decision they are made in, so different decisions can combine subjects differently. A combined subject needs at least two subjects, and every weight must be more than 0. A subject can belong to only one combined subject in a decision. ADAM does not save the decision until these are met.
 
-In a decision that uses DBE codes, two subjects linked to the same DBE subject count only once. To count a modular subject whose modules share one DBE code, combine its modules here.
+In a decision that uses DBE codes, two subjects linked to the same DBE subject count only once. ADAM uses the average of the pupil’s marks in them, weighted by the **Aggregate Weighting** in each subject’s [settings](subjects.md#editing-a-subject) and rounded to a whole percentage. If all of those weightings are 0, it uses the plain average. To give a modular subject’s modules other weights in this decision, combine them here.
 
 ## Applying a decision to every pupil
 
@@ -410,6 +410,8 @@ To see how the promotion requirements stood at the end of a reporting period:
 2. Choose the reporting period from the list at the top.
 3. Click on **Show requirements in force**.
 
+![The history page with Term 4 chosen and the Show requirements in force button, above In force at the end of Term 4, an explanation, and the first decision with its result, grades and rules](assets/screenshots/promotion-requirements/promotion-requirements-16.png)
+
 ADAM lists the decisions that were enabled at the end of the period’s last day, in the order ADAM checked them, each with its result, grades and rules.
 
 ADAM recalculates a pupil’s results whenever their marks change. A pupil’s result may therefore have been calculated against an earlier or a later version of the requirements than the one shown.
@@ -437,6 +439,9 @@ In these decisions:
 - **The Home Language subjects** are the eleven official languages at Home Language level.
 - **Two official languages** asks for one official language at 50% and a further one at 40%. The second language can be a First Additional Language or another Home Language.
 - **Other subjects** uses **All subjects** in **From**, and leaves out the official languages at Home Language and First Additional Language level, Mathematics, and the Technical Occupational subjects. A Second Additional Language counts as one of the other subjects. A Technical Occupational subject never does.
+
+> [!NOTE]
+> If your school loaded the default Senior or Intermediate Phase requirements some time ago, open the **Other subjects** rule and check its **Except** row. If **TO: Plumbing** and **TO: Maintenance** are not there, click on **+ Leave out subjects**, add both, and save. ADAM does not change this for you, because the requirements decide whether a pupil passes.
 
 #### Promoted (Senior Phase)
 

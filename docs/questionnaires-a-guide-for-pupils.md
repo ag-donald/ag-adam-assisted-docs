@@ -51,7 +51,7 @@ The message above the questions tells you.
 
 **If the questionnaire is not anonymous**, your name is kept with your answers. The member of staff who sent the questionnaire can see them, and so can staff who are allowed to read questionnaire results. ADAM does not show your answers to the classmates they are about. It does not show them to the teacher they are about either, unless that teacher sent the questionnaire or is allowed to read questionnaire results.
 
-**If the questionnaire is anonymous**, your answers are separated from your name when you submit them. After that, nobody can look up which answers were yours. The school can still see that you were asked, and whether you have answered. Remember that someone may recognise you from what you write, especially if only a few people were asked.
+**If the questionnaire is anonymous**, nobody at the school can see who gave these answers. That includes your teachers and the person who sent the questionnaire. The school can still see that you were asked, and whether you have answered. Remember that someone may recognise you from what you write, especially if only a few people were asked.
 
 Your parents cannot see your answers, or answer for you, when they log in with their own login.
 

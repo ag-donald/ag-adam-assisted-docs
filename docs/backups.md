@@ -30,7 +30,11 @@ Your school’s numbers may differ from those of a new site. To see or change th
 -   A limit of 0 means that ADAM never deletes files of that type. The weekly and monthly limits cannot be 0.
 -   If **Perform snapshot backups** is set to **No**, ADAM takes none of these snapshots except the one before the year-end roll-over.
 
+-   If **Backup the error logs** is set to **No**, ADAM does not make the separate backup of the error logs.
+
 Snapshots depend on the [cron service](cron-service.md#cron-service). If it stops, so do they.
+
+If a backup fails, ADAM emails the site administrators. It sends this email at most once a day. Act on it soon, because no new backup is made until the cause is put right.
 
 ## Managing Backups
 
@@ -60,18 +64,36 @@ ADAM cannot offer a file marked “Not downloadable”. Ask the person who looks
 
 The **Deletions** tab shows what was deleted (a pupil, family, staff member, assessment or reporting period) and the ID number that it had in ADAM.
 
-ADAM keeps a deletion file for one year. After that, a daily clean-up deletes it permanently, because it holds the personal information of people whom your school chose to delete. ADAM uses the date shown on the **Deletions** tab, which is the date of the file itself. The clean-up does not delete copies that you have downloaded or saved elsewhere, so delete those yourself.
+ADAM keeps a deletion file for one year. After that, a daily clean-up deletes it permanently, because it holds the personal information of people whom your school chose to delete. ADAM uses the date shown on the **Deletions** tab, which is the date of the file itself. If your school copies its backups to an [off-site FTP server](#copying-to-an-off-site-ftp-server), ADAM deletes the copy there as well. The clean-up does not delete copies that you have downloaded or saved elsewhere, so delete those yourself.
+
+ADAM writes the deletion file before it deletes anything. If the file cannot be written, the deletion does not go ahead, and ADAM says why.
 
 ![The Deletions tab of the Manage ADAM Backups page, listing four files, each with its date, what was deleted, the ID number, the size and the file name](assets/screenshots/backups/backups-02.png)
 
 > [!WARNING]
 > A backup holds personal information about every pupil, parent and staff member. Keep downloaded files somewhere safe, and delete them when you no longer need them.
 
-The snapshots, the backups that you force and the deletion files are ZIP files encrypted with a password. This is the **Backup password** setting, under the same **Snapshots** heading in the site settings. Click on the eye icon next to the setting to show the password. Keep a copy of it outside ADAM, because you will need it if ADAM itself is lost. If you change the password, files that were made earlier still need the old one.
+The snapshots, the backups that you force and the deletion files are ZIP files encrypted with a password. Keep a copy of the password outside ADAM, because you will need it if ADAM itself is lost. To see it, open the page described under [Changing the backup password](#changing-the-backup-password).
 
 The ZIP tool that is built into Windows may not be able to open these files, because they use AES encryption. A program such as 7-Zip can.
 
 You cannot restore a backup from this page. If you need to restore one, contact the ADAM Helpdesk ([help@adam.co.za](mailto:help@adam.co.za)).
+
+### Changing the backup password
+
+The backup password has a page of its own. You need the **Edit Site Settings** permission to open it.
+
+1.  Go to **Administration → Site Administration → Edit site settings** and open the **Backups & Maintenance** tab.
+2.  Under the **Snapshots** heading, next to **Backup password**, click on **Change the backup password**.
+3.  The page shows the **Current password**. Click on the eye icon to read it, and write it down somewhere safe outside ADAM.
+4.  Type the **New password**. It cannot be blank.
+5.  Next to **Earlier backups**, tick the box to confirm that you have written down the current password.
+6.  Click on **Change the password**.
+
+> [!WARNING]
+> Backups that were made before the change still need the old password, and ADAM does not keep it. Without it, nobody can open those files.
+
+If the page says that the password is set in the configuration file, it cannot be changed here. Ask the person who looks after your server to change it there.
 
 ### Forcing a backup
 
@@ -96,7 +118,7 @@ If the page shows “The backup could not be created!”, another backup may alr
 If the error log says “There is no backup password”, ADAM’s configuration file sets the backup password to nothing. ADAM cannot encrypt the files, so it makes no backups at all, and the automatic snapshots have stopped too. Ask the person who looks after your server to put a password in the configuration file, or to remove that line so that the **Backup password** setting is used.
 
 > [!NOTE]
-> A forced backup counts towards the limit for its type. For example, **Force a backup to be generated now** counts as a daily snapshot, and can cause the oldest daily snapshot to be deleted. **QUICK** and **FULL** backups have no limit. ADAM never deletes them, so ask the person who looks after your server to remove old ones.
+> A forced backup counts towards the limit for its type. For example, **Force a backup to be generated now** counts as a daily snapshot, and can cause the oldest daily snapshot to be deleted. **QUICK** and **FULL** backups have no limit, but ADAM deletes them six months after they were made. Download one first if you want to keep it for longer.
 
 ADAM does not make backups of a [sandbox](sandbox-sites.md#no-backups-are-made), and the buttons do not work there.
 
@@ -123,5 +145,16 @@ These backups are not much use by themselves. They exist on the same machine as 
 You can download backups by hand from the [Manage ADAM Backups page](#managing-backups), but it is easy to forget. Ask the person who looks after your server to copy the backup folder to another machine automatically, every day. The copy should preferably be kept in a different building.
 
 The files in the document repository are not in these backups. Ask for them to be copied to the other machine as well.
+
+### Copying to an off-site FTP server
+
+ADAM can copy the files to an FTP server by itself. The settings are on the **Backups & Maintenance** tab of the site settings, under two headings. Each has its own on/off setting and its own times, so you can use one without the other:
+
+-   **Off-site FTP Backup** copies the backup files, at 17:00 on a new site.
+-   **Document Repository Backup** copies the files in the document repository, at 19:00 on a new site.
+
+**FTP backup function** decides what happens to old files on the FTP server. **Mirror** keeps the server the same as the backup folder, so a file that ADAM deletes is deleted there too. **Upload** only adds files, and leaves the old ones there. Deletion files are the exception: ADAM deletes them from the FTP server after a year in both modes.
+
+If an upload fails, ADAM reports it as failed.
 
 Look at the other machine from time to time to check that recent files are there.

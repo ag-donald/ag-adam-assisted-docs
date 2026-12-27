@@ -12,6 +12,21 @@ After making the necessary changes to the family information, please remember to
 
 Each parent has an **ID or Passport Number** field. Parents use this number to log in to ADAM. Type it with or without spaces: ADAM removes the spaces from a parent’s number when it saves the family, whether it is a South African ID number or a passport number. A valid South African ID number also loses any hyphens. A parent can log in with the number typed either way.
 
+### Removing a parent or changing their ID number { #removing-a-parent }
+
+Changes to a parent’s details can end their access to ADAM as soon as you save the family:
+
+| What you change | What ADAM does |
+| --------------- | -------------- |
+| You clear the parent’s first name, last name **and** ID number | Logs the parent out, and removes their passkeys, connected apps, password and email addresses for this family. |
+| You remove or replace only the ID number | Logs the parent out, and removes their passkeys and connected apps. Their password and email addresses stay. |
+| You correct a name, or type the same ID number with or without spaces | Nothing. |
+
+The other parent is not affected. If the same parent is linked to more than one family, the change applies to each of them.
+
+> [!IMPORTANT]
+> If you correct a parent’s ID number, tell them. They must log in with the new number, and set up their passkey again.
+
 ## Linking Children to a Family
 
 https://www.youtube.com/watch?v=aX5WTeXCoAI

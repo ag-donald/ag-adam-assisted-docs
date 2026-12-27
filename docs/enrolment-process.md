@@ -279,7 +279,7 @@ The permission to edit the admissions log should not be given out lightly and ca
 
 ## Enrolment Reports
 
-ADAM provides two reports that show how many pupils are enrolled in each grade over time. Both are found on the **Admissions** tab under the **Reports** heading, and both use the same permission used to view the pupil register.
+ADAM provides two reports that show how many pupils are enrolled in each grade over time. Both are found on the **Admissions** tab under the **Reports** heading, and both need the **View admissions scratch lists** permission.
 
 ### Enrolment by reporting period
 
