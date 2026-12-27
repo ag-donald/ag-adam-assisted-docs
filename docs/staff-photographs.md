@@ -69,7 +69,7 @@ Simply uploading a photograph to the document repository will *not* automaticall
 
 ### Changing Which Photograph ADAM Displays
 
-Navigate to **Staff → Photos and Name Recordings → Switch staff photograph**. Type in the name of the pupil whose photograph you’d like to change.
+Navigate to **Staff → Photos and Name Recordings → Switch staff photograph**. This needs the **Upload staff photographs** permission. Type in the name of the staff member whose photograph you’d like to change.
 
 ![The Change Pupil Picture page, with the Current Photograph at the top and Other Photographs to choose from below it, including the generic image](assets/screenshots/staff-photographs/staff-photographs-09.png)
 

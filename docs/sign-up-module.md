@@ -89,7 +89,7 @@ The fields have the following meanings:
 -   **About this category:** This field is a note field and is not used for display purposes.
 -   **Default notify teacher after each sign-up:** This is the starting value of **Notify teacher on each sign-up** for each new event in the category. If it is “Yes”, the organising teacher will receive an email after each pupil signs up for the event. Please choose this setting carefully as a wildly popular event could cause a lot of mail to be delivered.
 -   **Default notify teacher of final sign-up list:** This is the starting value of **Notify teacher on sign-up close** for each new event in the category. If it is “Yes”, the organising teacher will receive a list of signed-up participants when the booking time closes.
--   **Default Appointment Limit:** This is a “Yes” or “No” choice and does not set a number. Whichever you choose, the **Limit** of each new appointment starts at “Unlimited”. To prevent an activity being oversubscribed, set the limit when you [create the appointment slots](#creating-appointment-slots).
+-   **Default Appointment Limit:** This is the number of places that each new appointment in the category starts with, or “Unlimited”. You can change the limit of each appointment when you [create the appointment slots](#creating-appointment-slots).
 
 Click on “**Save this Sign-up Category**” to save it.
 
@@ -149,7 +149,7 @@ We will work through each appointment type:
 
 -   In this instance, the description (**Descrp.**) is the most important option since it will differentiate it from the other appointments.
 -   The **Finish Date** and **Finish Time** are when the activity finishes, for example the end of the season.
--   The **Limit** is the number of places available. It starts at “Unlimited”, and you can set it separately for each appointment.
+-   The **Limit** is the number of places available. It starts at the category’s **Default Appointment Limit**, and you can set it separately for each appointment.
 -   Please ensure to choose the signup **start** and **end** dates and times carefully. ADAM currently does not check for poorly chosen entries (such as things that close before they open). When the signup end date is reached, ADAM sends the organising teacher a list of attendees if **Notify teacher on sign-up close** is set to “Yes” for the event.
 
 Below the table is an option to “**Add a new appointment**”. Clicking on this will duplicate the row, including the signup start and end dates. Set the sign-up start and end dates and times on the first row before you add more appointments, so that each new row copies the right values.
@@ -259,7 +259,7 @@ Finally, click on the **sign up** link next to a pupil’s name to sign them up 
 
 If there is a limit to the number of pupils that can sign up to the appointment, the **sign up** links will disappear when the limit is reached.
 
-Also be aware that in spite of a page reporting that an event has a number of spaces available, this does not take into account other staff members who might be signing up pupils concurrently.
+Also be aware that in spite of a page reporting that an event has a number of spaces available, this does not take into account other staff members who might be signing up pupils concurrently. If the last place was taken in the meantime, ADAM shows the message “This appointment is full.” and does not sign the pupil up.
 
 Family sign-up events cannot be used here, because nobody signs up a pupil for them.
 
@@ -344,9 +344,7 @@ The link **Scratch list of the pupils** opens a scratch list of every child the 
 
 ### Booking for a Family
 
-Staff can book an appointment on a family’s behalf, for example when a parent phones the school. On the attendee list of a family event, click on **Book a family**, search for the family by either parent’s first or last name, and choose the family from the results.
-
-Because the attendee list opens only for an appointment that already has a booking, you can book a family this way only into an appointment that has at least one booking. Staff cannot make the first booking for an appointment in a family event: a parent must book it on the family portal.
+Staff can book an appointment on a family’s behalf, for example when a parent phones the school. On the event’s “View appointments” page, click on **attendees** next to the appointment. The link is there even if nobody has booked yet. Then click on **Book a family**, search for the family by either parent’s first or last name, and choose the family from the results. If ADAM cannot make the booking, it says why, for example “This appointment is full.”
 
 This link is shown to staff with the **Manage Events** permission, and to the event’s organiser if they have the **Manage Own Events** permission. When staff book for a family, ADAM ignores the booking dates and the family’s limit. Only staff with **Manage Events** can book a family into an appointment that is already full.
 

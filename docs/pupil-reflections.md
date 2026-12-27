@@ -76,7 +76,7 @@ Two permissions are on the **Reporting Admin** tab, under the **Pupil Reflection
 -   **Manage pupil reflection types**: allows the staff member to create, edit and delete reflection types and to choose their named readers.
 -   **Read and correct every pupil reflection**: allows the staff member to read every reflection, and to correct or clear any reflection while the **Reflection Editing** time frame is open.
 
-Other readers need no extra permission to read the reflections they read (see [Who Reads a Reflection](#who-reads-a-reflection)). However, the **Read pupil reflections** menu option is shown only to staff who hold **Read and correct every pupil reflection** or **Enter Own Report Comments**. Make sure that every named reader holds one of the two.
+Other readers need no extra permission (see [Who Reads a Reflection](#who-reads-a-reflection)). The **Read pupil reflections** menu option is shown to them as well: to staff who are named as readers of a type, and to past teachers of a class who may still read its reflections.
 
 The tick boxes in the reporting period settings need **Manage Reporting Periods**, like the rest of those settings.
 
@@ -85,7 +85,7 @@ The tick boxes in the reporting period settings need **Manage Reporting Periods*
 Two permissions are on the **Pupil and Family Logins** tab, under the **Pupil Reflections** heading, when [managing a login group’s permissions](security-administration-for-families-and-pupils.md#managing-permissions). Both are off until you give them.
 
 -   **Write reflections**: adds **My reflections** under the **Academic** heading of the portal, where the pupil writes their reflections. A pupil who can write reflections can also read all of their own reflections. Normally, give it to pupils only.
--   **View reflections**: allows parents to read their child’s reflections, but only once the reporting period’s reports are published. Before that, a parent sees nothing, because staff can still change the text. Given to pupils, it lets them read their own reflections without writing.
+-   **View reflections**: allows parents to read their child’s reflections, but only once the reporting period’s reports are published. Before that, a parent sees nothing, because staff can still change the text. A pupil who logs in also needs it to read their own reflections, unless they have **Write reflections**.
 
 Give **Write reflections** to parents only when younger pupils need a parent to write for them. What a parent writes is recorded as written by that parent. Staff screens name the parent, so that no reader takes a parent’s words for the pupil’s.
 

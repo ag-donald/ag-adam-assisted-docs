@@ -82,13 +82,11 @@ Under **Previous Reports**, each report shows how often people outside the schoo
 
 ## Checking a Report Yourself
 
-The **Check a Report** page runs the same check as verify.adam.co.za, for example to answer a telephone query. Enter the **Verification code**, or choose the **PDF file**, and click **Check**. A check made here is not counted as a check by an outside party.
+Go to **Reporting → Reporting → Check a report**. The **Check a Report** page runs the same check as verify.adam.co.za, for example to answer a telephone query. Enter the **Verification code**, or choose the **PDF file**, and click **Check**. A check made here is not counted as a check by an outside party.
 
 ![The Check a Report page, with a Verification code field, a PDF file field with a Choose file button, and a Check button](assets/screenshots/report-verification/report-verification-01.png)
 
 ADAM shows the answer above the form. If you may see the pupil’s academic records, it also shows the school, pupil, grade, report and issue date, and a link to **Open the pupil’s current report**. Otherwise it shows the answer alone.
-
-The **Check a Report** page has no menu entry yet. Ask the ADAM Helpdesk for its address.
 
 ## Who Can Use Report Verification
 

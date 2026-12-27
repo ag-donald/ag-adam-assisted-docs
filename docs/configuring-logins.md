@@ -99,7 +99,7 @@ Schools that make use of Google’s Workspace for their email, can make use of t
 ### Requirements
 
 8.  Your server must be authorised to conduct logins *before* you enable Google Sign-In. Google will reject all sign-in attempts if the server has not been properly authorised to log in your users. Please contact us at [help@adam.co.za](mailto:help@adam.co.za) to request authorisation and wait for confirmation before continuing with the final step of enabling Google Sign-In.
-9.  Your staff and pupils must have their Google Workspace addresses included as their **work or school email addresses**. This email address must match their Google Workspace account. Note that users who have email aliases stored in ADAM may not be able to sign on using Google Sign-In.
+9.  Your staff and pupils must have their Google Workspace addresses included as their **work or school email addresses**. This email address must match their Google Workspace account. Note that users who have email aliases stored in ADAM may not be able to sign on using Google Sign-In. ADAM also refuses a Google account whose email address Google has not verified.
 10.  Enable Google Sign-in for either Staff, Pupils or both. This is done in the Site Settings, on the **Security** tab, under the heading “**Authentication Provider: OAuth**” - don’t forget to save the settings!
 
 ![The Authentication Provider: OAuth section of the Security tab, with Enable Google Sign-In for Staff and for Pupils set to Yes and the Microsoft Sign-In and Skip ADAM Two-Factor settings set to No](assets/screenshots/configuring-logins/configuring-logins-08.png)

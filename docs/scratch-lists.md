@@ -168,11 +168,13 @@ In order to work through the pivot tables, we will make use of an example to ill
 
 ADAM will show the following on your screen (obviously your numbers will be different!):
 
-![A pivot table of the Whole School Scratch List, with the selected fields Last Name, Preferred Name, Age Group, Grade Text, Gender and Register Class along the top, Count Pupils, and a total of 495 pupils](assets/screenshots/scratch-lists/scratch-lists-05.png)
+![A pivot table of the Whole School Scratch List, with the fields Last Name, Preferred Name, Age Group, Grade Text and Gender along the top, each with a ▾ menu, Count Pupils, and a total of 146 pupils](assets/screenshots/scratch-lists/scratch-lists-05.png)
 
 Notice that the fields we’ve selected are displayed along the top of the table. If you select many of them, they may appear down the left column.
 
 We tell the pivot table how to summarise our data by dragging these field names into either the header space (the empty space to the right of “Count Pupils”) or the row space (the empty space below “Count Pupils”).
+
+You can also move a field without dragging it. Click the ▾ next to its name and choose **Use as rows** or **Use as columns**. The same menu lets you choose which of the field’s values to include in the table. It also works with the keyboard and on a touch screen.
 
 For example, if I drag the “Grade Text” field into the row space, ADAM will summarise the information by Grade, adding each grade on a different row:
 
@@ -184,13 +186,15 @@ Now, lets break up each grade into Male and Female columns by dragging the “Ge
 
 If we drag “Age Group” down into the column space, next to Gender, note what happens:
 
-![The pivot table with Gender and then Age Group in the column space, showing each age group from U13 to U19 beneath Female and Male for each grade](assets/screenshots/scratch-lists/scratch-lists-08.png)
+![The pivot table with Gender and then Age Group in the column space, showing each age group from U13 to U18 beneath Female and Male for each grade](assets/screenshots/scratch-lists/scratch-lists-08.png)
 
 You can change the order of the fields within either the column space or the row space. Note what happens if the “Age Group” field is dragged to before “Gender”:
 
-![The pivot table with Age Group moved before Gender in the column space, showing Female and Male beneath each age group from U13 to U19 for each grade](assets/screenshots/scratch-lists/scratch-lists-09.png)
+![The pivot table with Age Group moved before Gender in the column space, showing Female and Male beneath each age group from U13 to U18 for each grade](assets/screenshots/scratch-lists/scratch-lists-09.png)
 
 It’s the same information, but just arranged slightly differently. See now that instead of each age group appearing beneath each gender, we now have each gender appearing below each age group.
+
+To show the numbers in another way, choose **Table with bars**, **Heatmap**, **Heatmap by row** or **Heatmap by column** in place of **Table** from the list above the fields.
 
 ## Controlling Access to Scratch List Fields
 

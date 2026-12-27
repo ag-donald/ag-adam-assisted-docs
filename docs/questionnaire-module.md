@@ -76,7 +76,7 @@ The form has these fields:
 -   **Description**: a note for the staff who manage questionnaires. It is shown in the list of questionnaires, and not to the people who answer.
 -   **Subjects (only for staff about pupils)**: the teachers of these subjects are asked. For example, choose only the sports to ask about pupils’ participation in sport. A **Staff about pupils** questionnaire with no subjects asks nobody. The other types ignore this field.
 -   **Who answers, about whom**: the [type](#the-six-types-of-questionnaire) of the questionnaire.
--   **Anonymous**: whether answers are kept without the name of the person who gave them. See [Anonymous Questionnaires](#anonymous-questionnaires).
+-   **Anonymous**: whether the school can see who gave each answer. See [Anonymous Questionnaires](#anonymous-questionnaires).
 
 > [!WARNING]
 > You cannot change **Who answers, about whom** or **Anonymous** once the questionnaire has a round or has been assigned, because people were told how their answers would be kept. Check both before you send it out.
@@ -178,7 +178,7 @@ The page that you reach after assigning lists every pupil the questionnaire was 
 ![The Administer the Questionnaire page for one questionnaire, with a table of open requests showing the grade, pupil, who requested it, the deadline, the number of responses, and the edit deadline and remove actions](assets/screenshots/questionnaire-module/questionnaire-module-04.png)
 
 -   **Responses** counts the teachers who have finished, out of the teachers who were asked.
--   **edit deadline** changes the deadline for that pupil. For an expired request, the link reads **extend & reopen**, and lets the teachers answer again.
+-   **edit deadline** changes the deadline for that pupil. For an expired request, the link reads **extend & reopen**, and lets the teachers answer again. If the round was closed, the link reads **view closed round** instead. It opens the round’s page, where you can click **Reopen this round**. This also reopens the round for the other pupils in it whose deadlines have not passed. If the pupil’s own deadline has passed too, go back afterwards and click **extend & reopen**.
 -   **remove** takes the pupil off the questionnaire. If teachers have already saved answers, ADAM warns you first, because those answers are lost for good.
 
 > [!NOTE]
@@ -291,7 +291,7 @@ Unless the questionnaire is about a pupil, a message above the questions tells y
 
 ### What Anonymous Means
 
-When someone submits an anonymous questionnaire, ADAM separates the answers from the person’s name. Nobody can look up afterwards who gave which answer: not the person who sent the questionnaire, not an administrator, and not ADAM.
+ADAM tells everyone who answers an anonymous questionnaire: “Nobody at the school can see who gave these answers.” That includes the person who sent the questionnaire and the school’s ADAM administrators. No page in ADAM shows them which answers were whose, before or after the questionnaire is submitted.
 
 The school does still know some things, and it is fair to tell people so:
 
@@ -299,7 +299,7 @@ The school does still know some things, and it is fair to tell people so:
 -   Until someone submits, their saved answers are kept with their name, so that they can finish later. A backup made in that time holds those answers too.
 -   If only a few people are asked, someone may be recognised by what they wrote or how they wrote it.
 
-A short message above the questions tells people that the school can see whether they have responded, that saved answers stay linked to their name until they submit, and that they should avoid giving details that could identify them. It does not mention backups.
+A short message above the questions tells people that nobody at the school can see who gave the answers, that the school can see whether they have responded, that answers saved for later are stored under their name, and that they should avoid giving details that could identify them. It does not mention backups.
 
 Answers that were saved but never submitted are not in the results, and ADAM deletes them 30 days after the deadline.
 

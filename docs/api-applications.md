@@ -268,13 +268,21 @@ A minimum set of required fields is:
 
 #### Response {#applicationsapplypost-response}
 
-A simple object providing notification of success or failure. The application field gives a code unique to this
-application. Keep this code: the [documents endpoints](#applicationsdocumentspost) use it to identify the application.
+The `data` object has two fields:
+
+- `application`: A code unique to this application. Keep this code: the [documents endpoints](#applicationsdocumentspost)
+  use it to identify the application.
+- `existing_family`: `true` when the ID number belongs to a family that ADAM already has, and `false` otherwise.
+
+Either way, the application is complete and appears in the list of applications awaiting approval. When the school
+approves an application for an existing family, ADAM adds the children to that family and changes nothing else on the
+family’s record.
 
 ```json
 {
   "data": {
-    "application": "6ESKmQYMWH3KbJUdAESsZUi3BysaLx"
+    "application": "6ESKmQYMWH3KbJUdAESsZUi3BysaLx",
+    "existing_family": false
   },
   "message": "",
   "response": {
@@ -395,7 +403,9 @@ On success the data object contains two items:
   application.
 - `continue_url`: The same continuation link that has been emailed to the parent. A sending system can present this
   directly — as a “Continue your application” button after a payment, for instance — so that the parent does not have
-  to wait for the email. The link expires after 7 days and may be used at most 20 times.
+  to wait for the email. The link works until the application itself expires, and may be used at most 20 times. An
+  application expires the number of days set in the school’s **Expire applications (days)** setting after it was
+  created. The default is 7 days.
 
 ```json
 {

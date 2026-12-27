@@ -256,6 +256,8 @@ Here you can specify which groups can use which modules to send to which audienc
 
 Once you’ve set up the permissions, click on the **Save changes** button at the bottom of the page.
 
+A staff member with only **Class Pupils** or **Class Families** cannot send to other pupils or families in any way. If the recipients they choose include somebody whom they may not message, ADAM leaves that person out, and the confirmation page says how many recipients were left out.
+
 ## Managing Messaging Centre Batches
 
 Once you’ve sent a message, you have a number of options regarding the batch, including seeing delivery reports and more. To access a list of batches, navigate to **Administration → Messaging Administration → View Messaging Centre batches**. A list of batches will be shown.

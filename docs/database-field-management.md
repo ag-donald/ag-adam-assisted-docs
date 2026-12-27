@@ -17,17 +17,41 @@ To manage sensitive information fields, please visit **Administration → Databa
 You can mark personal information for Pupils, Staff and Families. Mark fields such as medical information and contact information.
 
 > [!IMPORTANT]
-> Ticking a field only marks it as personal information. ADAM does not erase the information in ticked fields, even though the page says that it will. If your school must erase someone’s information, do not rely on this setting.
+> Clearing personal information cannot be undone. Check which fields are ticked before you choose a period under [Clearing personal information](#clearing-personal-information).
 
-Do **not** tick fields such as names. The page is meant to control which information is removed once it is no longer relevant, and a record without a name cannot be identified. If you are asked for historical educational records, you would not be able to find them.
+Do **not** tick fields such as names. The page controls which information is removed once it is no longer relevant, and a record without a name cannot be identified. If you are asked for historical educational records, you would not be able to find them.
 
 ![The Pupil Fields list on Manage Personal Information Fields, with a data loss warning and Field Name, Field Description and Personal Info columns, where fields such as Allergies, Date of Birth and Cell Phone Number are ticked](assets/screenshots/database-field-management/database-field-management-02.png)
 
 Tick the fields that you consider to be sensitive and then click on the **Save** button at the bottom of the screen.
 
+### Clearing personal information
+
+ADAM can clear the ticked fields once somebody has been gone for long enough. It does nothing until your school chooses a period:
+
+1.  Go to **Administration → Site Administration → Edit site settings** and open the **Data Management** tab.
+2.  Under the **Data Retention** heading, choose a period for each group:
+    -   **Delete personal information from withdrawn applicants**
+    -   **Delete personal information from past staff members**
+    -   **Delete personal information from past pupils**
+3.  Click on **Save Settings**.
+
+The periods run from **Within 48 hours** to **Five years**. Each setting starts at **Never**. If your school chose a period in an earlier version of ADAM, check it and choose it again: the update that made these settings work put them back to **Never**.
+
+ADAM then clears the ticked fields every night:
+
+-   The period counts from the date that the staff member or pupil left, or the applicant withdrew. ADAM never clears the fields of somebody without such a date.
+-   The old values are removed from the change log as well.
+-   A pupil who was ever enrolled is never treated as a withdrawn applicant.
+-   All alumni count as past pupils, including active ones. Ticked fields such as their email address and cell number are cleared, so you will not be able to contact them.
+-   Past parents are not cleared, and neither are [custom fields](#managing-custom-database-fields).
+-   Up to 100 records are cleared at a time, so a large number takes several runs.
+
+To delete the documents of people who have left, choose a time for each [document category](document-repository.md#deleting-documents-of-people-who-have-left).
+
 ## Managing Custom Database Fields
 
-It is possible to store any other information you wish in ADAM which is not catered for by the core database fields. You can create custom fields for pupils, families, staff and alumni.
+It is possible to store any other information you wish in ADAM which is not catered for by the core database fields. You can create custom fields for pupils, families and staff.
 
 Before you create a new custom field, please speak to the development team to see if it would be best served if that field was a part of the core data!
 
@@ -43,9 +67,9 @@ At the top of the page is an option to **Add a new custom field**. Click on this
 
 ![The Add a New Custom Field form filled in for a pupil field named Bursary, a Single option field with the options None, Partial and Full, Sensitive Information set to Yes and Field Visibility set to ALL STAFF](assets/screenshots/database-field-management/database-field-management-12.png)
 
--   **Table**: Choose which type of record the information belongs with: **Pupils**, **Families**, **Staff** or **Alumni**. If you wish to have it with more than one table, you will have to add a custom field for each table.
+-   **Table**: Choose which type of record the information belongs with: **Pupils**, **Families** or **Staff**. If you wish to have it with more than one table, you will have to add a custom field for each table.
 
-    ADAM has no form on which to fill in an **Alumni** field. To record something about former pupils, add a field to the **Pupils** table instead.
+    You cannot add a new field for alumni. To record something about former pupils, add a field to the **Pupils** table instead. Alumni fields that your school already has stay as they are, and you can still edit or delete them.
 
 -   **Field Name**: Type in the name that should appear next to the field on forms and lists.
 -   **Field Type**: Choose what sort of information is to be stored in this field:
@@ -57,8 +81,11 @@ At the top of the page is an option to **Add a new custom field**. Click on this
     -   **Single option**: A user will choose one out of several possible options that are shown.
     -   **Multiple option**: A user will choose any number of the options that are shown.
 
--   **Field Length**: The largest number of characters that can be typed into the field, up to 999. It starts at 50. This applies only to the **Text box** and **Text box with recall** types. If you need longer text, use a **Long text box**.
--   **Field Parameters**: The options that users can choose from, each on its own line. This applies only to the **Single option** and **Multiple option** types. Blank lines and duplicates are ignored. Do not use a full stop in an option: ADAM shows only the text after it, so “St. Mary’s” would appear as “Mary’s”.
+-   **Field Length**: The largest number of characters that can be typed into the field, up to 999. It starts at 50. ADAM shows this setting only for the **Text box** and **Text box with recall** types. If you need longer text, use a **Long text box**.
+-   **Field Parameters**: The options that users can choose from, each on its own line. This applies only to the **Single option** and **Multiple option** types. Blank lines and duplicates are ignored.
+
+    The first full stop on a line has a special meaning. ADAM stores what is before it as a code, and shows users only what is after it: `1.Yes` is stored as “1” and shown as “Yes”. If an option has a full stop of its own, put a code in front of it. For example, type `1.St. Mary’s`, because “St. Mary’s” alone would appear as “Mary’s”.
+
 -   **Default Value**: What value should ADAM assume for any records that have not yet been given a value? For a **Single option** or **Multiple option** field, the default value must be one of the options in **Field Parameters**.
 -   **Sensitive Information**: Choose **Yes** to mark the field as one that holds sensitive personal information. The mark appears in the **Sensitive** column of the list of custom fields. It does not hide the field from anybody, and it does not cause ADAM to erase the information. To limit who can see the field, use **Field Visibility**.
 -   **Help**: The guidance that should appear next to the field on forms. ADAM keeps the first 250 characters.
@@ -98,15 +125,13 @@ ADAM adds the field at the end of each form, under the heading **Custom Fields**
 
 ADAM shows this page only once, straight after you add the field. To put the field on another form later, edit that form and add the field from its **Unused Fields** list. You will need to type the **Help** text again there.
 
-There are no input forms for alumni, so ADAM returns to the list of custom fields when you save an **Alumni** field.
-
 ### Editing custom fields
 
 You can edit any custom field by clicking on the **edit** link next to its entry. A description of the fields is provided under [Adding a new custom field](#adding-a-new-custom-field).
 
 Be careful when you edit a field that is already in use. The information that has already been captured is not converted, so it may no longer fit if you change the **Table**, the **Field Type** or the **Field Parameters**.
 
-A new **Field Name** appears on every form that has the field. A new **Help** text does not: each form keeps its own copy, which you can change by [editing the form](#managing-data-input-forms).
+A new **Field Name** appears on every form that has the field, unless the form has a label of its own for it. A new **Help** text does not: each form keeps its own copy, which you can change by [editing the form](#managing-data-input-forms).
 
 ### Deleting custom fields
 
@@ -136,7 +161,7 @@ For each field, ADAM shows the internal field name, a Section header, a Label, H
 
 -   The **Label** is the heading that would appear on the left of the form.
 
--   The label of a custom field is always its **Field Name**. ADAM does not keep a different label typed here. To change it, [edit the custom field](#editing-custom-fields).
+-   The label of a custom field starts as its **Field Name**, and changes with it when you [rename the field](#editing-custom-fields). If you type a different label here, this form keeps its own label.
 
 -   While you can change the wording to anything you’d like, please note that changing the name of the field does ***not*** change its function and, especially, will not change how ADAM treats the field. If you want a field that isn’t present in the list of fields, you will need to add a new field first.
 

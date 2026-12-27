@@ -65,7 +65,7 @@ The form records:
 
 Click **Save information** to record the consultation.
 
-![The New Medical Consultation form, with Date/Time, Medical Attendant, Consultation Type, Diagnosis, Cause, Notes and a Medication table, beside a panel of the pupil's allergies, chronics and chronic medication](assets/screenshots/medical-module/medical-module-15.png)
+![The Add a Medical Consultation page, with the pupil’s photograph and allergies above the form, which has Date/Time, Medical Attendant, Consultation Type, Diagnosis, Cause, Notes and a Medication table](assets/screenshots/medical-module/medical-module-15.png)
 
 ### Dispensing Medication During a Consultation
 
@@ -155,10 +155,7 @@ On the **Operations and Vaccinations** tab of the pupil’s medical records, cli
 
 Navigate to **Administration → Medical → Manage Medical Operations and Vaccinations**.
 
-Each entry has a **Category**, a **Description** and a **Step**. The category is chosen from those already in use.
-
-> [!WARNING]
-> The **or new:** box beside the categories does not currently work. A category typed there is discarded and the entry is saved under **Unknown** instead. A school starting with an empty list therefore has no way to create a category here, and every entry will read **Unknown** until this is fixed.
+Each entry has a **Category**, a **Description** and a **Step**. Choose a category from those already in use, or type a new one in the **or new:** box beside the list.
 
 The **Step** is for a procedure given in stages — enter the number or name of the stage, so that a three-dose vaccination appears as three entries that can be recorded and tracked separately.
 
@@ -184,7 +181,7 @@ A Medical Examination is conducted by a medical professional and several values 
 
 To view a history of a pupil’s medical examinations, visit the pupil’s profile, click on **medical records** and in the list of tabs below, choose **Medical Exams**.
 
-![The Medical Exams tab of a pupil's medical records, with a table of past examinations showing weight, height and vision readings, and a graph of weight over time](assets/screenshots/medical-module/medical-module-01.png)
+![The Medical Exams tab of a pupil’s medical records, with a table of three examinations showing height readings, and a line graph of height over time](assets/screenshots/medical-module/medical-module-01.png)
 
 ### Managing the Medical Examinations
 
@@ -225,8 +222,7 @@ To tell staff when an examination of this type is saved, add a copy of **Medical
 
 The **Instructions shown to parents or pupils** appear at the top of the form on the portal, exactly as you capture them, so write them for that audience.
 
-> [!WARNING]
-> **Instructions shown to staff** is saved with the examination type, but ADAM does not currently show it on the form staff use to record an examination. Until this is fixed, instructions for staff need to be given to them some other way.
+The **Instructions shown to staff** appear at the top of the form that staff use to record an examination, and in [Health Monitoring](health-monitoring.md#health-monitoring).
 
 #### Adding and removing metrics from a test
 
@@ -261,10 +257,17 @@ The **Description** is the name of the field and appears next to the input box. 
 
 The **Unit** field will be displayed next to the input box. Examples of this are things like “cm”, “°C” or “mmHg”. This is to aid the data capturer in guiding them to choose the correct information.
 
-ADAM shows a **graph** of the readings on the pupil’s medical information page. It draws a line graph for every metric that has readings, and each graph shows all of the pupil’s readings.
+ADAM can show a **graph** of the readings on the pupil’s medical information page:
+
+-   **Graph Type** decides which graph ADAM draws. “None” draws no graph, “Line graph” draws a line, and “Histogram / Bar Chart” draws a bar for each reading. A new metric starts at “None”.
+-   **Maximum Data Points** limits the graph to the most recent readings. For example, 10 shows the last ten. Leave it at 0 to show every reading.
+
+The readings are spaced by their dates, so a gap of six months is wider than a gap of one month. Point to a reading on the graph, or tap it on a phone, to see its value.
+
+ADAM draws only readings that hold one number, with or without a unit, such as “64”, “64,5” or “64.5 kg”. It leaves out words and readings with two numbers, such as “120/80”. To draw a graph of blood pressure, use one metric for each of the two numbers.
 
 > [!NOTE]
-> **Graph Type** and **Maximum Data Points** do not currently change the graphs. ADAM draws a line graph even if **Graph Type** is “None”. Readings that are words, such as the answers to most **Choice** metrics, are drawn as 0.
+> Older versions of ADAM drew a line graph for every metric, whatever its **Graph Type** was. So that no school loses a graph, the update changed “None” to “Line graph” for every metric that already had readings with a number. If you do not want one of these graphs, set its **Graph Type** back to “None”.
 
 You can specify what **type** of information you are collecting. Options here are:
 
@@ -308,9 +311,9 @@ Navigate to **Pupils → Medical → View the Off Sport List**.
 
 The list shows current and forthcoming entries — anything that has already ended drops off it — with the pupil’s **Surname**, **Firstname**, **Class** and **Grade**, the **Start** and **End** dates, the **Location**, **Type**, and the **Absent**, **Concussion** and **Antibiotics** flags, together with any **Comments**.
 
-Above the table are dropdown filters for **Class**, **Grade**, **Location**, **Type**, **Absent** and **Concussion**, and there is a **Search** box above the table itself for anything else, such as a pupil’s name or a word in the comments. This is the screen a sports department works from at the start of an afternoon.
+Above the table are a **Search** box and dropdown filters for **Class**, **Grade**, **Location**, **Type**, **Absent**, **Concussion** and **Antibiotics**. A filter is not shown when its column is empty. Use the search box for anything else, such as a pupil’s name or a word in the comments. It ignores accents, so “zoe” finds “Zoë”, and every word that you type must appear somewhere in the row. If nothing matches, ADAM shows “No rows match.” This is the screen a sports department works from at the start of an afternoon.
 
-![The Off Sport Entries list, with filters for Class, Grade, Location, Type, Absent and Concussion, a Search box, and columns for each pupil's dates, location, type, Absent, Concussion, Antibiotics and comments](assets/screenshots/medical-module/medical-module-17.png)
+![The Off Sport Entries list, with a Search box and filters for Class, Grade, Location, Type, Absent, Concussion and Antibiotics above the table, and columns for each pupil's dates, location, type, Absent, Concussion, Antibiotics and comments](assets/screenshots/medical-module/medical-module-17.png)
 
 ### Adding a Pupil to the Off Sport List
 
@@ -333,7 +336,7 @@ Record:
 > Changing the **Type** of an existing entry also resets **Counts as Absent for Roll Call** to the new type’s setting, so check the field before you save.
 
 > [!NOTE]
-> **Concussion** and **Antibiotics** have their own columns on the off sport list, and **Concussion** has its own filter. A school with a concussion protocol can therefore produce the list of pupils currently under it without needing a separate record anywhere.
+> **Concussion** and **Antibiotics** have their own columns and their own filters on the off sport list. A school with a concussion protocol can therefore produce the list of pupils currently under it without needing a separate record anywhere.
 
 ### Off Sport and Roll Call
 

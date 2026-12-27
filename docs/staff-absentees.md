@@ -25,3 +25,9 @@ Click on the **record staff absenteeism** button to save the records.
 ## Clearing absentee records
 
 If an absentee record was added in error, it can be removed by first selecting the date range to remove and then clicking on the **Clear staff absenteeism** button.
+
+## Monthly absentee register
+
+To see who was absent on each day of a month, navigate to **Staff → Staff Absentees → Monthly absentee register**. Choose the month, choose whether to list only staff who were absent, and continue. The report has a row for each staff member and a column for each day.
+
+You need only the permission to view staff absentees to open it.
