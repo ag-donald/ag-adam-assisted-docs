@@ -8,10 +8,11 @@ Many of the automated emails sent to parents and staff can be customised to meet
 
 Click on **edit** next to the template you wish to edit.
 
-![The Login Notification template on the Manage Email Messages page, showing the Email Subject field, the Top of Message editor, the list of Valid Merge Codes and the Save Message button](assets/screenshots/email-message-templates/email-message-templates-01.png)
+![The Account Suspended template on the Manage Email Messages page, with English and Afrikaans (no version yet) under Language, the subject and message, Save Message, and links to restore the English default or all languages](assets/screenshots/email-message-templates/email-message-templates-01.png)
 
 Depending on the template you are editing, you may see one or more of the following sections:
 
+-   **Language:** The languages that the template can be written in. See [Templates in Each Language](#languages).
 -   **Email Subject:** This appears in the email subject line when the message is sent.
 -   **Top of Message:** This is where the body is displayed. In emails that include automated report content, this message will appear above the report content.
 -   **Bottom of Message:** This section is often omitted for emails that do not include automated report content. Where it is present, it will appear below the emailed report.
@@ -19,16 +20,46 @@ Depending on the template you are editing, you may see one or more of the follow
 
 Click on **Save Message** when done.
 
+## Templates in Each Language { #languages }
+
+A template can have a version for each language that ADAM offers, which are English and Afrikaans. ADAM sends each person the version in their own language.
+
+### Writing a version in another language
+
+1.  Click on **edit** next to the template. The page opens on the version in your school’s [default language](appearance-and-language.md#the-schools-default-language).
+2.  Under the **Language** heading, click on the other language. If the words “(no version yet)” are next to it, the page shows the text that its readers are sent now, which is the version in the default language.
+3.  Change the **Email Subject** and the message, and click on **Save Message**.
+
+Each language has its own subject and message. The **Reply-To Email Address** is shared by all of them.
+
+**All Email** and **All Messaging Centre Email** have only one version, which is used for every language.
+
+### Which version a person is sent
+
+-   **A person who has chosen a language** from the [**Language** menu](appearance-and-language.md#language) while logged in is sent the version in that language. A choice made in the browser before logging in counts too, if ADAM has no choice for that person yet.
+-   **A person who has never chosen a language** is sent the version in the school’s default language.
+-   **A family** is written to in the language that its parents chose. If only one parent has chosen, the family’s emails follow that choice. If the two parents chose different languages, the family is written to in the school’s default language. The same applies to any other email that goes to several people.
+-   **If the template has no version in the person’s language**, they are sent the version in the school’s default language.
+
+ADAM’s own wording is being translated into Afrikaans. Once the translation of a template is complete, people who chose Afrikaans are sent it automatically, as long as your school has not changed the version in the default language. If your school has changed it, they are sent your school’s text until you write an Afrikaans version or restore the Afrikaans default.
+
+Dates, tables and other details that ADAM fills in stay in the school’s default language. SMS and push messages are not affected.
+
 ## Restoring the Default Wording
 
-If you have changed a template and want ADAM’s original wording back, click on **edit** next to the template. Then click on **Restore default**, below the **Save Message** button. ADAM asks you to confirm. Click on **Yes** to restore the template.
+If you have changed a template and want ADAM’s original wording back, click on **edit** next to the template. Below the **Save Message** button there can be two links:
 
-Restoring a template replaces its **Email Subject**, **Top of Message** and **Bottom of Message** with ADAM’s wording. The **Reply-To Email Address** is kept. Emails that ADAM sends from then on use the restored wording.
+-   **Restore the English default** or **Restore the Afrikaans default** puts back the language that is open on the page. The other language is kept. If ADAM has no Afrikaans wording for the template yet, your Afrikaans version is removed, and its readers are sent the version in the default language again.
+-   **Restore defaults in all languages** puts back every language.
 
-The **Restore default** link only appears when the template’s subject or message differs from ADAM’s wording. A template that has never been changed, or that has just been restored, does not show it.
+ADAM asks you to confirm. Click on **Yes** to restore the template.
+
+Restoring replaces the **Email Subject**, **Top of Message** and **Bottom of Message** with ADAM’s wording. The **Reply-To Email Address** is kept. Emails that ADAM sends from then on use the restored wording.
+
+Each link appears only when there is something for it to restore. **All Email** and **All Messaging Centre Email**, which have one version, show a single link, **Restore default**.
 
 > [!WARNING]
-> Your school’s own wording cannot be recovered once a template has been restored. If you might need it again, copy it somewhere safe before you click on **Restore default**.
+> Your school’s own wording cannot be recovered once a template has been restored. If you might need it again, copy it somewhere safe before you restore the template.
 
 ## The Email Templates
 
