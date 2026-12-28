@@ -170,3 +170,86 @@
     Re-captured after ADAM PR 777 relabelled the date. Byte-identical to
     enrolment-process-17.png, as the previous captures were. Same method as
     that entry in enrolment-process/captures.yml.
+- image: year-end-functions-08.png
+  captured: 2026-12-28
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b89f7046b5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Perform year-end functions
+  frame:
+    mode: span
+    selectors: >
+      main > * (heading to the Go! button), no padding
+    padding: 8
+  setup: >
+    Made-up pupils in Grades 8 to 12, six made-up applicants, three made-up
+    teachers and two classes a grade for each subject were added to that
+    throwaway database. The four Grade 8 classes were copied up a grade with
+    their pupils through ADAM's own page, and one pupil was held back.
+  revert: none
+- image: year-end-functions-14.png
+  captured: 2026-12-28
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b89f7046b5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Perform year-end functions → Go!
+  frame:
+    mode: span
+    selectors: >
+      .yearend-column.yearend-action-5
+    padding: 8
+  setup: >
+    Made-up pupils in Grades 8 to 12, six made-up applicants, three made-up
+    teachers and two classes a grade for each subject were added to that
+    throwaway database. The four Grade 8 classes were copied up a grade with
+    their pupils through ADAM's own page, and one pupil was held back.
+  revert: none
+- image: year-end-functions-15.png
+  captured: 2026-12-28
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b89f7046b5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Perform year-end functions → Go! → an action for every class → Next
+  frame:
+    mode: span
+    selectors: >
+      The two warnings above "What happens to the classes"
+    padding: 8
+  setup: >
+    Made-up pupils in Grades 8 to 12, six made-up applicants, three made-up
+    teachers and two classes a grade for each subject were added to that
+    throwaway database. The four Grade 8 classes were copied up a grade with
+    their pupils through ADAM's own page, and one pupil was held back.
+    One staged class was given another description. This year's classes for
+    it and for English Grade 8 A were given Move up with pupils.
+  revert: none
+- image: year-end-functions-16.png
+  captured: 2026-12-28
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b89f7046b5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    /admin/yearend/result, after the roll-over
+  frame:
+    mode: span
+    selectors: >
+      main > *
+    padding: 8
+  setup: >
+    Made-up pupils in Grades 8 to 12, six made-up applicants, three made-up
+    teachers and two classes a grade for each subject were added to that
+    throwaway database. The four Grade 8 classes were copied up a grade with
+    their pupils through ADAM's own page, and one pupil was held back.
+    The roll-over was run in full on the throwaway database.
+  revert: none

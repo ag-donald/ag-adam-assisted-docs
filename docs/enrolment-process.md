@@ -202,6 +202,8 @@ At the end of the admission process, it is necessary to register those pupils as
 
 Those pupils are now enrolled.
 
+If you planned the pupils’ classes as [staged classes](class-management.md#staged-classes-for-next-year) and have already created the real classes, ADAM also enrols the pupils in those classes, and says how many pupils it placed. If the real classes do not exist yet, the pupils are enrolled when you [create them](class-management.md#creating-the-real-classes). To see who is not in their class and why, open the report [Pupils not enrolled in their classes](class-management.md#pupils-not-enrolled).
+
 > [!WARNING]
 > If any pupil had a future date and was selected to enrol, their enrolment date will automatically be changed to the current date.
 
