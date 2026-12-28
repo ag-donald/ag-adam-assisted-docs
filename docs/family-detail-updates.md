@@ -108,6 +108,8 @@ On the **Family Info → Overview** page (illustrated in [Producing a form for a
 - **require detail update** — opens *Send a Single Online Update Link*. This flags the family for the chosen update profile and optionally queues a courtesy email, exactly like the class-level flow but for one family. The submit button reads **Flag family for update**.
 - **generate update link** — opens *Generate a Single Online Update Link*. Instead of flagging the family, this issues a fresh magic-link URL that you can copy or hand to the parent through some other channel. Generating a new link invalidates any link previously sent to the same family.
 
+An emailed link also stops working when a parent leaves or joins the family, for example when you [split or merge families](family-management.md#what-happens-to-emailed-links). The request stays open, so the family is still asked for the update when they log in to the portal. Send a new link if the family needs one.
+
 #### From a pupil profile
 
 On the **Pupil Profile** action row, the **email detail update form link** entry runs the same single-family flow as **require detail update**: it identifies the pupil's family (or families, for blended households) and flags each of them with the chosen profile.

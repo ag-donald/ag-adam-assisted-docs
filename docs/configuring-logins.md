@@ -234,8 +234,13 @@ The login notification email appears as follows:
 
 ![A Login Notification email giving the time, date and IP address of a successful login, a link to click to prevent further logins if it was not you, and a note that it is sent on a new computer or after 30 days](assets/screenshots/configuring-logins/configuring-logins-15.png)
 
-In the email, a link is presented that will allow the user to block their ADAM user. This will have the effect of logging out all currently logged in instances of their user account (throwing a possible intruder out of the system) as well as preventing any future logins.
+The email contains a link for a user who did not log in themselves. What the link does depends on the kind of user.
+
+**Staff and pupils:** the link suspends the account. It logs out all currently logged in instances of the account (throwing a possible intruder out of the system) and prevents any future logins.
 
 > [!WARNING]
-> An ADAM Administrator will be required to allow access for the user again. When a user account is blocked in this fashion, their **Authentication Method** in their profile is set to **Suspended**. It would thus need to be changed to reflect their actual authentication method (normally either **Internal Password** or **Active Directory Server**).
+> An ADAM Administrator will be required to allow access for a staff member or pupil again. When a user account is blocked in this fashion, their **Authentication Method** in their profile is set to **Suspended**. It would thus need to be changed to reflect their actual authentication method (normally either **Internal Password** or **Active Directory Server**).
 
+**Parents:** the account is not suspended. ADAM logs the family out on that computer, replaces the password and removes the [passkeys](passkey-authentication.md) of each parent of that family who has logged in there, even if they have since logged out. Each of those parents receives an email with a link to choose a new password, and can log in again once they have done so. An administrator does not have to do anything.
+
+If there is nothing for the link to change, for example because it was already used, ADAM says “Nothing was changed”. A user who still thinks that somebody else can get into their account must contact the school straight away.
