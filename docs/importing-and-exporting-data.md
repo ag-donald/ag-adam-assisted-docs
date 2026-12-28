@@ -8,6 +8,8 @@ ADAM can import and export data directly from a number of tables in the database
 
 ## CSV Export
 
+https://www.youtube.com/watch?v=Xxw5xpE3x9c
+
 The CSV Export is a straightforward process to empty the contents of the table into a file that can be edited locally. To export the contents, find the export feature under **Administration → Import & Export → Export data to CSV**.
 
 In the page that follows, choose the **Data** to export:
@@ -35,6 +37,8 @@ ignored if you import the file back into ADAM, so you can leave them in place.
 > It is important to realise that using the export and import features has the potential to corrupt your data very easily. Please ensure that you have a backup first to restore your data if something goes wrong.
 
 ## CSV Import
+
+https://www.youtube.com/watch?v=zeXD5SzZ994
 
 Importing data from CSV can be a great time saver is there is lots of information that needs to be changed. ADAM can import into any of the tables that are listed in [CSV Export](#csv-export). To import data, navigate to **Administration → Import & Export → Import from CSV to Database**.
 

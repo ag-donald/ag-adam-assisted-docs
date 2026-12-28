@@ -32,6 +32,8 @@ Any reasonably up-to-date device will work. You do not need to install any extra
 
 ## Setting up a passkey
 
+https://www.youtube.com/watch?v=WLXr5v4xzbQ
+
 You can add as many passkeys to your ADAM account as you like - typically one for each device you use (for example, one on your phone and one on your work laptop).
 
 ### If you are a staff member

@@ -51,6 +51,8 @@ To delete the documents of people who have left, choose a time for each [documen
 
 ## Managing Custom Database Fields
 
+https://www.youtube.com/watch?v=RhI3W8qe2cw
+
 It is possible to store any other information you wish in ADAM which is not catered for by the core database fields. You can create custom fields for pupils, families and staff.
 
 Before you create a new custom field, please speak to the development team to see if it would be best served if that field was a part of the core data!

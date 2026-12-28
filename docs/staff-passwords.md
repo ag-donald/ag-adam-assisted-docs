@@ -4,6 +4,8 @@ description: How staff log in to ADAM, where to find a staff member's login name
 
 # Staff Logins and Passwords { #staff-passwords }
 
+https://www.youtube.com/watch?v=fPc1TclgimI
+
 This page explains how a staff member logs in to ADAM, where their login name is kept, and how to set up, reset and change staff passwords.
 
 Staff can also enrol a [passkey](passkey-authentication.md#passkey-authentication) on each of their devices, which lets them sign in with a fingerprint or face scan rather than a password. Schools can also let staff [sign in with Google or Microsoft](configuring-logins.md#google-sign-in-for-staff-and-pupils). This page covers logins with a login name and a password.
@@ -47,6 +49,8 @@ To hand out logins to many staff at once, print a list of everyone’s login nam
 See [Finding current, past and future staff](staff-information.md#finding-current-past-and-future-staff) for more about this list.
 
 ## Setting up a login for a new staff member
+
+https://www.youtube.com/watch?v=S3ewU6jIDvU
 
 When you add a new staff member (**Staff** tab, **Staff Administration** heading, **Add a new staff member**), the **ADAM Access** section at the bottom of the form has three fields:
 

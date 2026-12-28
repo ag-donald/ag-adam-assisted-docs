@@ -95,6 +95,8 @@ ADAM then confirms that the staff member was added, and offers you a set of link
 
 ## Employment contracts
 
+https://www.youtube.com/watch?v=ul4V2qYXicM
+
 ADAM does not keep a simple “employed” or “not employed” marker against a staff member. It keeps a *list* of employment contracts, each one with a commencement date, an optional termination date, and a note. A staff member is treated as **current** when they hold a contract that has already started and has not yet ended.
 
 This matters because being current is what gives someone access:

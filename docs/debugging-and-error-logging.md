@@ -4,6 +4,8 @@ description: How administrators read, filter and clear ADAM's error log, and how
 
 # Debugging and Error Logging
 
+https://www.youtube.com/watch?v=87PAIa0lcto
+
 ADAM keeps two logs that help to find the cause of a fault. The **error log** records the errors and warnings that ADAM meets while it works. The **cron log** records what the [cron service](cron-service.md#cron-service) did each time it ran.
 
 Both are on the **Administration** tab, under the **Debugging and Error Logging** heading. They are useful when you report a fault to the ADAM Helpdesk ([help@adam.co.za](mailto:help@adam.co.za)).

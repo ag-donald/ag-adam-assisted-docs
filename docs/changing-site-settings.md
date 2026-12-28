@@ -4,6 +4,8 @@ description: Where to find and edit the site settings in ADAM, how to save chang
 
 # Changing Site Settings
 
+https://www.youtube.com/watch?v=bPk_qDpTqK4
+
 https://www.youtube.com/watch?v=lnAzBE0iblg
 
 One of the most important aspects of managing the site initially is ensuring that the site settings are correctly configured.

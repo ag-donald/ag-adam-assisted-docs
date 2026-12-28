@@ -167,6 +167,8 @@ If you choose to reject the upload, be aware that it will be deleted with no way
 
 ## Staff Permissions
 
+https://www.youtube.com/watch?v=5qafEwcPXLg
+
 You can customise the access to the Document Repository based on the staff security groups.
 
 To edit the permissions, click on the “**Administration**” tab, and under the “**Document Repository**” heading, click on “**Edit staff permissions**”.

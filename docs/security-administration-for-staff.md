@@ -48,6 +48,8 @@ On a new installation of ADAM, the groups that ADAM creates come with [notes](#a
 
 ## Managing Security Groups
 
+https://www.youtube.com/watch?v=KYIsJFrRlzI
+
 Security Groups can be managed from the “**Administration”** tab by clicking, under the “**Staff Groups”** heading, on the “**Manage staff groups”** option.
 
 ### Adding a new Staff Group
