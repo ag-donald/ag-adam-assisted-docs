@@ -74,3 +74,24 @@
   setup: >
     As class-management-07.
   revert: none
+- image: class-management-10.png
+  captured: 2026-12-28
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    b89f7046b5; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Staged classes for next year → See who, and why
+  frame:
+    mode: span
+    selectors: >
+      main > *
+    padding: 8
+  setup: >
+    Made-up pupils in Grades 8 to 12, six made-up applicants, three made-up
+    teachers and two classes a grade for each subject were added to that
+    throwaway database. The four Grade 8 classes were copied up a grade with
+    their pupils through ADAM's own page, and one pupil was held back.
+    The roll-over was run and the real classes were created.
+  revert: none

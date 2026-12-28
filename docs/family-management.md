@@ -70,6 +70,8 @@ The primary parent of the family that you search for first will become the prima
 
 If a family you choose to merge has a secondary parent, that parent is separated from the primary parent before the merge takes place. For the **first** family, its secondary parent is [split off into a new family](#splitting-a-family-in-two). For the **second** family, its secondary parent stays behind in the original family and keeps that household’s existing history (its communication records and uploaded documents), while its primary parent joins the merged family. Messages that ADAM sent to one parent alone [go with that parent](#what-happens-to-messages). Please check the important notes about splitting a family in [Splitting a Family in Two](#splitting-a-family-in-two).
 
+ADAM separates the secondary parent even if only some of their details were captured, such as an ID number, a phone number or an email address. The confirmation page then warns you: “This family has a secondary parent whose name is not complete. Please note that they will be split into a separate family before the merge.” In this case, the secondary parent moves to a new family, also when the family is the **second** one, and the household’s history follows the primary parent into the merged family.
+
 > [!WARNING]
 > When you merge two families, the communication records and uploaded documents belonging to the second family follow into the merged family rather than being lost. The parent who joins the merged family also keeps their own login and password.
 >
@@ -78,6 +80,8 @@ If a family you choose to merge has a secondary parent, that parent is separated
 ![The Merge Families confirmation page, showing the Primary Parent and Secondary Parent of the merged family and the Merge families button](assets/screenshots/family-management/family-management-02.png)
 
 Click on the **Merge families** button to merge the families.
+
+After the merge, links that ADAM emailed to the parents earlier may no longer work. See [What Happens to Emailed Links](#what-happens-to-emailed-links).
 
 ## Splitting a Family in Two
 
@@ -115,6 +119,18 @@ Messages that ADAM sent to one parent stay with that parent. The messages that w
 
 If your school lets parents see their messages on the portal, each parent sees the messages of their own family after the split.
 
+### What Happens to Emailed Links
+
+ADAM emails links to parents, to choose a password or to update the family’s details. When the parents of a family change, some of the links that were already sent stop working, so that a link cannot open the account or the details of somebody else:
+
+| Link | Stops working when |
+|---|---|
+| The link to choose a password | The parent it was sent to is no longer in the same place (primary or secondary) in the same family, for example after a split, a merge or a [swap](#swapping-parents-in-a-family) |
+| The link to [update the family’s details](family-detail-updates.md#family-detail-updates) | A parent leaves or joins the family: after a split or a merge, or when a parent is removed on the family’s form. Swapping the parents does not affect it |
+
+-   **For a password**, the parent asks for a new link on the parent login page. The same applies if you corrected the parent’s ID number, or the name of a parent who has no ID number, after the link was sent.
+-   **For a detail update**, the request itself stays open, so ADAM still asks the family for the update when they log in to the portal. To send a new link, use **require detail update** or **generate update link**, as described in [Flagging Families for an Update](family-detail-updates.md#from-a-family-profile).
+
 ## Swapping Parents in a Family
 
 Occasionally, perhaps because of how information was first captured in ADAM, it may be necessary or, at the least, desirable, to swap the primary and secondary parents. It may also be necessary to swap them prior to a [merge of families](#merging-two-families-into-one).
@@ -126,6 +142,8 @@ Type in the name of the family and click on the **Next** button. ADAM will show 
 ![The Swap Parents in a Family page, naming the current primary and secondary parents to be swapped, with the Swap Parents button](assets/screenshots/family-management/family-management-06.png)
 
 Click on the **Swap parents** button to make the changes in the database.
+
+If ADAM had emailed either parent a link to choose a password, that link no longer works after the swap. The parent must [ask for a new one](#what-happens-to-emailed-links).
 
 ## Non-Conventional Family Setups
 

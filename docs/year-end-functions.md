@@ -17,7 +17,7 @@ Please ensure that your ADAM installation meets the following requirements:
 -   **The roll-over process will affect your class lists.** Until you have an opportunity to add in your classes for the following year, we suggest that you temporarily [remove the permission which allows pupils and families to see a list of teachers](security-administration-for-families-and-pupils.md#security-administration-for-families-and-pupils) in the pupil and parent portal. This will, of course, depend on how you perform the roll-over and which options you choose when processing your classes in [Step 3: The Roll-Over](#step-3-the-roll-over).
 -   **Check your graduating grades.** ADAM allows for a school to have multiple exit points. These are defined by the [graduating grades](grade-settings.md#grade-settings). During the roll-over, any pupil in a graduating grade is moved to the alumni status.
 
-You can also plan next year’s classes before the roll-over, with their teachers and pupils, without changing this year’s. See [Staged classes for next year](class-management.md#staged-classes-for-next-year). This is optional.
+You can also plan next year’s classes before the roll-over, with their teachers and pupils, without changing this year’s. See [Staged classes for next year](class-management.md#staged-classes-for-next-year). This is optional. If you do, [Staged classes in the roll-over](#staged-classes-in-the-roll-over) explains what to choose for them.
 
 ## Step 1: Process any Transferring Students
 
@@ -113,6 +113,37 @@ The following examples might provide some context for when to use the different 
 
 -   Finally, any class which does not need to be taken into account in the following year should be given “Delete”.
 
+### Staged Classes in the Roll-Over
+
+This section applies only if you planned some of next year’s classes as [staged classes](class-management.md#staged-classes-for-next-year). Schools without staged classes do not see the **Staged** action.
+
+Work in this order:
+
+1.  Stage the classes.
+2.  [Finalise the promotion decisions](#step-2-finalising-promotion-decisions).
+3.  Perform the roll-over, and leave the staged classes in the **Staged** box.
+4.  [Process the new admissions](#step-4-processing-new-admissions).
+5.  [Create the Term 1 reporting period](#step-5-create-a-term-1-reporting-period).
+6.  [Create the real classes](class-management.md#creating-the-real-classes) from the staged ones.
+
+When a class has a staged class for next year, ADAM offers a fifth action, **Staged**, and puts the class in its box for you. This year’s class ends, and all its pupils are removed from it. The staged class is safe: you create the new class from it after the roll-over. Each class in the box shows its staged class and the number of pupils in it. If that staged class has no pupils, it is marked with a ⚠.
+
+![The Staged box, holding four Grade 8 classes, each showing its Grade 9 class for next year and that 12 pupils are staged, with a button to return all four to the list](assets/screenshots/year-end-functions/year-end-functions-14.png)
+
+ADAM knows that a staged class replaces a class if you [copied it from that class](class-management.md#copying-this-years-classes) and moved it up a grade, or if neither has a grade. Any other class is not in the box:
+
+-   If you **added** the staged class yourself, choose **Delete** for this year’s class that it replaces.
+-   If you copied the class and kept it **in the same grade**, choose the action that this year’s class needs. For example, “Grade 8 A” can still move up to “Grade 9 A” while its copy becomes next year’s “Grade 8 A”.
+
+You can take a class out of the **Staged** box and give it another action, but this is seldom what you want. The summary page then warns you:
+
+-   **Pupils will be mixed.** This year’s class keeps its pupils, and the staged class joins it because the two have the same subject, grade and description. Everybody who is already in the class stays in it, and the staged pupils are added.
+-   **Two classes will exist.** This year’s class is still there after the roll-over, and the staged class becomes another class.
+
+![Two warnings on the roll-over summary: Pupils will be mixed, naming a class whose 12 pupils move up into a class with 12 staged pupils, and Two classes will exist, naming a class that moves up beside its staged class](assets/screenshots/year-end-functions/year-end-functions-15.png)
+
+These warnings do not stop the roll-over. To correct a class, click on **Go back** and choose **Staged**.
+
 ### Performing the Roll-over
 
 -   On the **Administration** tab under the **Year-end Functions** heading, click on the **Perform year-end functions** option.
@@ -132,11 +163,11 @@ If, however, ADAM gives you the option of entering in a random string of capital
 
 ![The Year-end Procedure confirmation page for the roll-over, warning that it cannot easily be reversed and listing what it will do, with the Random Text, the Confirmation box and the Go! button](assets/screenshots/year-end-functions/year-end-functions-08.png)
 
--   ADAM now lists the classes that do not have an action yet, under **Classes without an action**, grouped by subject. To begin with, this is every class in the school: ADAM gives no class an action until you choose one.
+-   ADAM now lists the classes that do not have an action yet, under **Classes without an action**, grouped by subject. To begin with, this is every class in the school, except those with a staged class for next year: they are already in the [**Staged** box](#staged-classes-in-the-roll-over). ADAM gives no other class an action until you choose one.
 
 ![The Classes without an action list, showing 1305 of 1305 classes still need an action, filtered by grade 9 perspectives with Tick all shown ticked, and the Move up with pupils, Move up, empty, Keep, empty and Delete buttons each showing 7](assets/screenshots/year-end-functions/year-end-functions-09.png)
 
--   To give classes an action, tick them and click on the button for the action, next to **Give the ticked classes this action:**. Each button shows how many classes are ticked. You can also drag a class, or a group of ticked classes, onto one of the four boxes below the list.
+-   To give classes an action, tick them and click on the button for the action, next to **Give the ticked classes this action:**. Each button shows how many classes are ticked. You can also drag a class, or a group of ticked classes, onto one of the boxes below the list.
 -   To deal with many classes at once, type in the filter box. ADAM then shows only the classes whose names contain every word that you have typed, for example **grade 12** or **grade 9 perspectives**. Tick **Tick all shown** to tick every class in the filtered list, and click on the action. Each word must match the start of a word in the class’s name (its subject, grade, description or teacher), and a number must match the whole number, so **grade 1** shows the Grade 1 classes but not Grade 10, and **grade 12** still shows a class named “Grade 12A”. A class whose subject name itself contains a number, such as “Mathematics - Paper 1”, can still appear. Add more words to narrow the list.
 -   Once a class has an action, it leaves the list and appears in the box for that action, so filtering and ticking again cannot change it by accident. Each box explains its action, and each class in a box shows what will happen to it, for example “Moves up to Grade 11. 24 pupils move with it.” A class that will be treated differently from the box’s name is marked with a ⚠, such as “⚠ Deleted: Grade 12 is a leaving grade.”, and the box’s heading counts how many of its classes are marked.
 
@@ -149,6 +180,7 @@ If, however, ADAM gives you the option of entering in a random string of capital
 -   Nothing has changed yet. ADAM now shows a summary of the roll-over to check before it starts:
     -   what the roll-over will do, such as deregistering the pupils in your final grade;
     -   a table with the number of classes and pupils for each action;
+    -   a warning if a choice would mix this year’s pupils with [staged pupils](#staged-classes-in-the-roll-over), or leave two classes;
     -   any classes that will be treated differently from their action’s name, such as a Grade 12 class given “Move up with pupils”, which is deleted because Grade 12 is a leaving grade;
     -   every class under its action, with what will happen to it. Click on an action, such as **Delete: 12 classes**, to open its list.
 
@@ -161,13 +193,16 @@ If, however, ADAM gives you the option of entering in a random string of capital
 
 ![The Queue Monitor page for the Year-end Roll-over, with the progress bar at 5% and the job result saying the database backup can take as long as 10 minutes](assets/screenshots/year-end-functions/year-end-functions-10.png)
 
--   When the roll-over is finished, ADAM reports “Congratulations! Your roll-over is complete.”
+-   When the roll-over is finished, ADAM reports “Congratulations! Your roll-over is complete.” Under **What to do next**, it links to the next steps: process admissions and enrolments, add the Term 1 reporting period and, if you have staged classes, create the real classes from them.
+
+![The page after the roll-over, saying that it is complete, with three numbered links under What to do next: Process admissions and enrolments, Add the Term 1 reporting period, and Create real classes from 5 staged classes](assets/screenshots/year-end-functions/year-end-functions-16.png)
 
 ADAM does not start the roll-over, and explains why, if:
 
 -   a roll-over is already in progress, for example because **Back** was clicked during the backup. ADAM offers a link to the roll-over’s progress instead;
 -   the roll-over for that year has already been completed, or the year has no reporting periods;
 -   the classes have changed since the page was loaded, for example because someone else added a class. Start the year-end procedure again;
+-   a class in the **Staged** box no longer has a staged class, for example because someone else deleted it. Choose another action for the class;
 -   a backup of the database could not be made.
 
 ### Roll-over Mode
@@ -202,6 +237,8 @@ New admissions to the school need to be registered as current pupils in order th
 
 -   ADAM will show a list of pupils that have been enrolled.
 
+If you have already created the real classes from your [staged classes](class-management.md#pupils-who-become-current-later), ADAM also enrols the new pupils in the classes they were staged for, and says how many pupils it placed.
+
 ## Step 5: Create a Term 1 Reporting Period
 
 **Please do this step as part of your roll-over! Don’t leave it until later!**
@@ -220,7 +257,12 @@ As soon as a reporting period is created, ADAM will be able to accurately determ
 
 This final step is to ensure that the class registrations are accurate for the following year.
 
-If you planned your classes as [staged classes](class-management.md#staged-classes-for-next-year), first [create the real classes from them](class-management.md#creating-the-real-classes). Then use the steps below for anything that is left.
+If you planned your classes as [staged classes](class-management.md#staged-classes-for-next-year), first [create the real classes from them](class-management.md#creating-the-real-classes). Then check:
+
+-   **Pupils who are not in their classes yet.** The report [Pupils not enrolled in their classes](class-management.md#pupils-not-enrolled) lists them with the reason. It includes pupils who were held back after they were staged, for whom you must choose the right class.
+-   **Teaching assistants.** They are not part of a staged class. Add them to each class that was newly created.
+
+Then use the steps below for anything that is left.
 
 1.  Add new classes – especially for junior grades if the classes were “moved up” as part of the roll-over procedure.
 
