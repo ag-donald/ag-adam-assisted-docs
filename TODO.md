@@ -89,6 +89,20 @@ management screen — and have been deleted; the *Removing Two-Factor Authentica
 to appear on the demonstration server, and the section reads perfectly well without a picture, so
 nothing is outstanding there.
 
+**On 1 March 2027** ADAM stops showing **Two Factor Authentication Forced For Staff** in the site
+settings ([issue #232](https://github.com/phinor/adam-docs/issues/232)). On or after that date:
+
+- In `docs/two-factor-authentication-for-administrators.md`, remove the setting from
+  *Requiring two-factor authentication*, and the advice in *The 2027 requirement* to switch the
+  requirement on early. Bring *The reminder on your dashboard* up to date as well.
+- In `docs/logging-on-to-adam.md`, remove the setting's name from
+  *Passkeys and Two-Factor Authentication*.
+- Recapture `two-factor-authentication-11.png` without the setting, and take it out of the alt text.
+  Do not recapture it before then: the issue explains why the setting's new help text should not
+  appear in the manual.
+- Recapture `two-factor-authentication-for-administrators-01.png`, whose sentence says that
+  two-factor authentication is not required yet.
+
 ---
 
 ## Debugging and Error Logging — a cron report (`docs/debugging-and-error-logging.md`)
