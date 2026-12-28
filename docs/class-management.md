@@ -130,6 +130,14 @@ As when editing a class, moving a change into a reporting period whose reports h
 
 Staged classes let you plan next year’s classes before the [year-end roll-over](year-end-functions.md). They are kept apart from the real classes: teachers, pupils and parents do not see them. After the roll-over, you create the real classes from them. Using staged classes is optional.
 
+The roll-over and staged classes do different things:
+
+| Only the roll-over | Only staged classes | Either one, but not both for the same class |
+|---|---|---|
+| Records the year’s grades, holds pupils back, graduates leavers and moves ADAM to the new year | Plan with applicants, and print or email class lists, before the roll-over | Decide next year’s classes, teachers and pupils |
+
+So for a class that you have staged, do not also move this year’s class up in the roll-over. ADAM helps with this: it puts each class that has a staged class in a box of its own. See [Staged classes in the roll-over](year-end-functions.md#staged-classes-in-the-roll-over).
+
 Navigate to **Classes → Class Administration → Staged classes for next year**.
 
 ![The Staged Classes page for next year, with links to add a class, copy this year’s classes, print all the class lists and create real classes, above a table of four classes with their number of pupils and Real class column](assets/screenshots/class-management/class-management-07.png)
@@ -185,15 +193,56 @@ To take a pupil out, click on **Remove** next to their name.
 You can do this only once the roll-over into the new year has been done.
 
 1.  On the **Staged classes for next year** page, click on **Create real classes**.
-2.  Choose the staged classes and click on **Create real classes**.
+2.  Choose the staged classes. ADAM selects those that have no real class yet, and shows how many pupils of each are ready to be enrolled.
+3.  If ADAM lists **Changes to existing classes**, check them.
+4.  Click on **Create real classes**.
 
 ADAM creates each class and enrols its pupils:
 
--   If a class with the same subject, grade and description already exists, ADAM does not make a second one. The pupils join that class, and those already in it stay.
+-   If a class with the same subject, grade and description already exists, ADAM does not make a second one. The pupils join that class, and those already in it stay. ADAM names the pupils who are in the class but were not staged for it.
+-   A class that a staged class joins takes the teacher, venue and other details that were staged. A detail that was left blank in the staged class does not change. The class keeps its own details if you may not edit it, or if the staged teacher has left, and ADAM then tells you.
 -   A pupil who is in another class of the same subject is moved out of it.
--   Pupils without a current registration status, such as applicants who have not been enrolled yet, are left out, and ADAM names them. Use **Create real classes** again once they are enrolled.
+-   Pupils who were held back after they were staged are left out, and ADAM names them. See [Pupils who were held back](#pupils-who-were-held-back).
+-   Pupils without a current registration status, such as applicants who have not been enrolled yet, are left out for now. See [Pupils who become current later](#pupils-who-become-current-later).
 
-The **Real class** column on the first page shows which classes have been created, and how many pupils still have to be enrolled in each. Once a real class exists, change its details there and not in the staged class.
+Teaching assistants are not part of a staged class. Add them to each new class yourself.
+
+The **Real class** column on the first page shows which classes have been created, and how many pupils are not enrolled in each. Once a real class exists, change its details there and not in the staged class.
+
+### Pupils who become current later
+
+Once the real class exists, ADAM enrols an applicant in it as soon as they become current, for example when you [process enrolments](enrolment-process.md#processing-enrolments-of-pupils). You do not have to create the classes again. If a pupil’s status changes on a later date, ADAM enrols them overnight, once that date has come.
+
+A class that was chosen by hand wins. ADAM does not automatically enrol a pupil who is already in another class of the subject, or who left one during the year. The report below lists these pupils, so that you can decide. **Create real classes** is different: it does move a pupil out of another class of the subject.
+
+### Pupils who were held back
+
+If a pupil’s grade changes after they were staged, for example because they were not promoted, ADAM does not enrol them in the staged class. Choose the right class for them and add them to it.
+
+To enrol the pupil in the staged class anyway, open the staged class, remove the pupil and add them again. If the real class does not exist yet, they are enrolled when you create it. Otherwise ADAM enrols them overnight, or at once if you click on **Try again** in the report below, unless they are in another class of the subject or left one during the year.
+
+### Pupils not enrolled in their classes { #pupils-not-enrolled }
+
+This report shows which staged pupils are not in their real classes yet, and why. When there are any, the **Staged classes for next year** page shows how many pupils were not enrolled. Click on **See who, and why** to open the report.
+
+![The Pupils not enrolled in their classes report, with six applicants under Applicants not current yet, their entry dates and the class they are waiting for, and one pupil under Held back](assets/screenshots/class-management/class-management-10.png)
+
+The pupils are in up to four groups:
+
+| Group | What to do |
+|---|---|
+| **Applicants not current yet** | Nothing, unless the **Reason** column says otherwise. ADAM enrols them when they become current. |
+| **Current, but not enrolled** | Read the reason. If the pupil belongs in the class they were staged for, add them to the real class yourself. If they belong in another class of the subject, click on **Take out of staged classes**. If the reason says “try again”, click on **Try again**. |
+| **Held back** | Choose the right class for them. If the reason says that they are already in the real class, remove them there. |
+| **Left or withdrawn** | Click on **Take out of staged classes**. |
+
+**Try again** does not move a pupil out of another class of the subject, and does not enrol a pupil who left one during the year.
+
+Pupils of a staged class that has no real class yet are not in the report. It shows only the staged classes that you may use. **Export to spreadsheet** downloads the list.
+
+### When staged classes are removed
+
+Staged classes for 2027 stay in ADAM throughout 2027. The roll-over that ends 2027 removes them. The real classes that were created from them are not affected.
 
 ## Deleting a class
 
