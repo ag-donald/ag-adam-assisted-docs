@@ -182,6 +182,8 @@ From a pupil’s profile, you can click on the **Records and Points** option and
 
 ## Records and Points Consequences
 
+https://www.youtube.com/watch?v=0Gf5CbK6vJo
+
 Consequences allow ADAM to automatically generate records when a pupil's running total in a category reaches a defined threshold. For example, when a pupil accumulates 5 demerits, ADAM can automatically create a detention record.
 
 ### Setting Up Consequences

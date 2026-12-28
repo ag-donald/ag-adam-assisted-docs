@@ -34,6 +34,8 @@ You may see a reminder box on your dashboard before then. Click on **Set up two-
 
 ## Setting up two-factor authentication
 
+https://www.youtube.com/watch?v=u_vum3647D8
+
 ### Step 1: Get an authenticator app { #supported-authenticator-apps }
 
 An authenticator app makes the six-digit codes. You only need one app. These are all free:

@@ -12,6 +12,8 @@ Unlike [staff permissions](security-administration-for-staff.md#security-adminis
 
 ## Managing Login Groups
 
+https://www.youtube.com/watch?v=Fj-2ddLxDok
+
 Navigate to the **Pupils** tab, and under the **Security** heading is an option to **Manage permissions groups**. Clicking on this link, brings up a list of security groups:
 
 ![The Manage Pupil Permission Groups page, with the Add new Pupil Permission Group link and tables of active and disabled groups showing the number of Pupils and the edit, disable or enable, permissions and pupils actions](assets/screenshots/security-administration-for-families-and-pupils/security-administration-for-families-and-pupils-01.png)

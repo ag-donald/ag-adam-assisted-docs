@@ -223,6 +223,8 @@ There are two caveats that you should be aware of:
 
 ## Permissions Required for using the Messaging Centre
 
+https://www.youtube.com/watch?v=0OjMm2NffWM
+
 Before a user can send messages from the messaging centre, they need a few permissions to be set first.
 
 ### Step 1:

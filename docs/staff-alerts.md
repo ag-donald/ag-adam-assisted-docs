@@ -199,6 +199,8 @@ The birthday alert is managed with the **Manage all staff alerts** permission. U
 
 ## Absentee Alerts
 
+https://www.youtube.com/watch?v=qmBPvEmIquw
+
 An absentee alert lists the current pupils who are absent today for one reason and who have now been absent for that reason on a set number of days. For each pupil it shows their **Name**, **Class**, the number of **Days** counted, how many days they have been absent for the reason **This term** and **This year**, and today’s **Notes**. See [Absentee Administration](absentee-administration.md#absentee-administration) for recording absentees and setting up the reasons.
 
 Under **What it looks for**:
@@ -218,6 +220,8 @@ To give each teacher only the pupils they teach, tick **Subject teachers** and c
 Absentee alerts are managed with the **Modify absentee alerts** permission, or **Manage all staff alerts**.
 
 ## Records and Points Alerts
+
+https://www.youtube.com/watch?v=A8u8V6orQ98
 
 A Records and Points alert lists the current pupils who were given a record in one category since the alert last ran, and who now have a set number of records in that category. For each pupil it shows their **Name**, **Class**, the number of **Records** counted, and the **New records**: the notes of each record given since the last alert, with the initial and surname of the staff member who added it, or “Automatically generated” for a record made by a [consequence](records-and-points-administration.md#records-and-points-consequences). See [Records and Points Administration](records-and-points-administration.md#records-and-points-administration) for setting up the categories.
 
