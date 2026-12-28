@@ -44,6 +44,23 @@ To print a stack of forms in one pass, use **Families → Detail Updates → Det
 
 ADAM only produces an update form for the youngest (or, if you prefer, eldest) child in each family. This is configurable from the [Site Settings](changing-site-settings.md#changing-site-settings) — when printing for a class, some pupils will therefore not receive a sheet.
 
+#### The covering email
+
+The same page can email the forms instead: click on **Email PDF forms**. The button appears only if you have the “Email details update forms” permission.
+
+**Covering Email** is the message that goes with the attached form. It starts with your school’s own wording, and any change you make here applies only to the forms you are about to send. Codes in curly brackets are filled in for each family:
+
+| Code | What ADAM fills in |
+|---|---|
+| `{greeting}` | The family’s name |
+| `{school}` | Your school’s name |
+| `{schoolphone}` | Your school’s phone number |
+| `{schoolfax}` | Your school’s fax number |
+
+If you have saved wording of your own that uses the older code `%greeting_name%`, replace it with `{greeting}`. ADAM no longer fills in the older code.
+
+To change the wording for good, edit the template **Detail Update - Covering Email for PDF Forms** under the **Families** heading of the [Email Message Templates](email-message-templates.md#email-message-templates).
+
 ## Online detail updates
 
 https://www.youtube.com/watch?v=6sXRi-bFnf0

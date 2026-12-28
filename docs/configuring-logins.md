@@ -230,6 +230,8 @@ In the **Site Settings**, navigate to the **Security** tab and scroll down to th
 
 ### Login Notification Emails
 
+You can change the wording of this email, and of the emails that ADAM sends once its link has been used, in the [Email Message Templates](email-message-templates.md#email-message-templates) under the **Login** heading.
+
 The login notification email appears as follows:
 
 ![A Login Notification email giving the time, date and IP address of a successful login, a link to click to prevent further logins if it was not you, and a note that it is sent on a new computer or after 30 days](assets/screenshots/configuring-logins/configuring-logins-15.png)

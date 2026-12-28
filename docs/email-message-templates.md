@@ -50,6 +50,8 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Applications | Reminder: Application Incomplete | Reminds a parent who has started an application but not yet submitted it. |
 | Families | Detail Update - Family Request | Sent to a family inviting them to review and update their details online. See [Family Detail Updates](family-detail-updates.md#family-detail-updates). |
 | Families | Detail Update - School Notifications | The [family detail update alert](staff-alerts.md#family-and-staff-detail-updates): a family has submitted changes to their details. |
+| Families | Detail Update - Covering Email for PDF Forms | The covering email for a [PDF detail update form](family-detail-updates.md#the-covering-email) that is emailed to a family. The person who sends the forms can change the message for that batch. |
+| Families | Email Address Validation | Asks a parent to confirm that an email address belongs to them. |
 | Families | Password Creation Email | Sent to a parent so they can create a password for the [parent portal](configuring-logins.md#configuring-logins). |
 | Families | Password Reset Email | Sent to a parent who has requested a password reset. |
 | Families | Send Class and Teacher Details to Parents | Sends a pupil's class and teacher allocation to their parents. |
@@ -63,12 +65,23 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Leaves | Cancellation Notification to Parents | Tells a parent that a pupil's leave has been cancelled. |
 | Leaves | Pending Leave Approval Notification - Families | Reminds parents that leave requests are awaiting their approval. |
 | Login | Login Notification | Notifies a user that their account has been logged into. See [Login Messages](login-messages.md#login-messages). |
+| Login | Account Suspended (to Staff and Pupils) | Tells a staff member or pupil that their account was suspended, after they used the link in a [login notification email](configuring-logins.md#login-notification-emails). |
+| Login | Account Suspended (to Parents) | Tells a parent, after the same link was used, that their password was reset. A separate email lets them choose a new one. |
 | Medical | Medical Exams - Notify Staff | The [medical examination alert](staff-alerts.md#medical-examination-alerts) sent to staff when an examination is saved. |
+| Messaging Centre | Message Batch Queued (to the Sender) | Confirms that a [Messaging Centre](messaging-centre.md#messaging-centre) batch was queued, with its details and the first message in it. |
+| Messaging Centre | Message Batch Aborted (to the Sender) | Says that somebody aborted a batch, and who it was. |
+| Messaging Centre | SMS Delivery Report - Delivered | Tells the sender that an SMS batch was handed over for delivery. See [SMS Services](sms-services.md#sms-services). |
+| Messaging Centre | SMS Delivery Report - Insufficient Credits | Tells the sender that an SMS batch is paused because there are not enough credits. |
+| Messaging Centre | SMS Delivery Report - Low Credits | Warns that the SMS credit balance is low. |
+| Messaging Centre | SMS Delivery Report - Delayed | Tells the sender that delivery of an SMS batch is delayed, and until when. |
+| Messaging Centre | SMS Delivery Report - Failed | Tells the sender that an SMS batch failed and will not be tried again. |
 | Online Agreements | Online Agreement - Copy of Response | Sends a respondent a copy of the [online agreement](online-agreements.md#online-agreements) they have completed. |
 | Pupils | Notification of New Pupil Comment | Notifies staff that a new [pupil comment](pupil-comments.md#pupil-comments) has been recorded. |
 | Pupils | Notification of New Pupil Comment - to Parents | Notifies parents that a new pupil comment has been recorded. |
 | Pupils | Notification of Password Change | Confirms to a pupil that their ADAM password has been changed. |
 | Pupils | Send Class and Teacher Details to Pupils | Sends a pupil their own class and teacher allocation. |
+| Questionnaires | Questionnaires to Complete (to Staff) | Lists the [questionnaires](questionnaire-module.md) that a staff member still has to complete, with their deadlines. |
+| Questionnaires | Responses Outstanding (to the Staff Member Who Sent It) | Names the staff who have not answered a questionnaire yet. |
 | Records and Points | Pupil Notification of New Record | Notifies a pupil that a new [records and points](records-and-points-administration.md#records-and-points-administration) entry has been recorded against them. |
 | Reports | Report Email | Delivers a pupil's academic report to parents. See [Publishing Reports](publishing-reports.md#publishing-reports). |
 | Roll Call | Roll Call Absence Alert | Alerts staff that a pupil was marked absent in a [roll call](roll-calls.md#roll-calls). |
@@ -76,6 +89,9 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Signup Module | Signup Notification (to Staff) | Notifies staff that a pupil has signed up for an appointment. See the [Sign-up Module](sign-up-module.md#sign-up-module). |
 | Signup Module | Signup Notification (to Families) | Reminds families of an appointment a pupil has signed up for. |
 | Signup Module | Signup Notification (to Pupils) | Reminds a pupil of an appointment they have signed up for. |
+| Signup Module | Signup Approved (to Pupils) | Tells a pupil that their sign-up has been approved. |
+| Signup Module | Signup Not Approved (to Pupils) | Tells a pupil that their sign-up was not approved. |
+| Signup Module | Signup Removed (to Pupils) | Tells a pupil that their sign-up was removed. |
 | Signup Module | Approval Notification (to Staff) | Notifies staff that an appointment signup requires approval. |
 | Signup Module | Signup Notification of Cancellation (to Staff) | Notifies staff that an appointment signup has been cancelled. |
 | Signup Module | Signup Notification of Staff Cancellation (to Pupils) | Notifies a pupil that a staff member has cancelled their appointment. |
@@ -88,9 +104,17 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | SMS Zoom | SMS Reply Message | Forwards a parent's reply to an SMS batch to the school by email. See [SMS Services](sms-services.md#sms-services). |
 | Staff | Detail Update - Staff Request | Invites a staff member to review and update their own details online. |
 | Staff | Detail Update - Reviewer Notification | The [staff detail update alert](staff-alerts.md#family-and-staff-detail-updates): a staff member has submitted detail changes. |
+| Staff | Detail Update - Covering Email for PDF Forms | The covering email for a PDF detail update form that is emailed to a staff member. |
 | Staff | Password Change Notification | Confirms to a staff member that their ADAM password has been changed. |
 | Staff | Password Reset Notification | Sent to a staff member who has requested a password reset. |
+| Staff | Password Reset Not Possible | Sent instead when ADAM does not manage the staff member’s password, so it cannot be reset in ADAM. |
 | Staff | Pending Leave Approval Notification - Staff | The [leave approval alerts](staff-alerts.md#leave-approval-alerts): leave requests that need a staff member’s approval. |
+| Staff | Two-Factor Authentication - Enabled | Confirms to a staff member that [two-factor authentication](two-factor-authentication.md) was enabled on their account. |
+| Staff | Two-Factor Authentication - Removed | Confirms that a staff member removed two-factor authentication from their account. |
+| Staff | Two-Factor Authentication - Removed by an Administrator | Tells a staff member that an administrator removed it, and names the administrator. |
+| Staff | Two-Factor Authentication - Devices Signed Out by an Administrator | Tells a staff member that an administrator signed out their remembered devices. |
+| Staff | Two-Factor Authentication - Recovery Code Used | Tells a staff member that a recovery code was used to log in, and how many are left. |
+| Staff | Two-Factor Authentication - New Recovery Codes | Tells a staff member that new recovery codes were made and that the old ones no longer work. |
 | Staff Alerts | Absentee Alert | The daily [absentee](absentee-administration.md#absentee-administration) digest sent to staff. |
 | Staff Alerts | Absentee Reminder | Reminds a teacher to record absentees for a class. |
 | Staff Alerts | Absentee Recording Report | The [absentee recording report](staff-alerts.md#absentee-recording-report): how many pupils in each register class are present, absent and unaccounted for. |

@@ -255,6 +255,8 @@ Staff who have something to answer are told in two ways:
 
 The person who sent the questionnaire also receives an email that names the staff who have not answered yet. For an anonymous questionnaire this gives away nothing about the answers, only who still has to answer.
 
+You can change the wording of both emails in the [Email Message Templates](email-message-templates.md#email-message-templates), under the **Questionnaires** heading.
+
 The emails are sent every day at 08:30, until each person has answered or the deadline has passed. To change the times, go to **Administration → Site Administration → Edit site settings**, open the **Notifications & Scheduling** tab, and change **Questionnaire reminder times** under the **Questionnaire Reminders** heading.
 
 Pupils are not emailed. They see a message on the front page of the portal. Tell your pupils that a questionnaire is waiting for them.
