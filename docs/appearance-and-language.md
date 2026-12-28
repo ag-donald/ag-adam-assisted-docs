@@ -11,9 +11,12 @@ There are several sections on this page. The following links will jump you to th
 1.  [Appearance](#appearance)
 2.  [Why is ADAM dark?](#why-is-adam-dark)
 3.  [Language](#language)
-4.  [The school’s default language](#the-schools-default-language)
+4.  [The language of your emails](#the-language-of-your-emails)
+5.  [The school’s default language](#the-schools-default-language)
 
-Both choices belong to the browser you make them in, not to your ADAM account. If you use ADAM on a phone and on a computer, make the choice on each of them. Anyone else who uses ADAM in the same browser sees your choice. If you clear your browser’s cookies, ADAM forgets both choices.
+What you see on the screen follows the browser you make these choices in, not your ADAM account. If you use ADAM on a phone and on a computer, make the choice on each of them. Anyone else who uses ADAM in the same browser sees your choice. If you clear your browser’s cookies, the screens go back to your device’s appearance and your school’s default language.
+
+Emails are different: ADAM remembers the language you choose while you are logged in, and [writes to you in it](#the-language-of-your-emails).
 
 ## Appearance
 
@@ -67,6 +70,14 @@ The translation is not complete, so some parts of ADAM stay in English. **About 
 
 Until you choose a language, ADAM shows each page in your school’s default language, which is English unless your school has chosen otherwise. Your own choice from the menu always wins.
 
+### The Language of Your Emails
+
+Choose your language from the menu at the bottom of any page while you are logged in, and ADAM will write to you in that language too, wherever your school has a version of the email in it. If there is no such version, you are sent the email in your school’s default language.
+
+This choice belongs to you and not to the browser, so it applies wherever you read your email. If you chose a language before you logged in for the first time, ADAM remembers that one. To change it, choose another language while you are logged in.
+
+If two parents in a family choose different languages, emails to the family are in the school’s default language. SMS and push messages do not follow your choice.
+
 ### The School’s Default Language
 
 A school chooses the language ADAM shows to anyone who has not yet picked one from the **Language** menu. This matters most for people who visit ADAM for the first time, such as a family opening the [online application](online-applications.md#online-applications). Choose the language most of your families read, so that ADAM’s own text matches the messages your school writes itself.
@@ -79,4 +90,4 @@ To choose it:
 
 ![The Language heading of the General site settings, with the Default language option set to English and the setting’s help text](assets/screenshots/appearance-and-language/appearance-and-language-04.png)
 
-The setting changes only what someone sees before they choose: anyone can still pick another language from the menu at the bottom of the page. Text your school has written itself, such as a rewritten online application message, is shown as you wrote it, whatever the language. Emails use your school’s own templates, and are not translated.
+The setting also decides the language of emails to people who have not chosen one. It does not override anybody’s own choice: anyone can still pick another language from the menu at the bottom of the page. Text your school has written itself, such as a rewritten online application message, is shown as you wrote it, whatever the language. Emails can have [a version in each language](email-message-templates.md#languages).
