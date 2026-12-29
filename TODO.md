@@ -398,9 +398,6 @@ hold only the eleven forms that ADAM ships with. Update the alt text to name the
 The text of these pages was corrected against ADAM on 2026-11-18. The images below still show the
 old screens. Recapture each on the screenshot site under the same file name.
 
-- `online-agreements-01.png` (*Creating Online Agreements*): has no **Agreement is Rescindable** row.
-  Choose an audience with “by” in its name, such as **Families (by Pupil Grade)**, so that its
-  selection field shows as well.
 - `roll-calls-13.png` (*Configuring Roll Calls*): the **Roll Call** heading on the **Attendance**
   tab now starts with **Cron interval (minutes)** and ends with **Reason to show for Leaves** and
   **Reason to show for Off Sport**. The image has none of the three.

@@ -1,27 +1,24 @@
 - image: messaging-centre-08.png
-  captured: 2026-12-02
+  captured: 2026-12-29
   as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
   path: >
-    /admin/messaging → Email → Staff → Staff group "Medical" → Go! →
-    tick all three Staff recipients → Next (the composer)
+    Messaging Centre → Email → three made-up staff members → Next (the
+    composer)
   frame:
     mode: span
     selectors: >
-      main h1 ("Messaging Centre") down to the bottom of form#messaging,
-      which ends below the Send emails and Send a test email buttons
+      The h1 "Messaging Centre" down to the Send a test email button
     padding: 8
   setup: >
-    Subject "First-aid refresher course" typed; the message body set to a
-    three-paragraph note about the course in place of the randomised default.
-    Two small PDFs attached, "Course programme.pdf" and "First-aid consent
-    form.pdf", using Add another attachment for the second row, so two Remove
-    links show. Nothing was sent.
+    Subject and message typed. Two small PDFs attached, "Course
+    programme.pdf" and "First-aid consent form.pdf". Nothing was sent.
   revert: none
   note: >
-    Replaces the 2023 picture, which predated the Remove link and the
-    composer's current form layout (To row, Confidential Message, Delivery
-    Time). The first file was renamed from a longer name because the browser
-    truncated it in the middle.
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.
 
 - image: messaging-centre-10.png
   captured: 2026-12-21
@@ -66,24 +63,23 @@
     "privilege".
 
 - image: messaging-centre-19.png
-  captured: 2026-12-21
-  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
-  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  captured: 2026-12-29
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
   path: >
-    /admin/pupils/email-teachers/10703 (Elizabeth van der Merwe) → tick one
-    teacher → Next (the composer)
+    /admin/pupils/email-teachers/9001 (Ayanda Khumalo) → tick one teacher →
+    Next (the composer)
   frame:
     mode: span
     selectors: >
-      From the h1 "Messaging Centre" to the bottom of the Send emails and Send
-      a test email buttons.
+      The h1 "Messaging Centre" down to the Send a test email button
     padding: 8
   setup: >
-    The randomised message body was replaced in the browser with a greeting, a
-    placeholder line and a closing. Nothing was sent.
-  revert: >
-    none needed, nothing was saved
+    Made-up teachers and classes added by SQL. The message was retyped as a
+    greeting, a placeholder line and a closing. Nothing was sent.
+  revert: none
   note: >
-    Recaptured because ADAM says "permission" where the old picture said
-    "privilege". The composer now has a Delivery Time field and one attachment
-    row.
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.

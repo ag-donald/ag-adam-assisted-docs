@@ -14,7 +14,7 @@ Depending on the template you are editing, you may see one or more of the follow
 
 -   **Language:** The languages that the template can be written in. See [Templates in Each Language](#languages).
 -   **Email Subject:** This appears in the email subject line when the message is sent.
--   **Top of Message:** This is where the body is displayed. In emails that include automated report content, this message will appear above the report content.
+-   **Top of Message:** This is where the body is displayed. In emails that include automated report content, this message will appear above the report content. The buttons above the box are described under [Formatting](messaging-centre.md#formatting).
 -   **Bottom of Message:** This section is often omitted for emails that do not include automated report content. Where it is present, it will appear below the emailed report.
 -   **Valid Merge Codes:** Each email template provides different merge codes. These merge codes can be used in any of the sections. They must appear exactly as shown with the braces `{}`.
 

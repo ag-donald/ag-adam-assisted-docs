@@ -1,17 +1,20 @@
 - image: email-message-templates-01.png
-  captured: 2026-12-28
+  captured: 2026-12-29
   as: staff
   host: >
-    browser.localhost:8125 in a cloud container (ADAM pull request 1022 at
-    8c5a233ff0; database built by `php adam browser:database`, which holds
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
     only a made-up school and no school's data)
   path: >
     Manage email messages → Account Suspended (to Staff and Pupils) → edit
   frame:
     mode: span
-    selectors: main > *
+    selectors: >
+      The h1 "Manage Email Messages" down to the two restore links
     padding: 8
   setup: >
     The English subject was changed and saved, so that both restore links
-    show. Focus removed before capturing.
+    show.
   revert: none
+  note: >
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.
