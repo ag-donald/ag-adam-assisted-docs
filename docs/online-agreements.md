@@ -30,7 +30,7 @@ Setting up a new agreement is as simple as clicking on the “Add new Online Agr
 
 When setting up a new agreement, the following screen is displayed:
 
-![The Add Online Agreement form, with the Agreement Name, Audience, Acceptance Required, Acceptable Responses and Email Responses fields, an Agreement Text editor, a List Order setting and the Save this Online Agreement button](assets/screenshots/online-agreements/online-agreements-01.png)
+![The Add Online Agreement form, with the Agreement Name, Audience set to Families (by Pupil Grade), Grades, Acceptance Required, Acceptable Responses, Agreement is Rescindable and Email Responses fields, an Agreement Text editor, a List Order setting and the Save this Online Agreement button](assets/screenshots/online-agreements/online-agreements-01.png)
 
 The agreement should be given a **name**. This is used to identify the broad contents and purpose of the document.
 
@@ -54,7 +54,7 @@ We can now set, with **Email Responses**, whether we would like the text of the 
 > [!WARNING]
 > If one parent agrees to the conditions, both parents will be emailed a copy of the agreement and the response. This does not hold for divorced or otherwise split families where each family member must agree separately.
 
-Next, we have the **text of the agreement**. This can be formatted using some basic formatting options as shown in the toolbar above the text entry area.
+Next, we have the **text of the agreement**. This can be formatted with the buttons above the box, which are described under [Formatting](messaging-centre.md#formatting).
 
 At the bottom of the screen is an option to **change the ordering of the agreements**. If a user has more than one agreement to view, they will be shown in the order specified.
 

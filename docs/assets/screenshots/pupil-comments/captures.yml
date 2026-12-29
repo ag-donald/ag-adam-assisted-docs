@@ -20,21 +20,41 @@
   revert: none
 
 - image: pupil-comments-04.png
-  captured: 2026-12-21
-  as: staff (staff_id 1, Wade Beckley, dev blank-password login)
-  host: screenshot.theta.adam.co.za (ADAM 443b6d0e9b, database adam_agent_screenshot, randomised)
+  captured: 2026-12-29
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
   path: >
-    /admin/comments/add/10703 (Elizabeth van der Merwe)
+    /admin/comments/add/9001 (Ayanda Khumalo)
   frame:
     mode: span
     selectors: >
-      From the h1 "Add a New Pupil Comment" to the bottom of the Save new
-      comment button.
+      The h1 "Add a New Pupil Comment" down to the Save new comment button
     padding: 8
   setup: >
-    Nothing was submitted.
-  revert: >
-    none needed
+    Made-up teachers and classes added by SQL. Nothing was submitted.
+  revert: none
   note: >
-    Recaptured because ADAM says "permission" where the old picture said
-    "privilege".
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.
+- image: pupil-comments-02.png
+  captured: 2026-12-29
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Manage Comment Categories → Add new Comment Category
+  frame:
+    mode: span
+    selectors: >
+      The h1 "Manage Comment Categories" down to the Save button
+    padding: 8
+  setup: >
+    Description "Parent Teacher Meetings" and a meeting outline typed. Not
+    saved.
+  revert: none
+  note: >
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.

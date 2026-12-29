@@ -141,25 +141,25 @@
     Re-captured for adam-docs#140: the page now says "To tell staff when an examination is saved,
     add a medical examination alert on the staff alerts page."
 - image: medical-module-03.png
-  captured: 2026-12-10
-  host: docs.localhost:8125 (development screenshot site, ADAM origin/development 4b58a3c818)
-  database: adam_agent_docs
-  as: staff (staff_id 1, Wade Beckley, development login bypass)
-  path: Administration tab → Medical Administration → Manage Medical Examination Types → Add new Medical Examination Type (?action=add)
+  captured: 2026-12-29
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Administration → Medical Administration → Manage Medical Examination
+    Types → Add new Medical Examination Type
   frame:
     mode: span
     selectors: >
-      The "Manage Medical Examination Types" h1 down to the "Save this Medical Examination Type"
-      button. Viewport 900x2000, so that the sticky button bar sits below the form.
+      The h1 "Manage Medical Examination Types" down to the Save button
     padding: 8
   setup: >
-    Exam Type Description typed in the browser only: "Height and Weight Check". Both portal
-    settings left at No. Never saved.
-  revert: none — nothing was saved
+    Exam Type Description typed: "Height and Weight Check". Not saved.
+  revert: none
   note: >
-    Re-captured for adam-docs#140 (the Automatically notify staff field is gone), which also
-    settles the TODO.md brief: an ordinary examination type and the "permissions … pupil
-    permissions groups" help text.
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.
 - image: medical-module-01.png
   captured: 2026-12-27
   as: staff
