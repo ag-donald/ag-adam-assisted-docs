@@ -7,7 +7,7 @@ api_prefixes:
 
 # Families
 
-Use these endpoints to find families and their children, read and change family details, email addresses and the communication each address receives, and link a family to a pupil. They also report the privileges of a family login.
+Use these endpoints to find families and their children, read and change family details, email addresses and the communication each address receives, and link a family to a pupil.
 
 All endpoints on this page are under one of these paths: `/api/families/`, `/api/familylogin/`.
 
@@ -513,7 +513,7 @@ No data returned.
 
 ### FamilyLogin/privileges:get
 
-Returns the portal permissions available for the currently authenticated family or pupil login.
+This call is kept for older programs and always returns an empty list. It was written for the first ADAM app, whose sign-in ADAM no longer accepts.
 
 #### Request {#familyloginprivilegesget-request}
 
@@ -523,17 +523,14 @@ GET /api/familylogin/privileges
 
 #### Parameters {#familyloginprivilegesget-parameters}
 
-None — uses the current authentication session context.
+None.
 
 #### Response {#familyloginprivilegesget-response}
 
-Data attribute maps pupil IDs to their available permission strings.
+The `data` attribute is always an empty list.
 
 ```json
 {
-  "data": {
-    "1234": ["marks", "reports", "absentee", "stats"],
-    "1235": ["marks", "reports"]
-  }
+  "data": []
 }
 ```
