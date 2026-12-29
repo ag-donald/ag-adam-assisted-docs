@@ -6,7 +6,7 @@ description: How staff use the ADAM Messaging Centre to email or SMS pupils, par
 
 ## Sending Messages from the Messaging Centre
 
-https://www.youtube.com/watch?v=lvYryUXYSdw
+https://www.youtube.com/watch?v=ZaAPv4V7tZA
 
 There are a number of entry points into the messaging centre.
 
