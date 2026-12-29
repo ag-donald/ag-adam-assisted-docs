@@ -412,9 +412,6 @@ old wording. Recapture each on the screenshot site under the same file name.
 - `sms-services-10.png` says **Edit Messaging Privileges** and “security group”. It needs a second
   messaging module, such as ZoomConnect, switched on in the site settings. Saving the site settings
   emails the administrators, so ask the user first. Its alt text must change with it.
-- `staff-alerts-01.png` and `-03.png` still say “privilege”. ADAM's `development` now says
-  “permission” on these screens (issue 205). The setup is in
-  `docs/assets/screenshots/staff-alerts/captures.yml`.
 - In these, only the profile's section bar has the old word. Recapture each when its page is next
   worked on: `enrolment-process-08`, `-16` and `-20`, `year-end-functions-02`,
   `family-detail-updates-02`, `profile-overview-customisation-11`, `promotion-requirements-01`,
