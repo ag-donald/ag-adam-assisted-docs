@@ -109,7 +109,7 @@ When editing an assessment, a list of previous changes is shown below the assess
 
 ## Linked Assessments
 
-https://www.youtube.com/watch?v=jZ0SspHggsM
+https://www.youtube.com/watch?v=IjjoQe381eM
 
 A linked assessment is one test shared by several classes in the same subject and grade. Each class has the assessment in its own mark book, but the classes share its settings. When a teacher changes the settings in one class, ADAM makes the same change in every linked class.
 

@@ -6,7 +6,7 @@ description: How teachers enter report comments, marks and levels in ADAM, use a
 
 Core to ADAM’s functionality is publishing academic reports.
 
-https://www.youtube.com/watch?v=inYGUXj7ouY
+https://www.youtube.com/watch?v=xHd1OZ_hCZk
 
 ## Before You Begin, Administrators
 
