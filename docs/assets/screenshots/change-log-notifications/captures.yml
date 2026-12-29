@@ -1,7 +1,7 @@
 - image: change-log-notifications-01.png
-  captured: 2026-12-22
-  host: docs.localhost:8125 (development screenshot site, ADAM claude/project-thread-apgsb5 65d426a999)
-  database: adam_agent_docs
+  captured: 2026-12-29
+  host: browser.localhost:8125 (throwaway fixture school in a cloud container, ADAM origin/main 3a6ec516)
+  database: adam_browser (built by `php adam browser:database`; made-up data only)
   as: staff (staff_id 1, development login bypass)
   path: Administration tab → Messaging Administration → Staff Alerts
   frame:
@@ -11,13 +11,12 @@
     padding: 8
     viewport: 1280 wide — an exception to the house 900px, as for staff-alerts-01.png
   setup: >
-    Through the page: added two Change log alerts copies, both switched on, every 1440 minutes, by
-    email. "Family addresses" watches the Household Information residential address 1 and 2, suburb,
-    city and code, includes the Family Admin Number, and goes to two staff members who hold View
-    Family information change log. "Pupil fees accounts" watches Account Addressed to, includes the
-    pupil's Account Number, and goes to one staff member. No cron runs against this site, so
-    nothing was sent.
-  revert: both copies were deleted through the page after the captures
+    By SQL in the throwaway database: two Change log alerts copies, both switched on, every 1440
+    minutes, by email. "Family addresses" watches the Household Information residential address 1
+    and 2, suburb, city and code, includes the Family Admin Number, and goes to two made-up staff
+    members who hold View Family information change log. "Pupil fees accounts" watches Family
+    Account Contact and goes to one. No cron ran, so nothing was sent.
+  revert: none needed; the database was discarded
 - image: change-log-notifications-02.png
   captured: 2026-12-22
   host: docs.localhost:8125

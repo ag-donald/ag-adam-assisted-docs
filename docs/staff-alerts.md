@@ -47,11 +47,11 @@ Navigate to **Administration → Messaging Administration → Staff Alerts**.
 
 The page lists the alerts you may manage, grouped under headings such as **General** and **Wellbeing**. Under each alert is a short description, an **Add a copy** link where the alert can have another copy, and a table of its copies.
 
-![The Staff Alerts page: a switched-on Birthday alerts copy under General, and under Wellbeing a Height and weight checks copy of the medical examination alerts and an Off-sport: Injury copy of the off-sport alerts, each with its schedule, recipients, options and last run.](assets/screenshots/staff-alerts/staff-alerts-01.png)
+![Part of the Staff Alerts page: the Document uploads copy has Edit and Delete links in its last column, and the Family detail updates and Birthday alerts copies have only Edit.](assets/screenshots/staff-alerts/staff-alerts-01.png)
 
 Each row of the table shows:
 
--   **Copy:** the name of the copy. Click it to open the copy.
+-   **Copy:** the name of the copy.
 -   **Switched on:** click **Switched on** or **Switched off** to change it at once.
 -   **When it is sent:** the schedule, and whether it goes by email, to the dashboard inbox or both.
 -   **Recipients:** who receives it. See [Who Receives It](#who-receives-it).
@@ -60,13 +60,13 @@ Each row of the table shows:
 -   **Lack the permission:** how many of its recipients will not receive it, because they do not hold the permission the alert needs. See [The Permission a Recipient Needs](#the-permission-a-recipient-needs).
 -   **Opted out:** how many staff members have stopped receiving it on their [My Alerts](#my-alerts) page. This is blank for an alert that staff cannot stop.
 -   **Last run:** when ADAM last checked the copy, or **Never**.
--   **Delete**, for an alert that can have more than one copy.
+-   **Edit:** opens the copy so that you can change it. **Delete** is beside it, for an alert that can have more than one copy.
 
 Below the alerts, a heading **Type no longer available** lists any copy whose alert ADAM no longer has. These copies are never sent. Delete them when you no longer need them.
 
 ## Adding or Changing a Copy
 
-Click **Add a copy** under an alert, or click the name of an existing copy. Both open the same form. Its fields are described below. Click **Save** when you are done.
+Click **Add a copy** under an alert, or click **Edit** next to an existing copy. Both open the same form. Its fields are described below. Click **Save** when you are done.
 
 If something on the form is wrong, ADAM shows the form again with your changes and the reasons, and saves nothing until you correct it. ADAM refuses to save a copy that could never match anything, for example one whose off-sport reason has been deleted.
 

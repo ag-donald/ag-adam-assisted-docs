@@ -10,9 +10,9 @@ Change log alerts are one of the [staff alerts](staff-alerts.md#staff-alerts). T
 
 ## Adding a Change Log Alert
 
-Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Change log alerts**, click **Add a copy**, or click the name of a copy to change it.
+Navigate to **Administration → Messaging Administration → Staff Alerts**. Under **Change log alerts**, click **Add a copy**, or click **Edit** next to a copy to change it.
 
-![The Change log alerts section of the Staff Alerts page, with an Add a copy link and a table of copies showing when each is sent, its recipients and the fields it watches.](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
+![The Change log alerts section of the Staff Alerts page, with an Add a copy link and a table of copies showing when each is sent, its recipients, the fields it watches, and its Edit and Delete links.](assets/screenshots/change-log-notifications/change-log-notifications-01.png)
 
 The form is the same for every staff alert, and is described under [Adding or Changing a Copy](staff-alerts.md#adding-or-changing-a-copy). For a change log alert:
 
