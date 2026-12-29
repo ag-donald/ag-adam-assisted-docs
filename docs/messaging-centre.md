@@ -85,7 +85,7 @@ The image below shows all options that are available on the Messaging Centre and
 -   **Send email message on behalf of:** ADAM will normally show your own name and email address as the sender of any messages from the messaging centre. However, where schools delegate the sending of messages to a central person, it is often useful for responses to be directed to the person who asked for the message to be sent rather than the person who actually sends it.
 -   **Message Subject:** Enter the subject of your message here. This field is not visible for SMS messages.
 -   **Message:** You can type in your message here. Please see the section below on [Composing your Message](#composing-your-message).
--   **Disable rich-text editor:** This will almost never be required, but some schools make use of specific design tools to format their emails in specific ways can use this to paste in a generated HTML email body that ADAM won’t attempt to fiddle with.
+-   **Disable rich-text editor:** This will almost never be required. It replaces the editor with a plain box, so that a school that designs its emails in another program can paste in the finished HTML. You see this option only if you have the **Disable the rich-text editor** permission. The **Edit as HTML** button does the same job and needs no extra permission. See [Editing as HTML](#editing-as-html).
 -   **Confidential Message:** When notifications are sent out to administrators that a message has been sent from the messaging centre, ADAM normally includes the message body. However, when sending sensitive information via email or SMS, it can be useful to have the contents of the message not included. Such messages will also be restricted for viewing in the messaging centre logs.
 -   **Delivery Time:** ADAM will accept your message and add it to the queue, but will not start processing that batch until the specified time has passed. Note that this will not be an exact time, and not all messages will be processed at once - and depending on the size and volume of messages, may take some time to process after that. But when sending embargoed information to your school community, this can be a useful tool.
 -   **Attachments:** You can attach a number of files to your email for ADAM to send. The drop-down list beside each file says whether ADAM sends it as an attachment or shows it in the body of the message. See [Including Images and Flyers](#including-images-and-flyers) below.
@@ -140,6 +140,30 @@ ADAM allows for the message you write to be customised for each recipient to all
 
 The formatting options that are permitted are specifically kept to a minimum so that the school’s branding can be preserved. Note that formatting and school branding are applied to the message after it is sent and so you won’t get to appreciate the colours and fonts until ADAM sends the message. For more information on customising the branding of your emails, please see the section on [Editing the Default Template](email-message-templates.md#editing-the-default-template).
 
+The buttons above the message set the formatting. Hold the mouse over a button to see its name. The same editor is used wherever ADAM lets you type formatted text, such as pupil comments, login messages, email message templates and online agreements.
+
+-   **Style of the text:** the list on the left sets a paragraph, a heading or preformatted text. Next to it are **Bold**, **Italic** and **Underline**.
+-   **Alignment:** **Align left**, **Align centre**, **Align right** and **Justify** each have their own button.
+-   **Lists and indents:** **Bulleted list**, **Numbered list**, **Quotation**, **Increase indent** and **Decrease indent**.
+-   **Undo** and **Redo**.
+-   **Link** and **Remove link:** select the words, click on **Link** and type the address of the page, or an email address.
+-   **Picture width:** sets the size of a picture in the text. See [Pasting the picture into the message](#pasting-the-picture-into-the-message).
+-   **Clear formatting:** takes the formatting off the text you have selected.
+-   **Edit as HTML:** shows the text as HTML. See [Editing as HTML](#editing-as-html).
+
+Text that you paste from Word or Google Docs keeps its lists, tables, links, bold, italic and underline. It loses its fonts, colours and sizes, so that your message looks like the school’s other messages.
+
+#### Editing as HTML
+
+Some schools design a newsletter in another program, which produces HTML. To use it, click on **Edit as HTML**, the last button above the message, and paste the HTML into the box. ADAM keeps the HTML as you pasted it, and still fills in any [merge codes](#merge-codes). You can send the message while the HTML is showing.
+
+Click on **Edit as HTML** again to go back to the formatted text. The editor cannot show everything that HTML can hold. If some of it would be lost, ADAM asks first, under the heading **Some of the HTML will be lost**:
+
+-   **Remove them** goes back to the formatted text and removes the parts that the editor cannot show.
+-   **No** leaves the HTML as it is.
+
+A saved text that holds such HTML opens as HTML, with the line “This text holds HTML that the editor cannot show, so it is shown as HTML.” Nothing is removed unless you choose **Remove them**.
+
 ### Personalised Greeting
 
 By default, ADAM includes the greeting “Dear ^n” as part of its template. This will ensure that regardless of who receives the message, it will be addressed to them. ADAM will substitute the “^n” out with the recipient’s name.
@@ -178,7 +202,7 @@ There are two ways to put a picture in your message.
 
 Copy the picture and paste it into the **Message** box where you want it to appear, or drag the picture file from your computer into the box. You can type text above and below it.
 
-To make the picture smaller, click on it and drag one of its corner handles. ADAM sends the picture at the size you leave it.
+To change the size of the picture, click on it and then on the **Picture width** button above the message. Type the width in pixels and click on **Okay**. The height follows, so the picture keeps its shape. ADAM sends the picture at the size you set.
 
 #### Embedding an attached picture
 

@@ -63,3 +63,24 @@
     now have a page of their own. Captured on the screenshot site,
     https://screenshot.theta.adam.co.za/ (adam_agent_screenshot, randomised data), in the same
     session as online-agreements-09.png.
+- image: online-agreements-01.png
+  captured: 2026-12-29
+  as: staff
+  host: >
+    browser.localhost:8125 in a cloud container (ADAM origin/development
+    3367eb21; database built by `php adam browser:database`, which holds
+    only a made-up school and no school's data)
+  path: >
+    Administration → Online Agreements → Manage Online Agreements → Add new
+    Online Agreement
+  frame:
+    mode: span
+    selectors: >
+      The h1 "Manage Online Agreements" down to the Save button
+    padding: 8
+  setup: >
+    Audience set to "Families (by Pupil Grade)", so that the Grades field
+    shows. Nothing was saved.
+  revert: none
+  note: >
+    Recaptured for adam-docs#239, because ADAM has a new rich-text editor.

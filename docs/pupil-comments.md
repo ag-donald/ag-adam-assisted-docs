@@ -20,11 +20,11 @@ To add a new category, click on the button at the top of the screen.
 
 When adding or editing a comment category, the following screen will appear:
 
-![The Add Comment Category form, with the Comment category description, Email comments to parents set to Never, Template Text holding a meeting outline of Attended, Agenda and Discussion, and the Save this Comment Category button](assets/screenshots/pupil-comments/pupil-comments-02.png)
+![The Add Comment Category form, with the Comment Category Description, Email Comments to Parents set to Never, Template Text holding a meeting outline of Attended, Agenda and Discussion, and the Save this Comment Category button](assets/screenshots/pupil-comments/pupil-comments-02.png)
 
-The **Comment category description** is the name that the end user will see in the list of available categories and will choose from.
+The **Comment Category Description** is the name that the end user will see in the list of available categories and will choose from.
 
-The option to **Email comments to parents** can be set to one of four options, the default of which is “Never”. The options are:
+The option to **Email Comments to Parents** can be set to one of four options, the default of which is “Never”. The options are:
 
 -   **Never**: The entered comment will never be emailed home and no option to allow them to be emailed will be given. Such comments are confidential by nature.
 -   **Discouraged**: The user will be given the option to have the entered comment emailed to parents, but the default selection will be set to “No”.
@@ -64,7 +64,7 @@ At the option to **Email staff**, the different subject categories are shown. Th
 
 The **Email Parents** option may or may not be enabled depending on how the [comment category was set up](#comment-categories).
 
-Below this, there is the space to enter a **comment**. If the comment category has a template assigned with it, the template text should already appear in this box.
+Below this, there is the space to enter a **comment**. If the comment category has a template assigned with it, the template text should already appear in this box. The buttons above the box are described under [Formatting](messaging-centre.md#formatting).
 
 > [!NOTE]
 > As a safety precaution, once the text in the box is modified in any way, changing the category will no longer update the template. This is to prevent ADAM deleting any of your work by replacing it with a blank template.
