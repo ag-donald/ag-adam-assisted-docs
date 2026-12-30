@@ -47,6 +47,8 @@ ADAM then clears the ticked fields every night:
 -   Past parents are not cleared, and neither are [custom fields](#managing-custom-database-fields).
 -   Up to 100 records are cleared at a time, so a large number takes several runs.
 
+The same heading has a setting for the cases of past pupils. See [Deleting the Cases of Past Pupils](setting-up-pupil-cases.md#deleting-the-cases-of-past-pupils).
+
 To delete the documents of people who have left, choose a time for each [document category](document-repository.md#deleting-documents-of-people-who-have-left).
 
 ## Managing Custom Database Fields

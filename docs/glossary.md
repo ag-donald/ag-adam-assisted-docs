@@ -76,9 +76,17 @@ Barriers to Learning. ADAM's default learning support categories run from **Moni
 
 Curriculum and Assessment Policy Statement, the national curriculum introduced in 2012. The SA-SAMS mark book is built around CAPS assessment requirements, which is one reason why ADAM does not export assessment results to SA-SAMS. See [SA-SAMS Export](sa-sams-export.md#a-note-to-schools-who-offer-non-caps-aligned-curriculums).
 
+### Case
+
+Work for one pupil that is given to staff and followed until its manager closes it. A case has a manager, a team and actions with due dates, and it is either shared or confidential. ADAM records everybody who opens it. Not to be confused with a [pupil comment](#pupil-comments), to which nobody has to respond. See [Pupil Cases](pupil-cases.md#pupil-cases).
+
 ### Class
 
 Any group of pupils with a teacher in charge, within a [subject](#subject). This includes academic classes, but also sports teams, clubs, societies and sports houses. See [Class Registration](class-registration.md#class-registration).
+
+### Closely related party
+
+A staff member who is recorded as related to a pupil, such as a parent who teaches at the school. ADAM finds parents by ID number, and staff record the others. The record hides the pupil's [cases](#case) from that staff member, but not marks, reports or comments. See [Closely Related Parties](closely-related-parties.md#closely-related-parties).
 
 ### Communication policy
 

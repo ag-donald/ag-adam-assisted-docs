@@ -1,0 +1,125 @@
+- image: pupil-cases-01.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: a teacher with two actions
+  path: >
+    Pupils → Cases → My cases
+  frame:
+    mode: span
+    selectors: >
+      page heading to the end of #cases-actions
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-02.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: a class overseer
+  path: >
+    pupil profile → cases → open a case, with Confidential chosen
+  frame:
+    mode: span
+    selectors: >
+      page heading to the Open case button
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-03.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: the case manager
+  path: >
+    Case 1 (shared)
+  frame:
+    mode: span
+    selectors: >
+      .case-heading to the end of .case-record
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-04.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: the case manager
+  path: >
+    Case 1 → add an action
+  frame:
+    mode: span
+    selectors: >
+      page heading to the Next: check the names button
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-05.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: the case manager
+  path: >
+    Case 1 → add an action → Next: check the names
+  frame:
+    mode: span
+    selectors: >
+      page heading to the Add action button
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-06.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: a teacher with an action
+  path: >
+    Case 1, before anybody replied
+  frame:
+    mode: span
+    selectors: >
+      .case-action
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: pupil-cases-07.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: a teacher with an action
+  path: >
+    Case 2 (confidential)
+  frame:
+    mode: span
+    selectors: >
+      .case-heading to the end of .case-action
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none

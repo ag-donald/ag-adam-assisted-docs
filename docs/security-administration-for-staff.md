@@ -17,6 +17,8 @@ Within the site administrative users, two types exist: these are effectively hid
 
 **The site administrator has, automatically, access to every feature and function in ADAM. It is not possible to block any features from an administrative user and thus this permission should be granted with great care.**
 
+There is one exception. A site administrator does not see a [pupil case](pupil-cases.md#who-can-see-a-case) from which they are excluded, or any case of a pupil to whom they are [closely related](closely-related-parties.md#what-is-not-hidden).
+
 Administrative users can only be created by written request to the ADAM support staff. Requests should be made by the school principal or an authorised staff member. Please allow 2 working days for such permission changes.
 
 ### Normal users
