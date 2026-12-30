@@ -8,7 +8,7 @@ https://www.youtube.com/watch?v=u2L9q7so7N8
 
 ## Adding a New Pupil
 
-https://www.youtube.com/watch?v=XR-3YGh5eps
+https://www.youtube.com/watch?v=xBXTs3HeB50
 
 ### Introduction
 

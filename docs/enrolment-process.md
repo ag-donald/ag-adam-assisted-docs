@@ -188,7 +188,7 @@ ADAM will then show a list of pupils who will be affected by this change and ask
 
 ## Processing Enrolments of Pupils
 
-https://www.youtube.com/watch?v=Op6lrQ99cu0
+https://www.youtube.com/watch?v=NTyL83Mb3b0
 
 At the end of the admission process, it is necessary to register those pupils as current pupils. This is normally done prior to the start of the academic year in order to assign those pupil to new classes. This procedure moves pupils from the “Admissions” stage to the “Current Pupils” stage and automatically assigns them to the default Current Pupil registration status.
 

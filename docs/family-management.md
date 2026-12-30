@@ -31,7 +31,7 @@ The other parent is not affected. If the same parent is linked to more than one 
 
 ## Linking Children to a Family
 
-https://www.youtube.com/watch?v=aX5WTeXCoAI
+https://www.youtube.com/watch?v=ZKH_-TT2dAY
 
 If you are adding a new pupil to the database, once you’ve saved the pupil, ADAM will provide a short-cut link at the end of that process to add a new family or link the pupil to an existing family. However, it is not always convenient to add a family at that point. It can always be done later in the following manner.
 

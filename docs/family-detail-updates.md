@@ -63,7 +63,7 @@ To change the wording for good, edit the template **Detail Update - Covering Ema
 
 ## Online detail updates
 
-https://www.youtube.com/watch?v=6sXRi-bFnf0
+https://www.youtube.com/watch?v=yGM7vZz7r5Y
 
 Online detail updates revolve around a single idea: when a parent next signs in to the family portal, ADAM intercepts the session and walks them through any outstanding update forms before releasing them to the rest of the portal. A request to update is called a **trigger**. Each trigger points at one **update profile**, and a family can carry several open triggers at once — for example one for contact details and another for medical information. The parent works through the queue one form at a time, and the portal unlocks once it is empty.
 
