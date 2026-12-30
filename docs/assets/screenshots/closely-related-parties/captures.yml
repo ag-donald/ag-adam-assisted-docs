@@ -1,0 +1,35 @@
+- image: closely-related-parties-01.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: staff (administrator)
+  path: >
+    Pupils → pupil profile → closely related parties
+  frame:
+    mode: span
+    selectors: >
+      heading "Staff members who are closely related to this pupil" to the end of #related-parties-history
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none
+
+- image: closely-related-parties-02.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM main at 38a8bb19
+  as: staff (administrator)
+  path: >
+    the same section → add a staff member
+  frame:
+    mode: span
+    selectors: >
+      page heading to the information message below the Save button
+    padding: 8
+  setup: >
+    Made-up staff, classes and a family were added to the throwaway database.
+    The records, cases, actions and replies were entered through ADAM's own
+    screens.
+  revert: none

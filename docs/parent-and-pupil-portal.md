@@ -132,7 +132,7 @@ Many schools have a staff member who has children at the school. Such a staff me
 
 Alternatively, an excellent way to test is to create a new family and link some children to the family. Then use this new family to log in.
 
-If you want to verify the information that can be seen by a specific family, system administrators can navigate to **Families → Security → Login as a family**. Then, by searching for the family concerned, ADAM will perform a login as if you were that family. This login is in all senses indistinguishable from a normal family login.
+If you want to verify the information that can be seen by a specific family, system administrators can navigate to **Families → Security → Login as a family**. Then, by searching for the family concerned, ADAM will perform a login as if you were that family. This shows you what the family sees. Pages that manage how the family signs in, such as passkeys and the password, are not available, and you cannot save changes to the family’s details from here. See [Using Login As](logging-on-to-adam.md#using-login-as) for the full list.
 
 The first parent of the family must have an ID or passport number in ADAM. Without one, ADAM does not log you in, and says why.
 

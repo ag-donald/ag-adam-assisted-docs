@@ -140,6 +140,30 @@ Some schools may choose to let users stay logged in on a computer. The **“Reme
 
 Choose **Do not remember logins** to remove the tick box from the login pages. Every login then ends after the login time-out, and any login that is already remembered ends the next time that user loads a page. Schools should be cautioned against remembering logins if the computers that staff use are often left unsupervised and unlocked (consider a desktop computer in a classroom which may have pupils in it unsupervised, as opposed to a laptop which is more likely to be turned off and locked).
 
+## Using Login As
+
+Staff with the right permission can log in as somebody else, to see what that person sees:
+
+-   **Staff → Security → Login as another staff member**
+-   **Pupils → Security → Login as a pupil**
+-   **Families → Security → Login as a family**
+
+While you are logged in as another person, ADAM does not open the pages that manage how that person signs in. It shows the message **Not available with Login As** instead. These pages are:
+
+-   passkeys and two-factor authentication
+-   changing the password
+-   API access
+-   approving an app that wants to connect to the account
+-   starting another **Login as**, or [switching to a trusted server](cross-site-logins-and-trusted-servers.md#performing-cross-site-logins)
+
+Everything else that the person can see stays open, with these differences:
+
+-   **You cannot save changes to the person’s own details.** ADAM asks for that person’s password first. Make the changes on the ordinary staff pages instead.
+-   **You do not get the steps that wait for that person.** If a parent or pupil must change their password, or a family must update its details, the portal opens for you without that step. The person still gets it at their own next login.
+-   **Some records stay closed to you.** You cannot open that person’s [anonymous questionnaires](questionnaire-module.md#anonymous-questionnaires). You see a [pupil case](pupil-cases.md#who-can-see-a-case) only if both you and the person may see it. You cannot change a [closely related party](closely-related-parties.md#records-about-you) record about either of you.
+
+To return to your own account, log out and log in again.
+
 ## Staff Logins
 
 Staff logins are governed by a number of different settings in ADAM.

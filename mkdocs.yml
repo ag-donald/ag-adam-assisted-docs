@@ -84,6 +84,8 @@ nav:
   - Changing Site Settings: changing-site-settings.md
   - Class Management: class-management.md
   - Class Registration: class-registration.md
+  - Closely Related Parties: closely-related-parties.md
+  - "Comment, Questionnaire, Intervention or Case?": comment-questionnaire-intervention-or-case.md
   - Communication Policies: communication-policies.md
   - Communication Settings in ADAM: communication-settings-in-adam.md
   - Configuring Logins: configuring-logins.md
@@ -132,6 +134,7 @@ nav:
   - Promotion Requirements: promotion-requirements.md
   - Psychometric Testing: psychometric-testing.md
   - Publishing Reports: publishing-reports.md
+  - Pupil Cases: pupil-cases.md
   - Pupil Comments: pupil-comments.md
   - Pupil Information: pupil-information.md
   - Pupil Photographs: pupil-photographs.md
@@ -155,6 +158,7 @@ nav:
   - Security Administration for Families and Pupils: security-administration-for-families-and-pupils.md
   - Security Administration for Staff: security-administration-for-staff.md
   - Server Setup and Configuration: server-setup-and-configuration.md
+  - Setting Up Pupil Cases: setting-up-pupil-cases.md
   - Sign-up Module: sign-up-module.md
   - SMS Services: sms-services.md
   - Staff Absentees: staff-absentees.md
