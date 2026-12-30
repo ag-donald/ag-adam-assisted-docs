@@ -12,6 +12,8 @@ After making the necessary changes to the family information, please remember to
 
 Each parent has an **ID or Passport Number** field. Parents use this number to log in to ADAM. Type it with or without spaces: ADAM removes the spaces from a parent’s number when it saves the family, whether it is a South African ID number or a passport number. A valid South African ID number also loses any hyphens. A parent can log in with the number typed either way.
 
+When you type a valid South African ID number, ADAM also fills in that parent’s **Date of Birth** and **Gender**, if they are blank. It does not replace a date of birth or gender that is already saved, or one that you have changed. If you correct the ID number of a saved parent, check that both are still right. See [Date of birth and gender from the ID number](pupil-information.md#filled-in-from-the-id-number).
+
 ### Removing a parent or changing their ID number { #removing-a-parent }
 
 Changes to a parent’s details can end their access to ADAM as soon as you save the family:

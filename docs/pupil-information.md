@@ -44,7 +44,7 @@ All the other information can be easily changed, but the enrolment information c
 Most other fields are self-explanatory. However, some are useful to add a bit more information about.
 
 -   Full First Names vs First Name: In this field, the intention of the “First Name” is actually to be a “Preferred” name. However, the title “preferred” often implies a nickname. The intention is that the “First Name” is a formal name, but the name by which they are addressed most often. For example, a child called “Albert Joseph Soap” might go by the abbreviated name “Joe”. In this case, you would enter his “Full First Names” as “Albert Joseph” and enter his “First Name” as “Joseph”. Perhaps it is useful to think of it as such: the “Full First Names” are what appear on the birth certificate, whereas the “First Name” might be how the pupil is referred to in a formal report comment.
--   ID or Passport Number: Type a South African ID number with or without spaces. ADAM checks that the number is valid, and removes the spaces when it saves the record, so “800101 5009 08 7” is saved as “8001015009087”. **Pupils → Searches → Search for ID numbers** finds the pupil whether or not you type the spaces. A passport number is saved as typed.
+-   ID or Passport Number: Type a South African ID number with or without spaces. ADAM checks that the number is valid, and removes the spaces when it saves the record, so “800101 5009 08 7” is saved as “8001015009087”. **Pupils → Searches → Search for ID numbers** finds the pupil whether or not you type the spaces. A passport number is saved as typed. A valid ID number also [fills in the date of birth and gender](#filled-in-from-the-id-number).
 
 If you type in a passport number, ADAM will show the warning “This is not a South African ID number; interpreting as a passport number.” You can safely ignore this warning – because you are, no doubt, well aware of that fact! If the number contains spaces and is not a valid ID number, the warning is “Please do not include spaces in a South African ID Number” instead. Check the number for a typing mistake. If it is a passport number, you can ignore the warning, but the spaces will be saved with it.
 
@@ -64,6 +64,20 @@ Once you are finished entering the above information, click on the “Save” bu
 The screen that follows shows some commonly used shortcuts for your convenience:
 
 You do not have to add the new pupils to families immediately; it just depends on your workflow and what feels comfortable for you. The first two of these options are available for you from the “Families” tab also, if you’d prefer to come back to add a family later. Once you’ve added the family, you can then link it to the new pupil.
+
+#### Date of birth and gender from the ID number { #filled-in-from-the-id-number }
+
+When you type a valid South African ID number, ADAM fills in the **Date of Birth** and **Gender** for you if they are blank. A passport number fills in nothing.
+
+-   On a new form, ADAM already shows a gender and today’s date. The ID number replaces them, unless you have changed them first.
+-   ADAM does not replace a date of birth or gender that is already saved, or one that you have changed on the form.
+-   If you correct the ID number before you save, the values that ADAM filled in are corrected too.
+-   If the number is already on another record, ADAM still fills in the two fields, and warns you: “This ID number is not unique”. Follow the **existing record** link in the warning before you save, in case the person is already in ADAM.
+
+> [!IMPORTANT]
+> If you correct the ID number of a saved record, check that the date of birth and gender are still right. ADAM does not change them for you.
+
+ADAM does the same for [staff members](staff-information.md#personal-information) and for each [parent](family-management.md#editing-a-familys-details). It also happens when somebody completes an online application or an online detail update.
 
 #### How ADAM works out a pupil’s grade
 

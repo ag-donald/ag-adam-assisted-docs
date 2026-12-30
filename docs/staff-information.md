@@ -8,7 +8,7 @@ description: How to add staff members to ADAM, manage their employment contracts
 
 https://www.youtube.com/watch?v=5jAjzimr20M
 
-To add a new staff member to ADAM, click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Add a new staff member**”.
+To add a new staff member to ADAM, click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Add a staff member**”.
 
 There are several sections that will appear in the next screen, and we’ll discuss them individually:
 
@@ -34,6 +34,8 @@ In this section, you will enter simple information about the staff member: their
 The following points are worth noting:
 
 **ID Number:** type a South African ID number with or without spaces. ADAM removes the spaces when it saves the record, so “800101 5009 08 7” is saved as “8001015009087”. If the teacher is a foreign national, please enter their passport number here. ADAM *will* produce a warning message saying that the number that is entered is not a valid South African ID number. This is not a problem since we know that we are entering a passport number. A passport number is saved as typed.
+
+When you type a valid South African ID number, ADAM also fills in the **Date of Birth** and **Gender** under **General Information**, if they are blank. It does not replace a date of birth or gender that is already saved, or one that you have changed. If you correct the ID number of a saved staff member, check that both are still right. See [Date of birth and gender from the ID number](pupil-information.md#filled-in-from-the-id-number).
 
 The fields for **Population Grouping**, **Home Language**, **Disabilities** and **Marital Status** are used for reporting to the Department of Basic Education through the LURITS system.
 
