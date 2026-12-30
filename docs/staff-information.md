@@ -6,7 +6,7 @@ description: How to add staff members to ADAM, manage their employment contracts
 
 ## Adding new staff to the database
 
-https://www.youtube.com/watch?v=5jAjzimr20M
+https://www.youtube.com/watch?v=KwlIBCFlobg
 
 To add a new staff member to ADAM, click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Add a staff member**”.
 
@@ -264,7 +264,7 @@ Please see [Security Administration](security-administration-for-staff.md#securi
 
 ## Online Staff Update Forms
 
-https://www.youtube.com/watch?v=JsT2ZEyueIU
+https://www.youtube.com/watch?v=7fUDt1VIdtE
 
 In order to keep staff information up to date, many schools resort to giving staff the permissions to edit staff information. This is not advised since all staff then have the permissions to edit, and see, any other staff member’s personal details.
 

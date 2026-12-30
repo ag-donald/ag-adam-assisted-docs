@@ -82,7 +82,7 @@ Click the button at the bottom to **Save the Records and Points Category**.
 
 ## Adding and Editing Records and Points
 
-https://www.youtube.com/watch?v=1OlbmacaFz0
+https://www.youtube.com/watch?v=UrZhEcegDB8
 
 You can add records for one pupil at a time, or for several pupils in a class at once.
 

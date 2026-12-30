@@ -24,7 +24,7 @@ The surname and first initial also work, separated by a space, such as `Alcock K
 
 ## Uploading Pupil Photographs
 
-https://www.youtube.com/watch?v=6gwXtLJcP3A
+https://www.youtube.com/watch?v=f9mp53wMQP4
 
 Photographs can be uploaded for Pupils by visiting **Pupils → Photos and Name Recordings → Upload new pupil photographs**. The same page is on the Admissions tab, as **Admissions → Photos and Name Recordings → Upload new pupil photographs**.
 
