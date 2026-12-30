@@ -101,6 +101,8 @@ The user should click on the “login” option next to the server. ADAM will re
 
 A staff member who has set up [two-factor authentication](two-factor-authentication.md) on the trusted server is asked for a code there, unless that server already remembers the browser.
 
+An administrator who has used [Login as](logging-on-to-adam.md#using-login-as) cannot switch to a trusted server from that session. Sign in to your own account first.
+
 ## Technical Details
 
 Trust relationships are technically complicated and it is important to understand the request cycle here. Most communication is initiated by a user, but then happens directly between the two servers, meaning that the user cannot modify the requests for login and cannot spoof a result.
