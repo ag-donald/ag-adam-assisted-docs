@@ -266,26 +266,6 @@ needs a person.
 
 ---
 
-## SA-SAMS Export — school profiles (`docs/sa-sams-export.md`)
-
-Issue 95 added the *School Profiles* section with one picture of the form, and left one old picture
-in place.
-
-1. `sa-sams-export-08.png`: the **School Profiles** page (**Administration → Site Administration →
-   Edit school profiles**), framed from the **Add a profile** link to the bottom of the table. Place
-   it in *School Profiles*, after the paragraph that starts “The page lists every profile”. The data
-   should show the default profile and one extra profile, such as a high school with Grade 8 to
-   Grade 12.
-2. `sa-sams-export-04.png`: the first page of the export. Recapture it: ADAM now shows the
-   school-profiles advice above the date field (ADAM commit `4849b8a298`, in ADAM's `main`). Keep
-   the same frame: the heading, the advice and the date field with **Next**.
-
-**The screenshot site's data does not suit 1 yet.** Its grade range is 0 to 12 since 2026-11-30,
-and the two seeded profiles with only out-of-range grades are deleted. The third,
-Summerton Technical Institute #3, still holds Grade 0000, Grade 000 and Grade 00 (grades -3 to -1)
-as well as Grade 0 to Grade 7, so the table shows those names. Ask the user whether to delete it or
-give it Grade 0 to Grade 7 only, then add the high-school profile and capture.
-
 ## SA-SAMS Export — Information SA-SAMS Refused (`docs/sa-sams-export.md`)
 
 `sa-sams-export-11.png`: the page shown after **Generate SA-SAMS Export** when SA-SAMS refused
