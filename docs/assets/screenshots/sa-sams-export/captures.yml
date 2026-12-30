@@ -1,3 +1,21 @@
+- image: sa-sams-export-04.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM development at d307bf66
+  as: staff
+  path: Administration → DBE Administration → Perform SA-SAMS export
+  frame:
+    mode: span
+    selectors: >
+      main h1 (SA-SAMS Export) down to the Next button; captured from a tall
+      viewport so that the sticky button bar sits below the date field
+    padding: 8
+  setup: none
+  revert: none
+  note: >
+    Re-captured because ADAM now shows the school-profiles advice above the
+    date field.
+
 - image: sa-sams-export-05.png
   captured: 2026-11-30
   host: screenshot.theta.adam.co.za (adam_agent_screenshot)
@@ -18,6 +36,24 @@
     Grades to Include options, which ADAM no longer has. The Principal error
     is the screenshot site's own data (the chosen principal's post level is
     not Principal).
+
+- image: sa-sams-export-08.png
+  captured: 2026-12-30
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM development at d307bf66
+  as: staff
+  path: Administration → Site Administration → Edit school profiles
+  frame:
+    mode: span
+    selectors: the "Add a profile" link down to the bottom of the profiles table
+    padding: 8
+  setup: >
+    In the fixture database, the school was named Random College, its grades
+    set to 0 to 12, and grade 0 described as "Grade 0", to match the
+    screenshot site. The profile Summerton Preparatory School (Grade 0 to
+    Grade 7, with a principal and a made-up EMIS number) was added on the New
+    School Profile page. The user chose its name and grades.
+  revert: none (the database was thrown away)
 
 - image: sa-sams-export-09.png
   captured: 2026-11-30

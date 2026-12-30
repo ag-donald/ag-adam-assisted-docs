@@ -49,6 +49,8 @@ To open the **School Profiles** page, click **Administration → Site Administra
 
 The page lists every profile with its grades. The default profile is listed first, with “(default)” after the school’s name. Its **Edit on the School Info page** link opens the School Information page. Every other profile has **Edit** and **Delete** links.
 
+![The School Profiles page, listing the default profile with Grade 8 to Grade 12 and an extra profile, a preparatory school, with Grade 0 to Grade 7, below the Add a profile link](assets/screenshots/sa-sams-export/sa-sams-export-08.png)
+
 ### Adding a profile
 
 1.  Click **Add a profile**.
@@ -188,7 +190,7 @@ When your school has profiles, the pupil and staff checks cover only the pupils 
 
 Choose an effective date for the Export.
 
-![The SA-SAMS Export page asking for the Date on which to make the export, with a Next button](assets/screenshots/sa-sams-export/sa-sams-export-04.png)
+![The SA-SAMS Export page, with advice on setting up school profiles and a Set up the school profiles link above the Date field and the Next button](assets/screenshots/sa-sams-export/sa-sams-export-04.png)
 
 > [!NOTE]
 > Note that by choosing a date in December, ADAM will automatically include progression information for your pupils.
