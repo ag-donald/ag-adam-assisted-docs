@@ -144,6 +144,7 @@ You can save a page at any time, even if some of it is still empty. ADAM lists a
 Please note the following:
 
 -   On the **Parents** page, one of the parents must have the same ID number that you gave on the first form. Otherwise the school cannot accept the application.
+-   When you type a valid South African ID number, for yourself or for a child, ADAM fills in the date of birth and gender if they are blank. Check that they are right.
 -   If parents are divorced or separated, the **Parents** page asks you to give the details of the primary parent only, and of a step-parent if they live at the same address. The school will ask for the details of other parents separately.
 -   Some questions appear only after you have given a particular answer. For example, a question may appear only once you have chosen a grade of entry.
 -   If you started your application through another service, such as a payment page for an application fee, some answers may already be filled in. You may not be able to change some of them.

@@ -52,7 +52,7 @@ See [Finding current, past and future staff](staff-information.md#finding-curren
 
 https://www.youtube.com/watch?v=S3ewU6jIDvU
 
-When you add a new staff member (**Staff** tab, **Staff Administration** heading, **Add a new staff member**), the **ADAM Access** section at the bottom of the form has three fields:
+When you add a new staff member (**Staff** tab, **Staff Administration** heading, **Add a staff member**), the **ADAM Access** section at the bottom of the form has three fields:
 
 -   **User Name**: the login name that the staff member will type when they log in.
 -   **Initial Internal Password**: a first password. Fill this in only if the staff member will use **Internal Password**.
