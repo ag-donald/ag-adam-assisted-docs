@@ -6,6 +6,8 @@ description: How to set up comment categories, record confidential pupil comment
 
 ADAM allows for the recording of categorised incident comments on a pupil’s profile. These are not termly report comments, but rather comments that relate to specific incidences or interventions. Examples of such comments could be feedback on a behavioural incident, comments about a meeting with parents, and so on.
 
+If somebody has to do something about it, open a case instead. See [Comment, Questionnaire, Intervention or Case?](comment-questionnaire-intervention-or-case.md#comment-questionnaire-intervention-or-case)
+
 ## Comment Categories
 
 The categories into which the comments are placed can be managed by visiting **Administration → Personal Comments → Edit the comment categories**.

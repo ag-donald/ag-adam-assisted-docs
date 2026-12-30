@@ -14,6 +14,8 @@ The Learning Support and Accommodations module helps schools track and manage th
 
 This module provides tools for adding and editing pupil records, generating reports for teachers and administrators, and integrating support information into pupil profiles.
 
+If staff have to do something for a pupil and somebody must check that it was done, use a case. See [Comment, Questionnaire, Intervention or Case?](comment-questionnaire-intervention-or-case.md#comment-questionnaire-intervention-or-case)
+
 ## Getting Started
 
 ### Accessing the Module

@@ -6,6 +6,8 @@ description: How to create questionnaires in ADAM, send them to staff or pupils,
 
 ADAM can ask staff and pupils to answer questionnaires that your school writes itself. Use one to find out how a pupil is getting on in each class, to ask pupils about their lessons, or to run an anonymous staff survey.
 
+To get something done for one pupil, use a case instead. See [Comment, Questionnaire, Intervention or Case?](comment-questionnaire-intervention-or-case.md#comment-questionnaire-intervention-or-case)
+
 Using a questionnaire takes these steps:
 
 1.  [Give the permissions](#permissions-for-questionnaires) to the people who create, send, answer and read questionnaires.
