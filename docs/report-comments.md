@@ -79,7 +79,7 @@ If the pupil has written a [reflection](pupil-reflections.md#reading-subject-ref
 
 Below that, we see the comment block where you can type in your comment. A character counter is provided. Your ADAM Administrator might have put a limit on the length of the comment. If this is the case, the character counter will show you characters left and will count down as you type.
 
-There are three icons below the comment block. The “speech bubble” will display the last three comments that were entered for this pupil in this subject:
+There are three icons below the comment block. They appear only for the pupils you work with: see [I can’t see the icons below the comment block](#i-cant-see-the-icons-below-the-comment-block). The “speech bubble” will display the last three comments that were entered for this pupil in this subject:
 
 ![The speech bubble icon circled below a comment box, with a Previous Comments panel listing the pupil’s comments and marks for Terms 1, 2 and 3](assets/screenshots/report-comments/report-comments-04.png)
 
@@ -258,6 +258,19 @@ The report comment screens show only the subjects whose **Report on this Subject
 If you choose a class whose subject is set to “No”, ADAM shows “This subject is not set for reporting.” Staff who may edit subjects also see a link, **Click here to edit the subject settings**, that opens the subject. Set **Report on this Subject** to “Yes” if the subject should be on the report.
 
 For a reporting period that has already ended, a subject set to “No” still appears if its reports for that period already hold an entry: a comment, a mark or symbol, a learning outcome or assessment standard result, or a behavioural indicator. The setting may have been changed after the reports were written, and that work should not disappear. A note above the class says: “This subject is no longer set for reporting. It is shown because reports for this period hold entries for it.”
+
+### I can’t see the icons below the comment block
+
+The icons for previous comments, assessment results and marks in other subjects appear only for pupils you work with. You see them for a pupil if at least one of these is true:
+
+-   You teach, or are a teaching assistant in, one of the classes that the pupil was in during the reporting period, and you have the **Enter Own Report Comments** permission.
+-   You are [head of a subject](subjects.md#heads-of-subject) that the pupil took during the reporting period, and you have the **Enter report comments for headed subjects** or **Edit report marks for headed subjects** permission.
+-   You have a permission that covers the reports of every class: **Enter Others’ Report Comments**, **Edit any comments from any period**, **Edit report comments**, **Edit report marks**, **Edit report levels**, **Edit behavioural indicators** or **View Past Report Comments**.
+-   You may see the pupil’s academic records on their profile.
+
+The **log** link, which shows the changes made to a pupil’s report, follows the same rule. It also needs the **See Report Log records** permission.
+
+If you need the icons for a pupil and do not see them, ask your ADAM Administrator to check your classes and permissions.
 
 ### My marks on the reporting screen are wrong and won’t update
 

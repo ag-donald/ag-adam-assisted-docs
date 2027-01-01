@@ -413,10 +413,8 @@ change it with the picture.
 - **Enrolment Process:** `-04`'s statuses do not match the text's defaults (Confirmed Enrolment,
   Alumnus (Active)/(Inactive), no Deceased, Applicant rather than Current Applicant). `-05` shows
   **Show Pupil on Family Portal** and a typo in ADAM itself: “Reson for Leaving School”.
-- **Family Detail Updates:** `-04` has no **Courtesy email** control. `-08` heads fields **First
-  Parent** rather than prefixing each. `-10` says “No automatic updates”; the option is **No forced
-  updates**. `-11` shows **Log in with a passkey**; the text says **Confirm with a passkey**. `-05` is
-  a 2018 email with the old `familyupdate.php` link.
+- **Family Detail Updates:** `-04` has no **Courtesy email** control. `-10` says “No automatic
+  updates”; the option is **No forced updates**. `-05` is a 2018 email with the old `familyupdate.php` link.
 - **Labels:** `-03`'s measurements are on the right, not the left; the page is titled **Edit Label
   Sizes**, the text says “Manage Label Sizes”.
 - **Learning Support and Accommodations:** `-09` shows the old Site Settings tabs. `-06` has a red
