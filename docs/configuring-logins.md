@@ -118,7 +118,8 @@ Schools that make use of Microsoft 365 for their email, can make use of the “S
 
 1.  Your server must be authorised to conduct logins *before* you enable Microsoft Sign-In. Microsoft will reject all sign-in attempts if the server has not been properly authorised to log in your users. Please contact us at [help@adam.co.za](mailto:help@adam.co.za) to request authorisation and wait for confirmation before continuing with the final step of enabling Microsoft Sign-In.
 2.  Your staff and pupils must have their Microsoft 365 addresses included as their **work or school email addresses**. This email address must match their Microsoft 365 account. Note that users who have email aliases stored in ADAM may not be able to sign on using Microsoft Sign-In.
-3.  Enable Microsoft Sign-in for either Staff, Pupils or both. This is done in the Site Settings, on the **Security** tab, under the heading “**Authentication Provider: OAuth**” - don’t forget to save the settings!
+3.  Your staff and pupils must sign in with an account that your school manages in Microsoft 365. ADAM refuses personal Microsoft accounts, such as an outlook.com or hotmail.com account. This applies even when the personal account uses a school email address, because the school cannot close such an account when the person leaves.
+4.  Enable Microsoft Sign-in for either Staff, Pupils or both. This is done in the Site Settings, on the **Security** tab, under the heading “**Authentication Provider: OAuth**” - don’t forget to save the settings!
 
 ![The Authentication Provider: OAuth section of the Security tab, with Enable Microsoft Sign-In for Staff and for Pupils set to Yes and the Google Sign-In and Skip ADAM Two-Factor settings set to No](assets/screenshots/configuring-logins/configuring-logins-10.png)
 
@@ -127,6 +128,8 @@ Once saved, a “Sign-in with Microsoft” link will appear on the login screen:
 ![The login screen, showing a Sign-in with Microsoft button under Log in with External Services, above the Login Name and Password fields](assets/screenshots/configuring-logins/configuring-logins-11.png)
 
 Click on the logo to begin the login process. If required, Microsoft will ask you for username and passwords to get access to ADAM.
+
+If somebody signs in with a personal Microsoft account, ADAM returns them to the login page and shows this message: “You signed in with a personal Microsoft account. Please sign in with the account that your school gave you, or ask your ADAM Administrator for help.” They must sign in with their school’s Microsoft 365 account, or log in to ADAM in another way.
 
 It is possible to enable either or both of Google and Microsoft Sign-in modules.
 
