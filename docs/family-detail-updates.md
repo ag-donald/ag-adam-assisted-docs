@@ -160,13 +160,13 @@ The page heading is **Update Household Information** and the intro reads *"Kindl
 
 Because the update form discloses the family's existing personal information before they edit it, ADAM requires that the session is "fresh" — less than ten minutes since the last password or passkey challenge. A parent who has just signed in passes this automatically. A parent who left a tab open for several hours sees this page first:
 
-![The Confirm your identity page, showing the Password field, a Log in with a Passkey section with a Log in with a passkey button, and the Confirm button](assets/screenshots/family-detail-updates/family-detail-updates-11.png)
+![The Confirm your identity page, showing the Password field, a Passkey row with a Confirm with a passkey button, and the Confirm button](assets/screenshots/family-detail-updates/family-detail-updates-11.png)
 
-The page is titled **Confirm your identity** and prompts: *"To protect your family's information, please re-enter your password before making any changes to your family's details."* If the logged-in parent has registered a passkey, the prompt reads *"…please re-enter your password or use your passkey before making any changes…"* instead, and the page adds a **Passkey** row with a **Confirm with a passkey** button. Pressing **Confirm** with the correct password, or completing the passkey check, marks the session fresh and forwards the browser to the update form. The passkey must be the parent's own: where both parents have portal logins, each parent's passkey only confirms their own session. Failed password attempts are rate-limited and recorded against the same pool as ordinary login failures.
+The page is titled **Confirm your identity** and prompts: *"To protect your family's information, please re-enter your password before you continue."* If the logged-in parent has registered a passkey, the prompt reads *"…please re-enter your password or use your passkey before you continue."* instead, and the page adds a **Passkey** row with a **Confirm with a passkey** button. Pressing **Confirm** with the correct password, or completing the passkey check, marks the session fresh and forwards the browser to the update form. The passkey must be the parent's own: where both parents have portal logins, each parent's passkey only confirms their own session. Failed password attempts are rate-limited and recorded against the same pool as ordinary login failures.
 
 The ten minutes can also run out while the parent is filling in the form. Saving then shows a second page, also titled **Confirm your identity**, which reads *"Your changes have not been saved yet. You have been signed in for a while, so please re-enter your password to save them. Nothing you have typed has been lost."* (with *"or use your passkey"* added for a parent who has registered one). Entering the password and clicking on **Confirm and save**, or clicking on **Confirm with a passkey**, saves the form with everything the parent typed.
 
-The gate only sits in front of the update form. The rest of the portal — viewing reports, marks, messaging — is unaffected.
+The same page also appears before a parent [adds or removes a passkey](passkeys-a-guide-for-parents-and-pupils.md#confirming-who-you-are). The rest of the portal — viewing reports, marks, messaging — is unaffected.
 
 #### Banners
 

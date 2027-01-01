@@ -93,7 +93,7 @@ To set up a passkey, log in with your ID number and password as usual. At the to
 
 From then on, when you visit the parent log-in page, you can click **Log in with a passkey** instead of entering your ID and password. The button is only shown when your browser supports passkeys; if it is not visible, just continue to log in with your ID number and password as before.
 
-To rename or remove a passkey at any time, go to **Family Portal → Security → Manage your passkeys**. Remove a passkey if you have lost the device it was set up on, or if you no longer use that device for ADAM. See [Passkeys: A Guide for Parents and Pupils](passkeys-a-guide-for-parents-and-pupils.md#passkeys-a-guide-for-parents-and-pupils) for the full guide.
+To rename or remove a passkey at any time, go to **Family Portal → Security → Manage your passkeys**. Remove a passkey if you have lost the device it was set up on, or if you no longer use that device for ADAM. If you logged in more than ten minutes ago, ADAM asks you to confirm who you are before you can add or remove a passkey. See [Passkeys: A Guide for Parents and Pupils](passkeys-a-guide-for-parents-and-pupils.md#passkeys-a-guide-for-parents-and-pupils) for the full guide.
 
 ## Help! I’ve forgotten my password!
 
@@ -114,6 +114,8 @@ Then enter your ID number and click on the “**Send me a reset link**” button
 ADAM will then send you a password reset email. Please allow 5 to 10 minutes for the email to arrive. If it does not arrive, please also check your junk or spam mail folder. If you request several links in a few minutes, ADAM asks you to wait 5 minutes before you try again.
 
 In the email is a link that you can click on which will take you back to ADAM and you can then enter a new password. This link is valid for 24 hours and can only be used once. If the link has expired, or if you have already used it to set a password, request a new reset link and ADAM will email you a fresh one.
+
+Setting a new password does not remove your [passkeys](passkeys-a-guide-for-parents-and-pupils.md#after-you-reset-your-password). If you have any, ADAM shows you the list when you next log in. Remove any passkey that you do not recognise.
 
 > [!NOTE]
 > If you know your password and simply want to change it, log in and click on “**Change your password**” under “Family” on your portal page.
