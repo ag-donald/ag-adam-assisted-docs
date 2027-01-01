@@ -344,12 +344,14 @@ A staff member who has been asked more than once — two profiles, say — works
 
 #### Updating without being asked
 
-Staff do not have to wait to be asked. At any time they can click on the “**Staff**” tab and, under the “**Staff Administration**” heading, click on “**Update your personal information**”. The form is the same, and the changes are held for approval in exactly the same way:
+Staff do not have to wait to be asked. At any time they can click on the “**Staff**” tab and, under the “**My Account**” heading, click on “**Update your personal information**”. The form is the same, and the changes are held for approval in exactly the same way:
 
 ![The Update Staff Details form reached from the menu, with the staff member’s General Information fields filled in for them to check and change](assets/screenshots/staff-information/staff-information-11.png)
 
 > [!NOTE]
 > Updating this way does **not** clear an outstanding request. A staff member who has been flagged, and who then updates from the menu, will still be prompted at their next sign-in. Only the prompted form clears the request.
+
+Staff can change only their own details here. If somebody else has logged in since the form was opened, for example on a shared computer, ADAM saves nothing and says “Your changes were not saved. Please complete the form again.”
 
 #### Confirming your identity before editing
 
@@ -377,7 +379,7 @@ ADAM will send the following email to the specified email addresses when a staff
 
 ![The email sent to reviewers, saying a staff member’s details have been updated and need approval, with a link to review the submitted changes](assets/screenshots/staff-information/staff-information-12.png)
 
-If they click on the link, or - from the ADAM menu on the “**Staff**” tab under the heading “**Staff Administration**”, click on the option “**Review submitted changes**”
+If they click on the link, or - from the ADAM menu on the “**Staff**” tab under the heading “**Detail Updates**”, click on the option “**Review submitted staff changes**”.
 
 A list of unapproved changes will be displayed:
 
@@ -385,9 +387,13 @@ A list of unapproved changes will be displayed:
 
 Clicking on the option to “review changes” will show the information that was changed and allow the reviewer to make further changes to that information:
 
-![A staff member’s submitted changes, showing each Field with its Old Value and New Value, Yes and No options under Approve Change, and the Save changes button](assets/screenshots/staff-information/staff-information-14.png)
+![A staff member’s submitted changes, with the Approve Change box ticked for two fields, and clear for the Medical Aid Number beside a note that the field is not on any of the update forms](assets/screenshots/staff-information/staff-information-14.png)
 
-Changes can also be ignored completely by setting “Approve Change” to “No”.
+ADAM ticks the **Approve Change** box for each change. To ignore a change completely, clear its box.
+
+If a field is not on any of your update forms, ADAM leaves its box clear and adds the note “This field is not on any of your update forms. Check with the staff member before you approve it.” Check with the staff member before you tick it.
+
+This should be rare, because ADAM accepts only the fields that are on the form the staff member was shown. It can happen when a field is taken off your forms while an update waits for review, or when the update was sent before ADAM began to check this.
 
 Click on “Save changes” when done. The changes are now recorded in the system.
 
