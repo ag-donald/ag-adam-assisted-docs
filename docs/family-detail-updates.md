@@ -209,7 +209,11 @@ Submitted values are staged and held for staff approval. Navigate to **Families 
 
 Click **review changes** to open a side-by-side comparison of the old and new values. Each row carries an **Approve Change** Yes/No toggle, and the *New Value* field can be edited inline before approval — useful for normalising spelling or formatting:
 
-![The review form for a family's submitted changes, with Field, Old Value and New Value columns under a First Parent heading and Yes and No options in the Approve Change column](assets/screenshots/family-detail-updates/family-detail-updates-08.png)
+![The review form for a family's submitted changes, with Yes selected under Approve Change for three fields, and No selected for the Employer field above a note that it is not on any of the update forms](assets/screenshots/family-detail-updates/family-detail-updates-08.png)
+
+ADAM selects **Yes** for each change. If a field is not on any of your update forms, ADAM selects **No** instead and adds the note “This field is not on any of your update forms. Check with the family before you approve it.” Check with the family before you change it to **Yes**.
+
+This should be rare, because ADAM accepts only the fields that are on the form the family was shown. It can happen when a field is taken off your forms while an update waits for review, or when the update was sent before ADAM began to check this.
 
 The *Field* column names each changed field, prefixed with the section it belongs to — for example *First Parent: First Name* or *Second Parent: Cell Number*. Because the two parents (and the various groupings on a child's own details) often share identical field names, this prefix makes clear at a glance which parent or section a change applies to. Where a field belongs to no named section, the field name is shown on its own.
 
