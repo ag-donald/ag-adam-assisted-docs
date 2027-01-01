@@ -1,0 +1,20 @@
+- image: passkeys-a-guide-for-parents-and-pupils-01.png
+  captured: 2027-01-01
+  as: a made-up parent
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM development at ae6c5ce6b1
+  path: >
+    /admin/security/passkeys?review=1, the address that ADAM opens when a parent
+    signs in after a password reset
+  frame:
+    mode: span
+    selectors: >
+    From the h1 "Passkeys" to the end of the list.
+    padding: 8
+  setup: >
+    A made-up parent with one passkey, registered with Chromium's virtual
+    authenticator and named "My phone" by SQL. The address was opened directly;
+    no password was reset.
+  revert: none (throwaway database)
+  note: >
+    New image.

@@ -127,6 +127,8 @@ ADAM can let staff request a password reset by email, without asking an administ
 
 A **Forgotten your password?** link then appears on the **Staff Login** page. The staff member clicks on it, enters their **Login name**, and clicks on **Request password reset**. ADAM sends an email to their **Work Email Address** with a link to choose a new password. The link works for one hour.
 
+A password reset does not remove the staff member’s [passkeys](passkey-authentication.md#after-a-password-reset). If they have any, ADAM shows them the list after the reset and asks them to remove any that they do not recognise.
+
 -   The staff member must know their login name, and must have a valid work email address in ADAM.
 -   A staff member who uses **Active Directory Server** or **LDAP Server** receives an email saying that ADAM cannot change their password and that they should ask their network manager.
 

@@ -16,6 +16,7 @@ There are several sections in this guide. The following links will jump you to t
 6.  [Help! I’ve got a new phone!](#help-ive-got-a-new-phone)
 7.  [Help! I can’t see the passkey button!](#help-i-cant-see-the-passkey-button)
 8.  [Help! Setting up the passkey failed!](#help-setting-up-the-passkey-failed)
+9.  [Help! I didn’t add this passkey!](#help-i-didnt-add-this-passkey)
 
 ## What Is a Passkey?
 
@@ -45,9 +46,9 @@ You do not need to install an app. Passkeys are built into up-to-date versions o
 
     If you do not see the card, use the portal menu instead: under the **Security** heading, click **Manage your passkeys**.
 
-3.  The **Passkeys** page opens. Click **Register a new passkey**.
+3.  The **Passkeys** page opens. Click **Register a new passkey**. If you logged in more than ten minutes ago, ADAM first asks you to [confirm who you are](#confirming-who-you-are).
 4.  Your device asks you to confirm that it is you, with your fingerprint, your face or your PIN. On some devices it first asks where to save the passkey, for example in your phone’s password manager.
-5.  The page reloads and your new passkey is listed.
+5.  The page reloads and your new passkey is listed. ADAM also sends you an email to say that a passkey was added.
 
 ADAM names the new passkey after the place it was saved, for example “Windows Hello” or “Google Password Manager”. If ADAM does not recognise it, the name is “Passkey registered on” followed by the date. You can change the name at any time: see [Managing your passkeys](#managing-your-passkeys).
 
@@ -78,6 +79,25 @@ Remove a passkey when you have lost, sold or given away the device that holds it
 Removing a passkey from ADAM does not delete it from your device, and deleting it from your device (for example, by resetting your phone) does not remove it from ADAM. When you replace a device, remove the old passkey here and set up a new one on the new device.
 
 To return to your portal page, click **Back** at the top of the **Passkeys** page.
+
+### Confirming Who You Are
+
+If you logged in more than ten minutes ago, ADAM asks you to confirm who you are before you can add or remove a passkey. This stops somebody who finds your phone or computer unlocked from adding a passkey of their own.
+
+On the **Confirm your identity** page, enter your password and click **Confirm**. If you already have a passkey, you can click **Confirm with a passkey** instead. ADAM then returns you to the **Passkeys** page. Click **Register a new passkey** or **remove** again to carry on.
+
+Renaming a passkey does not need this.
+
+> [!TIP]
+> Pupils who log in with Google or Microsoft may not know their ADAM password. Log out and log in again. You then have ten minutes to add or remove a passkey without being asked for a password.
+
+### After You Reset Your Password
+
+Changing or resetting your password does not remove your passkeys. They can still be used to log in to your account.
+
+When a parent resets a forgotten password and then logs in, ADAM opens the **Passkeys** page if that parent has any passkeys. Check the list, and remove any passkey that you do not recognise.
+
+![The Passkeys page after a password reset, with a warning that the passkeys below can still sign in to the account, the Register a new passkey button and one passkey with rename and remove buttons](assets/screenshots/passkeys-a-guide-for-parents-and-pupils/passkeys-a-guide-for-parents-and-pupils-01.png)
 
 ## Help! I’ve Lost My Phone!
 
@@ -112,3 +132,13 @@ If ADAM shows **Registration failed**, read the message under it. The most commo
 The private-browsing and in-app-browser problems described in [Help! I can’t see the passkey button!](#help-i-cant-see-the-passkey-button) can also stop a passkey being saved. On those browsers, the **Manage your passkeys** option still appears in the menu, but setting up a passkey will not work.
 
 If it still fails, log in with your password as usual and contact the school.
+
+## Help! I Didn’t Add This Passkey!
+
+ADAM sends you an email whenever a passkey is added to your account. The email gives the name of the passkey, the date and time, and the IP address it was added from. If you added the passkey yourself, you can ignore the email.
+
+If you did not add it, somebody else may be able to log in to your account, even after you change your password:
+
+1.  Open the **Passkeys** page and remove the passkey.
+2.  Change your password.
+3.  Tell the school.
