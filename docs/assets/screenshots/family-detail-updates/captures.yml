@@ -1,3 +1,25 @@
+- image: family-detail-updates-11.png
+  captured: 2027-01-01
+  as: a made-up parent
+  host: browser.localhost:8125 (adam_browser, ADAM's fixture school, in a cloud container)
+  build: ADAM development at ae6c5ce6b1
+  path: >
+    Family portal → Security → Manage your passkeys → Register a new passkey,
+    more than ten minutes after signing in. The page is the same one that guards
+    the update form.
+  frame:
+    mode: span
+    selectors: >
+    From the h1 "Confirm your identity" to the Confirm button.
+    padding: 8
+  setup: >
+    A made-up parent with one passkey, registered with Chromium's virtual
+    authenticator. The sign-in was made an hour old by SQL.
+  revert: none (throwaway database)
+  note: >
+    Recaptured because the sentence on the page changed and the button reads
+    "Confirm with a passkey".
+
 - image: family-detail-updates-05.png
   captured: 2026-12-20
   as: n/a (rendered email)

@@ -96,6 +96,7 @@ The table below lists the email templates that ADAM provides, grouped by the hea
 | Leaves | Cancellation Notification to Parents | Tells a parent that a pupil's leave has been cancelled. |
 | Leaves | Pending Leave Approval Notification - Families | Reminds parents that leave requests are awaiting their approval. |
 | Login | Login Notification | Notifies a user that their account has been logged into. See [Login Messages](login-messages.md#login-messages). |
+| Login | Passkey Added | Tells a staff member, parent or pupil that a [passkey](passkey-authentication.md#i-received-an-email-about-a-passkey-that-i-did-not-add) was added to their account, and what to do if they did not add it. |
 | Login | Account Suspended (to Staff and Pupils) | Tells a staff member or pupil that their account was suspended, after they used the link in a [login notification email](configuring-logins.md#login-notification-emails). |
 | Login | Account Suspended (to Parents) | Tells a parent, after the same link was used, that their password was reset. A separate email lets them choose a new one. |
 | Medical | Medical Exams - Notify Staff | The [medical examination alert](staff-alerts.md#medical-examination-alerts) sent to staff when an examination is saved. |
